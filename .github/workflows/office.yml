@@ -52,7 +52,7 @@ jobs:
       - name: Simpan hasil (draft slide & caption)
         if: always()
         uses: actions/upload-artifact@v4
-           with:
+        with:
              name: hasil-${{ github.run_id }}
              path: output/
              retention-days: 14
