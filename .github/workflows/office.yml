@@ -1,0 +1,65 @@
+# Jadwal kerja Kantor Virtual United Go — berjalan GRATIS di GitHub Actions.
+# Jam dalam UTC. WIB = UTC+7.
+name: United Go Office
+
+on:
+  schedule:
+    - cron: "0 5 * * *"     # 12:00 WIB  → posting slot 0
+    - cron: "0 12 * * *"    # 19:00 WIB  → posting slot 1 (prime time)
+    - cron: "0 */3 * * *"   # tiap 3 jam → balas komentar
+    - cron: "0 2 * * 1"     # Senin 09:00 WIB → laporan Analyst
+  workflow_dispatch:
+    inputs:
+      task: { description: "post / analyze / reply", default: "post" }
+      kind: { description: "jenis konten (opsional)", default: "" }
+
+permissions:
+  contents: write
+
+concurrency: united-go-office
+
+jobs:
+  work:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+      META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+      AUTO_REPLY: ${{ vars.AUTO_REPLY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
+
+      - name: Tentukan tugas
+        id: t
+        run: |
+          S="${{ github.event.schedule }}"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            T="${{ inputs.task }}"; ARGS=""; [ -n "${{ inputs.kind }}" ] && ARGS="--kind ${{ inputs.kind }}"
+          elif [ "$S" = "0 5 * * *" ];  then T=post; ARGS="--slot 0"
+          elif [ "$S" = "0 12 * * *" ]; then T=post; ARGS="--slot 1"
+          elif [ "$S" = "0 2 * * 1" ];  then T=analyze; ARGS=""
+          else T=reply; ARGS=""; fi
+          echo "cmd=$T $ARGS" >> "$GITHUB_OUTPUT"
+
+      - run: python run.py ${{ steps.t.outputs.cmd }}
+
+      - name: Simpan hasil (draft slide & caption)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: hasil-${{ github.run_id }}, path: output/, retention-days: 14 }
+
+      - name: Simpan memori kantor
+        if: always()
+        run: |
+          git config user.name "united-go-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/state.json 2>/dev/null || true
+          git add output/laporan_mingguan.md 2>/dev/null || true
+          git commit -m "kantor: update memori $(date -u +%F_%H%M)" || exit 0
+          git push
