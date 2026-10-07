@@ -1,34 +1,55 @@
 """Otak bersama para agen: LLM gratis dengan cadangan berlapis.
 
-Urutan: Google Gemini (free tier) -> Groq (free tier) -> template offline.
-Jadi kantor tetap jalan walau kuota habis atau API key belum diisi.
+Urutan: Gemini (beberapa model, dengan coba-ulang) -> Groq -> template offline.
+Jadi kantor tetap jalan walau server sibuk, kuota habis, atau API key belum diisi.
 """
 import json
 import os
+import re
+import time
 
 import requests
 
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-flash-latest")
+GEMINI_MODELS = [m for m in [os.getenv("GEMINI_MODEL"), "gemini-flash-latest", "gemini-flash-lite-latest"] if m]
 GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+RETRY_CODES = {429, 500, 502, 503, 504}  # server sibuk / limit sementara
 
 
-def _gemini(prompt: str, system: str) -> str | None:
+def _gemini(prompt: str, system: str, json_mode: bool) -> str | None:
     key = os.getenv("GEMINI_API_KEY")
     if not key:
         return None
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent?key={key}"
+    cfg = {"temperature": 0.9, "maxOutputTokens": 2048}
+    if json_mode:
+        cfg["responseMimeType"] = "application/json"
     body = {
         "system_instruction": {"parts": [{"text": system}]},
         "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.9, "maxOutputTokens": 900},
+        "generationConfig": cfg,
     }
-    try:
-        r = requests.post(url, json=body, timeout=60)
-        r.raise_for_status()
-        return r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
-    except Exception as e:  # kuota habis, jaringan, dsb.
-        print(f"[llm] Gemini gagal: {e}")
-        return None
+    for model in GEMINI_MODELS:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        for attempt in range(3):
+            try:
+                r = requests.post(url, params={"key": key}, json=body, timeout=90)
+                if r.status_code in RETRY_CODES:
+                    wait = 5 * (attempt + 1)
+                    print(f"[llm] {model} sibuk ({r.status_code}), coba lagi {wait} detik...")
+                    time.sleep(wait)
+                    continue
+                if not r.ok:
+                    print(f"[llm] {model} error {r.status_code}: {r.text[:200]}")
+                    break  # error permanen → coba model berikutnya
+                parts = r.json()["candidates"][0]["content"]["parts"]
+                text = "".join(p.get("text", "") for p in parts).strip()
+                if text:
+                    print(f"[llm] OK via {model}")
+                    return text
+                break
+            except Exception as e:
+                print(f"[llm] {model} gagal: {e}")
+                time.sleep(3)
+    return None
 
 
 def _groq(prompt: str, system: str) -> str | None:
@@ -47,23 +68,27 @@ def _groq(prompt: str, system: str) -> str | None:
             timeout=60,
         )
         r.raise_for_status()
+        print("[llm] OK via Groq")
         return r.json()["choices"][0]["message"]["content"].strip()
     except Exception as e:
         print(f"[llm] Groq gagal: {e}")
         return None
 
 
-def ask(prompt: str, system: str = "", fallback: str = "") -> str:
+def ask(prompt: str, system: str = "", fallback: str = "", json_mode: bool = False) -> str:
     """Tanya LLM; kalau semua gagal kembalikan `fallback`."""
-    return _gemini(prompt, system) or _groq(prompt, system) or fallback
+    out = _gemini(prompt, system, json_mode) or _groq(prompt, system)
+    if not out:
+        print("[llm] Semua AI gagal → pakai teks cadangan")
+    return out or fallback
 
 
 def ask_json(prompt: str, system: str = "", fallback: dict | None = None) -> dict:
-    raw = ask(prompt + "\n\nBalas HANYA dengan JSON valid, tanpa penjelasan.", system, "")
+    raw = ask(prompt + "\n\nBalas HANYA dengan JSON valid, tanpa penjelasan.", system, "", json_mode=True)
     if raw:
-        raw = raw.strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()
+        m = re.search(r"\{.*\}", raw, re.S)  # ambil blok JSON walau ada teks lain
         try:
-            return json.loads(raw)
+            return json.loads(m.group(0) if m else raw)
         except json.JSONDecodeError:
-            print("[llm] JSON tidak valid, pakai fallback")
+            print("[llm] JSON tidak valid → pakai teks cadangan")
     return fallback or {}
