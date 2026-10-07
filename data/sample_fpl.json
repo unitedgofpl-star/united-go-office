@@ -1,0 +1,193 @@
+{
+ "_note": "DATA CONTOH untuk uji offline \u2014 bukan data asli",
+ "gw": 8,
+ "deadline": "2026-10-17T10:00:00Z",
+ "players": [
+  {
+   "name": "Palmer",
+   "team": "CHE",
+   "pos": "MID",
+   "price": 10.5,
+   "form": 7.8,
+   "points": 62,
+   "owned": 38.1,
+   "xgi": 4.1,
+   "transfers_in": 210000,
+   "transfers_out": 15000,
+   "is_mu": false
+  },
+  {
+   "name": "Haaland",
+   "team": "MCI",
+   "pos": "FWD",
+   "price": 14.5,
+   "form": 8.2,
+   "points": 70,
+   "owned": 55.0,
+   "xgi": 5.0,
+   "transfers_in": 180000,
+   "transfers_out": 40000,
+   "is_mu": false
+  },
+  {
+   "name": "Salah",
+   "team": "LIV",
+   "pos": "MID",
+   "price": 13.0,
+   "form": 6.9,
+   "points": 58,
+   "owned": 41.2,
+   "xgi": 4.4,
+   "transfers_in": 90000,
+   "transfers_out": 120000,
+   "is_mu": false
+  },
+  {
+   "name": "Fernandes",
+   "team": "MUN",
+   "pos": "MID",
+   "price": 9.0,
+   "form": 7.1,
+   "points": 49,
+   "owned": 14.5,
+   "xgi": 3.6,
+   "transfers_in": 150000,
+   "transfers_out": 20000,
+   "is_mu": true
+  },
+  {
+   "name": "Mbeumo",
+   "team": "MUN",
+   "pos": "MID",
+   "price": 8.0,
+   "form": 6.4,
+   "points": 44,
+   "owned": 9.8,
+   "xgi": 3.1,
+   "transfers_in": 120000,
+   "transfers_out": 9000,
+   "is_mu": true
+  },
+  {
+   "name": "Cunha",
+   "team": "MUN",
+   "pos": "FWD",
+   "price": 7.5,
+   "form": 5.9,
+   "points": 39,
+   "owned": 6.2,
+   "xgi": 2.8,
+   "transfers_in": 80000,
+   "transfers_out": 11000,
+   "is_mu": true
+  },
+  {
+   "name": "Dalot",
+   "team": "MUN",
+   "pos": "DEF",
+   "price": 5.0,
+   "form": 4.8,
+   "points": 30,
+   "owned": 4.1,
+   "xgi": 1.0,
+   "transfers_in": 30000,
+   "transfers_out": 5000,
+   "is_mu": true
+  },
+  {
+   "name": "Saka",
+   "team": "ARS",
+   "pos": "MID",
+   "price": 10.0,
+   "form": 6.0,
+   "points": 47,
+   "owned": 22.0,
+   "xgi": 3.3,
+   "transfers_in": 40000,
+   "transfers_out": 70000,
+   "is_mu": false
+  },
+  {
+   "name": "Isak",
+   "team": "LIV",
+   "pos": "FWD",
+   "price": 10.5,
+   "form": 5.5,
+   "points": 40,
+   "owned": 18.0,
+   "xgi": 3.0,
+   "transfers_in": 20000,
+   "transfers_out": 95000,
+   "is_mu": false
+  },
+  {
+   "name": "Semenyo",
+   "team": "BOU",
+   "pos": "MID",
+   "price": 7.5,
+   "form": 7.0,
+   "points": 46,
+   "owned": 8.4,
+   "xgi": 3.5,
+   "transfers_in": 160000,
+   "transfers_out": 8000,
+   "is_mu": false
+  },
+  {
+   "name": "Gabriel",
+   "team": "ARS",
+   "pos": "DEF",
+   "price": 6.5,
+   "form": 6.1,
+   "points": 45,
+   "owned": 27.0,
+   "xgi": 1.4,
+   "transfers_in": 60000,
+   "transfers_out": 30000,
+   "is_mu": false
+  },
+  {
+   "name": "Wood",
+   "team": "NFO",
+   "pos": "FWD",
+   "price": 7.5,
+   "form": 6.3,
+   "points": 41,
+   "owned": 7.1,
+   "xgi": 2.9,
+   "transfers_in": 95000,
+   "transfers_out": 12000,
+   "is_mu": false
+  }
+ ],
+ "fixtures": [
+  {
+   "home": "MUN",
+   "away": "SUN",
+   "h_diff": 2,
+   "a_diff": 4,
+   "kickoff": "2026-10-18T14:00:00Z"
+  },
+  {
+   "home": "ARS",
+   "away": "FUL",
+   "h_diff": 2,
+   "a_diff": 4,
+   "kickoff": "2026-10-18T14:00:00Z"
+  },
+  {
+   "home": "LIV",
+   "away": "MCI",
+   "h_diff": 4,
+   "a_diff": 4,
+   "kickoff": "2026-10-19T15:30:00Z"
+  },
+  {
+   "home": "CHE",
+   "away": "BUR",
+   "h_diff": 2,
+   "a_diff": 5,
+   "kickoff": "2026-10-19T13:00:00Z"
+  }
+ ]
+}

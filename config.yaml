@@ -1,0 +1,59 @@
+# ============================================================
+#  UNITED GO — KANTOR VIRTUAL AI  |  Konfigurasi utama
+#  Ubah file ini saja untuk mengatur brand, jadwal, dan monetisasi.
+# ============================================================
+
+brand:
+  name: "United Go"
+  handle: "@unitedgo.id"
+  tagline: "Kabar MU & Strategi FPL, Tiap Hari"
+  language: "id"           # bahasa caption
+  colors:
+    primary: "#DA291C"     # merah
+    dark: "#0B0B0F"
+    accent: "#FBE122"      # kuning
+    light: "#F5F5F5"
+  hashtags_base: ["#UnitedGo", "#ManchesterUnited", "#MUFC", "#FPLIndonesia", "#GGMU"]
+
+# Kalender konten mingguan (0=Senin ... 6=Minggu). Setiap slot = 1 postingan.
+# Jenis tersedia: fpl_captain, fpl_differential, fixture_preview, price_watch,
+#                 mu_news, engagement_poll, promo_tool
+calendar:
+  0: [mu_news, fpl_differential]
+  1: [price_watch, mu_news]
+  2: [fixture_preview, engagement_poll]
+  3: [fpl_captain, mu_news]
+  4: [fpl_differential, promo_tool]
+  5: [mu_news, engagement_poll]
+  6: [price_watch, mu_news]
+
+# Sumber berita (RSS publik, gratis). Agen Scout hanya mengambil JUDUL + link,
+# lalu Writer menulis ulang dengan kata-kata sendiri (aman hak cipta).
+news_feeds:
+  - "https://www.manutd.com/en/rss/NewsAndFeatures"
+  - "https://feeds.bbci.co.uk/sport/football/teams/manchester-united/rss.xml"
+  - "https://www.theguardian.com/football/manchester-united/rss"
+
+fpl:
+  api_base: "https://fantasy.premierleague.com/api"
+  # Proxy Cloudflare milikmu (opsional) bila API resmi diblokir dari runner
+  proxy_base: "https://united-go-fpl-proxy.arifansklub.workers.dev"
+
+# Mesin uang — Monetizer menyisipkan CTA bergiliran ke caption
+monetization:
+  link_in_bio: "https://lynk.id/unitedgo"          # GANTI: lynk.id / linktr / s.id kamu
+  ctas:
+    - type: tool
+      text: "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!"
+    - type: premium
+      text: "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio)."
+    - type: affiliate
+      text: "👕 Jersey & merch bola original harga miring — cek link Shopee di bio."
+    - type: sponsor
+      text: "📩 Kerja sama / endorse? DM atau email ke admin United Go."
+  cta_every_n_posts: 1   # 1 = setiap postingan diberi CTA
+
+publishing:
+  instagram: true
+  facebook: true
+  dry_run_if_no_token: true    # tanpa token, sistem tetap jalan & hanya menyimpan draft
