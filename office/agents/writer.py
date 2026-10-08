@@ -1,6 +1,14 @@
 """WRITER — Agen Copywriter.
 Mengubah data Scout jadi naskah carousel (slide) + caption bahasa Indonesia.
+
+Dua mode:
+1. AI (Gemini/Groq) kalau tersedia.
+2. Copywriter bawaan (tanpa AI) — tetap informatif & bervariasi: memakai data
+   form, xGI, kepemilikan, lawan & tingkat kesulitan laga, dengan bank kalimat
+   yang dipilih acak supaya postingan tidak terasa template.
 """
+import random
+
 from office import llm
 
 SYSTEM = (
@@ -9,9 +17,66 @@ SYSTEM = (
     "tulis ulang dengan kata-kata sendiri dan jangan mengarang fakta di luar data yang diberikan."
 )
 
+R = random.Random()
+
+# ---------- bank kalimat (copywriter bawaan) ----------
+HOOKS = {
+    "fpl_captain": [
+        "Deadline GW{gw} makin dekat, ban kapten mau dipasang ke siapa? 🧢",
+        "Salah pilih kapten = poin melayang. Ini kandidat terkuat GW{gw} versi data 📊",
+        "Kapten GW{gw}: main aman atau ambil risiko? Cek dulu datanya 👇",
+    ],
+    "fpl_differential": [
+        "Mau salip rival di mini-league? Kuncinya pemain yang JARANG dipakai orang 🕵️",
+        "Rank stagnan? Saatnya cari differential. Ini pilihan GW{gw} 💎",
+        "Pemain murah, jarang dimiliki, tapi lagi on fire. Differential GW{gw} 🔥",
+    ],
+    "price_watch": [
+        "Harga pemain FPL bergerak tiap malam 💸 Jangan sampai telat transfer!",
+        "Siapa yang lagi diburu manajer & siapa yang ditinggal? Price watch GW{gw} 📈📉",
+        "Transfer sekarang atau nanti? Cek dulu pergerakan harga ini 👀",
+    ],
+    "fixture_preview": [
+        "Jadwal GW{gw} sudah keluar! Laga mana yang paling empuk? 🗓️",
+        "Planning transfer dimulai dari baca fixture. Ini peta GW{gw} 🗺️",
+        "Fixture GW{gw}: siapa dapat lawan ringan, siapa ketemu tim berat? 👇",
+    ],
+    "mu_news": [
+        "Update dari Old Trafford, Reds! 🔴",
+        "Kabar terbaru Setan Merah minggu ini 👹",
+        "Rangkuman cepat seputar Manchester United 🔴⚪",
+    ],
+    "engagement_poll": [
+        "DEBAT GW{gw}! ⚔️ Cuma boleh pilih satu:",
+        "Pilihan sulit minggu ini 😤 Kamu tim siapa?",
+        "Voting dibuka! 🗳️ Siapa lebih layak di skuad kamu GW{gw}?",
+    ],
+    "promo_tool": [
+        "Capek mikir transfer sendirian? 😮‍💨",
+        "Skuad FPL-mu sebenarnya sebagus apa? Cek nilainya sekarang 📊",
+        "Biar keputusan transfer nggak cuma feeling 🎯",
+    ],
+}
+CLOSERS = [
+    "Kamu pilih siapa? Tulis di komentar 👇",
+    "Setuju atau ada pilihan lain? Komen di bawah! 💬",
+    "Tag teman satu mini-league kamu biar nggak ketinggalan 👀",
+    "Simpan postingan ini buat referensi sebelum deadline 📌",
+]
+DIFF_WORD = {1: "sangat mudah", 2: "mudah", 3: "sedang", 4: "sulit", 5: "sangat sulit"}
+
 
 def _fmt(p: dict) -> str:
     return f"{p['name']} ({p['team']}, {p['pos']}, £{p['price']}m) form {p['form']} | owned {p['owned']}%"
+
+
+def _fixture_map(snap: dict) -> dict:
+    """team -> (lawan, H/A, kesulitan) untuk GW berikutnya."""
+    m = {}
+    for f in snap.get("fixtures", []):
+        m.setdefault(f["home"], (f["away"], "H", f["h_diff"]))
+        m.setdefault(f["away"], (f["home"], "A", f["a_diff"]))
+    return m
 
 
 class Writer:
@@ -28,69 +93,115 @@ class Writer:
             ' "hashtags": ["#..."]}\nSlides 3 sampai 5 buah.'
         )
         out = llm.ask_json(prompt, self.system, fallback)
-        out.setdefault("slides", fallback["slides"])
+        for k in ("title", "kicker", "caption", "slides"):
+            if not out.get(k):
+                out[k] = fallback[k]
         out.setdefault("hashtags", [])
         return out
+
+    @staticmethod
+    def _caption(kind: str, gw: int, middle: list[str]) -> str:
+        hook = R.choice(HOOKS[kind]).format(gw=gw)
+        return "\n\n".join([hook, "\n".join(middle), R.choice(CLOSERS)]).strip()
 
     # ---------- jenis konten ----------
     def write(self, kind: str, snap: dict, picks: dict, news: list[dict]) -> dict:
         gw = snap["gw"]
+        fx = _fixture_map(snap)
+
+        def vs(p):  # "vs ARS (H) · laga mudah"
+            if p["team"] not in fx:
+                return "jadwal belum tersedia"
+            opp, ha, d = fx[p["team"]]
+            return f"vs {opp} ({ha}) · laga {DIFF_WORD.get(d, 'sedang')}"
+
         if kind == "fpl_captain":
-            top = picks["captain"][:3]
-            fb = {"kicker": f"FPL GW{gw}", "title": "Pilihan Kapten Minggu Ini",
-                  "slides": [{"heading": f"#{i+1} {p['name']}", "body": f"{p['team']} · form {p['form']} · xGI {p['xgi']} · dimiliki {p['owned']}%"} for i, p in enumerate(top)],
-                  "caption": f"Bingung pilih kapten GW{gw}? 🤔 Ini 3 kandidat terkuat versi data United Go. Kamu pilih siapa? Tulis di komentar! 👇"}
-            brief = f"Topik: rekomendasi kapten FPL GW{gw}. Data:\n" + "\n".join(map(_fmt, top))
+            pool = picks["captain"][:6]
+            top = sorted(pool, key=lambda p: p["form"] * 2 + p["xgi"] - fx.get(p["team"], ("", "", 3))[2] * 0.8,
+                         reverse=True)[:3]
+            labels = ["Pilihan utama", "Alternatif kuat", "Opsi berani"]
+            fb = {"kicker": f"FPL GW{gw}", "title": R.choice(["Siapa Kapten Kamu?", "Kandidat Kapten Terkuat", "Ban Kapten GW Ini"]),
+                  "slides": [{"heading": f"{labels[i]}: {p['name']}",
+                              "body": f"{vs(p)}. Form {p['form']}, xGI {p['xgi']}, dimiliki {p['owned']}% manajer."}
+                             for i, p in enumerate(top)],
+                  "caption": self._caption(kind, gw, [f"{i+1}. {p['name']} — {vs(p)}" for i, p in enumerate(top)])}
+            brief = f"Topik: rekomendasi kapten FPL GW{gw}. Data:\n" + "\n".join(f"{_fmt(p)} | {vs(p)}" for p in top)
+
         elif kind == "fpl_differential":
             top = picks["differential"][:4]
-            fb = {"kicker": f"FPL GW{gw}", "title": "Differential Rahasia",
-                  "slides": [{"heading": p["name"], "body": f"Cuma dimiliki {p['owned']}% manajer, form {p['form']}. Harga £{p['price']}m."} for p in top],
-                  "caption": f"Mau naik rank? Butuh pemain yang JARANG dipakai orang. 🕵️ Ini differential GW{gw}. Siapa yang udah punya?"}
-            brief = f"Topik: pemain differential FPL (kepemilikan <10%) GW{gw}. Data:\n" + "\n".join(map(_fmt, top))
+            fb = {"kicker": f"FPL GW{gw}", "title": R.choice(["Differential Rahasia", "Senjata Naik Rank", "Pemain Anti-Mainstream"]),
+                  "slides": [{"heading": f"{p['name']} · £{p['price']}m",
+                              "body": f"Cuma dimiliki {p['owned']}% manajer tapi form {p['form']}. {vs(p).capitalize()}."}
+                             for p in top],
+                  "caption": self._caption(kind, gw, [f"💎 {p['name']} ({p['team']}) — {p['owned']}% owned, form {p['form']}" for p in top])}
+            brief = f"Topik: pemain differential FPL (kepemilikan <10%) GW{gw}. Data:\n" + "\n".join(f"{_fmt(p)} | {vs(p)}" for p in top)
+
         elif kind == "price_watch":
             up, down = picks["risers"][:3], picks["fallers"][:3]
+            net = lambda p: p["transfers_in"] - p["transfers_out"]
             fb = {"kicker": "PRICE WATCH", "title": "Siapa Naik, Siapa Turun?",
-                  "slides": [{"heading": "📈 Berpotensi naik", "body": ", ".join(p["name"] for p in up)},
-                             {"heading": "📉 Berpotensi turun", "body": ", ".join(p["name"] for p in down)},
-                             {"heading": "Tips", "body": "Transfer lebih awal kalau target kamu sedang diburu banyak manajer."}],
-                  "caption": "Harga pemain FPL bergerak tiap malam! 💸 Cek siapa yang lagi diburu & siapa yang ditinggal. Kamu mau transfer siapa?"}
+                  "slides": [{"heading": f"📈 {p['name']}", "body": f"Dibeli {net(p):,} manajer lebih banyak dari yang menjual. Harga £{p['price']}m berpotensi naik.".replace(",", ".")} for p in up[:2]]
+                            + [{"heading": f"📉 {p['name']}", "body": f"Dijual {abs(net(p)):,} manajer lebih banyak dari yang membeli. Waspada harga turun.".replace(",", ".")} for p in down[:2]]
+                            + [{"heading": "Tips", "body": "Target lagi diburu? Transfer lebih awal sebelum harganya naik."}],
+                  "caption": self._caption(kind, gw, ["📈 Diburu: " + ", ".join(p["name"] for p in up),
+                                                      "📉 Ditinggal: " + ", ".join(p["name"] for p in down)])}
             brief = "Topik: prediksi harga pemain FPL. Banyak dibeli:\n" + "\n".join(map(_fmt, up)) + "\nBanyak dijual:\n" + "\n".join(map(_fmt, down))
+
         elif kind == "fixture_preview":
-            fx = snap["fixtures"][:5]
-            fb = {"kicker": f"GW{gw} PREVIEW", "title": "Jadwal & Tingkat Kesulitan",
-                  "slides": [{"heading": f"{f['home']} vs {f['away']}", "body": f"Kesulitan: {f['home']} {f['h_diff']}/5 · {f['away']} {f['a_diff']}/5"} for f in fx],
-                  "caption": f"Preview GW{gw}! 🗓️ Fixture mana yang paling empuk buat aset FPL kamu? Diskusi di kolom komentar 👇"}
-            brief = f"Topik: preview jadwal GW{gw} dengan rating kesulitan (1 mudah - 5 sulit):\n" + "\n".join(f"{f['home']} vs {f['away']} ({f['h_diff']}/{f['a_diff']})" for f in fx)
+            fxs = snap["fixtures"][:8]
+            sides = [(f["home"], f["h_diff"], f["away"]) for f in fxs] + [(f["away"], f["a_diff"], f["home"]) for f in fxs]
+            easy = sorted([x for x in sides if x[1] <= 2], key=lambda x: x[1])[:4] or sorted(sides, key=lambda x: x[1])[:3]
+            hard = sorted([x for x in sides if x[1] >= 4 and x not in easy], key=lambda x: -x[1])[:3]
+            mu = next((f for f in fxs if "MUN" in (f["home"], f["away"])), None)
+            slides = [{"heading": "🟢 Laga Paling Empuk", "body": " · ".join(f"{t} vs {o}" for t, d, o in easy)},
+                      {"heading": "🔴 Laga Paling Berat", "body": " · ".join(f"{t} vs {o}" for t, d, o in hard) or "Tidak ada laga super berat minggu ini."}]
+            if mu:
+                d = mu["h_diff"] if mu["home"] == "MUN" else mu["a_diff"]
+                slides.append({"heading": f"🔴 MU: {mu['home']} vs {mu['away']}",
+                               "body": f"Tingkat kesulitan untuk MU: {d}/5 ({DIFF_WORD.get(d, 'sedang')}). Aset MU layak dipertahankan?"})
+            slides.append({"heading": "Strategi", "body": "Prioritaskan aset dari tim berjadwal empuk untuk kapten & transfer minggu ini."})
+            fb = {"kicker": f"GW{gw} PREVIEW", "title": "Peta Fixture Minggu Ini", "slides": slides,
+                  "caption": self._caption(kind, gw, ["🟢 Empuk: " + ", ".join(t for t, _, _ in easy),
+                                                      "🔴 Berat: " + ", ".join(t for t, _, _ in hard)])}
+            brief = f"Topik: preview jadwal GW{gw} dengan rating kesulitan (1 mudah - 5 sulit):\n" + "\n".join(
+                f"{f['home']} vs {f['away']} ({f['h_diff']}/{f['a_diff']})" for f in fxs)
+
         elif kind == "mu_news":
-            n = news[:3] if news else []
             mu = picks["mu"][:3]
-            heads = [x["title"] for x in n] or ["Update skuad Manchester United minggu ini"]
-            fb = {"kicker": "MU UPDATE", "title": "Kabar Terbaru Old Trafford",
-                  "slides": [{"heading": "Rangkuman", "body": h[:120]} for h in heads[:3]] +
-                            [{"heading": "Aset FPL MU", "body": ", ".join(f"{p['name']} (form {p['form']})" for p in mu)}],
-                  "caption": "Update terbaru dari Old Trafford! 🔴 Gimana menurut kalian, Reds? Glory Glory Man United!"}
+            heads = [x["title"] for x in news[:3]]
+            slides = [{"heading": f"Kabar #{i+1}", "body": h[:140]} for i, h in enumerate(heads)]
+            slides += [{"heading": f"🔥 {p['name']}", "body": f"Form {p['form']}, {p['points']} poin musim ini. {vs(p).capitalize()}."} for p in mu[:2]]
+            if not slides:
+                slides = [{"heading": "Update Skuad", "body": "Pantau terus kabar Setan Merah bersama United Go."}]
+            fb = {"kicker": "MU UPDATE", "title": R.choice(["Kabar Terbaru Old Trafford", "Update Setan Merah", "Ada Apa di MU?"]),
+                  "slides": slides,
+                  "caption": self._caption(kind, gw, ["Aset MU paling on fire: " + ", ".join(f"{p['name']} (form {p['form']})" for p in mu)]
+                                           + ["Glory Glory Man United! 🔴"])}
             brief = ("Topik: rangkuman kabar Manchester United. Judul berita (tulis ulang, jangan disalin):\n- "
-                     + "\n- ".join(heads) + "\nAset FPL MU dalam form: " + ", ".join(map(_fmt, mu)))
+                     + "\n- ".join(heads or ["(tidak ada berita)"]) + "\nAset FPL MU dalam form: " + ", ".join(map(_fmt, mu)))
+
         elif kind == "engagement_poll":
-            a, b = picks["captain"][0], picks["captain"][1]
+            a, b = R.sample(picks["captain"][:4], 2)
             fb = {"kicker": "VOTING", "title": f"{a['name']} atau {b['name']}?",
-                  "slides": [{"heading": a["name"], "body": f"Form {a['form']} · £{a['price']}m"},
-                             {"heading": b["name"], "body": f"Form {b['form']} · £{b['price']}m"},
-                             {"heading": "Kamu pilih siapa?", "body": "Jawab di komentar: A atau B!"}],
-                  "caption": f"DEBAT GW{gw}! ⚔️ {a['name']} vs {b['name']} — siapa lebih layak dibawa? Komen A atau B!"}
-            brief = f"Topik: polling debat FPL antara {_fmt(a)} vs {_fmt(b)}. Pancing komentar sebanyak mungkin."
+                  "slides": [{"heading": f"🅰️ {a['name']}", "body": f"Form {a['form']} · xGI {a['xgi']} · £{a['price']}m · {vs(a)}"},
+                             {"heading": f"🅱️ {b['name']}", "body": f"Form {b['form']} · xGI {b['xgi']} · £{b['price']}m · {vs(b)}"},
+                             {"heading": "Kamu pilih siapa?", "body": "Jawab di komentar: A atau B! Alasan terbaik kami pin 📌"}],
+                  "caption": self._caption(kind, gw, [f"🅰️ {a['name']} ({vs(a)})", f"🅱️ {b['name']} ({vs(b)})", "Komen A atau B!"])}
+            brief = f"Topik: polling debat FPL antara {_fmt(a)} ({vs(a)}) vs {_fmt(b)} ({vs(b)}). Pancing komentar."
+
         elif kind == "promo_tool":
             fb = {"kicker": "TOOLS GRATIS", "title": "Skuad FPL-mu Dinilai AI",
                   "slides": [{"heading": "Rating skuad", "body": "Masukkan ID FPL, dapat nilai skuad instan."},
                              {"heading": "Rekomendasi transfer", "body": "Siapa yang harus dijual & dibeli minggu ini."},
                              {"heading": "Strategi chip", "body": "Kapan Wildcard, Bench Boost, Triple Captain."},
-                             {"heading": "Cara akses", "body": "Klik link di bio @unitedgo.id"}],
-                  "caption": "Capek mikir transfer sendirian? 😮‍💨 Pakai FPL Squad Hack — rating skuad, saran transfer & strategi chip dalam satu klik. Link di bio! 🔗"}
-            brief = "Topik: promosi tool gratis 'FPL Squad Hack' (rating skuad, rekomendasi transfer, strategi chip, bilingual). Soft-selling, fokus manfaat."
+                             {"heading": "Cara akses", "body": "Klik link di bio @unitedgo.id — gratis!"}],
+                  "caption": self._caption(kind, gw, ["FPL Squad Hack: rating skuad, saran transfer & strategi chip dalam satu klik.",
+                                                      "Gratis, bahasa Indonesia, link di bio 🔗"])}
+            brief = "Topik: promosi tool gratis 'FPL Squad Hack' (rating skuad, rekomendasi transfer, strategi chip, bilingual). Soft-selling."
         else:
             raise ValueError(f"Jenis konten tidak dikenal: {kind}")
 
-        fb["hashtags"] = []
+        fb["hashtags"] = ["#FPL", "#FantasyPremierLeague", f"#GW{gw}"] if kind != "mu_news" else ["#MUFCNews", "#OldTrafford"]
         post = self._llm_post(brief, fb)
         post["kind"] = kind
         post["gw"] = gw
