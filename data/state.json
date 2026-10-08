@@ -1,6 +1,6 @@
 {
- "post_count": 5,
- "cta_idx": 5,
+ "post_count": 6,
+ "cta_idx": 6,
  "log": [
   {
    "date": "20261007_2106",
@@ -38,6 +38,14 @@
    "date": "20261008_1920",
    "kind": "fpl_captain",
    "title": "Pilihan Kapten FPL GW6",
+   "facebook": null,
+   "instagram": null,
+   "dry_run": true
+  },
+  {
+   "date": "20261008_1924",
+   "kind": "fpl_captain",
+   "title": "Opsi Kapten FPL GW6 Terpaten",
    "facebook": null,
    "instagram": null,
    "dry_run": true
