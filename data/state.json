@@ -1,6 +1,6 @@
 {
- "post_count": 8,
- "cta_idx": 8,
+ "post_count": 9,
+ "cta_idx": 9,
  "log": [
   {
    "date": "20261007_2106",
@@ -65,6 +65,14 @@
    "facebook": "102254338861969_1127124643040125",
    "instagram": "17972285928149337",
    "dry_run": false
+  },
+  {
+   "date": "20261008_2341",
+   "kind": "fpl_captain",
+   "title": "Jagoan Kapten GW6!",
+   "facebook": "102254338861969_1127136026372320",
+   "instagram": "18109629110593535",
+   "dry_run": false
   }
  ],
  "replied": [],
@@ -125,6 +133,63 @@
    "instagram": "17972285928149337",
    "dry_run": false,
    "finished": "2026-10-08T23:27:25+07:00"
+  },
+  {
+   "id": "20261008_2341_fpl_captain",
+   "task": "post",
+   "kind": "fpl_captain",
+   "label": "Kapten FPL",
+   "started": "2026-10-08T23:41:10+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 23:41 WIB: Kapten FPL",
+     "ok": true,
+     "t": "2026-10-08T23:41:10+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW6: 247 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-10-08T23:41:10+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Jagoan Kapten GW6!\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-10-08T23:42:38+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "6 slide 1080×1350 dirender",
+     "ok": true,
+     "t": "2026-10-08T23:42:44+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-10-08T23:42:44+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-10-08T23:43:40+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 6,
+   "title": "Jagoan Kapten GW6!",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Pusing nentuin ban kapten buat FPL Gameweek 6? Tenang, bos! Kita udah pilihin tiga pemain panas yang siap bawa tim kamu terbang tinggi. Dari jagoan lini tengah kayak Groß dan Schade, sampe tembok kokoh Tarkowski, semuanya punya kans dapet poin bonus melimpah minggu ini. Jangan sampe salah pilih atau nyesel di akhir pekan ya! Kalau kamu sendiri, ban kapten fix bakal dipasang ke lengan siapa nih?\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#Unit",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 6,
+   "cover": "covers/20261008_2341.jpg",
+   "facebook": "102254338861969_1127136026372320",
+   "instagram": "18109629110593535",
+   "dry_run": false,
+   "finished": "2026-10-08T23:43:40+07:00"
   }
  ]
 }
