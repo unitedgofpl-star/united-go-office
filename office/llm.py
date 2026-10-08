@@ -13,6 +13,7 @@ import requests
 GEMINI_MODELS = [m for m in [os.getenv("GEMINI_MODEL"), "gemini-flash-latest", "gemini-flash-lite-latest"] if m]
 GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
 RETRY_CODES = {429, 500, 502, 503, 504}  # server sibuk / limit sementara
+LAST = "cadangan"  # AI terakhir yang dipakai (ditampilkan di Markas)
 
 
 def _gemini(prompt: str, system: str, json_mode: bool) -> str | None:
@@ -43,6 +44,8 @@ def _gemini(prompt: str, system: str, json_mode: bool) -> str | None:
                 parts = r.json()["candidates"][0]["content"]["parts"]
                 text = "".join(p.get("text", "") for p in parts).strip()
                 if text:
+                    global LAST
+                    LAST = model
                     print(f"[llm] OK via {model}")
                     return text
                 break
@@ -68,6 +71,8 @@ def _groq(prompt: str, system: str) -> str | None:
             timeout=60,
         )
         r.raise_for_status()
+        global LAST
+        LAST = "groq"
         print("[llm] OK via Groq")
         return r.json()["choices"][0]["message"]["content"].strip()
     except Exception as e:
@@ -77,6 +82,8 @@ def _groq(prompt: str, system: str) -> str | None:
 
 def ask(prompt: str, system: str = "", fallback: str = "", json_mode: bool = False) -> str:
     """Tanya LLM; kalau semua gagal kembalikan `fallback`."""
+    global LAST
+    LAST = "cadangan"
     out = _gemini(prompt, system, json_mode) or _groq(prompt, system)
     if not out:
         print("[llm] Semua AI gagal → pakai teks cadangan")
