@@ -1,6 +1,6 @@
 {
- "post_count": 6,
- "cta_idx": 6,
+ "post_count": 7,
+ "cta_idx": 7,
  "log": [
   {
    "date": "20261007_2106",
@@ -49,6 +49,14 @@
    "facebook": null,
    "instagram": null,
    "dry_run": true
+  },
+  {
+   "date": "20261008_2147",
+   "kind": "fpl_captain",
+   "title": "Jagoan Kapten GW6!",
+   "facebook": "102254338861969_1127052199714036",
+   "instagram": "17956216596252003",
+   "dry_run": false
   }
  ],
  "replied": []
