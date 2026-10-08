@@ -1,6 +1,6 @@
 {
- "post_count": 9,
- "cta_idx": 9,
+ "post_count": 10,
+ "cta_idx": 10,
  "log": [
   {
    "date": "20261007_2106",
@@ -72,6 +72,14 @@
    "title": "Jagoan Kapten GW6!",
    "facebook": "102254338861969_1127136026372320",
    "instagram": "18109629110593535",
+   "dry_run": false
+  },
+  {
+   "date": "20261008_2346",
+   "kind": "fpl_captain",
+   "title": "Kandidat Kapten Terkuat",
+   "facebook": "102254338861969_1127141449705111",
+   "instagram": "17957742141016093",
    "dry_run": false
   }
  ],
@@ -190,6 +198,63 @@
    "instagram": "18109629110593535",
    "dry_run": false,
    "finished": "2026-10-08T23:43:40+07:00"
+  },
+  {
+   "id": "20261008_2346_fpl_captain",
+   "task": "post",
+   "kind": "fpl_captain",
+   "label": "Kapten FPL",
+   "started": "2026-10-08T23:46:49+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 23:46 WIB: Kapten FPL",
+     "ok": true,
+     "t": "2026-10-08T23:46:49+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW6: 247 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-10-08T23:46:49+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Kandidat Kapten Terkuat\" (cadangan)",
+     "ok": true,
+     "t": "2026-10-08T23:47:55+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide 1080×1350 dirender",
+     "ok": true,
+     "t": "2026-10-08T23:48:01+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-10-08T23:48:01+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-10-08T23:48:42+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 6,
+   "title": "Kandidat Kapten Terkuat",
+   "llm": "cadangan",
+   "caption": "Kapten GW6: main aman atau ambil risiko? Cek dulu datanya 👇\n\n1. Groß — vs SUN (A) · laga sedang\n2. Schade — vs AVL (A) · laga sedang\n3. Tarkowski — vs HUL (A) · laga mudah\n\nSetuju atau ada pilihan lain? Komen di bawah! 💬\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #FPL #FantasyPremierLeague #GW6",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261008_2346.jpg",
+   "facebook": "102254338861969_1127141449705111",
+   "instagram": "17957742141016093",
+   "dry_run": false,
+   "finished": "2026-10-08T23:48:42+07:00"
   }
  ]
 }
