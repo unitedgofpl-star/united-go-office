@@ -1,6 +1,6 @@
 {
- "post_count": 2,
- "cta_idx": 2,
+ "post_count": 3,
+ "cta_idx": 3,
  "log": [
   {
    "date": "20261007_2106",
@@ -14,6 +14,14 @@
    "date": "20261007_2257",
    "kind": "fixture_preview",
    "title": "Preview FPL GW6 Nih Boss",
+   "facebook": null,
+   "instagram": null,
+   "dry_run": true
+  },
+  {
+   "date": "20261008_1207",
+   "kind": "fpl_captain",
+   "title": "Jagoan FPL GW6",
    "facebook": null,
    "instagram": null,
    "dry_run": true
