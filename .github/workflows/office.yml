@@ -4,14 +4,17 @@ name: United Go Office
 
 on:
   schedule:
-    - cron: "0 5 * * *"     # 12:00 WIB  → posting slot 0
-    - cron: "0 12 * * *"    # 19:00 WIB  → posting slot 1 (prime time)
-    - cron: "0 */3 * * *"   # tiap 3 jam → balas komentar
+    - cron: "0 1 * * *"     # 08:00 WIB → slot 0 (berita MU)
+    - cron: "0 5 * * *"     # 12:00 WIB → slot 1
+    - cron: "0 9 * * *"     # 16:00 WIB → slot 2 (berita MU)
+    - cron: "0 12 * * *"    # 19:00 WIB → slot 3 (prime time)
+    - cron: "30 */3 * * *"  # tiap 3 jam → balas komentar
     - cron: "0 2 * * 1"     # Senin 09:00 WIB → laporan Analyst
   workflow_dispatch:
     inputs:
-      task: { description: "post / analyze / reply", default: "post" }
+      task: { description: "post / draft / publish / cancel / analyze / reply", default: "post" }
       kind: { description: "jenis konten (opsional)", default: "" }
+      topic: { description: "topik/arahan khusus (opsional)", default: "" }
 
 permissions:
   contents: write
@@ -21,13 +24,16 @@ concurrency: united-go-office
 jobs:
   work:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
       META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
       META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
       META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ vars.TELEGRAM_CHAT_ID }}
       AUTO_REPLY: ${{ vars.AUTO_REPLY }}
       MARKAS_TOKEN: ${{ secrets.MARKAS_TOKEN }}
       MARKAS_REPO: ${{ vars.MARKAS_REPO }}
@@ -39,17 +45,28 @@ jobs:
 
       - name: Tentukan tugas
         id: t
+        env:
+          IN_TASK: ${{ inputs.task }}
+          IN_KIND: ${{ inputs.kind }}
         run: |
           S="${{ github.event.schedule }}"
+          ARGS=""
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            T="${{ inputs.task }}"; ARGS=""; [ -n "${{ inputs.kind }}" ] && ARGS="--kind ${{ inputs.kind }}"
-          elif [ "$S" = "0 5 * * *" ];  then T=post; ARGS="--slot 0"
-          elif [ "$S" = "0 12 * * *" ]; then T=post; ARGS="--slot 1"
-          elif [ "$S" = "0 2 * * 1" ];  then T=analyze; ARGS=""
-          else T=reply; ARGS=""; fi
-          echo "cmd=$T $ARGS" >> "$GITHUB_OUTPUT"
+            T="$IN_TASK"
+            [ -n "$IN_KIND" ] && ARGS="--kind $IN_KIND"
+          elif [ "$S" = "0 1 * * *" ];  then T=post; ARGS="--slot 0"
+          elif [ "$S" = "0 5 * * *" ];  then T=post; ARGS="--slot 1"
+          elif [ "$S" = "0 9 * * *" ];  then T=post; ARGS="--slot 2"
+          elif [ "$S" = "0 12 * * *" ]; then T=post; ARGS="--slot 3"
+          elif [ "$S" = "0 2 * * 1" ];  then T=analyze
+          else T=reply; fi
+          echo "task=$T" >> "$GITHUB_OUTPUT"
+          echo "args=$ARGS" >> "$GITHUB_OUTPUT"
 
-      - run: python run.py ${{ steps.t.outputs.cmd }}
+      - name: Kerja
+        env:
+          IN_TOPIC: ${{ inputs.topic }}
+        run: python run.py ${{ steps.t.outputs.task }} ${{ steps.t.outputs.args }} --topic "$IN_TOPIC"
 
       - name: Simpan hasil (draft slide & caption)
         if: always()
@@ -73,6 +90,7 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add -A
           git commit -m "status $(date -u +%F_%H%M)" || exit 0
+          git pull --rebase -X theirs origin main || true
           git push
 
       - name: Simpan memori kantor
@@ -82,5 +100,8 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add data/state.json 2>/dev/null || true
           git add output/laporan_mingguan.md 2>/dev/null || true
+          git add -A drafts 2>/dev/null || true
+          git add -A inbox 2>/dev/null || true
           git commit -m "kantor: update memori $(date -u +%F_%H%M)" || exit 0
+          git pull --rebase -X theirs origin main || true
           git push
