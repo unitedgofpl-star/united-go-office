@@ -6,6 +6,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 import requests
+from bs4 import BeautifulSoup
 
 UA = {"User-Agent": "Mozilla/5.0 (UnitedGoOffice/1.0)"}
 SAMPLE = Path(__file__).resolve().parents[2] / "data" / "sample_fpl.json"
@@ -66,7 +67,26 @@ class Scout:
                 "players": players, "fixtures": upcoming}
 
     # ---------- Berita ----------
-    def news(self, limit: int = 8) -> list[dict]:
+    def _tribuna(self) -> list[dict]:
+        """Ambil judul berita MU dari halaman Tribuna (tanpa menyalin isi)."""
+        items = []
+        for url in self.cfg.get("tribuna_pages", []):
+            try:
+                r = requests.get(url, headers=UA, timeout=20)
+                r.raise_for_status()
+                soup = BeautifulSoup(r.text, "html.parser")
+                for a in soup.find_all("a", href=True):
+                    href, title = a["href"], " ".join(a.get_text(" ").split())
+                    if "/news/" not in href or len(title) < 30 or len(title) > 200:
+                        continue
+                    if href.startswith("/"):
+                        href = "https://tribuna.com" + href
+                    items.append({"title": title, "link": href, "source": "Tribuna"})
+            except Exception as e:
+                print(f"[scout] Tribuna {url} gagal: {e}")
+        return items
+
+    def _rss(self) -> list[dict]:
         items = []
         for url in self.cfg.get("news_feeds", []):
             try:
@@ -77,16 +97,43 @@ class Scout:
                     title = (it.findtext("title") or "").strip()
                     if title:
                         items.append({"title": title, "link": (it.findtext("link") or "").strip(),
-                                      "source": url.split("/")[2]})
+                                      "source": url.split("/")[2].replace("www.", "")})
             except Exception as e:
                 print(f"[scout] RSS {url} gagal: {e}")
+        return items
+
+    def article(self, url: str, max_chars: int = 2500) -> str:
+        """Ambil ringkasan isi artikel (paragraf) untuk bahan tulis ulang."""
+        try:
+            r = requests.get(url, headers=UA, timeout=20)
+            r.raise_for_status()
+            soup = BeautifulSoup(r.text, "html.parser")
+            meta = soup.find("meta", attrs={"property": "og:description"})
+            paras = [" ".join(p.get_text(" ").split()) for p in soup.find_all("p")]
+            text = " ".join([meta["content"]] if meta and meta.get("content") else [])
+            text += " " + " ".join(p for p in paras if len(p) > 60)
+            return text.strip()[:max_chars]
+        except Exception as e:
+            print(f"[scout] artikel {url} gagal: {e}")
+            return ""
+
+    def news(self, limit: int = 8, topic: str | None = None, with_body: int = 0) -> list[dict]:
+        items = self._tribuna() + self._rss()   # Tribuna diprioritaskan
         seen, uniq = set(), []
         for i in items:
             k = i["title"].lower()[:60]
             if k not in seen:
                 seen.add(k)
                 uniq.append(i)
-        return uniq[:limit]
+        if topic:  # urutkan berdasarkan kecocokan kata kunci topik
+            words = [w for w in topic.lower().split() if len(w) > 2]
+            score = lambda i: sum(w in i["title"].lower() for w in words)
+            uniq.sort(key=score, reverse=True)
+        out = uniq[:limit]
+        for i in out[:with_body]:
+            i["body"] = self.article(i["link"])
+        print(f"[scout] berita: {len(out)} ({sum(i['source']=='Tribuna' for i in out)} dari Tribuna)")
+        return out
 
     # ---------- Analisis cepat ----------
     @staticmethod

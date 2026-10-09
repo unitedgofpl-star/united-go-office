@@ -105,7 +105,8 @@ class Writer:
         return "\n\n".join([hook, "\n".join(middle), R.choice(CLOSERS)]).strip()
 
     # ---------- jenis konten ----------
-    def write(self, kind: str, snap: dict, picks: dict, news: list[dict]) -> dict:
+    def write(self, kind: str, snap: dict, picks: dict, news: list[dict], topic: str | None = None) -> dict:
+        post_sources = []
         gw = snap["gw"]
         fx = _fixture_map(snap)
 
@@ -168,17 +169,20 @@ class Writer:
 
         elif kind == "mu_news":
             mu = picks["mu"][:3]
-            heads = [x["title"] for x in news[:3]]
-            slides = [{"heading": f"Kabar #{i+1}", "body": h[:140]} for i, h in enumerate(heads)]
-            slides += [{"heading": f"🔥 {p['name']}", "body": f"Form {p['form']}, {p['points']} poin musim ini. {vs(p).capitalize()}."} for p in mu[:2]]
+            main = news[0] if news else None
+            heads = [x["title"] for x in news[:4]]
+            slides = [{"heading": f"Kabar #{i+1}", "body": h[:150]} for i, h in enumerate(heads[:3])]
             if not slides:
                 slides = [{"heading": "Update Skuad", "body": "Pantau terus kabar Setan Merah bersama United Go."}]
-            fb = {"kicker": "MU UPDATE", "title": R.choice(["Kabar Terbaru Old Trafford", "Update Setan Merah", "Ada Apa di MU?"]),
+            fb = {"kicker": "MU UPDATE", "title": (main["title"][:48] if main else R.choice(["Kabar Terbaru Old Trafford", "Update Setan Merah"])),
                   "slides": slides,
-                  "caption": self._caption(kind, gw, ["Aset MU paling on fire: " + ", ".join(f"{p['name']} (form {p['form']})" for p in mu)]
-                                           + ["Glory Glory Man United! 🔴"])}
-            brief = ("Topik: rangkuman kabar Manchester United. Judul berita (tulis ulang, jangan disalin):\n- "
-                     + "\n- ".join(heads or ["(tidak ada berita)"]) + "\nAset FPL MU dalam form: " + ", ".join(map(_fmt, mu)))
+                  "caption": self._caption(kind, gw, ["Gimana pendapat kalian, Reds? 🔴"])}
+            brief = ("Topik: berita Manchester United" + (f" tentang '{topic}'" if topic else "") + ".\n"
+                     "TULIS ULANG dengan kata-katamu sendiri dalam bahasa Indonesia gaul-sopan; jangan menerjemahkan kalimat per kalimat, "
+                     "jangan menyalin, jangan menambah fakta/angka/kutipan yang tidak ada di bahan. Kalau ini rumor, sebut sebagai rumor.\n"
+                     + (f"Berita utama: {main['title']}\nIsi ringkas (bahan, bahasa asli): {main.get('body','')[:2000]}\n" if main else "")
+                     + "Judul berita lain: " + " | ".join(heads[1:4]))
+            post_sources = sorted({x["source"] for x in news[:4]})
 
         elif kind == "engagement_poll":
             a, b = R.sample(picks["captain"][:4], 2)
@@ -202,7 +206,15 @@ class Writer:
             raise ValueError(f"Jenis konten tidak dikenal: {kind}")
 
         fb["hashtags"] = ["#FPL", "#FantasyPremierLeague", f"#GW{gw}"] if kind != "mu_news" else ["#MUFCNews", "#OldTrafford"]
+        if topic and kind != "mu_news":
+            brief += f"\nArahan khusus dari admin: {topic}"
         post = self._llm_post(brief, fb)
+        if kind == "mu_news" and llm.LAST == "cadangan":
+            # berita asing tanpa AI tidak layak tayang (bahasa & hak cipta) → ganti konten polling
+            print("[writer] AI tidak tersedia untuk berita MU → diganti 'engagement_poll'")
+            return self.write("engagement_poll", snap, picks, [], None)
+        if post_sources:
+            post["caption"] = post["caption"].rstrip() + "\n\n📰 Sumber: " + ", ".join(post_sources)
         post["kind"] = kind
         post["gw"] = gw
         return post

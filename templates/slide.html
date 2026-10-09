@@ -20,9 +20,11 @@
         font-weight:800;font-size:32px;letter-spacing:2px;text-transform:uppercase;opacity:.85}
   .swipe{color:var(--a)}
   .handle{font-size:104px;overflow-wrap:anywhere}
+  .bgimg{position:absolute;inset:0;background-size:cover;background-position:center}
+  .bgimg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,15,.85) 0%,rgba(11,11,15,.35) 45%,rgba(11,11,15,.9) 100%)}
   .cta{background:var(--p);padding:44px;margin-top:60px;font-size:46px;font-weight:700;line-height:1.35;max-width:860px}
 </style></head>
-<body><div class="stripe"></div><div class="bar"></div>
+<body>{% if s.bg %}<div class="bgimg" style="background-image:url('{{ s.bg }}')"></div>{% else %}<div class="stripe"></div>{% endif %}<div class="bar"></div>
 <div class="wrap">
 {% if s.type == 'cover' %}
   <span class="kicker">{{ s.kicker }}</span>

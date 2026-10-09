@@ -17,9 +17,9 @@ class Designer:
         self.cfg = cfg
         self.tpl = Environment(loader=FileSystemLoader(ROOT / "templates")).get_template("slide.html")
 
-    def render(self, post: dict, cta: str, out_dir: Path) -> list[Path]:
+    def render(self, post: dict, cta: str, out_dir: Path, cover_bg: str | None = None) -> list[Path]:
         out_dir.mkdir(parents=True, exist_ok=True)
-        slides = [{"type": "cover", "kicker": post.get("kicker", ""), "title": post["title"]}]
+        slides = [{"type": "cover", "kicker": post.get("kicker", ""), "title": post["title"], "bg": cover_bg}]
         for i, s in enumerate(post["slides"][:8], 1):
             slides.append({"type": "body", "kicker": post.get("kicker", ""), "heading": s.get("heading", ""),
                            "body": s.get("body", ""), "n": i})

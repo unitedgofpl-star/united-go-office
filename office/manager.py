@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from office import llm
+from office import cover_ai, llm, notify
 from office.agents.analyst import Analyst
 from office.agents.community import Community
 from office.agents.designer import Designer
@@ -65,27 +65,39 @@ class Manager:
         (ROOT / "output" / "status.json").write_text(json.dumps(status, ensure_ascii=False, indent=1))
 
     # ---------- tugas ----------
-    def post(self, slot: int = 0, kind: str | None = None) -> dict:
+    def post(self, slot: int = 0, kind: str | None = None, topic: str | None = None, draft: bool = False) -> dict:
+        if topic and not kind:
+            kind = "mu_news"  # perintah bertopik tanpa jenis → berita MU
         kind = self.pick_kind(slot, kind)
         now = datetime.now(TZ)
         stamp = now.strftime("%Y%m%d_%H%M")
-        run = {"id": stamp + f"_{kind}", "task": "post", "kind": kind, "label": LABELS.get(kind, kind),
+        run = {"id": stamp + f"_{kind}", "task": "draft" if draft else "post", "kind": kind, "label": LABELS.get(kind, kind),
                "started": now.isoformat(timespec="seconds"), "steps": [], "error": None}
-        print(f"\n=== {self.cfg['brand']['name']} | {stamp} | tugas: {kind} ===")
-        self._step(run, "manager", f"Shift {now:%H:%M} WIB: {run['label']}")
+        if topic:
+            run["topic"] = topic[:120]
+        print(f"\n=== {self.cfg['brand']['name']} | {stamp} | tugas: {kind}{' (draft)' if draft else ''} ===")
+        self._step(run, "manager", f"Shift {now:%H:%M} WIB: {run['label']}" + (f" — topik: {topic}" if topic else ""))
         stage = "scout"
         try:
             scout = Scout(self.cfg)
             snap = scout.fpl_snapshot()
             picks = scout.picks(snap)
-            news = scout.news() if kind == "mu_news" else []
+            news = []
+            if kind == "mu_news":
+                used = set(self.state.get("news_used", []))
+                news = [n for n in scout.news(limit=15, topic=topic) if n["title"][:80] not in used][:8]
+                if news:
+                    news[0]["body"] = scout.article(news[0]["link"])
+                    self.state["news_used"] = (self.state.get("news_used", []) + [news[0]["title"][:80]])[-60:]
             run["gw"] = snap["gw"]
             print(f"[scout] GW{snap['gw']} · {len(snap['players'])} pemain · {len(news)} berita")
-            self._step(run, "scout", f"Data GW{snap['gw']}: {len(snap['players'])} pemain, {len(snap.get('fixtures', []))} laga"
-                       + (f", {len(news)} berita" if news else ""))
+            src = f", {len(news)} berita ({news[0]['source']})" if news else ""
+            self._step(run, "scout", f"Data GW{snap['gw']}: {len(snap['players'])} pemain, {len(snap.get('fixtures', []))} laga{src}")
 
             stage = "writer"
-            post = Writer(self.cfg).write(kind, snap, picks, news)
+            post = Writer(self.cfg).write(kind, snap, picks, news, topic)
+            if post["kind"] != kind:  # writer mengganti jenis konten (mis. AI tidak tersedia)
+                kind = post["kind"]; run["kind"] = kind; run["label"] = LABELS.get(kind, kind)
             run["title"] = post["title"]
             run["llm"] = llm.LAST
             print(f"[writer] judul: {post['title']}")
@@ -99,12 +111,13 @@ class Manager:
             run["cta"] = cta
 
             stage = "designer"
+            cover, cover_src = cover_ai.get_cover(post["title"], kind, topic)
             out = ROOT / "output" / f"{stamp}_{kind}"
-            files = Designer(self.cfg).render(post, cta, out)
+            files = Designer(self.cfg).render(post, cta, out, cover)
             (out / "caption.txt").write_text(caption)
             run["slides"] = len(files)
             print(f"[designer] {len(files)} slide → {out}")
-            self._step(run, "designer", f"{len(files)} slide 1080×1350 dirender")
+            self._step(run, "designer", f"{len(files)} slide 1080×1350 dirender" + (f", cover dari {cover_src}" if cover_src else ""))
             self._step(run, "monetizer", f"CTA: {cta[:70]}")
             covers = ROOT / "output" / "covers"
             covers.mkdir(parents=True, exist_ok=True)
@@ -112,13 +125,30 @@ class Manager:
             run["cover"] = f"covers/{stamp}.jpg"
 
             stage = "publisher"
-            res = Publisher(self.cfg).publish(files, caption)
-            run.update({"facebook": res["facebook"], "instagram": res["instagram"], "dry_run": res["dry_run"]})
-            self._step(run, "publisher", "Mode draft: token Meta belum diisi" if res["dry_run"]
-                       else "Terposting di Instagram & Facebook")
+            if draft:
+                d = ROOT / "drafts" / "latest"
+                shutil.rmtree(d, ignore_errors=True)
+                d.mkdir(parents=True)
+                for f in files:
+                    shutil.copy(f, d / f.name)
+                (d / "caption.txt").write_text(caption)
+                (d / "meta.json").write_text(json.dumps({k: run.get(k) for k in ("id", "kind", "label", "title", "gw", "topic", "cta", "slides")}, ensure_ascii=False))
+                res = {"facebook": None, "instagram": None, "dry_run": True}
+                run.update(res)
+                self._step(run, "publisher", "Draft disimpan, menunggu persetujuan admin")
+                notify.album("designer", files, f"Draft: {post['title']}\n\n{caption[:700]}")
+                notify.say("publisher", "Draft siap. Balas \"Yoga, posting\" untuk menayangkan, atau \"Yoga, batal\".")
+            else:
+                res = Publisher(self.cfg).publish(files, caption)
+                run.update({"facebook": res["facebook"], "instagram": res["instagram"], "dry_run": res["dry_run"]})
+                self._step(run, "publisher", "Mode draft: token Meta belum diisi" if res["dry_run"]
+                           else "Terposting di Instagram & Facebook")
+                notify.album("publisher", files[:1], ("Sudah tayang ✅ " if not res["dry_run"] else "Draft (token Meta kosong) ")
+                             + f"\n{post['title']}")
         except Exception as e:
             run["error"] = _clean(e)
             self._step(run, stage, f"Gagal: {run['error']}", ok=False)
+            notify.say(stage, f"Maaf, gagal: {run['error']}")
             self.state["post_count"] += 1
             self._save_run(run)
             save_state(self.state)
@@ -129,12 +159,55 @@ class Manager:
         save_state(self.state)
         return {"kind": kind, "folder": str(out), **res}
 
+    def publish_draft(self) -> dict:
+        d = ROOT / "drafts" / "latest"
+        now = datetime.now(TZ)
+        if not (d / "meta.json").exists():
+            notify.say("publisher", "Tidak ada draft yang menunggu.")
+            print("[publisher] tidak ada draft")
+            return {}
+        meta = json.loads((d / "meta.json").read_text())
+        files = sorted(d.glob("slide_*.jpg"))
+        caption = (d / "caption.txt").read_text()
+        run = {**meta, "id": now.strftime("%Y%m%d_%H%M") + "_" + meta["kind"], "task": "post",
+               "started": now.isoformat(timespec="seconds"), "steps": [], "error": None, "caption": caption[:500]}
+        self._step(run, "manager", f"Draft disetujui: {meta.get('title', '')}")
+        try:
+            res = Publisher(self.cfg).publish(files, caption)
+        except Exception as e:
+            run["error"] = _clean(e)
+            self._step(run, "publisher", f"Gagal: {run['error']}", ok=False)
+            notify.say("publisher", f"Gagal menayangkan draft: {run['error']}")
+            self._save_run(run)
+            save_state(self.state)
+            raise
+        run.update({"facebook": res["facebook"], "instagram": res["instagram"], "dry_run": res["dry_run"]})
+        covers = ROOT / "output" / "covers"
+        covers.mkdir(parents=True, exist_ok=True)
+        stamp = now.strftime("%Y%m%d_%H%M")
+        shutil.copy(files[0], covers / f"{stamp}.jpg")
+        run["cover"] = f"covers/{stamp}.jpg"
+        self._step(run, "publisher", "Draft terposting di Instagram & Facebook" if not res["dry_run"] else "Token Meta kosong, tetap draft")
+        notify.say("publisher", "Draft sudah tayang di IG & FB ✅" if not res["dry_run"] else "Token Meta kosong, belum bisa tayang.")
+        if not res["dry_run"]:
+            shutil.rmtree(d, ignore_errors=True)
+        self.state["post_count"] += 1
+        self.state["log"].append({"date": stamp, "kind": meta["kind"], "title": meta.get("title"), **res})
+        self._save_run(run)
+        save_state(self.state)
+        return res
+
+    def cancel_draft(self):
+        shutil.rmtree(ROOT / "drafts" / "latest", ignore_errors=True)
+        notify.say("publisher", "Draft dibatalkan 🗑️")
+
     def analyze(self) -> str:
         now = datetime.now(TZ)
         run = {"id": now.strftime("%Y%m%d_%H%M") + "_analyze", "task": "analyze", "label": "Laporan mingguan",
                "started": now.isoformat(timespec="seconds"), "steps": [], "error": None}
         report = Analyst(self.state).run()
         self._step(run, "analyst", report.splitlines()[0][:120] if report else "Laporan dibuat")
+        notify.say("analyst", report[:3500])
         self._save_run(run)
         save_state(self.state)
         print(report)

@@ -15,20 +15,25 @@ brand:
     light: "#F5F5F5"
   hashtags_base: ["#UnitedGo", "#ManchesterUnited", "#MUFC", "#FPLIndonesia", "#GGMU"]
 
-# Kalender konten mingguan (0=Senin ... 6=Minggu). Setiap slot = 1 postingan.
+# Kalender konten mingguan (0=Senin ... 6=Minggu). 4 slot per hari:
+#   slot 0 = 08:00 WIB · slot 1 = 12:00 · slot 2 = 16:00 · slot 3 = 19:00
 # Jenis tersedia: fpl_captain, fpl_differential, fixture_preview, price_watch,
 #                 mu_news, engagement_poll, promo_tool
 calendar:
-  0: [mu_news, fpl_differential]
-  1: [price_watch, mu_news]
-  2: [fixture_preview, engagement_poll]
-  3: [fpl_captain, mu_news]
-  4: [fpl_differential, promo_tool]
-  5: [mu_news, engagement_poll]
-  6: [price_watch, mu_news]
+  0: [mu_news, fpl_differential, mu_news, engagement_poll]
+  1: [mu_news, price_watch, mu_news, engagement_poll]
+  2: [mu_news, fixture_preview, mu_news, engagement_poll]
+  3: [mu_news, fpl_captain, mu_news, price_watch]
+  4: [mu_news, fpl_differential, mu_news, promo_tool]
+  5: [mu_news, fpl_captain, mu_news, engagement_poll]
+  6: [mu_news, price_watch, mu_news, engagement_poll]
 
 # Sumber berita (RSS publik, gratis). Agen Scout hanya mengambil JUDUL + link,
 # lalu Writer menulis ulang dengan kata-kata sendiri (aman hak cipta).
+# Halaman Tribuna (diprioritaskan). Scout hanya mengambil judul + ringkasan untuk ditulis ulang AI.
+tribuna_pages:
+  - "https://tribuna.com/en/clubs/man-utd/news/"
+
 news_feeds:
   - "https://www.manutd.com/en/rss/NewsAndFeatures"
   - "https://feeds.bbci.co.uk/sport/football/teams/manchester-united/rss.xml"
