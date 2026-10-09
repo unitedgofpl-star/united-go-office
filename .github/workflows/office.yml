@@ -29,6 +29,8 @@ jobs:
       META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
       META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
       AUTO_REPLY: ${{ vars.AUTO_REPLY }}
+      MARKAS_TOKEN: ${{ secrets.MARKAS_TOKEN }}
+      MARKAS_REPO: ${{ vars.MARKAS_REPO }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -53,9 +55,25 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-             name: hasil-${{ github.run_id }}
-             path: output/
-             retention-days: 14
+          name: hasil-${{ github.run_id }}
+          path: output/
+          retention-days: 14
+
+      - name: Kirim status ke Markas 3D (GitHub Pages)
+        if: always() && env.MARKAS_TOKEN != '' && env.MARKAS_REPO != ''
+        run: |
+          [ -f output/status.json ] || exit 0
+          git clone --depth 1 "https://x-access-token:${MARKAS_TOKEN}@github.com/${MARKAS_REPO}.git" markas
+          cp output/status.json markas/status.json
+          mkdir -p markas/covers
+          cp output/covers/*.jpg markas/covers/ 2>/dev/null || true
+          cd markas
+          ls -t covers/*.jpg 2>/dev/null | tail -n +21 | xargs -r rm -f
+          git config user.name "united-go-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          git commit -m "status $(date -u +%F_%H%M)" || exit 0
+          git push
 
       - name: Simpan memori kantor
         if: always()
