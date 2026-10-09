@@ -56,7 +56,12 @@
    "title": "Jagoan Kapten GW6!",
    "facebook": "102254338861969_1127052199714036",
    "instagram": "17956216596252003",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 2,
+    "comments": 0,
+    "score": 2
+   }
   },
   {
    "date": "20261008_2325",
@@ -64,7 +69,12 @@
    "title": "Pilihan Kapten FPL GW6",
    "facebook": "102254338861969_1127124643040125",
    "instagram": "17972285928149337",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261008_2341",
@@ -72,7 +82,12 @@
    "title": "Jagoan Kapten GW6!",
    "facebook": "102254338861969_1127136026372320",
    "instagram": "18109629110593535",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261008_2346",
@@ -80,7 +95,12 @@
    "title": "Kandidat Kapten Terkuat",
    "facebook": "102254338861969_1127141449705111",
    "instagram": "17957742141016093",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261009_0900",
@@ -88,7 +108,12 @@
    "title": "Differential GW6 Wajib Coba!",
    "facebook": "102254338861969_1127453749673881",
    "instagram": "17926385571426733",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261009_1110",
@@ -96,7 +121,12 @@
    "title": "4 Opsi Differential Mantap GW6",
    "facebook": "102254338861969_1127529112999678",
    "instagram": "18572140489074987",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261009_1119",
@@ -104,7 +134,12 @@
    "title": "Differential GW6 Wajib Coba!",
    "facebook": "102254338861969_1127534272999162",
    "instagram": "18115715449821533",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261009_1135",
@@ -112,7 +147,12 @@
    "title": "Differential GW6 Wajib Coba!",
    "facebook": "102254338861969_1127543712998218",
    "instagram": "18038005370846245",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261009_1207",
@@ -120,7 +160,12 @@
    "title": "Differential GW6 Wajib Coba!",
    "facebook": "102254338861969_1127561919663064",
    "instagram": "18104566883527848",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261009_1613",
@@ -128,7 +173,12 @@
    "title": "Ujian Perdana Baleba di Old Trafford",
    "facebook": "102254338861969_1127699782982611",
    "instagram": "17973868878144926",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 2,
+    "comments": 0,
+    "score": 2
+   }
   },
   {
    "date": "20261009_1905",
@@ -136,7 +186,12 @@
    "title": "Cek Skuad FPL Gratisan!",
    "facebook": "102254338861969_1127816799637576",
    "instagram": "17876626248572635",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261009_1933",
@@ -144,7 +199,12 @@
    "title": "Baleba Penyelamat Lini Tengah MU?",
    "facebook": "102254338861969_1127837369635519",
    "instagram": "18151052059558525",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   }
  ],
  "replied": [],
@@ -775,10 +835,30 @@
    "instagram": "18151052059558525",
    "dry_run": false,
    "finished": "2026-10-09T19:35:54+07:00"
+  },
+  {
+   "id": "20261009_1943_analyze",
+   "task": "analyze",
+   "label": "Laporan mingguan",
+   "started": "2026-10-09T19:43:14+07:00",
+   "steps": [
+    {
+     "agent": "analyst",
+     "msg": "# Laporan Analyst United Go — 09 Oct 2026",
+     "ok": true,
+     "t": "2026-10-09T19:43:38+07:00"
+    }
+   ],
+   "error": null,
+   "finished": "2026-10-09T19:43:38+07:00"
   }
  ],
  "news_used": [
   "Is £70m Baleba ready for his Man Utd exam?",
   "Why Carlos Baleba could get Man Utd's 'season going'"
- ]
+ ],
+ "weights": {
+  "fpl_captain": 1.54,
+  "fpl_differential": 0.41
+ }
 }
