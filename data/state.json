@@ -1,6 +1,6 @@
 {
- "post_count": 20,
- "cta_idx": 19,
+ "post_count": 21,
+ "cta_idx": 20,
  "log": [
   {
    "date": "20261007_2106",
@@ -218,6 +218,14 @@
    "date": "20261009_2132",
    "kind": "mu_news",
    "title": "Baleba Solusi Lini Tengah MU?",
+   "facebook": null,
+   "instagram": null,
+   "dry_run": true
+  },
+  {
+   "date": "20261009_2137",
+   "kind": "mu_news",
+   "title": "Drama Fulham Kontra MU",
    "facebook": null,
    "instagram": null,
    "dry_run": true
@@ -999,13 +1007,72 @@
    "instagram": null,
    "dry_run": true,
    "finished": "2026-10-09T21:34:03+07:00"
+  },
+  {
+   "id": "20261009_2137_mu_news",
+   "task": "draft",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-10-09T21:37:17+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 21:37 WIB: Kabar MU — topik: dan siapkan draft berita Match Day Premier league antara Manchester united vs Tottenham Hotspur",
+     "ok": true,
+     "t": "2026-10-09T21:37:17+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW6: 251 pemain, 10 laga, 8 berita (theguardian.com)",
+     "ok": true,
+     "t": "2026-10-09T21:37:19+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Drama Fulham Kontra MU\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-10-09T21:39:00+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide 1080×1350 dirender",
+     "ok": true,
+     "t": "2026-10-09T21:39:05+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-10-09T21:39:05+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Draft disimpan, menunggu persetujuan admin",
+     "ok": true,
+     "t": "2026-10-09T21:39:05+07:00"
+    }
+   ],
+   "error": null,
+   "topic": "dan siapkan draft berita Match Day Premier league antara Manchester united vs Tottenham Hotspur",
+   "gw": 6,
+   "title": "Drama Fulham Kontra MU",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Wah, 3 poin urung dibawa pulang, Reds! Gol penyelemat dari Matheus Cunha di menit akhir sukses selamatkan MU dari kekalahan atas Fulham setelah sempat tertinggal lewat gol bunuh diri. Perjuangan anak asuh kita bener-bener diuji banget nih awal musim ini. Sekarang saatnya siapin mental dan fokus buat hadapi Tottenham Hotspur selanjutnya! Menurut kalian, apa nih yang harus dievaluasi Carrick buat laga berikutnya? Coba komen di bawah, ya! 🔴✨\n\n📰 Sumber: feeds.bbci.co.uk, theguardian.com\n\n📩 Kerja sam",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261009_2137.jpg",
+   "facebook": null,
+   "instagram": null,
+   "dry_run": true,
+   "finished": "2026-10-09T21:39:08+07:00"
   }
  ],
  "news_used": [
   "Is £70m Baleba ready for his Man Utd exam?",
   "Why Carlos Baleba could get Man Utd's 'season going'",
   "Manchester United offer JJ Gabriel new deal but risk losing prodigy for £350,000",
-  "Will Carlos Baleba fix Manchester United? Three big questions ahead of potential"
+  "Will Carlos Baleba fix Manchester United? Three big questions ahead of potential",
+  "Fulham 1-1 Manchester United: Premier League – as it happened"
  ],
  "weights": {
   "fpl_captain": 1.54,
