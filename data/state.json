@@ -1,6 +1,6 @@
 {
- "post_count": 11,
- "cta_idx": 11,
+ "post_count": 12,
+ "cta_idx": 12,
  "log": [
   {
    "date": "20261007_2106",
@@ -88,6 +88,14 @@
    "title": "Differential GW6 Wajib Coba!",
    "facebook": "102254338861969_1127453749673881",
    "instagram": "17926385571426733",
+   "dry_run": false
+  },
+  {
+   "date": "20261009_1110",
+   "kind": "fpl_differential",
+   "title": "4 Opsi Differential Mantap GW6",
+   "facebook": "102254338861969_1127529112999678",
+   "instagram": "18572140489074987",
    "dry_run": false
   }
  ],
@@ -320,6 +328,63 @@
    "instagram": "17926385571426733",
    "dry_run": false,
    "finished": "2026-10-09T09:04:15+07:00"
+  },
+  {
+   "id": "20261009_1110_fpl_differential",
+   "task": "post",
+   "kind": "fpl_differential",
+   "label": "Differential FPL",
+   "started": "2026-10-09T11:10:59+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 11:10 WIB: Differential FPL",
+     "ok": true,
+     "t": "2026-10-09T11:10:59+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW6: 247 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-10-09T11:11:00+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"4 Opsi Differential Mantap GW6\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-10-09T11:11:14+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "6 slide 1080×1350 dirender",
+     "ok": true,
+     "t": "2026-10-09T11:11:20+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-10-09T11:11:20+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-10-09T11:12:03+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 6,
+   "title": "4 Opsi Differential Mantap GW6",
+   "llm": "gemini-flash-latest",
+   "caption": "Mau rank FPL kalian meroket minggu ini tanpa ikutan skuad pasaran? Waktunya lirik jagoan differential dengan kepemilikan di bawah 10%! Di GW6 ini, ada Kostoulas dan Bogle yang form-nya lagi gila di angka 10.0. Buat opsi super anti-mainstream, Schuster (0.4%) dan Belloumi (5.4%) juga bisa jadi pembeda mantap dengan form 8.5. Jangan lupa cek jadwal lawannya sebelum kalian bungkus ke skuad ya, Sobat FPL! Dari 4 nama di atas, siapa nih yang paling bikin kalian tergoda buat ditarik?\n\n📩 Kerja sama / e",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 6,
+   "cover": "covers/20261009_1110.jpg",
+   "facebook": "102254338861969_1127529112999678",
+   "instagram": "18572140489074987",
+   "dry_run": false,
+   "finished": "2026-10-09T11:12:03+07:00"
   }
  ]
 }
