@@ -1,6 +1,6 @@
 {
- "post_count": 30,
- "cta_idx": 29,
+ "post_count": 31,
+ "cta_idx": 30,
  "log": [
   {
    "date": "20261007_2106",
@@ -241,63 +241,6 @@
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261009_1119_fpl_differential",
-   "task": "post",
-   "kind": "fpl_differential",
-   "label": "Differential FPL",
-   "started": "2026-10-09T11:19:30+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 11:19 WIB: Differential FPL",
-     "ok": true,
-     "t": "2026-10-09T11:19:30+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW6: 247 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-10-09T11:19:31+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Differential GW6 Wajib Coba!\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-10-09T11:20:17+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide 1080×1350 dirender",
-     "ok": true,
-     "t": "2026-10-09T11:20:22+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-10-09T11:20:22+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-10-09T11:21:01+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 6,
-   "title": "Differential GW6 Wajib Coba!",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Mau naik rank FPL tapi bosan pakai pemain mainstream? Deretan differential GW6 dengan kepemilikan di bawah 10% ini siap jadi senjata rahasia kamu buat ngebut! Ada Kostoulas, Schuster, sampai Belloumi yang lagi on fire. Jangan lupa, Bogle juga ada tapi lawan Arsenal agak ngeri-ngeri sedap ya. Siapa nih yang bakal langsung di-angkut ke skuad utama kamu pekan ini?\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLI",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261009_1119.jpg",
-   "facebook": "102254338861969_1127534272999162",
-   "instagram": "18115715449821533",
-   "dry_run": false,
-   "finished": "2026-10-09T11:21:01+07:00"
-  },
   {
    "id": "20261009_1135_fpl_differential",
    "task": "post",
@@ -1278,6 +1221,60 @@
    "slides": 6,
    "cover": "covers/20261011_1904.jpg",
    "finished": "2026-10-11T19:05:09+07:00"
+  },
+  {
+   "id": "20261012_0820_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-10-12T08:20:33+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 08:20 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-10-12T08:20:33+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW7: 275 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-10-12T08:20:35+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Lammens Siap Tebus Rasa Pahit\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-10-12T08:21:24+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "6 slide 1080×1350 dirender",
+     "ok": true,
+     "t": "2026-10-12T08:21:30+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-10-12T08:21:30+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
+     "ok": false,
+     "t": "2026-10-12T08:21:30+07:00"
+    }
+   ],
+   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
+   "gw": 7,
+   "title": "Lammens Siap Tebus Rasa Pahit",
+   "llm": "gemini-flash-latest",
+   "caption": "Nyeseknya kebobolan di menit akhir lawan Spurs kemarin emang masih berasa banget, fans! Kiper kita, Senne Lammens, menegaskan skuad Setan Merah nggak boleh terus meratapi hasil seri tersebut. Menghadapi rangkaian tiga laga tandang beruntun yang dibuka lawatan panas ke markas Atletico Madrid di Liga Champions, Lammens mau tim segera bangkit dan menghapus rasa pahit itu. Doi juga ngingetin pentingnya bertahan solid bareng-bareng biar crossing lawan nggak gampang berbuah petaka lagi. Menurut kalian",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 6,
+   "cover": "covers/20261012_0820.jpg",
+   "finished": "2026-10-12T08:21:31+07:00"
   }
  ],
  "news_used": [
@@ -1290,7 +1287,8 @@
   "'It's affected me personally' - Carrick on City case",
   "I've got my own questions on Man City case - Carrick",
   "Man Utd midfield can't control games - Murphy",
-  "'Unforgivable' - Man Utd fan on Carrick's decisions"
+  "'Unforgivable' - Man Utd fan on Carrick's decisions",
+  "Lammens wants rid of 'sour taste' of Spurs draw on Atletico trip"
  ],
  "weights": {
   "fpl_captain": 1.54,
