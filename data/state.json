@@ -1,6 +1,6 @@
 {
- "post_count": 31,
- "cta_idx": 30,
+ "post_count": 32,
+ "cta_idx": 31,
  "log": [
   {
    "date": "20261007_2106",
@@ -241,63 +241,6 @@
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261009_1135_fpl_differential",
-   "task": "post",
-   "kind": "fpl_differential",
-   "label": "Differential FPL",
-   "started": "2026-10-09T11:35:05+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 11:35 WIB: Differential FPL",
-     "ok": true,
-     "t": "2026-10-09T11:35:05+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW6: 247 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-10-09T11:35:06+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Differential GW6 Wajib Coba!\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-10-09T11:36:01+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide 1080×1350 dirender",
-     "ok": true,
-     "t": "2026-10-09T11:36:06+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-10-09T11:36:06+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-10-09T11:36:46+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 6,
-   "title": "Differential GW6 Wajib Coba!",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Mau naik rank FPL tapi bosan pakai pemain yang itu-itu aja? Nih, daftar differential pick GW6 dengan kepemilikan di bawah 10% yang siap bikin tim tetangga se-mini league ketar-ketir! Ada Kostoulas yang on fire sampai Schuster si super differential dengan kepemilikan cuma 0.4 persen doang. Lumayan banget buat nambah daya gedor skuad kalian akhir pekan ini. Jadi, siapa nih yang bakal langsung di-angkut ke starting XI kalian GW6 nanti? Coba tulis di kolom komentar ya bro!\n\n💎 Mau tips FPL eksklusif ",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261009_1135.jpg",
-   "facebook": "102254338861969_1127543712998218",
-   "instagram": "18038005370846245",
-   "dry_run": false,
-   "finished": "2026-10-09T11:36:46+07:00"
-  },
   {
    "id": "20261009_1207_fpl_differential",
    "task": "post",
@@ -1275,6 +1218,60 @@
    "slides": 6,
    "cover": "covers/20261012_0820.jpg",
    "finished": "2026-10-12T08:21:31+07:00"
+  },
+  {
+   "id": "20261012_1209_fpl_captain",
+   "task": "post",
+   "kind": "fpl_captain",
+   "label": "Kapten FPL",
+   "started": "2026-10-12T12:09:13+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:09 WIB: Kapten FPL",
+     "ok": true,
+     "t": "2026-10-12T12:09:13+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW7: 275 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-10-12T12:09:13+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Pilihan Kapten Terbaik GW7\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-10-12T12:09:21+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide 1080×1350 dirender",
+     "ok": true,
+     "t": "2026-10-12T12:09:26+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-10-12T12:09:26+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
+     "ok": false,
+     "t": "2026-10-12T12:09:26+07:00"
+    }
+   ],
+   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
+   "gw": 7,
+   "title": "Pilihan Kapten Terbaik GW7",
+   "llm": "gemini-flash-latest",
+   "caption": "Bingung nentuin ban kapten FPL Gameweek 7 biar gak boncos? Tenang, ini tiga nama paling mantap buat lu lirik pekan ini! Ada Groß yang lagi wangi banget performanya bareng Brighton, plus De Cuyper yang siap kasih poin ganda dari lini belakang kontra Palace. Tapi kalau lu kaum cari aman, Erling Haaland jelas jawaban mutlak pas City kedatangan Ipswich di kandang. Jangan sampai salah pasang arm-band biar rank lu langsung meroket! Jadi, siapa nih yang bakal lu percaya pakai ban kapten di GW7?\n\n👕 Jers",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261012_1209.jpg",
+   "finished": "2026-10-12T12:09:27+07:00"
   }
  ],
  "news_used": [
