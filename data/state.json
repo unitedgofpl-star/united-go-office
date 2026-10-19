@@ -1,6 +1,6 @@
 {
- "post_count": 61,
- "cta_idx": 59,
+ "post_count": 62,
+ "cta_idx": 60,
  "log": [
   {
    "date": "20261007_2106",
@@ -241,60 +241,6 @@
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261014_1919_engagement_poll",
-   "task": "post",
-   "kind": "engagement_poll",
-   "label": "Polling Debat",
-   "started": "2026-10-14T19:19:27+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:19 WIB: Polling Debat",
-     "ok": true,
-     "t": "2026-10-14T19:19:27+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW7: 279 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-10-14T19:19:28+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Cunha atau Gross Buat FPL?\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-10-14T19:21:55+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide 1080×1350 dirender",
-     "ok": true,
-     "t": "2026-10-14T19:22:01+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-10-14T19:22:01+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
-     "ok": false,
-     "t": "2026-10-14T19:22:01+07:00"
-    }
-   ],
-   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
-   "gw": 7,
-   "title": "Cunha atau Gross Buat FPL?",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Bingung mau angkut siapa buat lini tengah FPL pekan ini, Manianya United? 🤔 Duel panas antara Cunha dan Gross bikin kita harus mikir dua kali sebelum nge-lock tim!\n\nDi satu sisi ada Cunha, aset differential MU yang punya potensi meledak kapan aja meski tandang ke markas Leeds. Di sisi lain, ada Gross si pemain sejuta umat yang harganya lebih murah dan kedapatan laga kandang empuk lawan Palace. Kepemilikannya yang hampir 40% bikin ngeri kalau dia nge-haul dan kita nggak punya!\n\nKira-kira, kalian ",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 6,
-   "cover": "covers/20261014_1919.jpg",
-   "finished": "2026-10-14T19:22:02+07:00"
-  },
   {
    "id": "20261015_0829_mu_news",
    "task": "post",
@@ -1320,6 +1266,60 @@
    "slides": 5,
    "cover": "covers/20261019_1629.jpg",
    "finished": "2026-10-19T16:34:13+07:00"
+  },
+  {
+   "id": "20261019_1921_engagement_poll",
+   "task": "post",
+   "kind": "engagement_poll",
+   "label": "Polling Debat",
+   "started": "2026-10-19T19:21:11+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:21 WIB: Polling Debat",
+     "ok": true,
+     "t": "2026-10-19T19:21:11+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW8: 294 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-10-19T19:21:11+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Neto vs Henderson: Pilih Mana, Sob?\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-10-19T19:21:25+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "6 slide 1080×1350 dirender",
+     "ok": true,
+     "t": "2026-10-19T19:21:31+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-10-19T19:21:31+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
+     "ok": false,
+     "t": "2026-10-19T19:21:32+07:00"
+    }
+   ],
+   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
+   "gw": 8,
+   "title": "Neto vs Henderson: Pilih Mana, Sob?",
+   "llm": "gemini-flash-latest",
+   "caption": "Lagi pusing cari gelandang Chelsea buat manfaatin laga kandang lawan Spurs pekan ini? Dua opsi pembeda ini mendadak jadi perdebatan seru para manajer FPL. Ada Pedro Neto (£6.5m) dengan form sangar 10.0 dan kepemilikan cuma 2.1%. Di sisi lain, ada Henderson (£4.9m) yang luar biasa gacor lewat form 10.5 dan kepemilikan mini 1.0% doang. Keduanya punya potensi dulang poin gede di laga mudah ini. Mau main aman bareng Neto atau spekulasi brutal bareng Henderson? Kalau kamu disuruh milih sekarang, siap",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 6,
+   "cover": "covers/20261019_1921.jpg",
+   "finished": "2026-10-19T19:21:33+07:00"
   }
  ],
  "news_used": [
