@@ -1,6 +1,6 @@
 {
- "post_count": 66,
- "cta_idx": 64,
+ "post_count": 67,
+ "cta_idx": 65,
  "log": [
   {
    "date": "20261007_2106",
@@ -241,60 +241,6 @@
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261016_0829_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-10-16T08:29:25+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 08:29 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-10-16T08:29:25+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW7: 280 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-10-16T08:29:26+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Lisandro Martinez Minta Maaf & Didenda\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-10-16T08:29:43+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide 1080×1350 dirender",
-     "ok": true,
-     "t": "2026-10-16T08:29:49+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-10-16T08:29:49+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
-     "ok": false,
-     "t": "2026-10-16T08:29:49+07:00"
-    }
-   ],
-   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
-   "gw": 7,
-   "title": "Lisandro Martinez Minta Maaf & Didenda",
-   "llm": "gemini-flash-latest",
-   "caption": "Drama internal Manchester United akhirnya menemui titik terang, fans! Lisandro Martinez resmi meminta maaf ke manajemen setelah sempat melontarkan kritik pedas pasca laga kontra Atletico Madrid. Bek asal Argentina itu mengaku ucapannya murni karena rasa frustrasi yang meluap di waktu dan tempat yang salah. Usai berdiskusi dengan klub dan pelatih Michael Carrick, Licha tetap dijatuhi sanksi denda formal. Sekarang United harus langsung alihkan fokus buat laga panas kontra Leeds United demi mendong",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 6,
-   "cover": "covers/20261016_0829.jpg",
-   "finished": "2026-10-16T08:29:50+07:00"
-  },
   {
    "id": "20261016_1219_fpl_captain",
    "task": "post",
@@ -1320,6 +1266,60 @@
    "slides": 6,
    "cover": "covers/20261020_1917.jpg",
    "finished": "2026-10-20T19:20:10+07:00"
+  },
+  {
+   "id": "20261021_0833_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-10-21T08:33:50+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 08:33 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-10-21T08:33:50+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW8: 286 pemain, 10 laga, 4 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-10-21T08:33:51+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Carrick wants more clean sheets to turn season a\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-10-21T08:34:46+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide 1080×1350 dirender",
+     "ok": true,
+     "t": "2026-10-21T08:34:51+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-10-21T08:34:51+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
+     "ok": false,
+     "t": "2026-10-21T08:34:51+07:00"
+    }
+   ],
+   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
+   "gw": 8,
+   "title": "Carrick wants more clean sheets to turn season a",
+   "llm": "gemini-flash-latest",
+   "caption": "Update dari Old Trafford, Reds! 🔴\n\nGimana pendapat kalian, Reds? 🔴\n\nKamu pilih siapa? Tulis di komentar 👇\n\n📰 Sumber: feeds.bbci.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #MUFCNews #OldTrafford",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261021_0833.jpg",
+   "finished": "2026-10-21T08:34:52+07:00"
   }
  ],
  "news_used": [
@@ -1350,7 +1350,8 @@
   "Leeds extend Man Utd's winless run to six games",
   "'Man Utd just can't seem to hold on to a lead'",
   "Where should Carrick play Fernandes?",
-  "Mbeumo offers Carrick solace as Man Utd winless run goes on"
+  "Mbeumo offers Carrick solace as Man Utd winless run goes on",
+  "Carrick wants more clean sheets to turn season around"
  ],
  "weights": {
   "fpl_captain": 1.54,
