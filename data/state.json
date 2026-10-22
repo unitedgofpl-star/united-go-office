@@ -1,6 +1,6 @@
 {
- "post_count": 73,
- "cta_idx": 71,
+ "post_count": 74,
+ "cta_idx": 72,
  "log": [
   {
    "date": "20261007_2106",
@@ -241,60 +241,6 @@
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261017_1910_engagement_poll",
-   "task": "post",
-   "kind": "engagement_poll",
-   "label": "Polling Debat",
-   "started": "2026-10-17T19:10:53+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:10 WIB: Polling Debat",
-     "ok": true,
-     "t": "2026-10-17T19:10:53+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW8: 276 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-10-17T19:10:53+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Pilih Semenyo atau Cunha, Bos?\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-10-17T19:11:07+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide 1080×1350 dirender",
-     "ok": true,
-     "t": "2026-10-17T19:11:14+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-10-17T19:11:14+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
-     "ok": false,
-     "t": "2026-10-17T19:11:15+07:00"
-    }
-   ],
-   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
-   "gw": 8,
-   "title": "Pilih Semenyo atau Cunha, Bos?",
-   "llm": "gemini-flash-latest",
-   "caption": "Form sama persis di angka 6.7, tapi jalan ninjanya beda banget buat FPL Gameweek ini! Di satu sisi ada Semenyo (£8.3m, owned 14.6%) yang lagi konsisten bareng MCI jelang tandang lawan AVL. Di sisi lain, Cunha (£7.9m) punya daya tarik gila sebagai pembeda rank karena ownership-nya cuma 6.7% pas laga kandang bareng MUN vs BOU. Sisa bujet £0.4m juga lumayan banget buat muter posisi lain. Jadi, kalian bakal pilih Semenyo yang aman atau gas Cunha si diferensial?\n\n📩 Kerja sama / endorse? DM atau email",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 6,
-   "cover": "covers/20261017_1910.jpg",
-   "finished": "2026-10-17T19:11:15+07:00"
-  },
   {
    "id": "20261018_0829_mu_news",
    "task": "post",
@@ -1320,6 +1266,60 @@
    "slides": 6,
    "cover": "covers/20261022_1628.jpg",
    "finished": "2026-10-22T16:29:40+07:00"
+  },
+  {
+   "id": "20261022_1921_price_watch",
+   "task": "post",
+   "kind": "price_watch",
+   "label": "Price Watch",
+   "started": "2026-10-22T19:21:26+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:21 WIB: Price Watch",
+     "ok": true,
+     "t": "2026-10-22T19:21:26+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW8: 287 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-10-22T19:21:27+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Update Harga FPL Pekan Ini!\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-10-22T19:22:01+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "6 slide 1080×1350 dirender",
+     "ok": true,
+     "t": "2026-10-22T19:22:09+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-10-22T19:22:09+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
+     "ok": false,
+     "t": "2026-10-22T19:22:10+07:00"
+    }
+   ],
+   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
+   "gw": 8,
+   "title": "Update Harga FPL Pekan Ini!",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, kapten andalan kita si Bruno Fernandes lagi banyak yang lego nih, Reds! Form-nya lagi seret sih ya. Di sisi lain, De Cuyper sama Tavernier malah jadi rebutan karena poinnya lagi mantap banget. Jangan sampe salah ambil keputusan transfer sebelum deadline ya, nanti nyesel sendiri gara-gara budget kepotong! Coba ngaku, di tim kamu siapa nih pemain yang udah terlanjur dijual minggu ini?\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #Manchest",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 6,
+   "cover": "covers/20261022_1921.jpg",
+   "finished": "2026-10-22T19:22:10+07:00"
   }
  ],
  "news_used": [
