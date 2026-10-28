@@ -1,6 +1,6 @@
 {
- "post_count": 95,
- "cta_idx": 92,
+ "post_count": 96,
+ "cta_idx": 93,
  "log": [
   {
    "date": "20261007_2106",
@@ -241,60 +241,6 @@
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261023_1220_fpl_captain",
-   "task": "post",
-   "kind": "fpl_captain",
-   "label": "Kapten FPL",
-   "started": "2026-10-23T12:20:27+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:20 WIB: Kapten FPL",
-     "ok": true,
-     "t": "2026-10-23T12:20:27+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW8: 287 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-10-23T12:20:27+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Rekomendasi Kapten FPL GW8\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-10-23T12:23:48+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide 1080×1350 dirender",
-     "ok": true,
-     "t": "2026-10-23T12:23:53+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-10-23T12:23:53+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
-     "ok": false,
-     "t": "2026-10-23T12:23:53+07:00"
-    }
-   ],
-   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
-   "gw": 8,
-   "title": "Rekomendasi Kapten FPL GW8",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Bingung mau pasang ban kapten siapa buat FPL GW8, Reds? Tenang, kita udah pilihin tiga opsi menarik mulai dari yang paling aman sampai differential gila! Haaland masih jadi favorit sejuta umat, tapi Neto dan De Cuyper bisa jadi pembeda di mini league kalian nih. Kira-kira siapa nih yang bakal kalian tunjuk jadi kapten minggu ini? Coba tulis di kolom komentar ya!\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo ",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261023_1220.jpg",
-   "finished": "2026-10-23T12:23:53+07:00"
-  },
   {
    "id": "20261023_1636_mu_news",
    "task": "post",
@@ -1320,6 +1266,60 @@
    "slides": 5,
    "cover": "covers/20261028_0851.jpg",
    "finished": "2026-10-28T08:53:10+07:00"
+  },
+  {
+   "id": "20261028_1229_fixture_preview",
+   "task": "post",
+   "kind": "fixture_preview",
+   "label": "Preview Fixture",
+   "started": "2026-10-28T12:29:14+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:29 WIB: Preview Fixture",
+     "ok": true,
+     "t": "2026-10-28T12:29:14+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW9: 302 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-10-28T12:29:14+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Cek Rating Kesulitan Laga GW9!\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-10-28T12:31:38+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "6 slide 1080×1350 dirender",
+     "ok": true,
+     "t": "2026-10-28T12:31:44+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-10-28T12:31:44+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
+     "ok": false,
+     "t": "2026-10-28T12:31:44+07:00"
+    }
+   ],
+   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
+   "gw": 9,
+   "title": "Cek Rating Kesulitan Laga GW9!",
+   "llm": "gemini-flash-latest",
+   "caption": "Ujian berat menanti Manchester United di Stamford Bridge akhir pekan ini, siap-siap senam jantung lagi, Sobat United! Duel panas Chelsea vs MU sama-sama dikasih rating kesulitan 4, bener-bener pertarungan adu gengsi. Sementara itu buat manajer FPL, Spurs dan Aston Villa dapet jadwal lumayan enteng dengan rating 2, cocok banget dilirik buat nambah pundi-pundi poin atau cari diferensial segar sebelum deadline kunci tim. Kira-kira United sanggup bawa pulang tiga poin penuh gak nih dari markas The B",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 6,
+   "cover": "covers/20261028_1229.jpg",
+   "finished": "2026-10-28T12:31:45+07:00"
   }
  ],
  "news_used": [
