@@ -1,6 +1,6 @@
 {
- "post_count": 111,
- "cta_idx": 107,
+ "post_count": 112,
+ "cta_idx": 108,
  "log": [
   {
    "date": "20261007_2106",
@@ -241,60 +241,6 @@
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261027_1222_price_watch",
-   "task": "post",
-   "kind": "price_watch",
-   "label": "Price Watch",
-   "started": "2026-10-27T12:22:27+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:22 WIB: Price Watch",
-     "ok": true,
-     "t": "2026-10-27T12:22:27+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW9: 305 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-10-27T12:22:27+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Update Harga FPL Pekan Ini\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-10-27T12:25:08+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide 1080×1350 dirender",
-     "ok": true,
-     "t": "2026-10-27T12:25:14+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-10-27T12:25:14+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
-     "ok": false,
-     "t": "2026-10-27T12:25:14+07:00"
-    }
-   ],
-   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
-   "gw": 9,
-   "title": "Update Harga FPL Pekan Ini",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, kapten kita Bruno Fernandes ternyata lagi banyak dijual nih sama para manager FPL lain! Di sisi lain, Tavernier sama Jackson malah lagi laris manis jadi buruan karena harganya yang masih masuk akal buat nambah pundi-pundi poin. Kalau kalian sendiri termasuk tim yang sabar nahan Bruno atau malah udah ikut gerbong yang jual nih, Boss? Coba komen di bawah ya!\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FP",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 6,
-   "cover": "covers/20261027_1222.jpg",
-   "finished": "2026-10-27T12:25:15+07:00"
-  },
   {
    "id": "20261027_1631_mu_news",
    "task": "post",
@@ -1320,6 +1266,60 @@
    "slides": 5,
    "cover": "covers/20261101_0856.jpg",
    "finished": "2026-11-01T08:58:55+07:00"
+  },
+  {
+   "id": "20261101_1121_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-01T11:21:00+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 11:21 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-01T11:21:00+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW10: 314 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-11-01T11:21:02+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"MU Terancam Degradasi?\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-01T11:21:36+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide 1080×1350 dirender",
+     "ok": true,
+     "t": "2026-11-01T11:21:41+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-11-01T11:21:41+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Bad signature\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A-sa5V6kXdr0_7_EWnA2YTS\"}}",
+     "ok": false,
+     "t": "2026-11-01T11:21:42+07:00"
+    }
+   ],
+   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Bad signature\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A-sa5V6kXdr0_7_EWnA2YTS\"}}",
+   "gw": 10,
+   "title": "MU Terancam Degradasi?",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Parah banget gak sih Reds, posisi MU musim ini bikin jantungan dan ngeliat zona merah makin deket! Setelah tumbang dari Chelsea, rekor tanpa kemenangan kita nambah panjang dan bikin tekanan buat Michael Carrick makin gila-gilaan. Kalau terus kayak gini, bisa-bisa kita beneran masuk ancaman degradasi nih. Gimana menurut kalian, apa solusi paling cepat buat balikin performa tim kesayangan kita?\n\n📰 Sumber: feeds.bbci.co.uk\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.i",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261101_1121.jpg",
+   "finished": "2026-11-01T11:21:42+07:00"
   }
  ],
  "news_used": [
@@ -1373,7 +1373,8 @@
   "Items stolen from Man Utd Munich air disaster memorial",
   "What Howe could bring to Man Utd - and what are the challenges?",
   "Calvert-Lewin set for new Leeds deal",
-  "Has Martinez become a liability for Man Utd?"
+  "Has Martinez become a liability for Man Utd?",
+  "Are Manchester United really at risk of a relegation scrap?"
  ],
  "weights": {
   "fpl_captain": 1.54,
