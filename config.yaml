@@ -37,7 +37,12 @@ desain:
     - {icon: yt, text: "United Go"}
     - {icon: x, text: "@unitedgo_id"}
     - {icon: fb, text: "United Go"}
-
+# Berbagi otomatis BERITA MU yang sudah tayang ke grup
+berbagi:
+  aktif: true
+  grup_telegram: ["-10001593813227"]
+  tombol_whatsapp: true
+  grup_whatsapp_id: ""
 # Sumber berita (RSS publik, gratis). Agen Scout hanya mengambil JUDUL + link,
 # lalu Writer menulis ulang dengan kata-kata sendiri (aman hak cipta).
 # Halaman Tribuna (diprioritaskan). Scout hanya mengambil judul + ringkasan untuk ditulis ulang AI.
