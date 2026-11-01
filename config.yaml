@@ -27,6 +27,16 @@ calendar:
   4: [mu_news, fpl_differential, mu_news, promo_tool]
   5: [mu_news, fpl_captain, mu_news, engagement_poll]
   6: [mu_news, price_watch, mu_news, engagement_poll]
+  # Gaya desain poster (slide pertama) — dikerjakan agen Bima
+desain:
+  tema_tetap: ""
+  foto_dari_berita: true
+  sosmed:
+    - {icon: ig, text: "unitedgo.id"}
+    - {icon: tiktok, text: "@unitedgo.id"}
+    - {icon: yt, text: "United Go"}
+    - {icon: x, text: "@unitedgo_id"}
+    - {icon: fb, text: "United Go"}
 
 # Sumber berita (RSS publik, gratis). Agen Scout hanya mengambil JUDUL + link,
 # lalu Writer menulis ulang dengan kata-kata sendiri (aman hak cipta).
