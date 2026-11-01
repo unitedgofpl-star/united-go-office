@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from office import cover_ai, llm, notify
+from office import cover_ai, llm, notify, photos
 from office.agents.analyst import Analyst
 from office.agents.community import Community
 from office.agents.designer import Designer, pick_theme
@@ -64,6 +64,37 @@ class Manager:
         (ROOT / "output").mkdir(exist_ok=True)
         (ROOT / "output" / "status.json").write_text(json.dumps(status, ensure_ascii=False, indent=1))
 
+    def _slide_images(self, kind: str, post: dict, snap: dict, cover: dict, picker=None) -> list | None:
+        """Gambar tiap slide isi → daftar (data_uri, 'photo'|'player', kredit).
+        Berita MU: foto berbeda & relevan per slide (PhotoPicker). FPL: foto pemain yang dibahas."""
+        slides = post["slides"][:8]
+        fallback = (cover["photo"], "photo", cover.get("credit", "")) if cover.get("photo") else None
+        if picker:
+            out = []
+            for sl in slides:
+                text = f"{sl.get('heading', '')}. {sl.get('body', '')}"
+                subject = (sl.get("foto") or "").strip() or photos.guess_subject(text)
+                got = picker.pick(subject, text)
+                print(f"[foto] slide '{sl.get('heading', '')[:30]}' → subjek '{subject}': {got[2] if got else 'tidak ketemu'}")
+                out.append(got or fallback)
+            return out
+        flag = (self.cfg.get("desain") or {}).get("foto_dari_berita")
+        if kind == "mu_news" or not flag:
+            return [fallback] * len(slides) if fallback else None
+        players = sorted([p for p in snap.get("players", []) if p.get("code")],
+                         key=lambda p: (-len(p["name"]), -p.get("owned", 0)))
+        out = []
+        for sl in slides:
+            found = None
+            for text in (sl.get("heading", ""), sl.get("body", "")):
+                low = text.lower()
+                found = next((p for p in players if re.search(r"(?<!\w)" + re.escape(p["name"].lower()) + r"(?!\w)", low)), None)
+                if found:
+                    break
+            ph = cover_ai.player_photo(found["code"]) if found else None
+            out.append((ph, "player", "Foto: Premier League") if ph else fallback)
+        return out
+
     # ---------- tugas ----------
     def post(self, slot: int = 0, kind: str | None = None, topic: str | None = None, draft: bool = False) -> dict:
         if topic and not kind:
@@ -112,12 +143,20 @@ class Manager:
 
             stage = "designer"
             post["kind"] = kind
-            cover = cover_ai.get_cover(post["title"], kind, topic, news[0]["link"] if news else None, self.cfg)
+            cover = cover_ai.get_cover(post["title"], kind, topic)
+            picker = None
+            if kind == "mu_news" and news and (self.cfg.get("desain") or {}).get("foto_dari_berita"):
+                picker = photos.PhotoPicker(news[0]["link"], news[1:4], snap.get("players"))
+                if not cover["photo"]:
+                    got = picker.cover()
+                    if got:
+                        cover.update(photo=got[0], src="artikel", credit=got[1])
             cover_src = cover["src"]
             theme = pick_theme(kind, self.state.get("last_theme"), (self.cfg.get("desain") or {}).get("tema_tetap"))
             self.state["last_theme"] = theme
             out = ROOT / "output" / f"{stamp}_{kind}"
-            files = Designer(self.cfg).render(post, cta, out, cover, theme, snap.get("gw"))
+            slide_imgs = self._slide_images(kind, post, snap, cover, picker)
+            files = Designer(self.cfg).render(post, cta, out, cover, theme, snap.get("gw"), slide_imgs)
             (out / "caption.txt").write_text(caption)
             run["slides"] = len(files)
             print(f"[designer] {len(files)} slide → {out}")

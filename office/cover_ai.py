@@ -94,29 +94,80 @@ def from_openai(title: str, kind: str, topic: str | None) -> dict | None:
         return None
 
 
-def from_article(url: str | None) -> dict | None:
+H = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
+
+
+def _download(url: str, min_bytes: int = 15000) -> str | None:
+    try:
+        r = requests.get(url, headers=H, timeout=30)
+        ct = r.headers.get("content-type", "image/jpeg").split(";")[0]
+        if r.ok and ct.startswith("image/") and "svg" not in ct and len(r.content) >= min_bytes:
+            return _uri(r.content, ct)
+    except Exception as e:
+        print(f"[cover] unduh gambar gagal: {e}")
+    return None
+
+
+def article_images(url: str | None, limit: int = 5) -> list[str]:
+    """Foto dari artikel berita: og:image + foto di dalam isi artikel (resolusi terbesar)."""
     if not url:
-        return None
+        return []
     try:
         from bs4 import BeautifulSoup
-        h = {"User-Agent": "Mozilla/5.0"}
-        soup = BeautifulSoup(requests.get(url, headers=h, timeout=20).text, "html.parser")
-        tag = soup.find("meta", property="og:image") or soup.find("meta", attrs={"name": "twitter:image"})
-        if not tag or not tag.get("content"):
-            return None
-        img = requests.get(tag["content"], headers=h, timeout=30)
-        if not img.ok or len(img.content) < 5000:
-            return None
-        print("[cover] pakai foto dari artikel berita")
-        return {"photo": _uri(img.content, img.headers.get("content-type", "image/jpeg")), "cutout": None, "src": "artikel"}
+        soup = BeautifulSoup(requests.get(url, headers=H, timeout=20).text, "html.parser")
     except Exception as e:
-        print(f"[cover] foto artikel gagal: {e}")
+        print(f"[cover] artikel gagal dibuka: {e}")
+        return []
+    urls = []
+    for tag in (soup.find("meta", property="og:image"), soup.find("meta", attrs={"name": "twitter:image"})):
+        if tag and tag.get("content"):
+            urls.append(tag["content"])
+    for img in soup.find_all("img"):
+        cand = img.get("src") or img.get("data-src") or ""
+        if img.get("srcset"):  # ambil versi terbesar
+            parts = [x.strip().split(" ") for x in img["srcset"].split(",") if x.strip()]
+            try:
+                cand = max(parts, key=lambda x: int(x[1].rstrip("w")) if len(x) > 1 and x[1].endswith("w") else 0)[0]
+            except Exception:
+                cand = parts[-1][0]
+        low = cand.lower()
+        if cand.startswith("http") and not any(k in low for k in ("logo", "icon", "avatar", "sprite", ".svg", "placeholder", "grey-placeholder")):
+            urls.append(cand)
+    seen, out = set(), []
+    for u in urls:
+        key = u.split("?")[0].rsplit("/", 1)[-1]
+        if key in seen:
+            continue
+        seen.add(key)
+        d = _download(u)
+        if d:
+            out.append(d)
+        if len(out) >= limit:
+            break
+    print(f"[cover] {len(out)} foto dari artikel")
+    return out
+
+
+_PLAYER_CACHE: dict = {}
+
+
+def player_photo(code) -> str | None:
+    """Foto potret pemain dari situs Premier League (PNG transparan)."""
+    if not code:
         return None
+    if code in _PLAYER_CACHE:
+        return _PLAYER_CACHE[code]
+    res = None
+    for u in (f"https://resources.premierleague.com/premierleague25/photos/players/110x140/{code}.png",
+              f"https://resources.premierleague.com/premierleague/photos/players/250x250/p{code}.png",
+              f"https://resources.premierleague.com/premierleague/photos/players/110x140/p{code}.png"):
+        res = _download(u, 3000)
+        if res:
+            break
+    _PLAYER_CACHE[code] = res
+    return res
 
 
-def get_cover(title: str, kind: str = "", topic: str | None = None, article_url: str | None = None,
-              cfg: dict | None = None) -> dict:
-    res = from_inbox() or from_openai(title, kind, topic)
-    if not res and kind == "mu_news" and ((cfg or {}).get("desain") or {}).get("foto_dari_berita"):
-        res = from_article(article_url)
-    return res or {"photo": None, "cutout": None, "src": None}
+def get_cover(title: str, kind: str = "", topic: str | None = None, *_, **__) -> dict:
+    """Cover dari kiriman Telegram atau OpenAI. Foto berita diurus office/photos.py."""
+    return from_inbox() or from_openai(title, kind, topic) or {"photo": None, "cutout": None, "src": None}

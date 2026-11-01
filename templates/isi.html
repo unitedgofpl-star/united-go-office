@@ -1,0 +1,107 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+{{ fontcss }}
+  :root{--base:{{t.base}};--p:{{t.primary}};--a:{{t.accent}};--sh:{{t.shadow}}}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{width:1080px;height:1350px;overflow:hidden;position:relative;background:var(--base);color:#fff;font-family:Inter,Arial,sans-serif}
+  .layer{position:absolute;inset:0}
+  .bg{background:
+      radial-gradient(ellipse 70% 45% at 50% 0%,color-mix(in srgb,var(--p) 80%,#fff 10%) 0%,transparent 70%),
+      radial-gradient(ellipse 90% 60% at 50% 100%,color-mix(in srgb,var(--p) 45%,transparent),transparent 70%),
+      linear-gradient(180deg,color-mix(in srgb,var(--base) 70%,var(--p)) 0%,var(--base) 55%,color-mix(in srgb,var(--base) 80%,#000) 100%)}
+  .rays{background:repeating-conic-gradient(from 180deg at 50% -8%,rgba(255,255,255,.06) 0deg 4deg,transparent 4deg 11deg);
+        -webkit-mask:linear-gradient(180deg,#000 0%,transparent 70%);mask:linear-gradient(180deg,#000 0%,transparent 70%)}
+  .dots{background-image:radial-gradient(circle,rgba(255,255,255,.2) 2.2px,transparent 2.8px);background-size:20px 20px;
+        -webkit-mask:linear-gradient(200deg,#000 0%,transparent 35%);mask:linear-gradient(200deg,#000 0%,transparent 35%)}
+  /* foto di bagian atas */
+  .photo{position:absolute;left:0;right:0;top:0;height:{{ 760 if img_kind == 'photo' else 0 }}px;background-repeat:no-repeat;
+         background-size:{{ zoom }}%;background-position:{{ pos }}}
+  .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 55%,var(--base) 100%)}
+  .slash{position:absolute;left:-60px;right:-60px;top:700px;height:26px;background:var(--p);transform:rotate(-3deg);box-shadow:0 10px 0 var(--sh)}
+  /* foto pemain (kartu bulat) */
+  .player{position:absolute;right:70px;top:190px;width:430px;height:430px;border-radius:50%;overflow:hidden;
+          background:radial-gradient(circle at 50% 35%,color-mix(in srgb,var(--p) 70%,#fff 20%),var(--p) 60%,var(--base));
+          border:8px solid var(--a);box-shadow:14px 14px 0 var(--sh)}
+  .player img{position:absolute;left:50%;bottom:-6px;height:110%;transform:translateX(-50%);object-fit:contain}
+  .ghost{position:absolute;right:30px;top:120px;font-family:Anton;font-size:520px;line-height:.9;color:transparent;
+         -webkit-text-stroke:4px rgba(255,255,255,.13)}
+  .has-player .ghost{left:40px;right:auto}
+  /* atas */
+  .top{position:absolute;left:54px;right:54px;top:46px;display:flex;justify-content:space-between;align-items:center;z-index:3}
+  .logo{font-family:Anton;font-size:40px;background:var(--p);padding:6px 16px 8px;transform:skewX(-10deg);box-shadow:6px 6px 0 var(--sh)}
+  .logo span{color:var(--a)}
+  .page{font-family:Oswald;font-weight:700;font-size:30px;letter-spacing:4px;background:rgba(0,0,0,.45);border:2px solid rgba(255,255,255,.7);padding:4px 16px}
+  /* isi */
+  .content{position:absolute;left:64px;right:64px;bottom:160px;z-index:3}
+  .noimg .content{bottom:auto;top:430px}
+  .label{font-family:Oswald;font-weight:500;font-size:28px;letter-spacing:10px;text-transform:uppercase;color:var(--a);margin-bottom:18px;display:flex;align-items:center;gap:18px}
+  .label::after{content:"";flex:0 0 90px;height:3px;background:var(--a)}
+  .num{display:inline-block;font-family:Anton;font-size:64px;line-height:1;background:var(--a);color:#111;padding:6px 20px 10px;transform:skewX(-10deg);
+       box-shadow:7px 7px 0 var(--sh);margin-bottom:22px}
+  h2{font-family:Anton;text-transform:uppercase;line-height:.95;font-size:120px;transform:skewX(-8deg);transform-origin:left;
+     text-shadow:7px 7px 0 var(--sh);letter-spacing:1px}
+  h2 .hl{color:var(--a)}
+  .body{margin-top:30px;font-size:44px;line-height:1.38;font-weight:500;background:rgba(0,0,0,.42);border-left:10px solid var(--p);padding:24px 30px;
+        backdrop-filter:blur(4px)}
+  .swipe{position:absolute;right:54px;bottom:112px;font-family:Oswald;font-weight:700;font-size:28px;letter-spacing:3px;color:var(--a);z-index:3}
+  .credit{position:absolute;left:64px;bottom:116px;font-size:17px;font-weight:500;opacity:.75;z-index:3;max-width:640px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  /* penutup */
+  .end .content{top:300px;bottom:auto;text-align:center}
+  .script{font-family:'Kaushan Script';font-size:84px;color:var(--a);transform:rotate(-5deg);text-shadow:4px 4px 0 rgba(0,0,0,.5)}
+  .handle{font-family:Anton;font-size:150px;line-height:1;transform:skewX(-8deg);text-shadow:8px 8px 0 var(--sh);margin-top:6px;white-space:nowrap}
+  .cta{margin:60px auto 0;max-width:900px;background:var(--p);padding:36px 40px;font-size:42px;font-weight:800;line-height:1.35;transform:skewX(-4deg);box-shadow:10px 10px 0 var(--sh)}
+  .icons{margin-top:56px;display:flex;justify-content:center;gap:50px;font-family:Oswald;font-weight:700;font-size:34px;letter-spacing:2px}
+  .icons b{color:var(--a)}
+  .blur{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(18px) brightness(.35)}
+  /* bar sosmed */
+  .foot{position:absolute;left:0;right:0;bottom:0;height:88px;background:#fff;color:#111;display:flex;justify-content:center;align-items:center;gap:20px;
+        font-weight:800;font-size:23px;border-top:6px solid var(--p);z-index:4}
+  .foot .s{display:flex;align-items:center;gap:8px;white-space:nowrap}
+  .foot .sep{width:2px;height:30px;background:#bbb}
+  .ic{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;color:#fff;font:900 20px Inter}
+</style></head>
+{% set cls = 'end' if s.type == 'end' else ('has-photo' if img_kind == 'photo' else ('has-player' if img_kind == 'player' else 'noimg')) %}
+<body class="{{ cls }}">
+<div class="layer bg"></div><div class="layer rays"></div><div class="layer dots"></div>
+{% if s.type == 'end' %}
+  {% if img %}<div class="blur" style="background-image:url('{{ img }}')"></div>{% endif %}
+  <div class="top"><div class="logo">UNITED <span>GO</span></div></div>
+  <div class="content">
+    <div class="script">Jangan sampai ketinggalan!</div>
+    <div class="handle">{{ brand.handle|upper }}</div>
+    <div class="cta">{{ s.cta }}</div>
+    <div class="icons"><span><b>LIKE</b></span><span>·</span><span><b>KOMEN</b></span><span>·</span><span><b>SIMPAN</b></span><span>·</span><span><b>BAGIKAN</b></span></div>
+  </div>
+{% else %}
+  {% if img_kind == 'photo' %}<div class="photo" style="background-image:url('{{ img }}')"></div><div class="slash"></div>{% endif %}
+  <div class="ghost">{{ '%02d' % s.n }}</div>
+  {% if img_kind == 'player' %}<div class="player"><img src="{{ img }}"></div>{% endif %}
+  <div class="top"><div class="logo">UNITED <span>GO</span></div><div class="page">{{ s.n }}/{{ s.total }}</div></div>
+  <div class="content">
+    {% if s.kicker %}<div class="label">{{ s.kicker }}</div>{% endif %}
+    <div class="num">#{{ '%02d' % s.n }}</div>
+    <h2 id="h">{{ heading_html|safe }}</h2>
+    {% if s.body %}<div class="body" id="b">{{ s.body }}</div>{% endif %}
+  </div>
+  <div class="swipe">GESER →</div>
+  {% if credit %}<div class="credit">{{ credit }}</div>{% endif %}
+{% endif %}
+<div class="foot">
+{% for x in socials %}
+  {% if not loop.first %}<div class="sep"></div>{% endif %}
+  <div class="s"><div class="ic" style="background:{{ x.bg }}">{{ x.glyph|safe }}</div>{{ x.text }}</div>
+{% endfor %}
+</div>
+<script>
+  const h = document.getElementById('h'), c = document.querySelector('.content');
+  if (h) {
+    const maxC = document.body.classList.contains('has-photo') ? 560 : 820;
+    let fs = 120, bs = 44;
+    while (fs > 56 && (h.scrollWidth > 960 || c.offsetHeight > maxC)) { fs -= 4; h.style.fontSize = fs + 'px';
+      if (fs < 90 && bs > 34) { bs -= 1; const b = document.getElementById('b'); if (b) b.style.fontSize = bs + 'px'; } }
+  }
+  const hd = document.querySelector('.handle');
+  if (hd) { let f = 150; while (f > 60 && hd.scrollWidth > 980) { f -= 6; hd.style.fontSize = f + 'px'; } }
+</script>
+</body></html>

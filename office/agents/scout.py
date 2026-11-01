@@ -54,6 +54,7 @@ class Scout:
                 "transfers_in": p["transfers_in_event"],
                 "transfers_out": p["transfers_out_event"],
                 "is_mu": teams[p["team"]] == "MUN",
+                "code": p.get("code"),
             })
         upcoming = []
         for f in (fixtures or []):

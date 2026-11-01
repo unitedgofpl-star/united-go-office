@@ -71,7 +71,7 @@ class Designer:
     def __init__(self, cfg: dict):
         self.cfg = cfg
         env = Environment(loader=FileSystemLoader(ROOT / "templates"))
-        self.tpl = env.get_template("slide.html")
+        self.tpl = env.get_template("isi.html")
         self.poster = env.get_template("poster.html")
         self.fontcss = _font_css()
         socials = (cfg.get("desain") or {}).get("sosmed") or [{"icon": "ig", "text": cfg["brand"]["handle"]}]
@@ -92,16 +92,27 @@ class Designer:
             socials=self.socials)
 
     def render(self, post: dict, cta: str, out_dir: Path, cover: dict | None = None,
-               theme: str = "merah", gw: int | None = None) -> list[Path]:
+               theme: str = "merah", gw: int | None = None, slide_imgs: list | None = None) -> list[Path]:
+        """slide_imgs: daftar (data_uri, 'photo'|'player', kredit) per slide isi; None = tanpa gambar."""
         cover = cover or {}
         out_dir.mkdir(parents=True, exist_ok=True)
-        c = {**self.cfg["brand"]["colors"], "primary": THEMES[theme]["primary"], "accent": THEMES[theme]["accent"],
-             "dark": THEMES[theme]["base"]}
+        t = THEMES[theme]
+        body = post["slides"][:8]
+        crops = [("50% 30%", 115), ("25% 25%", 140), ("75% 35%", 140), ("50% 60%", 130), ("35% 15%", 155)]
         pages = [self.cover_html(post, theme, cover.get("photo"), cover.get("cutout"), gw)]
-        for i, s in enumerate(post["slides"][:8], 1):
-            pages.append(self.tpl.render(s={"type": "body", "kicker": post.get("kicker", ""), "heading": s.get("heading", ""),
-                                            "body": s.get("body", ""), "n": i}, c=c, brand=self.cfg["brand"], fontcss=self.fontcss))
-        pages.append(self.tpl.render(s={"type": "end", "cta": cta}, c=c, brand=self.cfg["brand"], fontcss=self.fontcss))
+        for i, sl in enumerate(body, 1):
+            item = slide_imgs[i - 1] if slide_imgs and i - 1 < len(slide_imgs) and slide_imgs[i - 1] else (None, None, "")
+            img, kind, credit = (tuple(item) + ("",))[:3]
+            pos, zoom = crops[i % len(crops)]
+            if kind == "photo" and zoom < 100:
+                zoom = 100
+            pages.append(self.tpl.render(
+                s={"type": "body", "kicker": post.get("kicker", ""), "body": sl.get("body", ""), "n": i, "total": len(body)},
+                heading_html=_headline_html(sl.get("heading", "")), img=img, img_kind=kind, pos=pos, credit=credit,
+                zoom=max(zoom, 100) if kind == "photo" else 100, t=t, brand=self.cfg["brand"],
+                fontcss=self.fontcss, socials=self.socials))
+        pages.append(self.tpl.render(s={"type": "end", "cta": cta}, img=cover.get("photo"), img_kind=None, pos="", zoom=100,
+                                     heading_html="", t=t, brand=self.cfg["brand"], fontcss=self.fontcss, socials=self.socials))
 
         files = []
         with sync_playwright() as pw:
