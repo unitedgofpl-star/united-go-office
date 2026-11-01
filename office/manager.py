@@ -15,7 +15,7 @@ import yaml
 from office import cover_ai, llm, notify
 from office.agents.analyst import Analyst
 from office.agents.community import Community
-from office.agents.designer import Designer
+from office.agents.designer import Designer, pick_theme
 from office.agents.monetizer import Monetizer, load_state, save_state
 from office.agents.publisher import Publisher
 from office.agents.scout import Scout
@@ -111,13 +111,17 @@ class Manager:
             run["cta"] = cta
 
             stage = "designer"
-            cover, cover_src = cover_ai.get_cover(post["title"], kind, topic)
+            post["kind"] = kind
+            cover = cover_ai.get_cover(post["title"], kind, topic, news[0]["link"] if news else None, self.cfg)
+            cover_src = cover["src"]
+            theme = pick_theme(kind, self.state.get("last_theme"), (self.cfg.get("desain") or {}).get("tema_tetap"))
+            self.state["last_theme"] = theme
             out = ROOT / "output" / f"{stamp}_{kind}"
-            files = Designer(self.cfg).render(post, cta, out, cover)
+            files = Designer(self.cfg).render(post, cta, out, cover, theme, snap.get("gw"))
             (out / "caption.txt").write_text(caption)
             run["slides"] = len(files)
             print(f"[designer] {len(files)} slide → {out}")
-            self._step(run, "designer", f"{len(files)} slide 1080×1350 dirender" + (f", cover dari {cover_src}" if cover_src else ""))
+            self._step(run, "designer", f"{len(files)} slide dirender (tema {theme}" + (f", foto dari {cover_src})" if cover_src else ", poster tipografi)"))
             self._step(run, "monetizer", f"CTA: {cta[:70]}")
             covers = ROOT / "output" / "covers"
             covers.mkdir(parents=True, exist_ok=True)

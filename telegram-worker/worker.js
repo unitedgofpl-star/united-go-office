@@ -41,7 +41,8 @@ const HELP = `🏢 *Kantor United Go* — panggil agen dengan namanya:
 👔 *Raka* — "Raka, status" · "Raka, jadwal" · "Raka, posting sekarang"
 🔭 *Dimas* — "Dimas, berita Mainoo" (cari & siapkan draft berita)
 ✍️ *Sari* — "Sari, tulis <topik/arahan>" (draft dulu, tidak langsung tayang)
-🎨 *Bima* — "Bima, prompt <topik>" (prompt untuk ChatGPT Go). Kirim foto = cover berikutnya
+🎨 *Bima* — "Bima, prompt <topik>" (prompt untuk ChatGPT Go)
+📸 *Kirim foto* = cover berikutnya. Tulis keterangan "potong" agar pemain dipotong gaya poster. Bisa sekalian perintah: "potong, Sari tulis berita soal Mainoo"
 💰 *Tari* — "Tari, cta" (info CTA & link cuan)
 📲 *Yoga* — "Yoga, posting" (tayangkan draft) · "Yoga, batal" · "Yoga, langsung <topik>"
 📊 *Nadia* — "Nadia, laporan"
@@ -110,9 +111,10 @@ export function parse(text) {
 }
 
 export function chatgptPrompt(topic) {
-  return `Buatkan gambar cover Instagram ukuran 1080x1350 (rasio 4:5) untuk akun fans Manchester United "United Go" dengan tema: "${topic}". ` +
-    "Ilustrasi poster sepak bola bergaya kartun cel-shaded tebal, nuansa merah tua, hitam dan aksen kuning, pencahayaan stadion dramatis, " +
-    "ruang kosong di bagian atas untuk judul. Tanpa teks, tanpa logo klub, tanpa wajah pemain asli, tanpa watermark.";
+  return `Buatkan gambar untuk cover Instagram ukuran 1080x1350 (rasio 4:5) akun fans Manchester United "United Go" dengan tema: "${topic}". ` +
+    "Poster olahraga gaya desain grafis sepak bola modern: pencahayaan stadion dramatis, sinar lampu, efek halftone, " +
+    "warna merah tua, hitam dan aksen kuning, komposisi potret 4:5 dengan ruang kosong di sepertiga bawah untuk judul. " +
+    "Tanpa teks, tanpa logo klub, tanpa watermark.";
 }
 
 const REPLY = {
@@ -128,8 +130,16 @@ async function handle(env, chat, msg) {
   // foto (atau file gambar) → cover berikutnya
   const photo = msg.photo ? msg.photo[msg.photo.length - 1] : (msg.document && /^image\//.test(msg.document.mime_type || "") ? msg.document : null);
   if (photo) {
-    await saveCover(env, photo.file_id);
-    return say(env, chat, "bima", "Gambar diterima ✅ Aku pakai jadi cover postingan berikutnya. Mau langsung dibuatkan draft? Ketik: \"Sari, tulis <topik>\"");
+    const cap = msg.caption || "";
+    const potong = /\b(potong|cutout)\b/i.test(cap);
+    await saveCover(env, photo.file_id, potong ? "cover_potong.jpg" : "cover.jpg");
+    const gaya = potong ? "pemainnya aku potong dari latar (gaya poster)" : "aku pakai sebagai foto penuh";
+    const p = parse(cap.replace(/\b(potong|cutout)\b/ig, "").replace(/^[\s,.:;-]+/, ""));
+    if (p.action === "dispatch") {
+      await dispatch(env, p.task, p.kind || "", p.topic || "");
+      return say(env, chat, "bima", `Foto diterima ✅ ${gaya}. ` + (REPLY[p.task] || (() => ""))(p));
+    }
+    return say(env, chat, "bima", `Foto diterima ✅ ${gaya} untuk postingan berikutnya.\nMau langsung dibuatkan? Ketik: "Sari, tulis <topik>"\nTips: kirim foto dengan keterangan "potong, Sari tulis berita soal Mainoo" biar sekali jalan.`);
   }
   const p = parse(msg.text || msg.caption || "");
   if (p.action === "help") return send(env, chat, HELP);
@@ -156,12 +166,12 @@ async function dispatch(env, task, kind, topic) {
   if (r.status !== 204) throw new Error(`GitHub menolak (${r.status}): ${(await r.text()).slice(0, 200)}`);
 }
 
-async function saveCover(env, fileId) {
+async function saveCover(env, fileId, name = "cover.jpg") {
   const f = await tg(env, "getFile", { file_id: fileId });
   const img = await fetch(`https://api.telegram.org/file/bot${env.TELEGRAM_BOT_TOKEN}/${f.result.file_path}`);
   const buf = new Uint8Array(await img.arrayBuffer());
   let bin = ""; for (let i = 0; i < buf.length; i += 0x8000) bin += String.fromCharCode(...buf.subarray(i, i + 0x8000));
-  const api = `https://api.github.com/repos/${env.GH_REPO}/contents/inbox/cover.jpg`;
+  const api = `https://api.github.com/repos/${env.GH_REPO}/contents/inbox/${name}`;
   const h = { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "united-go-bot" };
   const old = await fetch(api, { headers: h });
   const sha = old.ok ? (await old.json()).sha : undefined;

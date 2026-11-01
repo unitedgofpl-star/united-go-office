@@ -87,7 +87,9 @@ class Writer:
     def _llm_post(self, brief: str, fallback: dict) -> dict:
         prompt = (
             f"{brief}\n\nBuat konten carousel Instagram. Format JSON:\n"
-            '{"title": "judul cover max 6 kata", "kicker": "label kecil di atas judul max 3 kata",'
+            '{"headline": "1-3 kata super singkat gaya poster bola, huruf kapital (contoh: MATCH DAY, DEAL DONE, KAPTEN GW6, FULL TIME)",'
+            ' "subline": "frasa pemanis 2-4 kata gaya tulisan tangan (contoh: Malam ini!, Here we go, Wajib pasang)",'
+            ' "title": "judul cover max 6 kata", "kicker": "label kecil di atas judul max 3 kata",'
             ' "slides": [{"heading": "max 5 kata", "body": "max 25 kata"}],'
             ' "caption": "caption 60-120 kata dengan hook kuat di kalimat pertama dan pertanyaan di akhir",'
             ' "hashtags": ["#..."]}\nSlides 3 sampai 5 buah.'

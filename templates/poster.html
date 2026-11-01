@@ -1,0 +1,92 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+{{ fontcss }}
+  :root{--base:{{t.base}};--p:{{t.primary}};--a:{{t.accent}};--sh:{{t.shadow}};--l:#fff}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{width:1080px;height:1350px;overflow:hidden;position:relative;background:var(--base);color:var(--l);font-family:Inter,Arial,sans-serif}
+  .layer{position:absolute;inset:0}
+  /* latar desain (dipakai layout potong & tipografi) */
+  .bg{background:
+      radial-gradient(ellipse 70% 45% at 50% 0%,color-mix(in srgb,var(--p) 85%,#fff 15%) 0%,transparent 70%),
+      radial-gradient(ellipse 90% 60% at 50% 100%,color-mix(in srgb,var(--p) 60%,transparent),transparent 70%),
+      linear-gradient(180deg,color-mix(in srgb,var(--base) 70%,var(--p)) 0%,var(--base) 55%,color-mix(in srgb,var(--base) 80%,#000) 100%)}
+  .rays{background:repeating-conic-gradient(from 180deg at 50% -8%,rgba(255,255,255,.07) 0deg 4deg,transparent 4deg 11deg);
+        -webkit-mask:linear-gradient(180deg,#000 0%,transparent 75%);mask:linear-gradient(180deg,#000 0%,transparent 75%)}
+  .dots{background-image:radial-gradient(circle,rgba(255,255,255,.22) 2.2px,transparent 2.8px);background-size:20px 20px;
+        -webkit-mask:linear-gradient(200deg,#000 0%,transparent 35%,transparent 70%,rgba(0,0,0,.7) 100%);
+                mask:linear-gradient(200deg,#000 0%,transparent 35%,transparent 70%,rgba(0,0,0,.7) 100%)}
+  .ghost{position:absolute;left:-20px;right:-20px;top:150px;text-align:center;font-family:Anton;font-size:330px;line-height:.9;
+         text-transform:uppercase;color:transparent;-webkit-text-stroke:3px rgba(255,255,255,.16);white-space:nowrap;letter-spacing:4px}
+  .stripes{position:absolute;left:-200px;right:-200px;bottom:330px;height:150px;transform:rotate(-8deg);
+           background:repeating-linear-gradient(90deg,var(--p) 0 70px,transparent 70px 100px);opacity:.25}
+  /* foto penuh */
+  .photo{background-size:cover;background-position:center 25%}
+  .shade{background:linear-gradient(180deg,rgba(0,0,0,.70) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 42%,
+         color-mix(in srgb,var(--base) 75%,transparent) 64%,var(--base) 88%)}
+  /* pemain hasil potong */
+  .cut{position:absolute;left:50%;bottom:110px;height:1040px;max-width:1180px;transform:translateX(-50%);object-fit:contain;object-position:bottom;
+       filter:drop-shadow(0 0 2px rgba(255,255,255,.55)) drop-shadow(0 30px 40px rgba(0,0,0,.6))}
+  .floor{position:absolute;left:0;right:0;bottom:0;height:560px;background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--base) 85%,transparent) 55%,var(--base))}
+  /* atas */
+  .top{position:absolute;left:54px;right:54px;top:46px;display:flex;justify-content:space-between;align-items:center}
+  .logo{font-family:Anton;font-size:40px;letter-spacing:1px;background:var(--p);padding:6px 16px 8px;transform:skewX(-10deg);box-shadow:6px 6px 0 var(--sh)}
+  .logo span{color:var(--a)}
+  .badge{font-family:Oswald;font-weight:700;font-size:34px;letter-spacing:2px;border:3px solid #fff;padding:4px 16px;text-transform:uppercase}
+  .label{position:absolute;left:0;right:0;top:132px;display:flex;justify-content:center;align-items:center;gap:22px;
+         font-family:Oswald;font-weight:500;font-size:30px;letter-spacing:12px;text-transform:uppercase;text-indent:12px}
+  .label::before,.label::after{content:"";width:90px;height:3px;background:var(--a)}
+  /* judul */
+  .text{position:absolute;left:50px;right:50px;bottom:150px;text-align:center}
+  .tipografi .text{bottom:auto;top:300px;height:820px;display:flex;flex-direction:column;justify-content:center}
+  .script{font-family:'Kaushan Script';font-size:78px;color:var(--a);transform:rotate(-5deg);margin-bottom:-14px;
+          text-shadow:4px 4px 0 rgba(0,0,0,.55);position:relative;z-index:2}
+  h1{font-family:Anton;text-transform:uppercase;line-height:.92;font-size:240px;transform:skewX(-9deg);
+     text-shadow:9px 9px 0 var(--sh),0 0 40px rgba(0,0,0,.35);overflow-wrap:normal;letter-spacing:1px}
+  h1 .hl{color:var(--a)}
+  .info{display:inline-block;margin-top:26px;font-family:Oswald;font-weight:700;font-size:40px;text-transform:uppercase;letter-spacing:1px;
+        background:var(--p);padding:8px 28px 10px;transform:skewX(-10deg);box-shadow:7px 7px 0 var(--sh);max-width:960px}
+  /* bar sosmed */
+  .foot{position:absolute;left:0;right:0;bottom:0;height:88px;background:#fff;color:#111;display:flex;justify-content:center;align-items:center;gap:20px;
+        font-weight:800;font-size:23px;border-top:6px solid var(--p)}
+  .foot .s{display:flex;align-items:center;gap:8px;white-space:nowrap}
+  .foot .sep{width:2px;height:30px;background:#bbb}
+  .ic{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;color:#fff;font:900 20px Inter}
+</style></head>
+<body class="{{ layout }}">
+{% if layout == 'foto' %}
+  <div class="layer photo" style="background-image:url('{{ photo }}')"></div><div class="layer shade"></div>
+{% else %}
+  <div class="layer bg"></div><div class="layer rays"></div><div class="layer dots"></div>
+  <div class="ghost">{{ ghost }}</div>
+  {% if layout == 'tipografi' %}<div class="stripes"></div>{% endif %}
+  {% if layout == 'potong' %}<img class="cut" src="{{ cutout }}"><div class="floor"></div>{% endif %}
+{% endif %}
+
+<div class="top">
+  <div class="logo">UNITED <span>GO</span></div>
+  {% if badge %}<div class="badge">{{ badge }}</div>{% endif %}
+</div>
+{% if label %}<div class="label">{{ label }}</div>{% endif %}
+
+<div class="text">
+  {% if script %}<div class="script">{{ script }}</div>{% endif %}
+  <h1 id="h">{{ headline_html|safe }}</h1>
+  {% if info %}<div><span class="info">{{ info }}</span></div>{% endif %}
+</div>
+
+<div class="foot">
+{% for s in socials %}
+  {% if not loop.first %}<div class="sep"></div>{% endif %}
+  <div class="s"><div class="ic" style="background:{{ s.bg }}">{{ s.glyph|safe }}</div>{{ s.text }}</div>
+{% endfor %}
+</div>
+
+<script>
+  // kecilkan judul sampai muat (maks lebar 980px, tinggi sesuai layout)
+  const h = document.getElementById('h');
+  const maxH = document.body.classList.contains('tipografi') ? 640 : {{ 360 if layout == 'potong' else 430 }};
+  let fs = 240;
+  while (fs > 70 && (h.scrollWidth > 980 || h.offsetHeight > maxH)) { fs -= 6; h.style.fontSize = fs + 'px'; }
+</script>
+</body></html>
