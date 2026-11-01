@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from office import cover_ai, llm, notify, photos
+from office import cover_ai, llm, notify, photos, share
 from office.agents.analyst import Analyst
 from office.agents.community import Community
 from office.agents.designer import Designer, pick_theme
@@ -175,7 +175,9 @@ class Manager:
                 for f in files:
                     shutil.copy(f, d / f.name)
                 (d / "caption.txt").write_text(caption)
-                (d / "meta.json").write_text(json.dumps({k: run.get(k) for k in ("id", "kind", "label", "title", "gw", "topic", "cta", "slides")}, ensure_ascii=False))
+                meta = {k: run.get(k) for k in ("id", "kind", "label", "title", "gw", "topic", "cta", "slides")}
+                meta["headings"] = [x.get("heading", "") for x in post["slides"][:5]]
+                (d / "meta.json").write_text(json.dumps(meta, ensure_ascii=False))
                 res = {"facebook": None, "instagram": None, "dry_run": True}
                 run.update(res)
                 self._step(run, "publisher", "Draft disimpan, menunggu persetujuan admin")
@@ -188,6 +190,8 @@ class Manager:
                            else "Terposting di Instagram & Facebook")
                 notify.album("publisher", files[:1], ("Sudah tayang ✅ " if not res["dry_run"] else "Draft (token Meta kosong) ")
                              + f"\n{post['title']}")
+                if kind == "mu_news" and not res["dry_run"]:
+                    self._share(files, post, res, run)
         except Exception as e:
             run["error"] = _clean(e)
             self._step(run, stage, f"Gagal: {run['error']}", ok=False)
@@ -232,6 +236,8 @@ class Manager:
         run["cover"] = f"covers/{stamp}.jpg"
         self._step(run, "publisher", "Draft terposting di Instagram & Facebook" if not res["dry_run"] else "Token Meta kosong, tetap draft")
         notify.say("publisher", "Draft sudah tayang di IG & FB ✅" if not res["dry_run"] else "Token Meta kosong, belum bisa tayang.")
+        if meta.get("kind") == "mu_news" and not res["dry_run"]:
+            self._share(files, {"title": meta.get("title", ""), "slides": [{"heading": h} for h in meta.get("headings", [])]}, res, run)
         if not res["dry_run"]:
             shutil.rmtree(d, ignore_errors=True)
         self.state["post_count"] += 1
@@ -239,6 +245,16 @@ class Manager:
         self._save_run(run)
         save_state(self.state)
         return res
+
+    def _share(self, files, post: dict, res: dict, run: dict):
+        """Bagikan berita MU yang sudah tayang ke grup Telegram & WhatsApp. Gagal di sini tidak membatalkan posting."""
+        try:
+            links = Publisher(self.cfg).links(res)
+            summary = share.share_news(files, post, links, self.cfg)
+            self._step(run, "publisher", summary)
+        except Exception as e:
+            print(f"[share] gagal: {e}")
+            self._step(run, "publisher", f"Gagal membagikan ke grup: {_clean(e)}", ok=False)
 
     def cancel_draft(self):
         shutil.rmtree(ROOT / "drafts" / "latest", ignore_errors=True)

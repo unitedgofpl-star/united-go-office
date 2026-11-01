@@ -72,6 +72,21 @@ class Publisher:
             time.sleep(5)
         return self._post(f"{self.ig}/media_publish", data={"creation_id": parent})["id"]
 
+    def links(self, result: dict) -> dict:
+        """Link publik postingan (untuk dibagikan ke grup)."""
+        out = {}
+        try:
+            if result.get("instagram"):
+                out["instagram"] = self._get(result["instagram"], fields="permalink").get("permalink")
+        except Exception as e:
+            print(f"[publisher] link IG gagal: {e}")
+        try:
+            if result.get("facebook"):
+                out["facebook"] = self._get(result["facebook"], fields="permalink_url").get("permalink_url")
+        except Exception as e:
+            print(f"[publisher] link FB gagal: {e}")
+        return out
+
     # ---------- utama ----------
     def publish(self, files: list[Path], caption: str) -> dict:
         result = {"facebook": None, "instagram": None, "dry_run": self.dry}
