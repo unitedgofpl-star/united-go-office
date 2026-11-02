@@ -272,9 +272,9 @@
    "instagram": "18145528261620736",
    "dry_run": false,
    "metrics": {
-    "likes": 2,
+    "likes": 5,
     "comments": 0,
-    "score": 2
+    "score": 5
    }
   },
   {
@@ -304,7 +304,12 @@
    "title": "Nasib Carrick Di Ujung Tanduk?",
    "facebook": "102254338861969_1149386150813974",
    "instagram": "18131118455491860",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261101_1926",
@@ -312,7 +317,12 @@
    "title": "Jackson Atau De Cuyper",
    "facebook": "102254338861969_1149517127467543",
    "instagram": "17954570277286858",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261101_2034",
@@ -344,7 +354,12 @@
    "title": "MU Jadi Sinetron?",
    "facebook": "102254338861969_1149599327459323",
    "instagram": "18191409343408825",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 2,
+    "comments": 0,
+    "score": 2
+   }
   },
   {
    "date": "20261102_0857",
@@ -352,65 +367,16 @@
    "title": "Bruno Fernandes Tetap Jadi Kapten",
    "facebook": "102254338861969_1150073177411938",
    "instagram": "18133702501758574",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261031_0851_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-10-31T08:51:55+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 08:51 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-10-31T08:51:55+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW9: 308 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-10-31T08:51:57+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Eddie Howe Masuk Radar MU?\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-10-31T08:56:38+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide 1080×1350 dirender",
-     "ok": true,
-     "t": "2026-10-31T08:56:44+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-10-31T08:56:44+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
-     "ok": false,
-     "t": "2026-10-31T08:56:44+07:00"
-    }
-   ],
-   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n        pages_messaging permission(s) must be grante",
-   "gw": 9,
-   "title": "Eddie Howe Masuk Radar MU?",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh,, ada rumor baru nih Red Devils! Nama Eddie Howe mendadak dikaitkan buat jadi kandidat pelatih MU kalau situasi butuh perubahan. Dilihat dari kinerjanya di klub sebelumnya sih lumayan banget, tapi nanganin klub sebesar United pasti tekanannya beda level, bro. Gimana nih, kalian setuju nggak kalau seandainya dia beneran merapat ke Old Trafford?\n\n📰 Sumber: feeds.bbci.co.uk\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #Mancheste",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261031_0851.jpg",
-   "finished": "2026-10-31T08:56:45+07:00"
-  },
   {
    "id": "20261031_1227_fpl_captain",
    "task": "post",
@@ -1407,6 +1373,22 @@
    "instagram": "18133702501758574",
    "dry_run": false,
    "finished": "2026-11-02T09:00:02+07:00"
+  },
+  {
+   "id": "20261102_0940_analyze",
+   "task": "analyze",
+   "label": "Laporan mingguan",
+   "started": "2026-11-02T09:40:27+07:00",
+   "steps": [
+    {
+     "agent": "analyst",
+     "msg": "# Laporan Analyst United Go — 02 Nov 2026",
+     "ok": true,
+     "t": "2026-11-02T09:40:38+07:00"
+    }
+   ],
+   "error": null,
+   "finished": "2026-11-02T09:40:39+07:00"
   }
  ],
  "news_used": [
@@ -1474,7 +1456,7 @@
  "weights": {
   "fpl_captain": 0.0,
   "fpl_differential": 0.0,
-  "mu_news": 5.0
+  "mu_news": 6.0
  },
  "last_theme": "hitam_emas"
 }
