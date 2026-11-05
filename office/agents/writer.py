@@ -91,7 +91,7 @@ class Writer:
             ' "subline": "frasa pemanis 2-4 kata gaya tulisan tangan (contoh: Malam ini!, Here we go, Wajib pasang)",'
             ' "title": "judul cover max 6 kata", "kicker": "label kecil di atas judul max 3 kata",'
             ' "slides": [{"heading": "max 5 kata", "body": "max 25 kata",'
-            ' "foto": "subjek foto yang paling cocok untuk slide ini, nama asli dalam ejaan Inggris: 1 orang/tempat/klub (contoh: Lisandro Martinez, Ruben Amorim, Old Trafford, Carrington). Tiap slide usahakan subjek berbeda"}],'
+            ' "foto": "nama lengkap (ejaan Inggris) SATU orang yang dibahas di slide ini, persis seperti di artikel, contoh: Lisandro Martinez, Ruben Amorim. Boleh nama stadion (Old Trafford) bila slide membahas stadion. Kosongkan \"\" bila slide tidak membahas orang/tempat tertentu"}],'
             ' "caption": "caption 60-120 kata dengan hook kuat di kalimat pertama dan pertanyaan di akhir",'
             ' "hashtags": ["#..."]}\nSlides 3 sampai 5 buah.'
         )

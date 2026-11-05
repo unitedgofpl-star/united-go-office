@@ -99,3 +99,30 @@ def ask_json(prompt: str, system: str = "", fallback: dict | None = None) -> dic
         except json.JSONDecodeError:
             print("[llm] JSON tidak valid → pakai teks cadangan")
     return fallback or {}
+
+
+def vision_check(image_bytes: bytes, mime: str, question: str) -> bool | None:
+    """Tanya Gemini apakah foto cocok (ya/tidak). None = tidak bisa dicek (AI tidak tersedia)."""
+    key = os.getenv("GEMINI_API_KEY")
+    if not key or len(image_bytes) > 6_000_000:
+        return None
+    import base64
+    body = {"contents": [{"parts": [
+        {"inline_data": {"mime_type": mime, "data": base64.b64encode(image_bytes).decode()}},
+        {"text": question + "\nJawab hanya satu kata: YA atau TIDAK."}]}],
+        "generationConfig": {"temperature": 0, "maxOutputTokens": 5}}
+    for model in ("gemini-flash-lite-latest", "gemini-flash-latest"):
+        try:
+            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                              params={"key": key}, json=body, timeout=40)
+            if not r.ok:
+                continue
+            parts = r.json()["candidates"][0]["content"]["parts"]
+            ans = "".join(p.get("text", "") for p in parts).strip().upper()
+            if ans.startswith("YA") or ans.startswith("YES"):
+                return True
+            if ans.startswith("TIDAK") or ans.startswith("NO"):
+                return False
+        except Exception as e:
+            print(f"[llm] cek foto gagal ({model}): {e}")
+    return None

@@ -15,6 +15,8 @@ import unicodedata
 
 import requests
 
+from office import llm
+
 H = {"User-Agent": "UnitedGoBot/1.0 (fan account; contact via instagram @unitedgo.id) python-requests"}
 STOP = set("the a an and of to in on for with at from by is was are be as it its his her their this that after before over into "
            "yang dan di ke dari untuk dengan pada ini itu akan karena jadi bisa sudah masih juga lebih atau tidak ada mu man "
@@ -54,6 +56,7 @@ class PhotoPicker:
         self.used_hash: list[int] = []
         self.players = players or []
         self._commons_cache: dict = {}
+        self._checks = 0
         if main_url:
             self._scan(main_url, boost=2)
         for n in (related or [])[:3]:
@@ -87,7 +90,7 @@ class PhotoPicker:
                 continue
             fig = img.find_parent("figure")
             cap = fig.get_text(" ") if fig else ""
-            self._add(u, f"{img.get('alt', '')} {cap} {page_title}", credit, boost)
+            self._add(u, f"{img.get('alt', '')} {cap}", credit, boost)
 
     def _add(self, url, text, credit, boost=0, og=False):
         if any(_key(c["url"]) == _key(url) for c in self.cands):
@@ -95,9 +98,8 @@ class PhotoPicker:
         self.cands.append({"url": url, "text": text, "tok": tokens(text), "credit": credit, "boost": boost, "og": og})
 
     # ---------- unduh + cek belum dipakai ----------
-    def _take(self, url: str, min_bytes: int = 15000) -> str | None:
-        k = _key(url)
-        if k in self.used_keys:
+    def _fetch(self, url: str, min_bytes: int = 15000) -> tuple[bytes, str] | None:
+        if _key(url) in self.used_keys:
             return None
         try:
             r = requests.get(url, headers=H, timeout=30)
@@ -108,12 +110,39 @@ class PhotoPicker:
             return None
         h = _ahash(r.content)
         if h is not None and any(bin(h ^ x).count("1") <= 6 for x in self.used_hash):
-            self.used_keys.add(k)
+            self.used_keys.add(_key(url))
             return None
-        self.used_keys.add(k)
+        return r.content, ct
+
+    def _use(self, url: str, raw: bytes, ct: str) -> str:
+        self.used_keys.add(_key(url))
+        h = _ahash(raw)
         if h is not None:
             self.used_hash.append(h)
-        return f"data:{ct};base64,{base64.b64encode(r.content).decode()}"
+        return f"data:{ct};base64,{base64.b64encode(raw).decode()}"
+
+    def _take(self, url: str, min_bytes: int = 15000) -> str | None:
+        got = self._fetch(url, min_bytes)
+        return self._use(url, *got) if got else None
+
+    def _verified(self, url: str, subject: str, slide_text: str, strict: bool) -> str | None:
+        """Unduh lalu minta Gemini memastikan foto memang menampilkan subjek.
+        strict=True: kalau AI tidak bisa mengecek, foto DITOLAK (sumber kurang terpercaya)."""
+        if self._checks >= 18:  # batas hemat kuota per postingan
+            return None if strict else self._take(url)
+        got = self._fetch(url)
+        if not got:
+            return None
+        self._checks += 1
+        q = (f"Ini foto untuk slide berita sepak bola Manchester United. Isi slide: \"{slide_text[:200]}\". "
+             f"Apakah foto ini benar-benar menampilkan {subject}" + (" atau sangat jelas berkaitan dengan isi slide itu?" if not strict else "?"))
+        ok = llm.vision_check(got[0], got[1], q)
+        if ok or (ok is None and not strict):
+            return self._use(url, *got)
+        if ok is False:
+            print(f"[foto] ditolak AI (bukan {subject}): {url[:70]}")
+            self.used_keys.add(_key(url))
+        return None
 
     # ---------- sumber 2: Wikimedia Commons ----------
     def _commons(self, subject: str) -> list[dict]:
@@ -140,7 +169,7 @@ class PhotoPicker:
                 title = p.get("title", "")
                 # pastikan memang tentang subjek (nama muncul di judul/deskripsi file)
                 desc = re.sub(r"<[^>]+>", " ", (meta.get("ImageDescription") or {}).get("value", ""))
-                if not (tokens(subject) & tokens(title + " " + desc)):
+                if not tokens(subject) or not tokens(subject) <= tokens(title + " " + desc):
                     continue
                 out.append({"url": ii.get("thumburl") or ii["url"],
                             "credit": "Foto: Wikimedia Commons" + (f" · {artist}" if artist else "") + (f" · {lic}" if lic else "")})
@@ -168,31 +197,47 @@ class PhotoPicker:
         return None
 
     def pick(self, subject: str, slide_text: str) -> tuple[str, str, str] | None:
-        """Kembalikan (data_uri, 'photo'|'player', kredit)."""
+        """Kembalikan (data_uri, 'photo'|'player', kredit), atau None bila tidak ada foto yang benar-benar cocok
+        (slide lalu memakai desain tanpa foto — lebih baik daripada foto yang salah)."""
         st, ht = tokens(subject), tokens(slide_text)
-        # 1) foto artikel yang keterangannya menyebut subjek
-        if st:
-            scored = sorted(((3 * len(st & c["tok"]) + len(ht & c["tok"]) + c["boost"], i) for i, c in enumerate(self.cands)
-                             if st & c["tok"]), reverse=True)
-            for _, i in scored:
-                uri = self._take(self.cands[i]["url"])
-                if uri:
-                    return uri, "photo", self.cands[i]["credit"]
-            # 2) Wikimedia Commons
-            for c in self._commons(subject):
-                uri = self._take(c["url"])
+        key = _key_tokens(subject)
+        if key:
+            # 1) foto artikel yang KETERANGANNYA menyebut nama subjek (nama belakang / nama tempat lengkap)
+            matches = sorted(((3 * len(st & c["tok"]) + len(ht & c["tok"]) + c["boost"], i) for i, c in enumerate(self.cands)
+                              if key <= c["tok"]), reverse=True)
+            for _, i in matches:
+                c = self.cands[i]
+                # artikel utama: keterangan terpercaya; artikel lain: dicek AI dulu
+                trusted = c["boost"] >= 2 and st <= c["tok"]  # artikel utama + nama lengkap di keterangan
+                uri = self._take(c["url"]) if trusted else self._verified(c["url"], subject, slide_text, strict=False)
                 if uri:
                     return uri, "photo", c["credit"]
-            # 3) foto pemain
+            # 2) foto resmi pemain (pasti orangnya)
             uri = self._player(subject)
             if uri:
                 return uri, "player", "Foto: Premier League"
-        # 4) foto artikel lain yang paling cocok dengan isi slide
-        for _, i in sorted(((len(ht & c["tok"]) + c["boost"], i) for i, c in enumerate(self.cands)), reverse=True):
-            uri = self._take(self.cands[i]["url"])
+            # 3) Wikimedia Commons — wajib lolos cek AI
+            for c in self._commons(subject)[:4]:
+                uri = self._verified(c["url"], subject, slide_text, strict=True)
+                if uri:
+                    return uri, "photo", c["credit"]
+        # 4) foto lain dari ARTIKEL UTAMA (berita yang sama) yang dinilai AI cocok dengan isi slide
+        for c in [c for c in self.cands if c["boost"] >= 2]:
+            uri = self._verified(c["url"], subject or "isi slide ini", slide_text, strict=True)
             if uri:
-                return uri, "photo", self.cands[i]["credit"]
+                return uri, "photo", c["credit"]
         return None
+
+
+def _key_tokens(subject: str) -> set[str]:
+    """Kata kunci wajib: nama belakang untuk orang (Lisandro Martinez → martinez),
+    semua kata untuk tempat/klub (Old Trafford → old, trafford)."""
+    words = [w for w in norm(subject).split() if len(w) > 2]
+    if not words:
+        return set()
+    if len(words) >= 2 and words[0] in {"old", "carrington", "etihad", "anfield"}:
+        return set(words)
+    return {words[-1]} if len(words) >= 2 and words[-1] not in STOP else set(words) - STOP
 
 
 def guess_subject(text: str) -> str:

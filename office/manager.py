@@ -76,7 +76,7 @@ class Manager:
                 subject = (sl.get("foto") or "").strip() or photos.guess_subject(text)
                 got = picker.pick(subject, text)
                 print(f"[foto] slide '{sl.get('heading', '')[:30]}' → subjek '{subject}': {got[2] if got else 'tidak ketemu'}")
-                out.append(got or fallback)
+                out.append(got)  # None → slide desain tanpa foto (lebih baik daripada foto yang salah)
             return out
         flag = (self.cfg.get("desain") or {}).get("foto_dari_berita")
         if kind == "mu_news" or not flag:
