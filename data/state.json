@@ -272,9 +272,9 @@
    "instagram": "18145528261620736",
    "dry_run": false,
    "metrics": {
-    "likes": 5,
+    "likes": 6,
     "comments": 0,
-    "score": 5
+    "score": 6
    }
   },
   {
@@ -293,9 +293,9 @@
    "instagram": "18159722566518719",
    "dry_run": false,
    "metrics": {
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "score": 0
+    "score": 1
    }
   },
   {
@@ -306,9 +306,9 @@
    "instagram": "18131118455491860",
    "dry_run": false,
    "metrics": {
-    "likes": 1,
+    "likes": 2,
     "comments": 0,
-    "score": 1
+    "score": 2
    }
   },
   {
@@ -319,9 +319,9 @@
    "instagram": "17954570277286858",
    "dry_run": false,
    "metrics": {
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
-    "score": 0
+    "score": 1
    }
   },
   {
@@ -356,9 +356,9 @@
    "instagram": "18191409343408825",
    "dry_run": false,
    "metrics": {
-    "likes": 2,
+    "likes": 5,
     "comments": 0,
-    "score": 2
+    "score": 5
    }
   },
   {
@@ -369,9 +369,9 @@
    "instagram": "18133702501758574",
    "dry_run": false,
    "metrics": {
-    "likes": 0,
+    "likes": 6,
     "comments": 0,
-    "score": 0
+    "score": 6
    }
   },
   {
@@ -380,7 +380,12 @@
    "title": "Masa Depan Carrick di MU",
    "facebook": "102254338861969_1150224690730120",
    "instagram": "17925733785433627",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 8,
+    "comments": 0,
+    "score": 8
+   }
   },
   {
    "date": "20261102_1653",
@@ -388,7 +393,12 @@
    "title": "Nasib Michael Carrick",
    "facebook": "102254338861969_1150381604047762",
    "instagram": "18076634135721832",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 6,
+    "comments": 0,
+    "score": 6
+   }
   },
   {
    "date": "20261102_1942",
@@ -396,7 +406,12 @@
    "title": "Konsa Atau Haaland?",
    "facebook": "102254338861969_1150504500702139",
    "instagram": "18238323001316666",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 2,
+    "comments": 0,
+    "score": 2
+   }
   },
   {
    "date": "20261103_0740",
@@ -412,7 +427,12 @@
    "title": "Carrick Antusias Lawan AS Roma",
    "facebook": "102254338861969_1151044100648179",
    "instagram": "17966418945250697",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261103_1242",
@@ -420,7 +440,12 @@
    "title": "Gerakan Transfer FPL Pekan Ini",
    "facebook": "102254338861969_1151183657300890",
    "instagram": "17954659464305643",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 6,
+    "comments": 0,
+    "score": 6
+   }
   },
   {
    "date": "20261103_1649",
@@ -428,7 +453,12 @@
    "title": "Info Terbaru Setan Merah",
    "facebook": "102254338861969_1151342587284997",
    "instagram": "18124770221512773",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261103_1943",
@@ -436,7 +466,12 @@
    "title": "Jackson Atau Sang Robot?",
    "facebook": "102254338861969_1151480917271164",
    "instagram": "17920875357462851",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 2,
+    "comments": 0,
+    "score": 2
+   }
   },
   {
    "date": "20261104_0855",
@@ -444,7 +479,12 @@
    "title": "Buka Suara",
    "facebook": "102254338861969_1152026987216557",
    "instagram": "18595421827067949",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 2,
+    "comments": 0,
+    "score": 2
+   }
   },
   {
    "date": "20261104_1246",
@@ -452,7 +492,12 @@
    "title": "Jadwal Seru Premier League",
    "facebook": "102254338861969_1152180923867830",
    "instagram": "18128313934667842",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261104_1652",
@@ -460,7 +505,12 @@
    "title": "Wonderkid MU Diincar Madrid",
    "facebook": "102254338861969_1152341993851723",
    "instagram": "18116631098582357",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 8,
+    "comments": 0,
+    "score": 8
+   }
   },
   {
    "date": "20261104_1940",
@@ -468,7 +518,12 @@
    "title": "Konsa atau Evanilson?",
    "facebook": "102254338861969_1152469170505672",
    "instagram": "18111278515916155",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 2,
+    "comments": 0,
+    "score": 2
+   }
   },
   {
    "date": "20261105_0904",
@@ -476,7 +531,12 @@
    "title": "Setan Merah Mengamuk di Old Trafford",
    "facebook": "102254338861969_1153023580450231",
    "instagram": "18122299063991383",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 4,
+    "comments": 1,
+    "score": 7
+   }
   },
   {
    "date": "20261105_1249",
@@ -484,7 +544,12 @@
    "title": "Drama Comeback Kontra Roma",
    "facebook": "102254338861969_1153167923769130",
    "instagram": "17903539647604360",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 6,
+    "comments": 1,
+    "score": 9
+   }
   },
   {
    "date": "20261105_1652",
@@ -492,7 +557,12 @@
    "title": "Wonderkid MU Dilirik Madrid",
    "facebook": "102254338861969_1153328847086371",
    "instagram": "17965113603238413",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 4,
+    "comments": 0,
+    "score": 4
+   }
   },
   {
    "date": "20261105_1946",
@@ -500,7 +570,12 @@
    "title": "Siapa Naik, Siapa Turun?",
    "facebook": "102254338861969_1153462470406342",
    "instagram": "18107276333293726",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261106_0905",
@@ -508,7 +583,12 @@
    "title": "Kisah Kepindahan Legendaris",
    "facebook": "102254338861969_1154008793685043",
    "instagram": "18496103641106020",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 5,
+    "comments": 0,
+    "score": 5
+   }
   },
   {
    "date": "20261106_1246",
@@ -516,7 +596,12 @@
    "title": "Magis Old Trafford Beraksi",
    "facebook": "102254338861969_1154161893669733",
    "instagram": "18021181646964589",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261106_1653",
@@ -524,7 +609,12 @@
    "title": "Saatnya Fans Lebih Positif?",
    "facebook": "102254338861969_1154329170319672",
    "instagram": "18119573294046881",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261106_1944",
@@ -532,7 +622,12 @@
    "title": "Cek Rangkuman Skuad FPL Kamu",
    "facebook": "102254338861969_1154465930305996",
    "instagram": "18013772804989047",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261107_0854",
@@ -540,7 +635,12 @@
    "title": "Pernyataan Glazer Dibuang ke Tong Sampah",
    "facebook": "102254338861969_1155052770247312",
    "instagram": "17917832412536325",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261107_1238",
@@ -548,7 +648,12 @@
    "title": "Masa Depan Carrick di MU",
    "facebook": "102254338861969_1155204726898783",
    "instagram": "18072350969785228",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261107_1638",
@@ -556,7 +661,12 @@
    "title": "Kenang Malam Kelabu Kontra Southend",
    "facebook": "102254338861969_1155373330215256",
    "instagram": "18127723639909519",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261107_1929",
@@ -564,7 +674,12 @@
    "title": "Haaland Mahal vs Evanilson Gacor",
    "facebook": "102254338861969_1155505286868727",
    "instagram": "18081062534568046",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261108_1404",
@@ -572,7 +687,12 @@
    "title": "Carrick Bela Total Bruno Fernandes",
    "facebook": "102254338861969_1156346430117946",
    "instagram": "18030619076874283",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261108_1838",
@@ -580,7 +700,12 @@
    "title": "Pergerakan Harga Pemain FPL",
    "facebook": "102254338861969_1156534650099124",
    "instagram": "18081947195422864",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 2,
+    "comments": 0,
+    "score": 2
+   }
   },
   {
    "date": "20261108_2248",
@@ -588,7 +713,12 @@
    "title": "Mimpi Ballon d'Or JJ Gabriel",
    "facebook": "102254338861969_1156748733411049",
    "instagram": "18121456316063229",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261109_0021",
@@ -596,74 +726,16 @@
    "title": "Haaland Atau Evanilson Buat Kapten?",
    "facebook": "102254338861969_1156835523402370",
    "instagram": "18100275575388498",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261104_0855_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-04T08:55:24+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 08:55 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-04T08:55:24+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW10: 321 pemain, 10 laga, 4 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-04T08:55:26+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Buka Suara\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-04T08:56:25+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-04T08:56:32+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-11-04T08:56:32+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-04T08:57:17+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-04T08:57:21+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 10,
-   "title": "Buka Suara",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo Reds! Bruno Fernandes akhirnya buka suara soal berbagai rumor miring yang beredar tentang hubungannya dengan sang pelatih. Menurut sang kapten, banyak berita bohong yang dibesar-besarkan media belakangan ini. Kemenangan dramatis atas Roma kemarin semoga jadi titik balik buat konsistensi tim kita ya, Reds. Gimana nih pendapat kalian soal performa kapten kita kemarin? Coba komen di bawah!\n\n📰 Sumber: feeds.bbci.co.uk\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261104_0855.jpg",
-   "facebook": "102254338861969_1152026987216557",
-   "instagram": "18595421827067949",
-   "dry_run": false,
-   "finished": "2026-11-04T08:57:21+07:00"
-  },
   {
    "id": "20261104_1246_fixture_preview",
    "task": "post",
@@ -1818,6 +1890,22 @@
    "instagram": "18100275575388498",
    "dry_run": false,
    "finished": "2026-11-09T00:24:54+07:00"
+  },
+  {
+   "id": "20261109_0943_analyze",
+   "task": "analyze",
+   "label": "Laporan mingguan",
+   "started": "2026-11-09T09:43:39+07:00",
+   "steps": [
+    {
+     "agent": "analyst",
+     "msg": "# Laporan Analyst United Go — 09 Nov 2026",
+     "ok": true,
+     "t": "2026-11-09T09:44:01+07:00"
+    }
+   ],
+   "error": null,
+   "finished": "2026-11-09T09:44:01+07:00"
   }
  ],
  "news_used": [
@@ -1883,9 +1971,9 @@
   "My dream is to win Ballon d'Or - Gabriel"
  ],
  "weights": {
-  "fpl_captain": 0.0,
-  "fpl_differential": 0.0,
-  "mu_news": 6.0
+  "mu_news": 1.92,
+  "price_watch": 1.19,
+  "engagement_poll": 0.7
  },
  "last_theme": "merah"
 }
