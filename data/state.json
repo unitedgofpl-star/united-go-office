@@ -1,6 +1,6 @@
 {
- "post_count": 164,
- "cta_idx": 157,
+ "post_count": 165,
+ "cta_idx": 158,
  "log": [
   {
    "date": "20261007_2106",
@@ -820,73 +820,18 @@
    "facebook": "102254338861969_1159983713087551",
    "instagram": "17978147775154773",
    "dry_run": false
+  },
+  {
+   "date": "20261112_1507",
+   "kind": "mu_news",
+   "title": "Kursi Panas MU",
+   "facebook": "102254338861969_1160488479703741",
+   "instagram": "18082244408567497",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261107_0854_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-07T08:54:24+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 08:54 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-07T08:54:24+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW11: 321 pemain, 10 laga, 7 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-07T08:54:26+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Pernyataan Glazer Dibuang ke Tong Sampah\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-07T08:56:16+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "4 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-07T08:57:44+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-11-07T08:57:44+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-07T08:58:18+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-07T08:58:22+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 11,
-   "title": "Pernyataan Glazer Dibuang ke Tong Sampah",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Ada-ada saja nih Reds! Omongan petinggi klub lagi-lagi bikin elus dada fans. Menurut kalian, beneran gak sih performa tim di lapangan gak ngaruh ke keuangan klub? Coba komen di bawah ya!\n\n📰 Sumber: feeds.bbci.co.uk\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #unitedgo #manchesterunited #mufc #glazersout #infomu",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 4,
-   "cover": "covers/20261107_0854.jpg",
-   "facebook": "102254338861969_1155052770247312",
-   "instagram": "17917832412536325",
-   "dry_run": false,
-   "finished": "2026-11-07T08:58:22+07:00"
-  },
   {
    "id": "20261107_1238_mu_news",
    "task": "post",
@@ -1982,10 +1927,72 @@
    "instagram": "17978147775154773",
    "dry_run": false,
    "finished": "2026-11-12T02:03:50+07:00"
+  },
+  {
+   "id": "20261112_1507_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-12T15:07:07+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:07 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-12T15:07:07+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW11: 333 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-11-12T15:07:07+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Kursi Panas MU\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-12T15:08:16+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-12T15:08:21+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-11-12T15:08:21+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-12T15:08:55+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-11-12T15:08:58+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 11,
+   "title": "Kursi Panas MU",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Ada rumor menarik nih, Red Devils! Kursi kepelatihan Manchester United kabarnya selalu jadi destinasi impian buat Mauricio Pochettino menurut pengamat bola Guillem Balague. Gimana nih menurut kalian, pas nggak kalau suatu hari nanti dia merapat ke Old Trafford? Coba komen di bawah ya!\n\n📰 Sumber: feeds.bbci.co.uk\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #mufc #",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261112_1507.jpg",
+   "facebook": "102254338861969_1160488479703741",
+   "instagram": "18082244408567497",
+   "dry_run": false,
+   "finished": "2026-11-12T15:08:58+07:00"
   }
  ],
  "news_used": [
-  "Yoro sent off as Man Utd stumble to defeat against Atletico Madrid",
   "Leeds extend Man Utd's winless run to six games",
   "'Man Utd just can't seem to hold on to a lead'",
   "Where should Carrick play Fernandes?",
@@ -2044,12 +2051,13 @@
   "Commentator reacts to Dorgu's late equaliser",
   "Man Utd expected to sack head coach Carrick",
   "Pochettino, Howe, Emery... or Carrick? Man Utd's managerial options",
-  "The Monaco summit that will decide the future of Carrick and Man Utd"
+  "The Monaco summit that will decide the future of Carrick and Man Utd",
+  "Man Utd job 'always been present' for Pochettino"
  ],
  "weights": {
   "mu_news": 1.92,
   "price_watch": 1.19,
   "engagement_poll": 0.7
  },
- "last_theme": "biru"
+ "last_theme": "merah"
 }
