@@ -1,0 +1,65 @@
+# Agen Reza — video Reels otomatis (berjalan GRATIS di GitHub Actions). Jam dalam UTC; WIB = UTC+7.
+name: United Go Reels
+
+on:
+  schedule:
+    - cron: "0 11 * * *"    # 18:00 WIB setiap hari → 1 reels berita MU
+  workflow_dispatch:
+    inputs:
+      tugas: { description: "buat / posting / batal", default: "buat" }
+      topik: { description: "topik khusus (opsional), mis. Mainoo", default: "" }
+      mode:  { description: "kosong = ikut config · draft · langsung", default: "" }
+
+permissions:
+  contents: write
+
+concurrency: united-go-office   # antre dengan kantor utama, supaya tidak bentrok saat menyimpan memori
+
+jobs:
+  reels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+      META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ vars.TELEGRAM_CHAT_ID }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}     # video & foto stok gratis (pexels.com/api)
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}   # video stok gratis (pixabay.com/api/docs)
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt edge-tts imageio-ffmpeg
+
+      - name: Reza bekerja
+        env:
+          IN_TUGAS: ${{ inputs.tugas }}
+          IN_TOPIK: ${{ inputs.topik }}
+          IN_MODE: ${{ inputs.mode }}
+        run: |
+          T="${IN_TUGAS:-buat}"
+          python reels_run.py "$T" --topik "$IN_TOPIK" --mode "$IN_MODE"
+
+      - name: Simpan video (unduh di halaman ini)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hasil-reels-${{ github.run_id }}
+          path: output/reels/
+          retention-days: 14
+          if-no-files-found: ignore
+
+      - name: Simpan memori Reza
+        if: always()
+        run: |
+          git config user.name "united-go-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/reels_state.json 2>/dev/null || true
+          git add -A drafts/reels 2>/dev/null || true
+          git commit -m "reza: update $(date -u +%F_%H%M)" || exit 0
+          git pull --rebase -X theirs origin main || true
+          git push
