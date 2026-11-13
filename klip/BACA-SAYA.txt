@@ -1,0 +1,14 @@
+PERPUSTAKAAN KLIP MILIKMU SENDIRI — dipakai Reza dengan prioritas tertinggi.
+
+Taruh video (.mp4 / .mov / .webm) atau foto (.jpg / .png) yang KAMU PUNYA HAKNYA di folder ini:
+rekaman sendiri di stadion / nobar, foto yang kamu beli lisensinya, atau karya yang kamu buat sendiri.
+JANGAN taruh cuplikan siaran TV, highlight resmi, atau video dari akun lain (hak cipta).
+
+Beri NAMA FILE sesuai isinya, pakai tanda hubung. Reza mencocokkan nama file dengan isi adegan:
+  bruno-fernandes-selebrasi.mp4   → dipakai saat adegan membahas Bruno Fernandes
+  old-trafford-malam.jpg          → dipakai saat adegan butuh suasana Old Trafford
+  suporter-mu-nobar.mp4           → dipakai untuk suasana suporter / fans
+  carrington-latihan.mp4          → dipakai untuk suasana latihan
+
+Tips: video potret (berdiri, 9:16) 1080x1920 paling bagus; video mendatar akan dipotong bagian tengahnya.
+Batas unggah lewat web GitHub: 25 MB per file.

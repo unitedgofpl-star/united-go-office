@@ -1,0 +1,6 @@
+Taruh 1 atau beberapa file musik (.mp3 / .m4a) di folder ini sebagai latar video Reels.
+Reza memilih satu secara acak dan memutarnya pelan di bawah suara narator.
+
+PENTING: pakai musik BEBAS ROYALTI saja (misalnya dari YouTube Audio Library atau Pixabay Music),
+karena lagu populer berhak cipta bisa membuat video dibisukan atau diturunkan oleh Instagram/Facebook.
+Kalau folder ini kosong, video tetap dibuat dengan suara narator saja.
