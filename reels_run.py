@@ -31,6 +31,7 @@ def main():
         else:
             reels.cancel_draft()
     except Exception as e:
+        reels.run_fail(e)  # tetap tercatat di Markas 3D sebagai error
         reels.say(f"Maaf, gagal: {reels._clean(e)}")
         raise
 

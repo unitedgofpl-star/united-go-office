@@ -124,6 +124,44 @@ def say(text: str):
     _tg("sendMessage", data={"text": f"🎬 Reza: {text}"[:4000]})
 
 
+# ---------------------------------------------------------------- catatan kerja untuk Markas 3D
+_RUN: dict | None = None
+
+
+def run_start(label: str):
+    global _RUN
+    now = datetime.now(TZ)
+    _RUN = {"id": now.strftime("%Y%m%d_%H%M%S") + "_reels", "task": "reels", "kind": "reels", "label": label,
+            "started": now.isoformat(timespec="seconds"), "steps": [], "error": None}
+
+
+def step(agent: str, msg: str, ok: bool = True):
+    print(f"[{agent}] {msg}")
+    if _RUN is not None:
+        _RUN["steps"].append({"agent": agent, "msg": msg[:200], "ok": ok, "t": datetime.now(TZ).isoformat(timespec="seconds")})
+
+
+def run_update(**kw):
+    if _RUN is not None:
+        _RUN.update(kw)
+
+
+def run_fail(e):
+    if _RUN is not None:
+        _RUN["error"] = _clean(e)
+        step("reels", f"Gagal: {_RUN['error']}", ok=False)
+    run_save()
+
+
+def run_save():
+    """Disimpan ke output/reels_status.json; workflow mengirimnya ke repo Markas (reels.json)."""
+    if _RUN is None:
+        return
+    _RUN["finished"] = datetime.now(TZ).isoformat(timespec="seconds")
+    (ROOT / "output").mkdir(exist_ok=True)
+    (ROOT / "output" / "reels_status.json").write_text(json.dumps(_RUN, ensure_ascii=False, indent=1))
+
+
 # ---------------------------------------------------------------- 1. naskah
 def write_script(cfg: dict, topic: str | None) -> dict | None:
     from office import llm
@@ -132,9 +170,10 @@ def write_script(cfg: dict, topic: str | None) -> dict | None:
     scout = Scout(cfg)
     news = [n for n in scout.news(limit=15, topic=topic) if n["title"][:80] not in st.get("used", [])]
     if not news:
-        print("[reza] tidak ada berita baru untuk dibuat reels")
+        step("scout", "Belum ada berita MU baru untuk dibuat reels")
         return None
     main = news[0]
+    step("scout", f"Berita dipilih: {main['title'][:110]} ({main.get('source', '')})")
     body = scout.article(main["link"])
     prompt = (f"Buat naskah Reels dari berita ini.\nJudul: {main['title']}\nSumber: {main.get('source', '')}\n"
               f"Isi artikel:\n{body[:2500]}\n\n" + (f"Arahan khusus dari admin: {topic}\n\n" if topic else "") +
@@ -150,11 +189,12 @@ def write_script(cfg: dict, topic: str | None) -> dict | None:
               '"caption": "caption Instagram 2-3 kalimat + pertanyaan", "hashtags": ["#..."]}')
     data = llm.ask_json(prompt, SYSTEM, fallback={})
     if not data or not data.get("adegan") or not data.get("hook_narasi"):
-        print(f"[reza] AI tidak memberi naskah yang valid ({llm.LAST})")
+        step("reels", f"AI tidak memberi naskah yang valid ({llm.LAST})", ok=False)
         return None
     data["adegan"] = [a for a in data["adegan"] if a.get("narasi")][:6]
     data["news"], data["related"], data["source"] = main, news[1:4], main.get("source", "")
-    print(f"[reza] naskah: {data.get('judul')} · {len(data['adegan'])} adegan ({llm.LAST})")
+    step("reels", f"Naskah \"{data.get('judul')}\": hook + {len(data['adegan'])} adegan ({llm.LAST})")
+    run_update(title=data.get("judul"), llm=llm.LAST)
     return data
 
 
@@ -318,6 +358,7 @@ class Scene:
         self.clip, self.big, self.bg, self.box = None, None, None, None
         self.dim = Image.new("L", (W, H), {"hook": 95, "end": 120}.get(kind, 40))
         mtype = (media or {}).get("type")
+        self.mtype = {"clip": "video", "photo": "foto"}.get(mtype, "desain")
         if mtype == "clip":
             self.clip = ClipReader(media["path"], self.n / FPS + 0.5, slow=1.25 if kind != "hook" else 1.0)
         elif mtype == "photo":
@@ -481,7 +522,9 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
     scenes_txt = script["adegan"]
     texts = [script["hook_narasi"]] + [a["narasi"] for a in scenes_txt] + [script.get("penutup_narasi") or "Follow United Go!"]
     audio, segs = voice_segments(texts, rc, work)
-    print(f"[reza] suara: {'ada' if audio else 'TIDAK ADA (teks saja)'} · durasi {sum(s['dur'] for s in segs):.1f} dtk")
+    dur = sum(x["dur"] for x in segs)
+    step("reels", (f"Suara narator {VOICES.get(rc['suara'], rc['suara']).split('-')[2].replace('Neural', '')} · {dur:.0f} dtk"
+                   if audio else f"Tanpa suara narator (server suara tidak terjangkau) · {dur:.0f} dtk"))
 
     fm = FreeMedia(cfg, work)
 
@@ -524,6 +567,8 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
         end_media = dict(end_media)
     scenes.append(Scene("end", end_media, script.get("penutup_teks") or "KOMEN DI BAWAH", segs[-1], 99))
     script["_credits"] = list(dict.fromkeys(fm.credits))
+    srcs = [sc.mtype for sc in scenes]
+    step("reels", f"Visual bebas lisensi: {srcs.count('video')} video, {srcs.count('foto')} foto, {srcs.count('desain')} latar desain")
 
     painter = Painter(cfg["brand"]["handle"])
     total = sum(s.n for s in scenes)
@@ -617,6 +662,12 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
     shutil.rmtree(work, ignore_errors=True)
     secs = total / FPS
     print(f"[reza] video {secs:.1f} dtk, {frame_no} frame, dirender {time.time() - t0:.0f} dtk → {video}")
+    step("reels", f"Video {secs:.0f} dtk 1080×1920 dirender ({time.time() - t0:.0f} dtk)")
+    covers = ROOT / "output" / "covers"
+    covers.mkdir(parents=True, exist_ok=True)
+    cname = f"reels_{datetime.now(TZ).strftime('%Y%m%d_%H%M%S')}.jpg"
+    Image.open(out_dir / "sampul.jpg").convert("RGB").resize((540, 960)).save(covers / cname, quality=85)
+    run_update(cover=f"covers/{cname}", seconds=round(secs))
     return {"video": video, "thumb": out_dir / "sampul.jpg", "seconds": secs, "thumb_ms": int(min(700, secs * 1000 / 2))}
 
 
@@ -712,9 +763,12 @@ def make(cfg: dict, topic: str | None = None, mode: str | None = None) -> dict:
     rc = _cfg(cfg)
     mode = mode or rc["mode"]
     stamp = datetime.now(TZ).strftime("%Y%m%d_%H%M")
+    run_start("Reels FYP" + (f" · {topic}" if topic else ""))
+    step("manager", f"Shift Reels {datetime.now(TZ):%H:%M} WIB" + (f" — topik: {topic}" if topic else "") + f" ({mode})")
     script = write_script(cfg, topic)
     if not script:
         say("Belum ada berita MU baru untuk dibuat reels (atau AI sedang tidak tersedia).")
+        run_save()
         return {}
     out = ROOT / "output" / "reels" / stamp
     vid = render(script, cfg, out)
@@ -731,9 +785,14 @@ def make(cfg: dict, topic: str | None = None, mode: str | None = None) -> dict:
         send_preview(vid["video"], f"Draft reels: {script.get('judul')}\n\n{caption[:600]}")
         say('Balas "Reza, posting" untuk menayangkan, atau "Reza, batal".')
         res = {"draft": True}
+        step("reels", "Draft dikirim ke Telegram, menunggu persetujuan")
+        run_update(draft=True, dry_run=True)
     else:
         res = ReelsPublisher().publish(vid["video"], caption, vid["thumb_ms"])
+        run_update(instagram=res.get("instagram"), facebook=res.get("facebook"), dry_run=res.get("dry_run"))
         _report(res, script.get("judul", ""), vid["video"])
+        step("reels", "Mode draft: token Meta kosong" if res.get("dry_run") else "Tayang di Instagram & Facebook Reels")
+    run_save()
     st.setdefault("log", []).append({"date": stamp, "judul": script.get("judul"), "detik": round(vid["seconds"]),
                                      **{k: v for k, v in res.items() if k != "errors"}})
     _save_state(st)
@@ -759,8 +818,14 @@ def publish_draft() -> dict:
         say("Tidak ada draft reels yang menunggu.")
         return {}
     meta = json.loads(m.read_text())
+    run_start("Reels: draft disetujui")
+    run_update(title=meta.get("judul"))
+    step("manager", f"Draft reels disetujui: {meta.get('judul', '')}")
     res = ReelsPublisher().publish(v, meta["caption"], meta.get("thumb_ms", 500))
+    run_update(instagram=res.get("instagram"), facebook=res.get("facebook"), dry_run=res.get("dry_run"))
     _report(res, meta.get("judul", ""), v)
+    step("reels", "Mode draft: token Meta kosong" if res.get("dry_run") else "Tayang di Instagram & Facebook Reels")
+    run_save()
     if not res.get("dry_run"):
         shutil.rmtree(DRAFT, ignore_errors=True)
     return res
@@ -768,4 +833,7 @@ def publish_draft() -> dict:
 
 def cancel_draft():
     shutil.rmtree(DRAFT, ignore_errors=True)
+    run_start("Reels: draft dibatalkan")
+    step("reels", "Draft reels dibuang")
+    run_save()
     say("Draft reels dibuang 🗑️")
