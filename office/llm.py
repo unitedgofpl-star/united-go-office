@@ -32,7 +32,7 @@ def _gemini(prompt: str, system: str, json_mode: bool) -> str | None:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         for attempt in range(3):
             try:
-                r = requests.post(url, params={"key": key}, json=body, timeout=90)
+                r = requests.post(url, headers={"x-goog-api-key": key.strip()}, json=body, timeout=90)
                 if r.status_code in RETRY_CODES:
                     wait = 5 * (attempt + 1)
                     print(f"[llm] {model} sibuk ({r.status_code}), coba lagi {wait} detik...")
@@ -114,7 +114,7 @@ def vision_check(image_bytes: bytes, mime: str, question: str) -> bool | None:
     for model in ("gemini-flash-lite-latest", "gemini-flash-latest"):
         try:
             r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                              params={"key": key}, json=body, timeout=40)
+                              headers={"x-goog-api-key": key.strip()}, json=body, timeout=40)
             if not r.ok:
                 continue
             parts = r.json()["candidates"][0]["content"]["parts"]

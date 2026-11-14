@@ -56,7 +56,7 @@ def vision_check(raw: bytes, mime: str, question: str) -> bool | None:
     for model in ("gemini-flash-lite-latest", "gemini-flash-latest"):
         try:
             r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                              params={"key": key}, json=body, timeout=40)
+                              headers={"x-goog-api-key": key.strip()}, json=body, timeout=40)
             if not r.ok:
                 continue
             ans = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"]).strip().upper()
