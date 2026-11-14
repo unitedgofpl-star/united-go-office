@@ -5,6 +5,7 @@
  *   "Sari, tulis berita soal Mainoo"   → draft konten bertopik (dikirim balik untuk disetujui)
  *   "Yoga, posting"                    → tayangkan draft terakhir
  *   "Bima, prompt transfer Januari"    → prompt siap-tempel ke ChatGPT Go
+ *   "Reza, buat reels soal Mainoo"     → video Reels (draft dulu, dikirim balik untuk disetujui)
  *   (kirim foto)                       → jadi cover postingan berikutnya
  *
  * Variabel (Settings → Variables and Secrets di Cloudflare):
@@ -25,6 +26,7 @@ const AGENTS = {
   yoga:  { emoji: "📲", role: "Publisher" },
   nadia: { emoji: "📊", role: "Analyst" },
   fajar: { emoji: "💬", role: "Komunitas" },
+  reza:  { emoji: "🎬", role: "Video Reels" },
 };
 const KINDS = [
   [/polling|debat|voting|vote/, "engagement_poll"],
@@ -47,6 +49,7 @@ const HELP = `🏢 *Kantor United Go* — panggil agen dengan namanya:
 📲 *Yoga* — "Yoga, posting" (tayangkan draft) · "Yoga, batal" · "Yoga, langsung <topik>"
 📊 *Nadia* — "Nadia, laporan"
 💬 *Fajar* — "Fajar, balas komentar"
+🎬 *Reza* — "Reza, buat reels" · "Reza, buat reels soal Mainoo" (draft dulu) · "Reza, posting" · "Reza, batal" · "Reza, langsung <topik>"
 
 Jenis konten yang dikenali: kapten, differential, harga, fixture, polling, promo, berita.`;
 
@@ -75,13 +78,13 @@ export default {
 /* ---------------- logika perintah (bisa dites tanpa Telegram) ---------------- */
 export function parse(text) {
   const t = (text || "").trim();
-  const m = t.match(/^\/?(raka|dimas|sari|bima|tari|yoga|nadia|fajar)\b[\s,:.!-]*(.*)$/is);
+  const m = t.match(/^\/?(raka|dimas|sari|bima|tari|yoga|nadia|fajar|reza)\b[\s,:.!-]*(.*)$/is);
   const agent = m ? m[1].toLowerCase() : null;
   const rest = (m ? m[2] : t).trim();
   const low = rest.toLowerCase();
   const kind = (KINDS.find(([re]) => re.test(low)) || [])[1] || null;
   let topic = rest, prev;
-  do { prev = topic; topic = topic.replace(/^(tolong|tulis|buat(kan)?|bikin(kan)?|berita|cari(kan)?|langsung|sekarang|posting|draft|prompt|soal|tentang|konten|dong|ya)\b[\s:,-]*/i, "").trim(); } while (topic !== prev);
+  do { prev = topic; topic = topic.replace(/^(tolong|tulis|buat(kan)?|bikin(kan)?|berita|cari(kan)?|langsung|sekarang|posting|draft|prompt|soal|tentang|konten|dong|ya|video|reels?)\b[\s:,-]*/i, "").trim(); } while (topic !== prev);
   if (!agent || /^\/?(start|help|menu|bantuan)$/i.test(t)) return { action: "help" };
   switch (agent) {
     case "raka":
@@ -106,6 +109,11 @@ export function parse(text) {
       return { agent, action: "dispatch", task: "analyze" };
     case "fajar":
       return { agent, action: "dispatch", task: "reply" };
+    case "reza":
+      if (/batal|hapus|cancel/.test(low)) return { agent, action: "reels", tugas: "batal", topic: "", mode: "" };
+      if (/langsung|sekarang/.test(low)) return { agent, action: "reels", tugas: "buat", topic, mode: "langsung" };
+      if (/^(posting|tayang|ok|oke|setuju|gas|acc)\b/.test(low)) return { agent, action: "reels", tugas: "posting", topic: "", mode: "" };
+      return { agent, action: "reels", tugas: "buat", topic, mode: "draft" };
   }
   return { action: "help" };
 }
@@ -148,8 +156,16 @@ async function handle(env, chat, msg) {
   if (p.action === "cta")
     return say(env, chat, "tari", "CTA berputar otomatis: FPL Squad Hack → Grup Premium → Affiliate → Sponsor. Ubah teks & link bio di config.yaml bagian monetization.");
   if (p.action === "schedule")
-    return say(env, chat, "raka", "Jadwal harian (WIB): 08:00 berita MU · 12:00 FPL · 16:00 berita MU · 19:00 FPL/engagement · Senin 09:00 laporan.");
+    return say(env, chat, "raka", "Jadwal harian (WIB): 08:00 berita MU · 12:00 FPL · 16:00 berita MU · 18:00 Reels (Reza) · 19:00 FPL/engagement · Senin 09:00 laporan.");
   if (p.action === "status") return say(env, chat, "raka", await status(env));
+  if (p.action === "reels") {
+    await dispatchReels(env, p.tugas, p.topic || "", p.mode || "");
+    const t = { buat: `Siap! Aku bikin video Reels${p.topic ? ` soal "${p.topic}"` : " dari berita MU terbaru"}. ` +
+                  (p.mode === "langsung" ? "Langsung tayang, ±8 menit." : "Videonya aku kirim ke sini ±8 menit lagi untuk dicek dulu."),
+                posting: "Siap, draft reels aku tayangkan ke IG & Facebook Reels (±5 menit).",
+                batal: "Oke, draft reels aku buang." }[p.tugas];
+    return say(env, chat, "reza", t);
+  }
   if (p.action === "dispatch") {
     await dispatch(env, p.task, p.kind || "", p.topic || "");
     return say(env, chat, p.agent, (REPLY[p.task] || (() => "Siap!"))(p));
@@ -163,6 +179,16 @@ async function dispatch(env, task, kind, topic) {
     headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "united-go-bot" },
     body: JSON.stringify({ ref: "main", inputs: { task, kind, topic: topic.slice(0, 200) } }),
   });
+  if (r.status !== 204) throw new Error(`GitHub menolak (${r.status}): ${(await r.text()).slice(0, 200)}`);
+}
+
+async function dispatchReels(env, tugas, topik, mode) {
+  const r = await fetch(`https://api.github.com/repos/${env.GH_REPO}/actions/workflows/reels.yml/dispatches`, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "united-go-bot" },
+    body: JSON.stringify({ ref: "main", inputs: { tugas, topik: topik.slice(0, 200), mode } }),
+  });
+  if (r.status === 404) throw new Error("File jadwal Reza (.github/workflows/reels.yml) belum ada di repo GitHub.");
   if (r.status !== 204) throw new Error(`GitHub menolak (${r.status}): ${(await r.text()).slice(0, 200)}`);
 }
 
