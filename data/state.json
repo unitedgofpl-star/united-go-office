@@ -1,6 +1,6 @@
 {
- "post_count": 179,
- "cta_idx": 170,
+ "post_count": 180,
+ "cta_idx": 171,
  "log": [
   {
    "date": "20261007_2106",
@@ -928,69 +928,6 @@
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261110_2348_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-10T23:48:18+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 23:48 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-10T23:48:18+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW11: 336 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-10T23:48:19+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Nasib Michael Carrick di MU\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-10T23:49:15+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-10T23:49:35+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-11-10T23:49:35+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-10T23:50:20+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-10T23:50:25+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 11,
-   "title": "Nasib Michael Carrick di MU",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Wah Red Devils lagi diuji banget nih, Reds! Start musim ini bener-bener di luar dugaan dan bikin kursi kepelatihan jadi panas. Kabarnya para petinggi bakal segera ngobrolin masa depan tim di Monaco. Kalauurutannya kayak gini, kira-kira siapa nih pelatih yang paling pas buat nakhodai MU selanjutnya? Coba tulis pendapat kalian di kolom komentar ya!\n\n📰 Sumber: feeds.bbci.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnite",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261110_2348.jpg",
-   "facebook": "102254338861969_1158850649867524",
-   "instagram": "17922588141515920",
-   "dry_run": false,
-   "finished": "2026-11-10T23:50:25+07:00"
-  },
   {
    "id": "20261111_0200_engagement_poll",
    "task": "post",
@@ -2087,6 +2024,60 @@
    "slides": 5,
    "cover": "covers/20261114_2234.jpg",
    "finished": "2026-11-14T22:37:45+07:00"
+  },
+  {
+   "id": "20261115_0027_engagement_poll",
+   "task": "post",
+   "kind": "engagement_poll",
+   "label": "Polling Debat",
+   "started": "2026-11-15T00:27:07+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 00:27 WIB: Polling Debat",
+     "ok": true,
+     "t": "2026-11-15T00:27:07+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW11: 330 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-11-15T00:27:07+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Barry vs Jackson, Siapa Gendong Tim?\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-15T00:27:40+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, poster tipografi)",
+     "ok": true,
+     "t": "2026-11-15T00:27:42+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-11-15T00:27:42+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A2p1DgtZFmjNdnJzpWJYRor\"}}",
+     "ok": false,
+     "t": "2026-11-15T00:27:42+07:00"
+    }
+   ],
+   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A2p1DgtZFmjNdnJzpWJYRor\"}}",
+   "gw": 11,
+   "title": "Barry vs Jackson, Siapa Gendong Tim?",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Bingung mau angkut siapa buat lini depan FPL kalian, Reds? Di satu sisi ada Dominic Calvert-Lewin yang harganya murah meriah tapi harus tandang susah. Di sisi lain, Nicolas Jackson lebih mahal dan banyak yang punya, plus ketiban hoki dapet lawan kandang yang relatif empuk. Kalau kalian jadi manajer, lebih milih ambil resiko atau cari aman nih? Coba tulis jagoan kalian di bawah dan alasannya, jangan lupa tag teman setim FPL-mu ya!\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di ",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261115_0027.jpg",
+   "finished": "2026-11-15T00:27:43+07:00"
   }
  ],
  "news_used": [
@@ -2156,5 +2147,5 @@
   "price_watch": 1.19,
   "engagement_poll": 0.7
  },
- "last_theme": "biru"
+ "last_theme": "hitam_emas"
 }
