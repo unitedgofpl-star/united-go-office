@@ -29,6 +29,8 @@ jobs:
       TELEGRAM_CHAT_ID: ${{ vars.TELEGRAM_CHAT_ID }}
       PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}     # video & foto stok gratis (pexels.com/api)
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}   # video stok gratis (pixabay.com/api/docs)
+      MARKAS_TOKEN: ${{ secrets.MARKAS_TOKEN }}
+      MARKAS_REPO: ${{ vars.MARKAS_REPO }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -52,6 +54,35 @@ jobs:
           path: output/reels/
           retention-days: 14
           if-no-files-found: ignore
+
+      - name: Kirim laporan Reza ke Markas 3D
+        if: always() && env.MARKAS_TOKEN != '' && env.MARKAS_REPO != ''
+        run: |
+          [ -f output/reels_status.json ] || exit 0
+          git clone --depth 1 "https://x-access-token:${MARKAS_TOKEN}@github.com/${MARKAS_REPO}.git" markas
+          python - <<'PY'
+          import json, pathlib
+          f = pathlib.Path("markas/reels.json")
+          try:
+              d = json.loads(f.read_text())
+          except Exception:
+              d = {"runs": []}
+          run = json.loads(pathlib.Path("output/reels_status.json").read_text())
+          d["runs"] = [r for r in d.get("runs", []) if r.get("id") != run.get("id")] + [run]
+          d["runs"] = d["runs"][-15:]
+          d["updated"] = run.get("finished")
+          f.write_text(json.dumps(d, ensure_ascii=False, indent=1))
+          PY
+          mkdir -p markas/covers
+          cp output/covers/reels_*.jpg markas/covers/ 2>/dev/null || true
+          cd markas
+          ls -t covers/reels_*.jpg 2>/dev/null | tail -n +11 | xargs -r rm -f
+          git config user.name "united-go-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          git commit -m "reza $(date -u +%F_%H%M)" || exit 0
+          git pull --rebase -X theirs origin main || true
+          git push
 
       - name: Simpan memori Reza
         if: always()
