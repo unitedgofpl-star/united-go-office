@@ -1,7 +1,8 @@
 {
  "used": [
   "Fitness obsessed & 'control freak' - what can Man Utd expect from Pochettino?",
-  "Pochettino defends USA exit to take Man Utd job"
+  "Pochettino defends USA exit to take Man Utd job",
+  "Tearful Pochettino on 'difficult' decision to leave USA for Man Utd"
  ],
  "log": [
   {
@@ -14,6 +15,12 @@
    "date": "20261114_0941",
    "judul": "Pochettino Bela Keputusan Tinggalkan Timnas AS",
    "detik": 27,
+   "draft": true
+  },
+  {
+   "date": "20261115_0741",
+   "judul": "Pochettino Resmi Latih Manchester United",
+   "detik": 32,
    "draft": true
   }
  ]
