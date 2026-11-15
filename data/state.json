@@ -1,6 +1,6 @@
 {
- "post_count": 184,
- "cta_idx": 175,
+ "post_count": 185,
+ "cta_idx": 176,
  "log": [
   {
    "date": "20261007_2106",
@@ -1061,67 +1061,18 @@
    "facebook": "102254338861969_1163887552697167",
    "instagram": "18112420457522950",
    "dry_run": false
+  },
+  {
+   "date": "20261116_0108",
+   "kind": "mu_news",
+   "title": "Pandangan Toby Alderweireld",
+   "facebook": "102254338861969_1163980589354530",
+   "instagram": "18110524820205894",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261112_2029_fpl_captain",
-   "task": "post",
-   "kind": "fpl_captain",
-   "label": "Kapten FPL",
-   "started": "2026-11-12T20:29:20+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:29 WIB: Kapten FPL",
-     "ok": true,
-     "t": "2026-11-12T20:29:20+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW11: 332 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-11-12T20:29:21+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Rekomendasi Kapten FPL Pekan Ini\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-12T20:31:29+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, poster tipografi)",
-     "ok": true,
-     "t": "2026-11-12T20:31:32+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-11-12T20:31:32+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-12T20:32:08+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 11,
-   "title": "Rekomendasi Kapten FPL Pekan Ini",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Bingung mau manggungin siapa buat ban kapten GW11? Tenang, bro! Kita punya tiga opsi penyerang yang lagi rame dibicarakan di FPL. Dari Evanilson yang main di kandang, Jackson yang ketemu lawan enteng, sampai Barry yang harus tandang ke markas lawan. Pilihan ada di tangan kalian masing-masing nih. Siapa nih yang bakal jadi jagoan utama kalian pekan ini? Coba tulis di kolom komentar ya!\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #M",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261112_2029.jpg",
-   "facebook": "102254338861969_1160750666344189",
-   "instagram": "18146688895606159",
-   "dry_run": false,
-   "finished": "2026-11-12T20:32:10+07:00"
-  },
   {
    "id": "20261113_0022_mu_news",
    "task": "post",
@@ -2175,10 +2126,72 @@
    "instagram": "18112420457522950",
    "dry_run": false,
    "finished": "2026-11-15T23:08:53+07:00"
+  },
+  {
+   "id": "20261116_0108_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-16T01:08:24+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 01:08 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-16T01:08:24+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW11: 328 pemain, 10 laga, 4 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-11-16T01:08:25+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Pandangan Toby Alderweireld\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-16T01:09:23+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-16T01:09:27+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-11-16T01:09:27+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-16T01:10:08+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-11-16T01:10:14+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 11,
+   "title": "Pandangan Toby Alderweireld",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo, Faithful! 🔴 Ada kilas balik menarik nih soal Mauricio Pochettino dari mantan anak asuhnya, Toby Alderweireld. Katanya sih, standar kerjanya tinggi banget dan pemain harus totalitas! Gimana nih menurut kalian soal dinamika tim kita belakangan ini? Coba tulis pendapatmu di kolom komentar ya! 👇\n\n📰 Sumber: feeds.bbci.co.uk\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #mufc #unitedgo #manchesterunit",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261116_0108.jpg",
+   "facebook": "102254338861969_1163980589354530",
+   "instagram": "18110524820205894",
+   "dry_run": false,
+   "finished": "2026-11-16T01:10:14+07:00"
   }
  ],
  "news_used": [
-  "Malacia has 'no regrets' over Man Utd - despite having to train with kids",
   "Man Utd not an unmanageable club - Carrick",
   "What Man Utd need now is stability, not more changes - Pulis",
   "Man Utd lacked intensity & fight - Alderweireld",
@@ -2237,12 +2250,13 @@
   "Tearful Pochettino on 'difficult' decision to leave USA for Man Utd",
   "Emotional Pochettino in tears at USA press conference",
   "Man Utd fan thinks Mauricio Pochettino is what club needs",
-  "What do Man Utd fans think of Pochettino?"
+  "What do Man Utd fans think of Pochettino?",
+  "Does Alderweireld think Pochettino is right for Man Utd?"
  ],
  "weights": {
   "mu_news": 2.22,
   "price_watch": 0.87,
   "engagement_poll": 0.43
  },
- "last_theme": "biru"
+ "last_theme": "merah"
 }
