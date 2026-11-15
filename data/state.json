@@ -1,6 +1,6 @@
 {
- "post_count": 180,
- "cta_idx": 171,
+ "post_count": 181,
+ "cta_idx": 172,
  "log": [
   {
    "date": "20261007_2106",
@@ -924,67 +924,18 @@
    "facebook": null,
    "instagram": null,
    "dry_run": true
+  },
+  {
+   "date": "20261115_0749",
+   "kind": "mu_news",
+   "title": "Pochettino Menangis Saat Konferensi Pers",
+   "facebook": null,
+   "instagram": null,
+   "dry_run": true
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261111_0200_engagement_poll",
-   "task": "post",
-   "kind": "engagement_poll",
-   "label": "Polling Debat",
-   "started": "2026-11-11T02:00:52+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 02:00 WIB: Polling Debat",
-     "ok": true,
-     "t": "2026-11-11T02:00:52+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW11: 335 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-11-11T02:00:52+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Jackson atau Gabriel untuk GW ini?\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-11T02:04:28+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, poster tipografi)",
-     "ok": true,
-     "t": "2026-11-11T02:04:30+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-11-11T02:04:30+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-11T02:05:07+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 11,
-   "title": "Jackson atau Gabriel untuk GW ini?",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Bingung mau amankan poin lini belakang atau ngejar cuan dari penyerang? Tenang, Mimin punya dilema klasik nih buat kalian para manajer FPL! Di satu sisi ada Nicolas Jackson yang harganya bersahabat dan bakal menjamu Sunderland. Di sisi lain, ada Gabriel si tembok Arsenal yang harganya £8.1m tapi bertandang ke markas Newcastle. Dua-duanya sama-sama punya statistik ciamik dan form gila! Kalau kalian jadi Mimin, kira-kira bakal comot siapa nih buat skuad utama? Coba tulis alasan dan pilihan kalian ",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261111_0200.jpg",
-   "facebook": "102254338861969_1158953776523878",
-   "instagram": "17912779299303765",
-   "dry_run": false,
-   "finished": "2026-11-11T02:05:09+07:00"
-  },
   {
    "id": "20261111_1438_mu_news",
    "task": "post",
@@ -2078,10 +2029,67 @@
    "slides": 5,
    "cover": "covers/20261115_0027.jpg",
    "finished": "2026-11-15T00:27:43+07:00"
+  },
+  {
+   "id": "20261115_0749_mu_news",
+   "task": "draft",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-15T07:49:42+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 07:49 WIB: Kabar MU — topik: Rashford",
+     "ok": true,
+     "t": "2026-11-15T07:49:42+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW11: 330 pemain, 10 laga, 7 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-11-15T07:49:43+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Pochettino Menangis Saat Konferensi Pers\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-15T07:51:39+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-15T07:51:42+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-11-15T07:51:42+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Draft disimpan, menunggu persetujuan admin",
+     "ok": true,
+     "t": "2026-11-15T07:51:42+07:00"
+    }
+   ],
+   "error": null,
+   "topic": "Rashford",
+   "gw": 11,
+   "title": "Pochettino Menangis Saat Konferensi Pers",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Wah, ada momen yang cukup emosional nih dari calon pelatih baru kita, Mauricio Pochettino, saat jumpa pers di Amerika Serikat baru-baru ini! 🥺 Beliau blak-blakan bilang kalau keputusannya kali ini jadi salah satu yang paling berat dalam kariernya sebagai pelatih. Gimana nih tanggapan kalian sebagai fans setianya Setali Merah? Coba tulis pendapat kalian di kolom komentar ya! 👇\n\n📰 Sumber: feeds.bbci.co.uk\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#Unit",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261115_0749.jpg",
+   "facebook": null,
+   "instagram": null,
+   "dry_run": true,
+   "finished": "2026-11-15T07:51:45+07:00"
   }
  ],
  "news_used": [
-  "'Man Utd don't want to sack Carrick'",
   "Should Man Utd boss Carrick drop captain Fernandes?",
   "How long was Carrick's opening speech?",
   "Malacia has 'no regrets' over Man Utd - despite having to train with kids",
@@ -2140,12 +2148,13 @@
   "Fitness obsessed & 'control freak' - what can Man Utd expect from Pochettino?",
   "How Ferguson-inspired Pochettino can succeed where Carrick failed at Man Utd",
   "Carrick sacked by Manchester United",
-  "Tearful Pochettino on 'difficult' decision to leave USA for Man Utd"
+  "Tearful Pochettino on 'difficult' decision to leave USA for Man Utd",
+  "Emotional Pochettino in tears at USA press conference"
  ],
  "weights": {
   "mu_news": 1.92,
   "price_watch": 1.19,
   "engagement_poll": 0.7
  },
- "last_theme": "hitam_emas"
+ "last_theme": "biru"
 }
