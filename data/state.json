@@ -1009,9 +1009,9 @@
    "instagram": "18108872930458503",
    "dry_run": false,
    "metrics": {
-    "likes": 8,
+    "likes": 10,
     "comments": 0,
-    "score": 8
+    "score": 10
    }
   },
   {
@@ -1044,7 +1044,12 @@
    "title": "Pochettino Pelatih Baru MU",
    "facebook": "102254338861969_1163512146068041",
    "instagram": "18019689959978488",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261115_1924",
@@ -1052,7 +1057,12 @@
    "title": "Update Harga & Transfer FPL Terbaru",
    "facebook": "102254338861969_1163704266048829",
    "instagram": "18092743016261045",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261115_2305",
@@ -1060,7 +1070,12 @@
    "title": "Respons Fans soal Rumor Pochettino",
    "facebook": "102254338861969_1163887552697167",
    "instagram": "18112420457522950",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261116_0108",
@@ -1068,7 +1083,12 @@
    "title": "Pandangan Toby Alderweireld",
    "facebook": "102254338861969_1163980589354530",
    "instagram": "18110524820205894",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 2,
+    "comments": 0,
+    "score": 2
+   }
   },
   {
    "date": "20261116_1448",
@@ -1076,68 +1096,16 @@
    "title": "Bruno Tolak Tawaran Baru",
    "facebook": "102254338861969_1164482762637646",
    "instagram": "18130984888878480",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261113_0217_promo_tool",
-   "task": "post",
-   "kind": "promo_tool",
-   "label": "Promo FPL Squad Hack",
-   "started": "2026-11-13T02:17:47+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 02:17 WIB: Promo FPL Squad Hack",
-     "ok": true,
-     "t": "2026-11-13T02:17:47+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW11: 332 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-11-13T02:17:48+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Skuad FPL-mu Dinilai AI\" (cadangan)",
-     "ok": true,
-     "t": "2026-11-13T02:19:14+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide dirender (tema hijau, poster tipografi)",
-     "ok": true,
-     "t": "2026-11-13T02:19:16+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-11-13T02:19:16+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-13T02:20:00+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 11,
-   "title": "Skuad FPL-mu Dinilai AI",
-   "llm": "cadangan",
-   "caption": "Capek mikir transfer sendirian? 😮‍💨\n\nFPL Squad Hack: rating skuad, saran transfer & strategi chip dalam satu klik.\nGratis, bahasa Indonesia, link di bio 🔗\n\nKamu pilih siapa? Tulis di komentar 👇\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #FPL #FantasyPremierLeague #GW11",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 6,
-   "cover": "covers/20261113_0217.jpg",
-   "facebook": "102254338861969_1161033846315871",
-   "instagram": "17910223191597878",
-   "dry_run": false,
-   "finished": "2026-11-13T02:20:02+07:00"
-  },
   {
    "id": "20261113_1443_mu_news",
    "task": "post",
@@ -2203,6 +2171,22 @@
    "instagram": "18130984888878480",
    "dry_run": false,
    "finished": "2026-11-16T14:52:37+07:00"
+  },
+  {
+   "id": "20261116_1551_analyze",
+   "task": "analyze",
+   "label": "Laporan mingguan",
+   "started": "2026-11-16T15:51:51+07:00",
+   "steps": [
+    {
+     "agent": "analyst",
+     "msg": "# Laporan Analyst United Go — 16 Nov 2026",
+     "ok": true,
+     "t": "2026-11-16T15:52:03+07:00"
+    }
+   ],
+   "error": null,
+   "finished": "2026-11-16T15:52:04+07:00"
   }
  ],
  "news_used": [
@@ -2268,9 +2252,9 @@
   "Fernandes rejects second Man Utd contract offer"
  ],
  "weights": {
-  "mu_news": 2.22,
-  "price_watch": 0.87,
-  "engagement_poll": 0.43
+  "mu_news": 1.67,
+  "engagement_poll": 0.46,
+  "price_watch": 1.16
  },
  "last_theme": "biru"
 }
