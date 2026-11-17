@@ -4,7 +4,8 @@
   "Pochettino defends USA exit to take Man Utd job",
   "Tearful Pochettino on 'difficult' decision to leave USA for Man Utd",
   "Emotional Pochettino in tears at USA press conference",
-  "Fernandes rejects second Man Utd contract offer"
+  "Fernandes rejects second Man Utd contract offer",
+  "Madrid-bound Gabriel posts farewell Man Utd message"
  ],
  "log": [
   {
@@ -38,6 +39,14 @@
    "judul": "Bruno Fernandes Tolak Kontrak Baru MU!",
    "detik": 33,
    "draft": true
+  },
+  {
+   "date": "20261118_0243",
+   "judul": "Wonderkid MU Cabut ke Madrid",
+   "detik": 29,
+   "instagram": "https://www.instagram.com/reel/Df2t4eyNtNy/",
+   "facebook": "https://www.facebook.com/reel/1128041463267315",
+   "dry_run": false
   }
  ]
 }
