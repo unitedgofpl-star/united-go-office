@@ -9,6 +9,7 @@ Warna berganti otomatis (merah, biru, hitam-emas, hijau) supaya feed tidak monot
 Slide berikutnya = isi (templates/slide.html) memakai warna tema yang sama.
 """
 import base64
+import io
 import html
 import random
 from pathlib import Path
@@ -78,8 +79,25 @@ class Designer:
         self.socials = [{"bg": ICONS.get(s["icon"], ("#333", "•"))[0], "glyph": ICONS.get(s["icon"], ("#333", "•"))[1],
                          "text": s["text"]} for s in socials]
 
+    @staticmethod
+    def _placement(photo: str | None, focal) -> str:
+        """Atur posisi foto supaya WAJAH berada di sepertiga atas poster (tidak tertutup judul / terpotong)."""
+        if not photo:
+            return ""
+        try:
+            from PIL import Image
+            w, h = Image.open(io.BytesIO(base64.b64decode(photo.split(",", 1)[1]))).size
+        except Exception:
+            return "background-size:cover;background-position:center 25%"
+        fx, fy = (focal or (50, 30))
+        s = max(1080 / w, 1350 / h) * 1.04  # sedikit lebih besar agar bisa digeser
+        W, H = w * s, h * s
+        x = min(0, max(1080 - W, 540 - fx / 100 * W))
+        y = min(0, max(1350 - H, 400 - fy / 100 * H))  # wajah ke ±30% tinggi poster
+        return f"background-size:{W:.0f}px {H:.0f}px;background-position:{x:.0f}px {y:.0f}px"
+
     def cover_html(self, post: dict, theme: str, photo: str | None = None, cutout: str | None = None,
-                   gw: int | None = None) -> str:
+                   gw: int | None = None, focal=None) -> str:
         kind = post.get("kind", "")
         layout = "potong" if cutout else "foto" if photo else "tipografi"
         headline = post.get("headline") or post["title"]
@@ -89,7 +107,7 @@ class Designer:
             fontcss=self.fontcss, t=THEMES[theme], layout=layout, photo=photo, cutout=cutout,
             ghost=GHOST.get(kind, "UNITED"), badge=badge, label=post.get("kicker", ""),
             script=post.get("subline", ""), headline_html=_headline_html(headline), info=info[:70],
-            socials=self.socials)
+            socials=self.socials, placement=self._placement(photo, focal))
 
     def render(self, post: dict, cta: str, out_dir: Path, cover: dict | None = None,
                theme: str = "merah", gw: int | None = None, slide_imgs: list | None = None) -> list[Path]:
@@ -99,7 +117,7 @@ class Designer:
         t = THEMES[theme]
         body = post["slides"][:8]
         crops = [("50% 30%", 115), ("25% 25%", 140), ("75% 35%", 140), ("50% 60%", 130), ("35% 15%", 155)]
-        pages = [self.cover_html(post, theme, cover.get("photo"), cover.get("cutout"), gw)]
+        pages = [self.cover_html(post, theme, cover.get("photo"), cover.get("cutout"), gw, cover.get("focal"))]
         for i, sl in enumerate(body, 1):
             item = slide_imgs[i - 1] if slide_imgs and i - 1 < len(slide_imgs) and slide_imgs[i - 1] else (None, None, "")
             img, kind, credit = (tuple(item) + ("",))[:3]

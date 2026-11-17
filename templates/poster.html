@@ -22,8 +22,8 @@
            background:repeating-linear-gradient(90deg,var(--p) 0 70px,transparent 70px 100px);opacity:.25}
   /* foto penuh */
   .photo{background-size:cover;background-position:center 25%}
-  .shade{background:linear-gradient(180deg,rgba(0,0,0,.70) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 42%,
-         color-mix(in srgb,var(--base) 75%,transparent) 64%,var(--base) 88%)}
+  .shade{background:linear-gradient(180deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,0) 18%,rgba(0,0,0,0) 50%,
+         color-mix(in srgb,var(--base) 70%,transparent) 70%,var(--base) 93%)}
   /* pemain hasil potong */
   .cut{position:absolute;left:50%;bottom:110px;height:1040px;max-width:1180px;transform:translateX(-50%);object-fit:contain;object-position:bottom;
        filter:drop-shadow(0 0 2px rgba(255,255,255,.55)) drop-shadow(0 30px 40px rgba(0,0,0,.6))}
@@ -55,7 +55,7 @@
 </style></head>
 <body class="{{ layout }}">
 {% if layout == 'foto' %}
-  <div class="layer photo" style="background-image:url('{{ photo }}')"></div><div class="layer shade"></div>
+  <div class="layer photo" style="background-image:url('{{ photo }}');{{ placement }}"></div><div class="layer shade"></div>
 {% else %}
   <div class="layer bg"></div><div class="layer rays"></div><div class="layer dots"></div>
   <div class="ghost">{{ ghost }}</div>

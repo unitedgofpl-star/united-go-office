@@ -150,7 +150,7 @@ class Manager:
                 if not cover["photo"]:
                     got = picker.cover()
                     if got:
-                        cover.update(photo=got[0], src="artikel", credit=got[1])
+                        cover.update(photo=got[0], src="artikel", credit=got[1], focal=got[2] if len(got) > 2 else None)
             cover_src = cover["src"]
             theme = pick_theme(kind, self.state.get("last_theme"), (self.cfg.get("desain") or {}).get("tema_tetap"))
             self.state["last_theme"] = theme

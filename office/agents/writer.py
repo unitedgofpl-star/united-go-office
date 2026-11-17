@@ -8,6 +8,7 @@ Dua mode:
    yang dipilih acak supaya postingan tidak terasa template.
 """
 import random
+import re
 
 from office import llm
 
@@ -87,8 +88,11 @@ class Writer:
     def _llm_post(self, brief: str, fallback: dict) -> dict:
         prompt = (
             f"{brief}\n\nBuat konten carousel Instagram. Format JSON:\n"
-            '{"headline": "1-3 kata super singkat gaya poster bola, huruf kapital (contoh: MATCH DAY, DEAL DONE, KAPTEN GW6, FULL TIME)",'
-            ' "subline": "frasa pemanis 2-4 kata gaya tulisan tangan (contoh: Malam ini!, Here we go, Wajib pasang)",'
+            '{"headline": "2-3 kata gaya poster media olahraga, huruf kapital, WAJIB SPESIFIK berisi nama tokoh/inti berita '
+            '(contoh: BRUNO BERTAHAN, POCHETTINO MASUK?, MERAH MARTINEZ, DERBY PANAS, KAPTEN GW6). DILARANG judul umum seperti '
+            'KABAR MU, INFO MU, UPDATE MU, BERITA MU, KABAR UNITED",'
+            ' "subline": "frasa pemanis 2-4 kata gaya tulisan tangan yang NYAMBUNG dengan isi berita (contoh: Bikin nyesek abis, '
+            'Here we go!, Akhirnya resmi, Wajib pasang). DILARANG: Update terbaru Red Devils, Kabar terbaru",'
             ' "title": "judul cover max 6 kata", "kicker": "label kecil di atas judul max 3 kata",'
             ' "slides": [{"heading": "max 5 kata", "body": "max 25 kata",'
             ' "foto": "nama lengkap (ejaan Inggris) SATU orang yang dibahas di slide ini, persis seperti di artikel, contoh: Lisandro Martinez, Ruben Amorim. Boleh nama stadion (Old Trafford) bila slide membahas stadion. Kosongkan \"\" bila slide tidak membahas orang/tempat tertentu"}],'
@@ -99,6 +103,12 @@ class Writer:
         for k in ("title", "kicker", "caption", "slides"):
             if not out.get(k):
                 out[k] = fallback[k]
+        # judul umum/berulang → pakai judul berita yang spesifik
+        generic = re.compile(r"^(KABAR|INFO|UPDATE|BERITA)\s+(MU|UNITED|MAN UTD|RED DEVILS)\W*$", re.I)
+        if not out.get("headline") or generic.match(out["headline"].strip()):
+            out["headline"] = " ".join(out["title"].upper().split()[:3])
+        if re.search(r"update terbaru|kabar terbaru|info terbaru", out.get("subline", ""), re.I):
+            out["subline"] = R.choice(["Gimana nih, Reds?", "Setuju gak?", "Serius nih?", "Wajib tahu!", "Panas nih!", "Ini dia!"])
         out.setdefault("hashtags", [])
         return out
 

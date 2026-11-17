@@ -188,12 +188,33 @@ class PhotoPicker:
         return None
 
     # ---------- API utama ----------
-    def cover(self) -> tuple[str, str] | None:
-        """Foto utama artikel (og:image) untuk cover."""
+    def cover(self) -> tuple[str, str, tuple] | None:
+        """Foto cover: foto berita yang BERSIH (bukan tangkapan layar video/podcast/panggilan video,
+        tanpa teks/grafis besar), resolusi cukup, plus titik fokus wajah agar tidak terpotong."""
+        tried = 0
         for c in sorted(self.cands, key=lambda c: (not c["og"], -c["boost"])):
-            uri = self._take(c["url"])
-            if uri:
-                return uri, c["credit"]
+            if tried >= 5:
+                break
+            got = self._fetch(c["url"], 30000)
+            if not got:
+                continue
+            tried += 1
+            try:
+                from PIL import Image
+                w, h = Image.open(io.BytesIO(got[0])).size
+            except Exception:
+                continue
+            if max(w, h) < 900:
+                print(f"[foto] cover ditolak: resolusi kecil {w}x{h}")
+                self.used_keys.add(_key(c["url"]))
+                continue
+            q = cover_quality(got[0], got[1])
+            if q and q.get("layak") is False:
+                print(f"[foto] cover ditolak AI: {q.get('alasan', '')[:80]}")
+                self.used_keys.add(_key(c["url"]))
+                continue
+            focal = (float((q or {}).get("x", 50)), float((q or {}).get("y", 30)))
+            return self._use(c["url"], *got), c["credit"], focal
         return None
 
     def pick(self, subject: str, slide_text: str) -> tuple[str, str, str] | None:
@@ -238,6 +259,36 @@ def _key_tokens(subject: str) -> set[str]:
     if len(words) >= 2 and words[0] in {"old", "carrington", "etihad", "anfield"}:
         return set(words)
     return {words[-1]} if len(words) >= 2 and words[-1] not in STOP else set(words) - STOP
+
+
+def cover_quality(raw: bytes, mime: str) -> dict | None:
+    """Gemini menilai kelayakan foto cover + letak wajah/subjek utama (persen). None = tidak bisa dicek."""
+    import json
+    import os
+    key = os.getenv("GEMINI_API_KEY")
+    if not key or len(raw) > 6_000_000:
+        return None
+    q = ("Nilai foto ini untuk dijadikan COVER poster Instagram berita sepak bola. Balas JSON: "
+         '{"layak": true/false, "x": 0-100, "y": 0-100, "alasan": "singkat"}. '
+         "layak=false bila: tangkapan layar video/podcast/siaran/panggilan video, ada bingkai atau gambar-di-dalam-gambar, "
+         "ada teks/grafis/logo besar yang menempel, buram/pecah, kolase, atau subjek tidak jelas. "
+         "x,y = posisi (persen dari kiri dan atas) WAJAH orang utama, atau pusat subjek bila tidak ada orang.")
+    body = {"contents": [{"parts": [{"inline_data": {"mime_type": mime, "data": base64.b64encode(raw).decode()}}, {"text": q}]}],
+            "generationConfig": {"temperature": 0, "responseMimeType": "application/json", "maxOutputTokens": 120}}
+    for model in ("gemini-flash-lite-latest", "gemini-flash-latest"):
+        try:
+            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                              headers={"x-goog-api-key": key.strip()}, json=body, timeout=40)
+            if not r.ok:
+                continue
+            txt = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
+            d = json.loads(re.search(r"\{.*\}", txt, re.S).group(0))
+            d["x"] = min(100, max(0, float(d.get("x", 50))))
+            d["y"] = min(100, max(0, float(d.get("y", 30))))
+            return d
+        except Exception as e:
+            print(f"[foto] cek cover gagal ({model}): {e}")
+    return None
 
 
 def guess_subject(text: str) -> str:
