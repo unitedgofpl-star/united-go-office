@@ -1,6 +1,6 @@
 {
- "post_count": 189,
- "cta_idx": 180,
+ "post_count": 190,
+ "cta_idx": 181,
  "log": [
   {
    "date": "20261007_2106",
@@ -1115,63 +1115,6 @@
  "replied": [],
  "runs": [
   {
-   "id": "20261113_1945_fpl_differential",
-   "task": "post",
-   "kind": "fpl_differential",
-   "label": "Differential FPL",
-   "started": "2026-11-13T19:45:42+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:45 WIB: Differential FPL",
-     "ok": true,
-     "t": "2026-11-13T19:45:42+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW11: 332 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-11-13T19:45:42+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Pemain Differensial GW11 Under 10%\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-13T19:46:51+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, poster tipografi)",
-     "ok": true,
-     "t": "2026-11-13T19:46:54+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-11-13T19:46:54+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-13T19:47:35+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 11,
-   "title": "Pemain Differensial GW11 Under 10%",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Mau ngejar poin musuh di mini liga FPL GW11 ini? Waktunya ambil resiko pake pemain differential dengan kepemilikan di bawah 10% nih, Reds! Dari deretan Brighton sampe Bournemouth, harganya juga masih aman di kantong dan jadwalnya lumayan mendukung buat nambah cuan poin. Siapa nih yang bakal langsung diangkut ke skuad utama kalian weekend ini?\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261113_1945.jpg",
-   "facebook": "102254338861969_1161770259575563",
-   "instagram": "17920634268469361",
-   "dry_run": false,
-   "finished": "2026-11-13T19:47:37+07:00"
-  },
-  {
    "id": "20261113_2357_mu_news",
    "task": "post",
    "kind": "mu_news",
@@ -2195,10 +2138,63 @@
    "slides": 4,
    "cover": "covers/20261117_0423.jpg",
    "finished": "2026-11-17T04:27:13+07:00"
+  },
+  {
+   "id": "20261117_1142_mu_news",
+   "task": "post",
+   "kind": "engagement_poll",
+   "label": "Polling Debat",
+   "started": "2026-11-17T11:42:28+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 11:42 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-17T11:42:28+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW11: 324 pemain, 10 laga, 1 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-11-17T11:42:29+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Jackson atau Gabriel?\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-17T11:46:27+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, poster tipografi)",
+     "ok": true,
+     "t": "2026-11-17T11:46:33+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-11-17T11:46:33+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Gagal: Graph API 102254338861969/photos: 403 {\"error\":{\"message\":\"(#200) Unpublished posts must be posted to a page as the page itself.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AghmYTpRHc1Ugu-0EHVR-TA\"}}",
+     "ok": false,
+     "t": "2026-11-17T11:46:33+07:00"
+    }
+   ],
+   "error": "Graph API 102254338861969/photos: 403 {\"error\":{\"message\":\"(#200) Unpublished posts must be posted to a page as the page itself.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AghmYTpRHc1Ugu-0EHVR-TA\"}}",
+   "gw": 11,
+   "title": "Jackson atau Gabriel?",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Pusing ya mikirin transfer FPL minggu ini? Di satu sisi ada Nicolas Jackson yang harganya bersahabat dengan lawan empuk Sunderland di kandang. Tapi di sisi lain, Gabriel dari Arsenal selalu jadi opsi bek paling gurih meski harus tandang ke markas Newcastle. Kalau budget dan slot transfer kamu terbatas, kira-kira siapa yang bakal dipinang duluan buat nemenin skuad kalian? Coba tulis alasan logis kalian di kolom komentar ya, Lur!\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261117_1142.jpg",
+   "finished": "2026-11-17T11:46:34+07:00"
   }
  ],
  "news_used": [
-  "End approaching for Carrick but Man Utd fans make clear who they blame",
   "Howe and Nagelsmann high on Man Utd's list if Carrick sacked",
   "Why is Wilcox in line of fire from Man Utd fans?",
   "Man Utd stick with Carrick - inside a turbulent 48 hours at Old Trafford",
@@ -2257,12 +2253,13 @@
   "Does Alderweireld think Pochettino is right for Man Utd?",
   "Fernandes rejects second Man Utd contract offer",
   "What does Pochettino need to succeed at Man Utd?",
-  "Could Pochettino bring USA players to Man Utd?"
+  "Could Pochettino bring USA players to Man Utd?",
+  "Man Utd fan: 'I wish those above Carrick would lose jobs'"
  ],
  "weights": {
   "mu_news": 1.67,
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "biru"
+ "last_theme": "hitam_emas"
 }
