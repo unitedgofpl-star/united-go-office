@@ -74,7 +74,7 @@
     <div class="icons"><span><b>LIKE</b></span><span>·</span><span><b>KOMEN</b></span><span>·</span><span><b>SIMPAN</b></span><span>·</span><span><b>BAGIKAN</b></span></div>
   </div>
 {% else %}
-  {% if img_kind == 'photo' %}<div class="photo" style="background-image:url('{{ img }}')"></div><div class="slash"></div>{% endif %}
+  {% if img_kind == 'photo' %}<div class="photo" style="background-image:url('{{ img }}');{{ placement }}"></div><div class="slash"></div>{% endif %}
   <div class="ghost">{{ '%02d' % s.n }}</div>
   {% if img_kind == 'player' %}<div class="player"><img src="{{ img }}"></div>{% endif %}
   <div class="top"><div class="logo">UNITED <span>GO</span></div><div class="page">{{ s.n }}/{{ s.total }}</div></div>

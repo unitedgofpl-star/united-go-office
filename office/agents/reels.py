@@ -7,8 +7,9 @@ Alur satu reels (±30–40 detik, 1080x1920, 30 fps):
   3. Suara narator bahasa Indonesia gratis (edge-tts) + waktu tiap kata untuk teks karaoke.
   4. Visual BEBAS LISENSI & Full HD (office/media_bebas.py): foto tokoh dari Wikimedia Commons/Openverse
      (dicek AI), video stok sinematik dari Pexels/Pixabay. Tidak memakai foto kantor berita.
-  5. Video dirakit frame demi frame: zoom pelan (Ken Burns), teks judul "pop", teks karaoke kuning,
-     crossfade, color grading + vignette, progress bar, logo United Go. Musik opsional dari folder musik/.
+  5. Video dirakit dengan REMOTION (folder reels-remotion/, React): zoom pelan ke arah wajah, judul "pop",
+     teks karaoke gaya TikTok, kilatan transisi, progress bar, logo United Go. Musik opsional dari folder musik/.
+     Bila Remotion gagal, otomatis memakai mesin cadangan (perakit frame Python + ffmpeg).
   6. Diposting ke Instagram Reels + Facebook Reels (upload langsung, tanpa hosting),
      atau disimpan sebagai draft dan dikirim ke Telegram untuk dicek dulu.
 """
@@ -557,29 +558,45 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
         return None
 
     hook_media = media_for(0, "", script.get("hook_broll") or "football stadium crowd night", script["hook_narasi"], True)
-    scenes = [Scene("hook", hook_media, script.get("hook_teks") or script.get("judul", ""), segs[0], 1)]
+    plan = [("hook", hook_media, script.get("hook_teks") or script.get("judul", ""), segs[0], 1)]
     for k, a in enumerate(scenes_txt, 1):
         m = media_for(k, (a.get("foto") or "").strip(), (a.get("broll") or "").strip(), a["narasi"], prefer_video=not a.get("foto"))
         print(f"[reza] adegan {k}: tokoh={a.get('foto', '')!r} broll={a.get('broll', '')!r} → {m['src'] + ' · ' + m['credit'] if m else 'latar desain'}")
-        scenes.append(Scene("body", m, a.get("teks", ""), segs[k], k + 1))
+        plan.append(("body", m, a.get("teks", ""), segs[k], k + 1))
     end_media = media_for(99, "", script.get("penutup_broll") or "football fans cheering stadium", "", True) or hook_media
     if end_media and end_media["type"] == "clip" and end_media is hook_media:
         end_media = dict(end_media)
-    scenes.append(Scene("end", end_media, script.get("penutup_teks") or "KOMEN DI BAWAH", segs[-1], 99))
+    plan.append(("end", end_media, script.get("penutup_teks") or "KOMEN DI BAWAH", segs[-1], 99))
     script["_credits"] = list(dict.fromkeys(fm.credits))
-    srcs = [sc.mtype for sc in scenes]
+    srcs = [{"clip": "video", "photo": "foto"}.get((m or {}).get("type"), "desain") for _, m, _, _, _ in plan]
     step("reels", f"Visual bebas lisensi: {srcs.count('video')} video, {srcs.count('foto')} foto, {srcs.count('desain')} latar desain")
+    music = sorted([*ROOT.glob("musik/*.mp3"), *ROOT.glob("musik/*.m4a")])
+    music_file = random.choice(music) if music else None
 
+    # Mesin utama: REMOTION (animasi React, kualitas motion-graphics). Cadangan: perakit frame Python + ffmpeg.
+    t0 = time.time()
+    if os.getenv("REZA_MESIN", "remotion").lower() != "ffmpeg":
+        try:
+            from office.agents.reels_remotion import render_remotion
+            got = render_remotion(plan, segs, audio, music_file, rc, cfg, out_dir)
+            if got:
+                step("reels", f"Video {got['seconds']:.0f} dtk 1080×1920 dirender dengan Remotion ({time.time() - t0:.0f} dtk)")
+                return _finish(out_dir, work, got)
+        except Exception as e:
+            print(f"[reza] Remotion gagal → pakai mesin cadangan: {e}")
+            step("reels", f"Remotion gagal ({str(e)[:80]}), pakai mesin cadangan", ok=False)
+
+    scenes = [Scene(kind, m, title, seg, seed) for kind, m, title, seg, seed in plan]
     painter = Painter(cfg["brand"]["handle"])
     total = sum(s.n for s in scenes)
     video = out_dir / "reels.mp4"
     cmd = [_ffmpeg(), "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
-    music = sorted([*ROOT.glob("musik/*.mp3"), *ROOT.glob("musik/*.m4a")])
+    music = [music_file] if music_file else []
     grade = "[0:v]eq=contrast=1.06:saturation=1.12:gamma=0.98,vignette=angle=PI/7,format=yuv420p[v]"
     if audio:
         cmd += ["-i", str(audio)]
     if music:
-        cmd += ["-stream_loop", "-1", "-i", str(random.choice(music))]
+        cmd += ["-stream_loop", "-1", "-i", str(music[0])]
     if audio and music:
         fc, amap = grade + f";[2:a]volume={rc['musik_volume']}[m];[1:a][m]amix=inputs=2:duration=first:normalize=0[a]", "[a]"
     elif music:
@@ -593,7 +610,7 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
     cmd += ["-movflags", "+faststart", str(video)]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
 
-    frame_no, t0 = 0, time.time()
+    frame_no = 0
     thumb, prev_bg, last_bg = None, None, None
     try:
         for sc in scenes:
@@ -659,16 +676,22 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
         for sc in scenes:
             sc.close()
     (thumb or frame).save(out_dir / "sampul.jpg", quality=90)
-    shutil.rmtree(work, ignore_errors=True)
     secs = total / FPS
     print(f"[reza] video {secs:.1f} dtk, {frame_no} frame, dirender {time.time() - t0:.0f} dtk → {video}")
     step("reels", f"Video {secs:.0f} dtk 1080×1920 dirender ({time.time() - t0:.0f} dtk)")
+    return _finish(out_dir, work, {"video": video, "thumb": out_dir / "sampul.jpg", "seconds": secs,
+                                   "thumb_ms": int(min(700, secs * 1000 / 2))})
+
+
+def _finish(out_dir: Path, work: Path, res: dict) -> dict:
+    shutil.rmtree(work, ignore_errors=True)
+    secs = res["seconds"]
     covers = ROOT / "output" / "covers"
     covers.mkdir(parents=True, exist_ok=True)
     cname = f"reels_{datetime.now(TZ).strftime('%Y%m%d_%H%M%S')}.jpg"
     Image.open(out_dir / "sampul.jpg").convert("RGB").resize((540, 960)).save(covers / cname, quality=85)
     run_update(cover=f"covers/{cname}", seconds=round(secs))
-    return {"video": video, "thumb": out_dir / "sampul.jpg", "seconds": secs, "thumb_ms": int(min(700, secs * 1000 / 2))}
+    return res
 
 
 def build_caption(script: dict, cfg: dict) -> str:
@@ -715,7 +738,17 @@ class ReelsPublisher:
                 break
             if st.get("status_code") in ("ERROR", "EXPIRED"):
                 raise RuntimeError(f"Instagram menolak video: {st.get('status')}")
-        mid = self._post(f"{G}/{self.ig}/media_publish", data={"creation_id": c["id"]})["id"]
+        mid = None
+        for i in range(8):  # "Media belum siap" (9007) → tunggu lalu coba lagi
+            try:
+                mid = self._post(f"{G}/{self.ig}/media_publish", data={"creation_id": c["id"]})["id"]
+                break
+            except Exception as e:
+                if i < 7 and any(k in str(e) for k in ("9007", "2207027", "not available", "not ready")):
+                    print(f"[reza] Instagram belum siap, coba lagi ({i + 1}/8)…")
+                    time.sleep(15)
+                    continue
+                raise
         try:
             return requests.get(f"{G}/{mid}", params={"fields": "permalink", "access_token": self.token}, timeout=60).json().get("permalink", mid)
         except Exception:

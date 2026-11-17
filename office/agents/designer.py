@@ -89,12 +89,33 @@ class Designer:
             w, h = Image.open(io.BytesIO(base64.b64decode(photo.split(",", 1)[1]))).size
         except Exception:
             return "background-size:cover;background-position:center 25%"
-        fx, fy = (focal or (50, 30))
-        s = max(1080 / w, 1350 / h) * 1.04  # sedikit lebih besar agar bisa digeser
+        return Designer._fit(w, h, focal, 1080, 1350, face_y=400, head_min=150, extra=1.04)
+
+    @staticmethod
+    def _fit(w, h, focal, BW, BH, face_y, head_min, extra=1.0) -> str:
+        """Hitung ukuran & posisi foto dalam kotak BWxBH: wajah di face_y px, puncak kepala tidak di atas head_min px
+        (tidak tertutup logo / terpotong tepi atas). Tanpa zoom berlebihan → wajah tetap utuh."""
+        f = tuple(focal or ()) + (None, None, None)
+        fx = f[0] if f[0] is not None else 50
+        fy = f[1] if f[1] is not None else 30
+        top = f[2] if f[2] is not None else max(0, fy - 12)
+        s = max(BW / w, BH / h) * extra
         W, H = w * s, h * s
-        x = min(0, max(1080 - W, 540 - fx / 100 * W))
-        y = min(0, max(1350 - H, 400 - fy / 100 * H))  # wajah ke ±30% tinggi poster
+        x = min(0, max(BW - W, BW / 2 - fx / 100 * W))
+        y = max(face_y - fy / 100 * H, head_min - top / 100 * H)  # kepala jangan naik melewati head_min
+        y = min(0, max(BH - H, y))
         return f"background-size:{W:.0f}px {H:.0f}px;background-position:{x:.0f}px {y:.0f}px"
+
+    @staticmethod
+    def _slide_placement(photo: str | None, focal) -> str:
+        if not photo:
+            return ""
+        try:
+            from PIL import Image
+            w, h = Image.open(io.BytesIO(base64.b64decode(photo.split(",", 1)[1]))).size
+        except Exception:
+            return "background-size:cover;background-position:center 20%"
+        return Designer._fit(w, h, focal, 1080, 760, face_y=300, head_min=120)
 
     def cover_html(self, post: dict, theme: str, photo: str | None = None, cutout: str | None = None,
                    gw: int | None = None, focal=None) -> str:
@@ -116,18 +137,18 @@ class Designer:
         out_dir.mkdir(parents=True, exist_ok=True)
         t = THEMES[theme]
         body = post["slides"][:8]
-        crops = [("50% 30%", 115), ("25% 25%", 140), ("75% 35%", 140), ("50% 60%", 130), ("35% 15%", 155)]
         pages = [self.cover_html(post, theme, cover.get("photo"), cover.get("cutout"), gw, cover.get("focal"))]
         for i, sl in enumerate(body, 1):
             item = slide_imgs[i - 1] if slide_imgs and i - 1 < len(slide_imgs) and slide_imgs[i - 1] else (None, None, "")
-            img, kind, credit = (tuple(item) + ("",))[:3]
-            pos, zoom = crops[i % len(crops)]
-            if kind == "photo" and zoom < 100:
-                zoom = 100
+            item = list(item) + [None] * 4
+            img, kind, credit, focal = item[0], item[1], item[2] or "", item[3]
+            if kind == "photo" and img is cover.get("photo") and not focal:
+                focal = cover.get("focal")
             pages.append(self.tpl.render(
                 s={"type": "body", "kicker": post.get("kicker", ""), "body": sl.get("body", ""), "n": i, "total": len(body)},
-                heading_html=_headline_html(sl.get("heading", "")), img=img, img_kind=kind, pos=pos, credit=credit,
-                zoom=max(zoom, 100) if kind == "photo" else 100, t=t, brand=self.cfg["brand"],
+                heading_html=_headline_html(sl.get("heading", "")), img=img, img_kind=kind, pos="center 20%", credit=credit,
+                placement=self._slide_placement(img, focal) if kind == "photo" else "",
+                zoom=100, t=t, brand=self.cfg["brand"],
                 fontcss=self.fontcss, socials=self.socials))
         pages.append(self.tpl.render(s={"type": "end", "cta": cta}, img=cover.get("photo"), img_kind=None, pos="", zoom=100,
                                      heading_html="", t=t, brand=self.cfg["brand"], fontcss=self.fontcss, socials=self.socials))

@@ -68,7 +68,7 @@ class Manager:
         """Gambar tiap slide isi → daftar (data_uri, 'photo'|'player', kredit).
         Berita MU: foto berbeda & relevan per slide (PhotoPicker). FPL: foto pemain yang dibahas."""
         slides = post["slides"][:8]
-        fallback = (cover["photo"], "photo", cover.get("credit", "")) if cover.get("photo") else None
+        fallback = (cover["photo"], "photo", cover.get("credit", ""), cover.get("focal")) if cover.get("photo") else None
         if picker:
             out = []
             for sl in slides:
@@ -148,9 +148,14 @@ class Manager:
             if kind == "mu_news" and news and (self.cfg.get("desain") or {}).get("foto_dari_berita"):
                 picker = photos.PhotoPicker(news[0]["link"], news[1:4], snap.get("players"))
                 if not cover["photo"]:
-                    got = picker.cover()
-                    if got:
-                        cover.update(photo=got[0], src="artikel", credit=got[1], focal=got[2] if len(got) > 2 else None)
+                    first = (post.get("slides") or [{}])[0]
+                    subject = (post.get("foto") or first.get("foto") or "").strip() or photos.guess_subject(
+                        f"{post.get('headline', '')} {post['title']}")
+                    got = picker.cover(subject)
+                    if got and got[3] == "player":  # foto resmi pemain (latar transparan) → gaya potong
+                        cover.update(cutout=got[0], src="pemain", credit=got[1])
+                    elif got:
+                        cover.update(photo=got[0], src="artikel", credit=got[1], focal=got[2])
             cover_src = cover["src"]
             theme = pick_theme(kind, self.state.get("last_theme"), (self.cfg.get("desain") or {}).get("tema_tetap"))
             self.state["last_theme"] = theme

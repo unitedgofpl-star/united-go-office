@@ -1,0 +1,127 @@
+"""Mesin video Reza berbasis REMOTION (folder reels-remotion/).
+
+Python menyiapkan semua bahan (suara narator, waktu tiap kata, foto/klip bebas lisensi + titik wajah),
+lalu Remotion (React + Chrome headless) merender video 1080x1920 30 fps dengan animasi motion-graphics.
+"""
+import io
+import json
+import os
+import shutil
+import subprocess
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+RDIR = ROOT / "reels-remotion"
+FPS = 30
+
+
+def _ffmpeg() -> str:
+    try:
+        import imageio_ffmpeg
+        return imageio_ffmpeg.get_ffmpeg_exe()
+    except Exception:
+        return shutil.which("ffmpeg") or "ffmpeg"
+
+
+def _focal(img) -> tuple[float, float]:
+    """Titik wajah (persen) agar zoom & potongan 9:16 tidak memotong wajah."""
+    try:
+        from office.photos import cover_quality
+        b = io.BytesIO()
+        img.convert("RGB").save(b, "JPEG", quality=85)
+        q = cover_quality(b.getvalue(), "image/jpeg")
+        if q:
+            return q["x"], q["y"]
+    except Exception as e:
+        print(f"[reza] titik wajah gagal: {e}")
+    return 50.0, 30.0
+
+
+def _photo(img, dest: Path) -> dict:
+    img = img.convert("RGB")
+    if img.height > 2400:
+        img = img.resize((int(img.width * 2400 / img.height), 2400))
+    img.save(dest, "JPEG", quality=92)
+    x, y = _focal(img)
+    return {"type": "photo", "src": f"job/{dest.name}", "x": round(x, 1), "y": round(y, 1), "w": img.width, "h": img.height}
+
+
+def _clip(src: Path, dest: Path, seconds: float) -> dict:
+    """Potong & kompres klip stok: panjang secukupnya, tinggi maks 1920, H.264 (mudah dibaca Chrome)."""
+    vf = "scale='if(gt(a,9/16),-2,1080)':'if(gt(a,9/16),1920,-2)',fps=30,format=yuv420p"
+    subprocess.run([_ffmpeg(), "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", str(src), "-t", f"{seconds + 1.5:.2f}",
+                    "-vf", vf, "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-movflags", "+faststart", str(dest)],
+                   check=True, timeout=300)
+    return {"type": "clip", "src": f"job/{dest.name}"}
+
+
+def render_remotion(plan: list, segs: list, audio: Path | None, music: Path | None, rc: dict, cfg: dict, out_dir: Path) -> dict | None:
+    if not (RDIR / "package.json").exists():
+        print("[reza] folder reels-remotion/ tidak ada → mesin cadangan")
+        return None
+    if not (RDIR / "node_modules").exists():
+        subprocess.run(["npm", "ci", "--no-audit", "--no-fund"], cwd=RDIR, check=True, timeout=900)
+
+    job = RDIR / "public" / "job"
+    shutil.rmtree(job, ignore_errors=True)
+    job.mkdir(parents=True)
+
+    scenes, faces = [], {}
+    for i, (kind, m, title, seg, _seed) in enumerate(plan):
+        media = {"type": "design"}
+        if m and m.get("type") == "photo" and m.get("img") is not None:
+            key = id(m)
+            if key not in faces:
+                faces[key] = _photo(m["img"], job / f"m{i}.jpg")
+            media = faces[key]
+        elif m and m.get("type") == "clip" and m.get("path"):
+            try:
+                media = _clip(Path(m["path"]), job / f"c{i}.mp4", seg["dur"])
+            except Exception as e:
+                print(f"[reza] klip {i} gagal diproses: {e}")
+        scenes.append({"kind": kind, "title": title or "", "startMs": round(seg["start"] * 1000), "durMs": round(seg["dur"] * 1000),
+                       "media": media, "credit": (m or {}).get("credit", "") if media["type"] != "design" else "",
+                       "n": i if kind == "body" else None})
+
+    captions = []
+    for seg in segs:
+        ws = seg["words"]
+        for k, (a, b, w) in enumerate(ws):
+            captions.append({"text": (" " if captions else "") + str(w), "startMs": round(a * 1000), "endMs": round(b * 1000),
+                             "timestampMs": round((a + b) * 500), "confidence": 1,
+                             **({"pageBreakAfter": True} if k == len(ws) - 1 else {})})
+
+    if audio:
+        shutil.copy(audio, job / "narasi.m4a")
+    if music:
+        shutil.copy(music, job / f"musik{Path(music).suffix}")
+    total_ms = round(sum(s["dur"] for s in segs) * 1000)
+    props = {"handle": cfg["brand"]["handle"], "chip": (rc.get("chip") or "KABAR MU").upper(), "scenes": scenes,
+             "captions": captions, "audio": "job/narasi.m4a" if audio else None,
+             "music": f"job/musik{Path(music).suffix}" if music else None,
+             "musicVolume": float(rc.get("musik_volume", 0.12)), "totalMs": total_ms}
+    pfile = job / "props.json"
+    pfile.write_text(json.dumps(props, ensure_ascii=False))
+
+    out_dir.mkdir(parents=True, exist_ok=True)
+    video, thumb = out_dir / "reels.mp4", out_dir / "sampul.jpg"
+    extra = []
+    if os.getenv("REMOTION_BROWSER"):
+        extra = [f"--browser-executable={os.environ['REMOTION_BROWSER']}"]
+    base = ["npx", "remotion"]
+    common = ["src/index.ts", "UnitedGoReel"]
+    r = subprocess.run(base + ["render"] + common + [str(video), f"--props={pfile}", "--codec=h264", "--crf=18",
+                                                      "--audio-codec=aac", "--audio-bitrate=192k", "--log=error"] + extra,
+                       cwd=RDIR, capture_output=True, text=True, timeout=1800)
+    if r.returncode != 0 or not video.exists():
+        raise RuntimeError((r.stderr or r.stdout)[-500:])
+    thumb_frame = min(int(total_ms / 1000 * FPS) - 1, 20)
+    subprocess.run(base + ["still"] + common + [str(thumb), f"--props={pfile}", f"--frame={thumb_frame}",
+                                                "--image-format=jpeg", "--log=error"] + extra,
+                   cwd=RDIR, capture_output=True, text=True, timeout=300)
+    if not thumb.exists():  # cadangan: ambil frame dari video
+        subprocess.run([_ffmpeg(), "-y", "-loglevel", "error", "-ss", "0.7", "-i", str(video), "-frames:v", "1", str(thumb)])
+    shutil.rmtree(job, ignore_errors=True)
+    secs = total_ms / 1000
+    print(f"[reza] Remotion selesai: {secs:.1f} dtk → {video}")
+    return {"video": video, "thumb": thumb, "seconds": secs, "thumb_ms": int(min(700, secs * 1000 / 2))}

@@ -59,18 +59,42 @@ class Publisher:
 
     # ---------- Instagram ----------
     def _ig_carousel(self, urls: list[str], caption: str) -> str:
-        children = [self._post(f"{self.ig}/media", data={"image_url": u, "is_carousel_item": "true"})["id"]
-                    for u in urls[:10]]  # batas IG: 10 slide
+        children = []
+        for u in urls[:10]:  # batas IG: 10 slide
+            cid = self._post(f"{self.ig}/media", data={"image_url": u, "is_carousel_item": "true"})["id"]
+            self._wait_ready(cid, "slide")      # tunggu tiap slide selesai diproses IG
+            children.append(cid)
         parent = self._post(f"{self.ig}/media", data={
             "media_type": "CAROUSEL", "children": ",".join(children), "caption": caption})["id"]
-        for _ in range(30):  # tunggu IG selesai memproses
-            st = self._get(parent, fields="status_code").get("status_code")
+        self._wait_ready(parent, "carousel", tries=40)
+        time.sleep(5)
+        # IG kadang masih bilang "Media belum siap" (9007) walau sudah FINISHED → coba ulang sabar
+        last = None
+        for i in range(8):
+            try:
+                return self._post(f"{self.ig}/media_publish", data={"creation_id": parent})["id"]
+            except RuntimeError as e:
+                last = e
+                msg = str(e)
+                if "9007" in msg or "2207027" in msg or "not available" in msg or "is_transient\":true" in msg:
+                    print(f"[publisher] IG belum siap, coba lagi ({i + 1}/8)…")
+                    time.sleep(15)
+                    continue
+                raise
+        raise last
+
+    def _wait_ready(self, cid: str, what: str, tries: int = 30):
+        for _ in range(tries):
+            try:
+                st = self._get(cid, fields="status_code").get("status_code")
+            except Exception:
+                st = None
             if st == "FINISHED":
-                break
-            if st == "ERROR":
-                raise RuntimeError("IG gagal memproses carousel")
+                return
+            if st in ("ERROR", "EXPIRED"):
+                raise RuntimeError(f"IG gagal memproses {what} ({st})")
             time.sleep(5)
-        return self._post(f"{self.ig}/media_publish", data={"creation_id": parent})["id"]
+        print(f"[publisher] {what} {cid} belum FINISHED setelah ditunggu, lanjut coba")
 
     def links(self, result: dict) -> dict:
         """Link publik postingan (untuk dibagikan ke grup)."""

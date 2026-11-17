@@ -57,6 +57,9 @@ class PhotoPicker:
         self.players = players or []
         self._commons_cache: dict = {}
         self._checks = 0
+        self._qchecks = 0
+        self.last_focal = None
+        self.last_person = True
         if main_url:
             self._scan(main_url, boost=2)
         for n in (related or [])[:3]:
@@ -123,7 +126,36 @@ class PhotoPicker:
 
     def _take(self, url: str, min_bytes: int = 15000) -> str | None:
         got = self._fetch(url, min_bytes)
-        return self._use(url, *got) if got else None
+        return self._accept(url, got) if got else None
+
+    def _accept(self, url: str, got: tuple, need_person: bool = False) -> str | None:
+        """Gerbang kualitas: resolusi cukup, bukan screenshot, WAJAH TIDAK TERPOTONG.
+        Menyimpan titik wajah (x, y, atas) di self.last_focal untuk penempatan foto."""
+        raw, ct = got
+        self.last_focal = None
+        try:
+            from PIL import Image
+            w, h = Image.open(io.BytesIO(raw)).size
+        except Exception:
+            return None
+        if max(w, h) < 700:
+            print(f"[foto] ditolak: resolusi kecil {w}x{h} — {url[:60]}")
+            self.used_keys.add(_key(url))
+            return None
+        q = None
+        if self._qchecks < 30:
+            self._qchecks += 1
+            q = cover_quality(raw, ct)
+        if q and (q.get("layak") is False or (need_person and q.get("orang") is False)):
+            print(f"[foto] ditolak kualitas: {str(q.get('alasan', ''))[:80]} — {url[:60]}")
+            self.used_keys.add(_key(url))
+            return None
+        if q:
+            self.last_focal = (q["x"], q["y"], q["atas"])
+            self.last_person = q.get("orang") is not False
+        else:
+            self.last_person = True
+        return self._use(url, raw, ct)
 
     def _verified(self, url: str, subject: str, slide_text: str, strict: bool) -> str | None:
         """Unduh lalu minta Gemini memastikan foto memang menampilkan subjek.
@@ -138,7 +170,7 @@ class PhotoPicker:
              f"Apakah foto ini benar-benar menampilkan {subject}" + (" atau sangat jelas berkaitan dengan isi slide itu?" if not strict else "?"))
         ok = llm.vision_check(got[0], got[1], q)
         if ok or (ok is None and not strict):
-            return self._use(url, *got)
+            return self._accept(url, got)
         if ok is False:
             print(f"[foto] ditolak AI (bukan {subject}): {url[:70]}")
             self.used_keys.add(_key(url))
@@ -188,12 +220,13 @@ class PhotoPicker:
         return None
 
     # ---------- API utama ----------
-    def cover(self) -> tuple[str, str, tuple] | None:
-        """Foto cover: foto berita yang BERSIH (bukan tangkapan layar video/podcast/panggilan video,
-        tanpa teks/grafis besar), resolusi cukup, plus titik fokus wajah agar tidak terpotong."""
-        tried = 0
+    def cover(self, subject: str = "") -> tuple[str, str, tuple] | None:
+        """Foto cover: foto berita BERSIH yang menampilkan ORANG dengan wajah utuh (bukan screenshot,
+        tanpa teks besar), resolusi cukup, plus titik fokus wajah agar tidak terpotong.
+        Kalau foto artikel tidak ada orangnya, cari foto subjek berita (pemain/pelatih) dari sumber lain."""
+        tried, backup = 0, None
         for c in sorted(self.cands, key=lambda c: (not c["og"], -c["boost"])):
-            if tried >= 5:
+            if tried >= 6:
                 break
             got = self._fetch(c["url"], 30000)
             if not got:
@@ -210,15 +243,27 @@ class PhotoPicker:
                 continue
             q = cover_quality(got[0], got[1])
             if q and q.get("layak") is False:
-                print(f"[foto] cover ditolak AI: {q.get('alasan', '')[:80]}")
+                print(f"[foto] cover ditolak AI: {str(q.get('alasan', ''))[:80]}")
                 self.used_keys.add(_key(c["url"]))
                 continue
-            focal = (float((q or {}).get("x", 50)), float((q or {}).get("y", 30)))
-            return self._use(c["url"], *got), c["credit"], focal
+            focal = (q["x"], q["y"], q["atas"]) if q else (50, 30, 15)
+            if q and q.get("orang") is False:
+                backup = backup or (c, got, focal)  # layak tapi tanpa orang → cadangan
+                continue
+            return self._use(c["url"], *got), c["credit"], focal, "photo"
+        # tidak ada foto artikel yang menampilkan orang → foto subjek berita
+        if subject:
+            got = self.pick(subject, subject, need_person=True)
+            if got:
+                print(f"[foto] cover memakai foto subjek '{subject}' ({got[1]})")
+                return got[0], got[2], got[3] or (50, 30, 15), got[1]
+        if backup:
+            c, got, focal = backup
+            return self._use(c["url"], *got), c["credit"], focal, "photo"
         return None
 
-    def pick(self, subject: str, slide_text: str) -> tuple[str, str, str] | None:
-        """Kembalikan (data_uri, 'photo'|'player', kredit), atau None bila tidak ada foto yang benar-benar cocok
+    def pick(self, subject: str, slide_text: str, need_person: bool = False) -> tuple | None:
+        """Kembalikan (data_uri, 'photo'|'player', kredit, focal), atau None bila tidak ada foto yang benar-benar cocok
         (slide lalu memakai desain tanpa foto — lebih baik daripada foto yang salah)."""
         st, ht = tokens(subject), tokens(slide_text)
         key = _key_tokens(subject)
@@ -231,22 +276,24 @@ class PhotoPicker:
                 # artikel utama: keterangan terpercaya; artikel lain: dicek AI dulu
                 trusted = c["boost"] >= 2 and st <= c["tok"]  # artikel utama + nama lengkap di keterangan
                 uri = self._take(c["url"]) if trusted else self._verified(c["url"], subject, slide_text, strict=False)
+                if uri and need_person and not self.last_person:
+                    uri = None
                 if uri:
-                    return uri, "photo", c["credit"]
+                    return uri, "photo", c["credit"], self.last_focal
             # 2) foto resmi pemain (pasti orangnya)
             uri = self._player(subject)
             if uri:
-                return uri, "player", "Foto: Premier League"
+                return uri, "player", "Foto: Premier League", None
             # 3) Wikimedia Commons — wajib lolos cek AI
             for c in self._commons(subject)[:4]:
                 uri = self._verified(c["url"], subject, slide_text, strict=True)
-                if uri:
-                    return uri, "photo", c["credit"]
+                if uri and (self.last_person or not need_person):
+                    return uri, "photo", c["credit"], self.last_focal
         # 4) foto lain dari ARTIKEL UTAMA (berita yang sama) yang dinilai AI cocok dengan isi slide
         for c in [c for c in self.cands if c["boost"] >= 2]:
             uri = self._verified(c["url"], subject or "isi slide ini", slide_text, strict=True)
-            if uri:
-                return uri, "photo", c["credit"]
+            if uri and (self.last_person or not need_person):
+                return uri, "photo", c["credit"], self.last_focal
         return None
 
 
@@ -268,11 +315,14 @@ def cover_quality(raw: bytes, mime: str) -> dict | None:
     key = os.getenv("GEMINI_API_KEY")
     if not key or len(raw) > 6_000_000:
         return None
-    q = ("Nilai foto ini untuk dijadikan COVER poster Instagram berita sepak bola. Balas JSON: "
-         '{"layak": true/false, "x": 0-100, "y": 0-100, "alasan": "singkat"}. '
+    q = ("Nilai foto ini untuk poster Instagram berita sepak bola. Balas JSON: "
+         '{"layak": true/false, "orang": true/false, "terpotong": true/false, "x": 0-100, "y": 0-100, "atas": 0-100, "alasan": "singkat"}. '
          "layak=false bila: tangkapan layar video/podcast/siaran/panggilan video, ada bingkai atau gambar-di-dalam-gambar, "
-         "ada teks/grafis/logo besar yang menempel, buram/pecah, kolase, atau subjek tidak jelas. "
-         "x,y = posisi (persen dari kiri dan atas) WAJAH orang utama, atau pusat subjek bila tidak ada orang.")
+         "ada teks/grafis/logo besar yang menempel, buram/pecah/kualitas rendah, kolase, atau subjek tidak jelas. "
+         "orang = ada orang utama yang wajahnya terlihat jelas dan cukup besar. "
+         "terpotong = wajah/kepala orang utama terpotong tepi foto (dahi, mata, atau dagu hilang). "
+         "x,y = posisi (persen dari kiri dan atas) tengah WAJAH orang utama, atau pusat subjek bila tidak ada orang. "
+         "atas = posisi (persen dari atas) puncak kepala orang utama.")
     body = {"contents": [{"parts": [{"inline_data": {"mime_type": mime, "data": base64.b64encode(raw).decode()}}, {"text": q}]}],
             "generationConfig": {"temperature": 0, "responseMimeType": "application/json", "maxOutputTokens": 120}}
     for model in ("gemini-flash-lite-latest", "gemini-flash-latest"):
@@ -285,6 +335,10 @@ def cover_quality(raw: bytes, mime: str) -> dict | None:
             d = json.loads(re.search(r"\{.*\}", txt, re.S).group(0))
             d["x"] = min(100, max(0, float(d.get("x", 50))))
             d["y"] = min(100, max(0, float(d.get("y", 30))))
+            d["atas"] = min(d["y"], max(0, float(d.get("atas", max(0, d["y"] - 12)))))
+            if d.get("terpotong") is True:
+                d["layak"] = False
+                d["alasan"] = "wajah terpotong di foto asli. " + str(d.get("alasan", ""))
             return d
         except Exception as e:
             print(f"[foto] cek cover gagal ({model}): {e}")
