@@ -1,6 +1,6 @@
 {
- "post_count": 191,
- "cta_idx": 182,
+ "post_count": 192,
+ "cta_idx": 183,
  "log": [
   {
    "date": "20261007_2106",
@@ -1118,67 +1118,18 @@
    "facebook": "102254338861969_1165361552549767",
    "instagram": "18148956457595807",
    "dry_run": false
+  },
+  {
+   "date": "20261117_1557",
+   "kind": "mu_news",
+   "title": "Info Terbaru Manchester United",
+   "facebook": "102254338861969_1165488149203774",
+   "instagram": "18392248408229160",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261114_0154_engagement_poll",
-   "task": "post",
-   "kind": "engagement_poll",
-   "label": "Polling Debat",
-   "started": "2026-11-14T01:54:23+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 01:54 WIB: Polling Debat",
-     "ok": true,
-     "t": "2026-11-14T01:54:23+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW11: 332 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-11-14T01:54:23+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Evanilson atau Gabriel\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-14T01:55:37+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, poster tipografi)",
-     "ok": true,
-     "t": "2026-11-14T01:55:39+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-11-14T01:55:39+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-14T01:56:16+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 11,
-   "title": "Evanilson atau Gabriel",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Bingung mau amankan lini serang atau pertahanan buat GW ini? Tenang, Red Devils! Kita punya dua opsi panas yang lagi jadi rebutan para manajer FPL. Di satu sisi ada Evanilson dari Bournemouth yang lagi gacor-gacornya dengan harga terjangkau 6.5m. Di sisi lain, Gabriel dari Arsenal siap jadi tembok kokoh sekaligus ancaman bola mati dengan harga 8.1m. Dua-duanya punya modal form oke dan lawan yang seimbang. Kalau kalian disuruh milih, lebih mantap ngangkut Evanilson buat nge-golin poin atau nge-lo",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261114_0154.jpg",
-   "facebook": "102254338861969_1162074496211806",
-   "instagram": "17992547499077545",
-   "dry_run": false,
-   "finished": "2026-11-14T01:56:18+07:00"
-  },
   {
    "id": "20261114_1429_mu_news",
    "task": "post",
@@ -2200,6 +2151,69 @@
    "instagram": "18148956457595807",
    "dry_run": false,
    "finished": "2026-11-17T12:31:36+07:00"
+  },
+  {
+   "id": "20261117_1557_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-17T15:57:41+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:57 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-17T15:57:41+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW11: 324 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-11-17T15:57:42+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Info Terbaru Manchester United\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-17T16:00:01+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, poster tipografi)",
+     "ok": true,
+     "t": "2026-11-17T16:00:03+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-11-17T16:00:03+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-17T16:00:38+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-11-17T16:00:46+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 11,
+   "title": "Info Terbaru Manchester United",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo, Faithful Reds! Gimana nih kabar tim jagoan kita? Pastinya kalian udah pada gak sabar nunggu aksi-aksi keren anak asuh Ruben Amorim di lapangan hijau. Biar gak ketinggalan update seputar strategi FPL dan berita terkini Manchester United, pantengin terus @unitedgo.id tiap hari ya, Lur! \n\nBtw, siapa nih pemain MU yang bakal jadi kapten pilihan kalian di FPL pekan ini? Coba komen di bawah!\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#Unit",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261117_1557.jpg",
+   "facebook": "102254338861969_1165488149203774",
+   "instagram": "18392248408229160",
+   "dry_run": false,
+   "finished": "2026-11-17T16:00:46+07:00"
   }
  ],
  "news_used": [
@@ -2269,5 +2283,5 @@
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
