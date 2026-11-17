@@ -37,6 +37,18 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements.txt edge-tts imageio-ffmpeg
 
+      # Mesin video Remotion (gratis untuk perorangan / tim ≤ 3 orang)
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: reels-remotion/package-lock.json
+      - name: Siapkan Remotion
+        working-directory: reels-remotion
+        run: |
+          npm ci --no-audit --no-fund
+          npx remotion browser ensure
+
       - name: Reza bekerja
         env:
           IN_TUGAS: ${{ inputs.tugas }}
