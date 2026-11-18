@@ -5,7 +5,8 @@
   "Tearful Pochettino on 'difficult' decision to leave USA for Man Utd",
   "Emotional Pochettino in tears at USA press conference",
   "Fernandes rejects second Man Utd contract offer",
-  "Madrid-bound Gabriel posts farewell Man Utd message"
+  "Madrid-bound Gabriel posts farewell Man Utd message",
+  "Even international rugby stars get starstruck!"
  ],
  "log": [
   {
@@ -46,6 +47,14 @@
    "detik": 29,
    "instagram": "https://www.instagram.com/reel/Df2t4eyNtNy/",
    "facebook": "https://www.facebook.com/reel/1128041463267315",
+   "dry_run": false
+  },
+  {
+   "date": "20261119_0219",
+   "judul": "Bintang Rugby Gemetar Ketemu Pemain MU",
+   "detik": 25,
+   "instagram": "https://www.instagram.com/reel/Df5QLq_xG3o/",
+   "facebook": "https://www.facebook.com/reel/1817458725962453",
    "dry_run": false
   }
  ]
