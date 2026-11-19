@@ -6,7 +6,8 @@
   "Emotional Pochettino in tears at USA press conference",
   "Fernandes rejects second Man Utd contract offer",
   "Madrid-bound Gabriel posts farewell Man Utd message",
-  "Even international rugby stars get starstruck!"
+  "Even international rugby stars get starstruck!",
+  "Pochettino's first Man Utd training session filmed by drone operator"
  ],
  "log": [
   {
@@ -55,6 +56,14 @@
    "detik": 25,
    "instagram": "https://www.instagram.com/reel/Df5QLq_xG3o/",
    "facebook": "https://www.facebook.com/reel/1817458725962453",
+   "dry_run": false
+  },
+  {
+   "date": "20261120_0226",
+   "judul": "Drone Rekam Latihan Perdana Mauricio Pochettino",
+   "detik": 37,
+   "instagram": "https://www.instagram.com/reel/Df71pRkA_Vk/",
+   "facebook": "https://www.facebook.com/reel/3703659473127918",
    "dry_run": false
   }
  ]
