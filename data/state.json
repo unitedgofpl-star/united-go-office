@@ -1,6 +1,6 @@
 {
- "post_count": 205,
- "cta_idx": 194,
+ "post_count": 206,
+ "cta_idx": 195,
  "log": [
   {
    "date": "20261007_2106",
@@ -1230,26 +1230,18 @@
    "facebook": "102254338861969_1168389345580321",
    "instagram": "18125108974986303",
    "dry_run": false
+  },
+  {
+   "date": "20261120_2051",
+   "kind": "fpl_differential",
+   "title": "Pemain Differential GW11",
+   "facebook": "102254338861969_1168661955553060",
+   "instagram": "18360891973171925",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261116_1551_analyze",
-   "task": "analyze",
-   "label": "Laporan mingguan",
-   "started": "2026-11-16T15:51:51+07:00",
-   "steps": [
-    {
-     "agent": "analyst",
-     "msg": "# Laporan Analyst United Go — 16 Nov 2026",
-     "ok": true,
-     "t": "2026-11-16T15:52:03+07:00"
-    }
-   ],
-   "error": null,
-   "finished": "2026-11-16T15:52:04+07:00"
-  },
   {
    "id": "20261116_2016_fpl_differential",
    "task": "post",
@@ -2365,6 +2357,63 @@
    "instagram": "18125108974986303",
    "dry_run": false,
    "finished": "2026-11-20T15:30:57+07:00"
+  },
+  {
+   "id": "20261120_2051_fpl_differential",
+   "task": "post",
+   "kind": "fpl_differential",
+   "label": "Differential FPL",
+   "started": "2026-11-20T20:51:24+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:51 WIB: Differential FPL",
+     "ok": true,
+     "t": "2026-11-20T20:51:24+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW11: 324 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-11-20T20:51:24+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Pemain Differential GW11\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-20T20:53:32+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, poster tipografi)",
+     "ok": true,
+     "t": "2026-11-20T20:53:35+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-11-20T20:53:35+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-20T20:54:32+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 11,
+   "title": "Pemain Differential GW11",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Mager pakai pemain pasaran di FPL? Nih, admin kasih rekomendasi differential dengan kepemilikan di bawah 10% buat GW11! Dari McBurnie sampai Le Fee, semuanya punya modal form 7.3 yang lumayan panas buat mendongkrak rank kamu. Walau beberapa ketemu lawan agak berat, potensi poinnya tetep menarik buat dicoba. Siapa nih yang bakal kamu angkut ke skuad sebelum deadline? Coba tulis di kolom komentar ya, Lur!\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/uni",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261120_2051.jpg",
+   "facebook": "102254338861969_1168661955553060",
+   "instagram": "18360891973171925",
+   "dry_run": false,
+   "finished": "2026-11-20T20:54:35+07:00"
   }
  ],
  "news_used": [
@@ -2434,5 +2483,5 @@
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "merah"
+ "last_theme": "biru"
 }
