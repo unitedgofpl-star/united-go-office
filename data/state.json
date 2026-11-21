@@ -1,6 +1,6 @@
 {
- "post_count": 208,
- "cta_idx": 197,
+ "post_count": 209,
+ "cta_idx": 198,
  "log": [
   {
    "date": "20261007_2106",
@@ -1254,64 +1254,18 @@
    "facebook": "102254338861969_1168931002192822",
    "instagram": "17982627141130352",
    "dry_run": false
+  },
+  {
+   "date": "20261121_1508",
+   "kind": "mu_news",
+   "title": "Cost of Man Utd hiring and firing managers nears",
+   "facebook": "102254338861969_1169439178808671",
+   "instagram": "18135788365809323",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261117_0423_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-17T04:23:44+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 04:23 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-17T04:23:44+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW11: 324 pemain, 10 laga, 2 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-17T04:23:45+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Pochettino Incar Pemain Kenalan?\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-17T04:27:07+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "4 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-17T04:27:12+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-11-17T04:27:12+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
-     "ok": false,
-     "t": "2026-11-17T04:27:12+07:00"
-    }
-   ],
-   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
-   "gw": 11,
-   "title": "Pochettino Incar Pemain Kenalan?",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo, Faithful! Ada rumor baru nih seputar pergerakan transfer Manchester United kedepan. Kabarnya, Mauricio Pochettino bakal ngasih perhatian khusus ke pemain-pemain yang udah dia kenal baik buat diboyong. Kira-kira bakal ada pemain Amerika Serikat yang merapat gak ya? Coba tulis pendapat kalian di kolom komentar, Reds! 👇\n\n📰 Sumber: feeds.bbci.co.uk\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #unit",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 4,
-   "cover": "covers/20261117_0423.jpg",
-   "finished": "2026-11-17T04:27:13+07:00"
-  },
   {
    "id": "20261117_1142_mu_news",
    "task": "post",
@@ -2445,10 +2399,72 @@
    "instagram": "17982627141130352",
    "dry_run": false,
    "finished": "2026-11-21T02:32:13+07:00"
+  },
+  {
+   "id": "20261121_1508_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-21T15:08:49+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:08 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-21T15:08:49+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW11: 332 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-11-21T15:08:51+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Cost of Man Utd hiring and firing managers nears\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-11-21T15:12:27+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-21T15:23:58+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-11-21T15:23:58+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-21T15:24:51+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-11-21T15:24:56+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 11,
+   "title": "Cost of Man Utd hiring and firing managers nears",
+   "llm": "gemini-flash-latest",
+   "caption": "Update dari Old Trafford, Reds! 🔴\n\nGimana pendapat kalian, Reds? 🔴\n\nTag teman satu mini-league kamu biar nggak ketinggalan 👀\n\n📰 Sumber: feeds.bbci.co.uk\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #MUFCNews #OldTrafford",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261121_1508.jpg",
+   "facebook": "102254338861969_1169439178808671",
+   "instagram": "18135788365809323",
+   "dry_run": false,
+   "finished": "2026-11-21T15:24:56+07:00"
   }
  ],
  "news_used": [
-  "Has Martinez become a liability for Man Utd?",
   "Are Manchester United really at risk of a relegation scrap?",
   "Chelsea beat 10-man Man Utd to pile more pressure on Carrick",
   "What questions face Man Utd after Chelsea defeat?",
@@ -2507,12 +2523,13 @@
   "Culture, defence, Fernandes - Pochettino's priorities at Man Utd",
   "Liverpool and Man Utd fans give very 'ambitious' predictions",
   "Man Utd fan criticism has gone too far at times - Berrada",
-  "'We are animals of the grass' - Pochettino missed club football"
+  "'We are animals of the grass' - Pochettino missed club football",
+  "Cost of Man Utd hiring and firing managers nears £100m"
  ],
  "weights": {
   "mu_news": 1.67,
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "merah"
+ "last_theme": "biru"
 }
