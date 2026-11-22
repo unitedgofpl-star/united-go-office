@@ -1,6 +1,6 @@
 {
- "post_count": 212,
- "cta_idx": 201,
+ "post_count": 213,
+ "cta_idx": 202,
  "log": [
   {
    "date": "20261007_2106",
@@ -1286,68 +1286,18 @@
    "facebook": "102254338861969_1169932352092687",
    "instagram": "18106434230035699",
    "dry_run": false
+  },
+  {
+   "date": "20261122_1453",
+   "kind": "mu_news",
+   "title": "Ujian Pertama Pochettino di MU",
+   "facebook": "102254338861969_1170453958707193",
+   "instagram": "18160933006524027",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261117_2105_mu_news",
-   "task": "draft",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-17T21:05:28+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 21:05 WIB: Kabar MU — topik: topik tentang Cristiano Ronaldo",
-     "ok": true,
-     "t": "2026-11-17T21:05:28+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW11: 323 pemain, 10 laga, 2 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-17T21:05:30+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Welcome Coach Poch!\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-17T21:07:56+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, poster tipografi)",
-     "ok": true,
-     "t": "2026-11-17T21:08:33+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-11-17T21:08:33+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Draft disimpan, menunggu persetujuan admin",
-     "ok": true,
-     "t": "2026-11-17T21:08:33+07:00"
-    }
-   ],
-   "error": null,
-   "topic": "topik tentang Cristiano Ronaldo",
-   "gw": 11,
-   "title": "Welcome Coach Poch!",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, gebrakan baru nih dari Old Trafford! 🚨 Mauricio Pochettino resmi ninggalin kursi pelatih Timnas Amerika Serikat buat nangkring jadi manajer anyar Manchester United sampai 2029. Pelatih asal Argentina ini bakal langsung dihadapkan sama ujian super berat bertandang ke Anfield lawan Liverpool akhir pekan ini. Gimana nih pendapat kalian, guys, bakal tokcer gak nih racikan taktik Coach Poch di Premier League? Coba komen di bawah ya!\n\n📰 Sumber: feeds.bbci.co.uk\n\n📩 Kerja sama / endorse? DM atau ",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261117_2105.jpg",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true,
-   "finished": "2026-11-17T21:08:36+07:00"
-  },
   {
    "id": "20261117_2129_mu_news",
    "kind": "mu_news",
@@ -2489,10 +2439,72 @@
    "instagram": "18106434230035699",
    "dry_run": false,
    "finished": "2026-11-22T01:30:35+07:00"
+  },
+  {
+   "id": "20261122_1453_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-22T14:53:50+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 14:53 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-22T14:53:50+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW12: 330 pemain, 10 laga, 6 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-11-22T14:53:51+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Ujian Pertama Pochettino di MU\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-22T14:54:31+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-22T14:55:18+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-11-22T14:55:18+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-22T14:56:17+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-11-22T14:56:23+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 12,
+   "title": "Ujian Pertama Pochettino di MU",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Wah, ujian pertama Mauricio Pochettino langsung bertandang ke markas Liverpool, Red Devils! Menurut pengamat Tony Pulis, mepetnya waktu latihan bikin sang pelatih harus gerak cepat buat ngebangun kekompakan tim dan mentalitas 'kita melawan dunia' di ruang ganti. Tantangan berat tapi seru nih buat awal era baru. Kalau kalian sendiri, optimis gak nih MU bakal curi poin di Anfield akhir pekan ini?\n\n📰 Sumber: feeds.bbci.co.uk\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium Uni",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261122_1453.jpg",
+   "facebook": "102254338861969_1170453958707193",
+   "instagram": "18160933006524027",
+   "dry_run": false,
+   "finished": "2026-11-22T14:56:23+07:00"
   }
  ],
  "news_used": [
-  "What questions face Man Utd after Chelsea defeat?",
   "Martinez's 'inexplicable' 83 seconds cost Man Utd and Carrick",
   "Manchester United’s capitulation at Chelsea paints picture of a club that barely",
   "'I don't know how Michael Carrick survives this'",
@@ -2551,12 +2563,13 @@
   "'We are animals of the grass' - Pochettino missed club football",
   "Cost of Man Utd hiring and firing managers nears £100m",
   "Rio Ferdinand: Anfield is a cauldron for United",
-  "'That's not just about Arteta, Klopp or Pep' - Ferdinand on Man Utd public outbu"
+  "'That's not just about Arteta, Klopp or Pep' - Ferdinand on Man Utd public outbu",
+  "'He will see what Man Utd are made of' - Pulis on Pochettino's first game"
  ],
  "weights": {
   "mu_news": 1.67,
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "hitam_emas"
+ "last_theme": "biru"
 }
