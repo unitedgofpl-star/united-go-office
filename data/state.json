@@ -1,6 +1,6 @@
 {
- "post_count": 215,
- "cta_idx": 204,
+ "post_count": 216,
+ "cta_idx": 205,
  "log": [
   {
    "date": "20261007_2106",
@@ -1299,69 +1299,6 @@
  "replied": [],
  "runs": [
   {
-   "id": "20261118_0311_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-18T03:11:40+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 03:11 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-18T03:11:40+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW11: 323 pemain, 10 laga, 2 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-18T03:11:41+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"JJ Gabriel Resmi Pamit\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-18T03:14:47+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-18T03:14:51+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-11-18T03:14:51+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-18T03:15:55+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-18T03:16:00+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 11,
-   "title": "JJ Gabriel Resmi Pamit",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, ada kabar kurang enak nih, Red Devils! Wonderkid akademi kita, JJ Gabriel, resmi bikin video perpisahan dan bakal segera merapat ke Real Madrid. Padahal, dia sempat jadi salah satu bintang masa depan yang bersinar banget di kelompok umur. Kehilangan pemain potensial emang selalu bikin nyesek, tapi ya mau gimana lagi kalau mimpinya udah ke lain hati. Gimana tanggapan kalian, Reds, soal keputusan cabut si wonderkid ini?\n\n📰 Sumber: feeds.bbci.co.uk\n\n💎 Mau tips FPL eksklusif + chip strategy t",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261118_0311.jpg",
-   "facebook": "102254338861969_1165990325820223",
-   "instagram": "18087066563650758",
-   "dry_run": false,
-   "finished": "2026-11-18T03:16:00+07:00"
-  },
-  {
    "id": "20261118_1522_mu_news",
    "task": "post",
    "kind": "mu_news",
@@ -2503,10 +2440,63 @@
    "slides": 5,
    "cover": "covers/20261122_2354.jpg",
    "finished": "2026-11-22T23:56:05+07:00"
+  },
+  {
+   "id": "20261123_0148_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-23T01:48:42+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 01:48 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-23T01:48:42+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW12: 332 pemain, 10 laga, 7 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-11-23T01:48:43+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Yoro sees red as Ngumoha shines - Liverpool v Ma\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-11-23T01:50:39+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-23T01:52:06+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-11-23T01:52:06+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
+     "ok": false,
+     "t": "2026-11-23T01:52:07+07:00"
+    }
+   ],
+   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
+   "gw": 12,
+   "title": "Yoro sees red as Ngumoha shines - Liverpool v Ma",
+   "llm": "gemini-flash-latest",
+   "caption": "Rangkuman cepat seputar Manchester United 🔴⚪\n\nGimana pendapat kalian, Reds? 🔴\n\nSetuju atau ada pilihan lain? Komen di bawah! 💬\n\n📰 Sumber: feeds.bbci.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #MUFCNews #OldTrafford",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261123_0148.jpg",
+   "finished": "2026-11-23T01:52:08+07:00"
   }
  ],
  "news_used": [
-  "Manchester United’s capitulation at Chelsea paints picture of a club that barely",
   "'I don't know how Michael Carrick survives this'",
   "Carrick says there are 'no issues' with captain Fernandes",
   "Rogers shines, 3/10 for sent-off Martinez - player ratings for Chelsea v Man Utd",
@@ -2565,12 +2555,13 @@
   "Rio Ferdinand: Anfield is a cauldron for United",
   "'That's not just about Arteta, Klopp or Pep' - Ferdinand on Man Utd public outbu",
   "'He will see what Man Utd are made of' - Pulis on Pochettino's first game",
-  "Which three players will thrive the most under Pochettino?"
+  "Which three players will thrive the most under Pochettino?",
+  "Yoro sees red as Ngumoha shines - Liverpool v Man Utd player ratings"
  ],
  "weights": {
   "mu_news": 1.67,
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "biru"
+ "last_theme": "hitam_emas"
 }
