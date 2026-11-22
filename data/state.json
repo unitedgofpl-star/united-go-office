@@ -1,6 +1,6 @@
 {
- "post_count": 213,
- "cta_idx": 202,
+ "post_count": 214,
+ "cta_idx": 203,
  "log": [
   {
    "date": "20261007_2106",
@@ -1299,50 +1299,6 @@
  "replied": [],
  "runs": [
   {
-   "id": "20261117_2129_mu_news",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "title": "Welcome Coach Poch!",
-   "gw": 11,
-   "topic": "topik tentang Cristiano Ronaldo",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "headings": [
-    "Poch Jadi Pelatih MU!",
-    "Saran Buat Pep Guardiola",
-    "Ujian Perdana di Anfield"
-   ],
-   "task": "post",
-   "started": "2026-11-17T21:29:14+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Draft disetujui: Welcome Coach Poch!",
-     "ok": true,
-     "t": "2026-11-17T21:29:14+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Draft terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-17T21:30:07+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-17T21:30:12+07:00"
-    }
-   ],
-   "error": null,
-   "caption": "Waduh, gebrakan baru nih dari Old Trafford! 🚨 Mauricio Pochettino resmi ninggalin kursi pelatih Timnas Amerika Serikat buat nangkring jadi manajer anyar Manchester United sampai 2029. Pelatih asal Argentina ini bakal langsung dihadapkan sama ujian super berat bertandang ke Anfield lawan Liverpool akhir pekan ini. Gimana nih pendapat kalian, guys, bakal tokcer gak nih racikan taktik Coach Poch di Premier League? Coba komen di bawah ya!\n\n📰 Sumber: feeds.bbci.co.uk\n\n📩 Kerja sama / endorse? DM atau ",
-   "facebook": "102254338861969_1165727639179825",
-   "instagram": "17913151605581062",
-   "dry_run": false,
-   "cover": "covers/20261117_2129.jpg",
-   "finished": "2026-11-17T21:30:12+07:00"
-  },
-  {
    "id": "20261118_0110_mu_news",
    "task": "post",
    "kind": "mu_news",
@@ -2502,6 +2458,60 @@
    "instagram": "18160933006524027",
    "dry_run": false,
    "finished": "2026-11-22T14:56:23+07:00"
+  },
+  {
+   "id": "20261122_1958_price_watch",
+   "task": "post",
+   "kind": "price_watch",
+   "label": "Price Watch",
+   "started": "2026-11-22T19:58:03+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:58 WIB: Price Watch",
+     "ok": true,
+     "t": "2026-11-22T19:58:03+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW12: 330 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-11-22T19:58:03+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Bursa Transfer FPL\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-22T20:02:59+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, poster tipografi)",
+     "ok": true,
+     "t": "2026-11-22T20:03:02+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-11-22T20:03:02+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
+     "ok": false,
+     "t": "2026-11-22T20:03:02+07:00"
+    }
+   ],
+   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
+   "gw": 12,
+   "title": "Bursa Transfer FPL",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh,, Erling Haaland dan penggawa Manchester City lainnya malah banyak diobral sama para manajer FPL pekan ini, Boss! 🚨 Padahal harganya masih selangit. Di sisi lain, Evanilson lagi laris manis diburu buat ngangkat poin tim.\n\nKira-kira, robot City mau kamu tendang juga dari skuad atau masih disimpen nih? Coba komen di bawah strategi kalian!\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261122_1958.jpg",
+   "finished": "2026-11-22T20:03:03+07:00"
   }
  ],
  "news_used": [
@@ -2571,5 +2581,5 @@
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "biru"
+ "last_theme": "merah"
 }
