@@ -1,6 +1,6 @@
 {
- "post_count": 219,
- "cta_idx": 208,
+ "post_count": 220,
+ "cta_idx": 209,
  "log": [
   {
    "date": "20261007_2106",
@@ -1299,63 +1299,6 @@
  "replied": [],
  "runs": [
   {
-   "id": "20261119_0243_price_watch",
-   "task": "post",
-   "kind": "price_watch",
-   "label": "Price Watch",
-   "started": "2026-11-19T02:43:01+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 02:43 WIB: Price Watch",
-     "ok": true,
-     "t": "2026-11-19T02:43:01+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW11: 323 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-11-19T02:43:02+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Ganti Pemain FPL Sekarang\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-19T02:43:41+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, poster tipografi)",
-     "ok": true,
-     "t": "2026-11-19T02:43:43+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-11-19T02:43:43+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-19T02:44:49+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 11,
-   "title": "Ganti Pemain FPL Sekarang",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, skuad FPL kalian udah aman belum buat pekan ini? 🚨 Pasaran lagi liat banget nih performa para pemain. Si Jackson sama Van Hecke lagi laris manis diburu karena form-nya lagi ngeri, sementara Mbeumo dan Calvert-Lewin malah pada ditinggal karena lagi seret poin. Kalau kalian sendiri, tim penyerang sama belakangnya udah dirombak belum? Coba spill di kolom komentar, siapa pemain yang bakal kalian angkut minggu ini! 👇✨\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium Unite",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261119_0243.jpg",
-   "facebook": "102254338861969_1166913165727939",
-   "instagram": "18499497535107725",
-   "dry_run": false,
-   "finished": "2026-11-19T02:44:51+07:00"
-  },
-  {
    "id": "20261119_1535_mu_news",
    "task": "post",
    "kind": "mu_news",
@@ -2473,10 +2416,63 @@
    "slides": 5,
    "cover": "covers/20261124_0353.jpg",
    "finished": "2026-11-24T03:55:12+07:00"
+  },
+  {
+   "id": "20261124_0600_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-24T06:00:51+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:00 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-24T06:00:51+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW12: 331 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-11-24T06:00:52+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Poch Mulai Berat\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-24T06:03:14+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-24T06:04:18+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-11-24T06:04:18+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
+     "ok": false,
+     "t": "2026-11-24T06:04:19+07:00"
+    }
+   ],
+   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
+   "gw": 12,
+   "title": "Poch Mulai Berat",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Mental Setan Merah bener-bener diuji nih Red Devils! Masih di awal era Mauricio Pochettino, skuad kita udah harus ngerasain kekalahan pahit 4-0 di kandang Liverpool. Kobbie Mainoo juga udah jujur kalau tim lagi ada di titik terendah dan gak ada penyelamat dari luar, jadi mau gak mau harus berjuang bareng-bareng dari dalam. Gimana nih menurut kalian, apa solusi paling cepet buat keluar dari situasi sesulit ini?\n\n📰 Sumber: feeds.bbci.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — lin",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261124_0600.jpg",
+   "finished": "2026-11-24T06:04:19+07:00"
   }
  ],
  "news_used": [
-  "Rogers shines, 3/10 for sent-off Martinez - player ratings for Chelsea v Man Utd",
   "How talking about Man Utd's cycle of doom became an industry",
   "'Fully committed' Fernandes to remain Man Utd captain",
   "'I don't need any assurances'",
@@ -2535,12 +2531,13 @@
   "Which three players will thrive the most under Pochettino?",
   "Yoro sees red as Ngumoha shines - Liverpool v Man Utd player ratings",
   "One of football's most-hyped 16-year-olds - what next for JJ Gabriel?",
-  "Comm Cam - Liverpool thrash Manchester United"
+  "Comm Cam - Liverpool thrash Manchester United",
+  "'No-one's coming to save us' - but how can Man Utd save themselves?"
  ],
  "weights": {
   "mu_news": 1.67,
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "biru"
+ "last_theme": "hitam_emas"
 }
