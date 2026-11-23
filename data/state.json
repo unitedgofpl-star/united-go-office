@@ -1,6 +1,6 @@
 {
- "post_count": 217,
- "cta_idx": 206,
+ "post_count": 218,
+ "cta_idx": 207,
  "log": [
   {
    "date": "20261007_2106",
@@ -1299,63 +1299,6 @@
  "replied": [],
  "runs": [
   {
-   "id": "20261118_2036_fixture_preview",
-   "task": "post",
-   "kind": "fixture_preview",
-   "label": "Preview Fixture",
-   "started": "2026-11-18T20:36:29+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:36 WIB: Preview Fixture",
-     "ok": true,
-     "t": "2026-11-18T20:36:29+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW11: 323 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-11-18T20:36:29+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Preview Jadwal GW11 FPL\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-18T20:38:37+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, poster tipografi)",
-     "ok": true,
-     "t": "2026-11-18T20:38:40+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-11-18T20:38:40+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-18T20:39:35+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 11,
-   "title": "Preview Jadwal GW11 FPL",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo, Pejuang FPL UnitedGo! Gimana nih persiapan skuad kalian buat Gameweek 11? Deretan jadwal udah rilis, mulai dari yang relatif santai kayak City dan Villa, sampai duel sengit antara Newcastle lawan Arsenal yang tingkat kesulitannya lumayan tinggi. Pastikan udah cek kondisi pemain andalan kalian sebelum deadline, jangan sampai salah pasang kapten dan malah zonok ya! Coba drop di kolom komentar, siapa nih pemain yang bakal jadi kapten pilihan kalian pekan ini?\n\n📩 Kerja sama / endorse? DM atau ",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261118_2036.jpg",
-   "facebook": "102254338861969_1166649482420974",
-   "instagram": "18131654071914220",
-   "dry_run": false,
-   "finished": "2026-11-18T20:39:37+07:00"
-  },
-  {
    "id": "20261119_0052_mu_news",
    "task": "post",
    "kind": "mu_news",
@@ -2485,6 +2428,60 @@
    "slides": 5,
    "cover": "covers/20261123_1547.jpg",
    "finished": "2026-11-23T15:48:29+07:00"
+  },
+  {
+   "id": "20261123_2236_fpl_differential",
+   "task": "post",
+   "kind": "fpl_differential",
+   "label": "Differential FPL",
+   "started": "2026-11-23T22:36:00+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 22:36 WIB: Differential FPL",
+     "ok": true,
+     "t": "2026-11-23T22:36:00+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW12: 331 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-11-23T22:36:00+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Pemain Anti-Mainstream\" (cadangan)",
+     "ok": true,
+     "t": "2026-11-23T22:37:06+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "6 slide dirender (tema merah, poster tipografi)",
+     "ok": true,
+     "t": "2026-11-23T22:37:08+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-11-23T22:37:08+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
+     "ok": false,
+     "t": "2026-11-23T22:37:09+07:00"
+    }
+   ],
+   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
+   "gw": 12,
+   "title": "Pemain Anti-Mainstream",
+   "llm": "cadangan",
+   "caption": "Mau salip rival di mini-league? Kuncinya pemain yang JARANG dipakai orang 🕵️\n\n💎 Hill (BOU) — 4.0% owned, form 8.8\n💎 McBurnie (HUL) — 1.9% owned, form 8.8\n💎 Wirtz (LIV) — 8.7% owned, form 8.8\n💎 Roefs (SUN) — 2.0% owned, form 7.5\n\nTag teman satu mini-league kamu biar nggak ketinggalan 👀\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #FPL #FantasyPremierLeague #GW12",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 6,
+   "cover": "covers/20261123_2236.jpg",
+   "finished": "2026-11-23T22:37:09+07:00"
   }
  ],
  "news_used": [
@@ -2554,5 +2551,5 @@
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "biru"
+ "last_theme": "merah"
 }
