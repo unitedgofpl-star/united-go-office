@@ -1,6 +1,6 @@
 {
- "post_count": 216,
- "cta_idx": 205,
+ "post_count": 217,
+ "cta_idx": 206,
  "log": [
   {
    "date": "20261007_2106",
@@ -1299,69 +1299,6 @@
  "replied": [],
  "runs": [
   {
-   "id": "20261118_1522_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-18T15:22:46+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:22 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-18T15:22:46+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW11: 323 pemain, 10 laga, 2 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-18T15:22:47+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Bruno Fernandes Cetak Gol Cepat\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-11-18T15:23:48+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide dirender (tema hitam_emas, foto dari pemain)",
-     "ok": true,
-     "t": "2026-11-18T15:27:57+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-11-18T15:27:57+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-18T15:29:06+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-18T15:29:12+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 11,
-   "title": "Bruno Fernandes Cetak Gol Cepat",
-   "llm": "gemini-flash-latest",
-   "caption": "Kapten kita emang gak ada obatnya kalau lagi tugas negara, bray! Bruno Fernandes sukses cetak gol cepat buat Portugal saat bersua Wales di ajang Nations League, yang juga diwarnai gol kilat dari David Brooks. Naluri gol El Capitano jelas jadi angin segar buat kita semua di Old Trafford. Apalagi Michael Carrick juga sempat menegaskan kalau kepemimpinan Bruno di tim sama sekali aman dan nggak ada masalah. Semoga performa tajamnya ini nular terus pas balik berseragam United, ya! Gimana menurut kali",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 6,
-   "cover": "covers/20261118_1522.jpg",
-   "facebook": "102254338861969_1166424349110154",
-   "instagram": "18127657720906414",
-   "dry_run": false,
-   "finished": "2026-11-18T15:29:12+07:00"
-  },
-  {
    "id": "20261118_2036_fixture_preview",
    "task": "post",
    "kind": "fixture_preview",
@@ -2494,10 +2431,63 @@
    "slides": 5,
    "cover": "covers/20261123_0148.jpg",
    "finished": "2026-11-23T01:52:08+07:00"
+  },
+  {
+   "id": "20261123_1547_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-23T15:47:42+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:47 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-23T15:47:42+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW12: 332 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-11-23T15:47:43+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Wonderkid MU Pilih Madrid\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-23T15:48:20+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari pemain)",
+     "ok": true,
+     "t": "2026-11-23T15:48:29+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-11-23T15:48:29+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
+     "ok": false,
+     "t": "2026-11-23T15:48:29+07:00"
+    }
+   ],
+   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
+   "gw": 12,
+   "title": "Wonderkid MU Pilih Madrid",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Wah, ada berita hangat nih Reds soal wonderkid MU yang mendadak mutusin buat cabut! Padahal usianya baru aja menginjak 16 tahun dan sempat diprediksi bakal jadi pemain termuda yang debut di tim utama. Sekarang, arah tujuannya justru dikabarkan mendekat ke raksasa Spanyol, Real Madrid, demi mengejar mimpi besar mereka. Gimana nih pendapat kalian soal kepergian talenta muda satu ini? Coba tulis di komentar ya!\n\n📰 Sumber: feeds.bbci.co.uk\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Gr",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261123_1547.jpg",
+   "finished": "2026-11-23T15:48:29+07:00"
   }
  ],
  "news_used": [
-  "'I don't know how Michael Carrick survives this'",
   "Carrick says there are 'no issues' with captain Fernandes",
   "Rogers shines, 3/10 for sent-off Martinez - player ratings for Chelsea v Man Utd",
   "How talking about Man Utd's cycle of doom became an industry",
@@ -2556,12 +2546,13 @@
   "'That's not just about Arteta, Klopp or Pep' - Ferdinand on Man Utd public outbu",
   "'He will see what Man Utd are made of' - Pulis on Pochettino's first game",
   "Which three players will thrive the most under Pochettino?",
-  "Yoro sees red as Ngumoha shines - Liverpool v Man Utd player ratings"
+  "Yoro sees red as Ngumoha shines - Liverpool v Man Utd player ratings",
+  "One of football's most-hyped 16-year-olds - what next for JJ Gabriel?"
  ],
  "weights": {
   "mu_news": 1.67,
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "hitam_emas"
+ "last_theme": "biru"
 }
