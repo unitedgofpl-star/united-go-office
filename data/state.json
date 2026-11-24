@@ -1,6 +1,6 @@
 {
- "post_count": 220,
- "cta_idx": 209,
+ "post_count": 221,
+ "cta_idx": 210,
  "log": [
   {
    "date": "20261007_2106",
@@ -1294,73 +1294,18 @@
    "facebook": "102254338861969_1170453958707193",
    "instagram": "18160933006524027",
    "dry_run": false
+  },
+  {
+   "date": "20261124_0741",
+   "kind": "mu_news",
+   "title": "Bruno Tunda Kontrak Baru",
+   "facebook": null,
+   "instagram": null,
+   "dry_run": true
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261119_1535_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-19T15:35:06+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:35 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-19T15:35:06+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW11: 323 pemain, 10 laga, 7 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-19T15:35:08+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Big Six Makin Kaya Raya\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-11-19T15:39:11+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-19T15:51:20+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-11-19T15:51:20+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-19T15:52:33+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-19T15:52:39+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 11,
-   "title": "Big Six Makin Kaya Raya",
-   "llm": "gemini-flash-latest",
-   "caption": "Mau performa di lapangan lagi naik-turun, Manchester United dan geng Big Six terbukti tetap jadi mesin uang paling mengerikan di Inggris! \n\nKesenjangan finansial makin gak masuk akal, bro. Buktinya selisih pemasukan rata-rata Big Six dibanding klub mapan kayak Everton melesat dari £120 juta di musim 2009-10 jadi tembus £442 juta di 2024-25. Menurut pengamat Kieran Maguire, punya suporter di seluruh dunia bikin sponsor gak mikir panjang buat setor duit ratusan juta pound.\n\nKira-kira di masa depan",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261119_1535.jpg",
-   "facebook": "102254338861969_1167390295680226",
-   "instagram": "17919390954512769",
-   "dry_run": false,
-   "finished": "2026-11-19T15:52:39+07:00"
-  },
   {
    "id": "20261119_2102_fpl_captain",
    "task": "post",
@@ -2470,10 +2415,67 @@
    "slides": 5,
    "cover": "covers/20261124_0600.jpg",
    "finished": "2026-11-24T06:04:19+07:00"
+  },
+  {
+   "id": "20261124_0741_mu_news",
+   "task": "draft",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-24T07:41:45+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 07:41 WIB: Kabar MU — topik: Bruno Fernandes",
+     "ok": true,
+     "t": "2026-11-24T07:41:45+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW12: 331 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-11-24T07:41:47+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Bruno Tunda Kontrak Baru\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-24T07:42:56+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-24T07:44:49+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-11-24T07:44:49+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Draft disimpan, menunggu persetujuan admin",
+     "ok": true,
+     "t": "2026-11-24T07:44:49+07:00"
+    }
+   ],
+   "error": null,
+   "topic": "Bruno Fernandes",
+   "gw": 12,
+   "title": "Bruno Tunda Kontrak Baru",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo Reds! Kapten Bruno Fernandes buka suara soal status kontraknya nih di Old Trafford. Dia bilang pihak klub udah nawarin kontrak baru, tapi dia ngerasa waktunya belum pas buat ngobrolin itu sekarang. Bruno juga cerita kalau beberapa musim lalu dia sebenernya punya kesempatan buat gabung klub lain yang nawarin cuan lebih gede dan cuaca lebih hangat, tapi kecintaannya ke United bikin dia tetep bertahan. Gimana nih, Reds, setuju kan kalau kapten kita emang loyal banget? Coba tulis pendapat kalia",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261124_0741.jpg",
+   "facebook": null,
+   "instagram": null,
+   "dry_run": true,
+   "finished": "2026-11-24T07:44:52+07:00"
   }
  ],
  "news_used": [
-  "How talking about Man Utd's cycle of doom became an industry",
   "'Fully committed' Fernandes to remain Man Utd captain",
   "'I don't need any assurances'",
   "Sometimes managers need sacking for own good - Neville",
@@ -2532,12 +2534,13 @@
   "Yoro sees red as Ngumoha shines - Liverpool v Man Utd player ratings",
   "One of football's most-hyped 16-year-olds - what next for JJ Gabriel?",
   "Comm Cam - Liverpool thrash Manchester United",
-  "'No-one's coming to save us' - but how can Man Utd save themselves?"
+  "'No-one's coming to save us' - but how can Man Utd save themselves?",
+  "'Not the right time' - Fernandes pauses Man Utd contract talks"
  ],
  "weights": {
   "mu_news": 1.67,
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "hitam_emas"
+ "last_theme": "biru"
 }
