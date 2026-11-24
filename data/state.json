@@ -1,6 +1,6 @@
 {
- "post_count": 225,
- "cta_idx": 214,
+ "post_count": 226,
+ "cta_idx": 215,
  "log": [
   {
    "date": "20261007_2106",
@@ -1315,69 +1315,6 @@
  "replied": [],
  "runs": [
   {
-   "id": "20261121_0033_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-21T00:33:25+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 00:33 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-21T00:33:25+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW11: 332 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-21T00:33:26+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Kritik Petinggi MU Kelewat Batas\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-21T00:34:31+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-21T00:37:41+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-11-21T00:37:41+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-21T00:39:00+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-21T00:39:06+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 11,
-   "title": "Kritik Petinggi MU Kelewat Batas",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo Red Devils! Petinggi MU, Omar Berrada, akhirnya buka suara soal gelombang kritik keras dari suporter belakangan ini. Menurutnya, wajar kalau fans kecewa karena posisi klub lagi di bawah, tapi ada juga kritik yang dinilai sudah melewati batas. Tantangan berat lagi dihadapi manajemen di tengah ramainya sorotan soal strategi klub. Gimana nih tanggapan kalian, Red Devils?\n\n📰 Sumber: feeds.bbci.co.uk\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedG",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261121_0033.jpg",
-   "facebook": "102254338861969_1168847705534485",
-   "instagram": "18122390656770381",
-   "dry_run": false,
-   "finished": "2026-11-21T00:39:06+07:00"
-  },
-  {
    "id": "20261121_0228_mu_news",
    "task": "post",
    "kind": "mu_news",
@@ -2438,10 +2375,63 @@
    "slides": 4,
    "cover": "covers/20261125_0257.jpg",
    "finished": "2026-11-25T02:59:19+07:00"
+  },
+  {
+   "id": "20261125_0440_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-25T04:40:56+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 04:40 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-25T04:40:56+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW12: 333 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-11-25T04:40:57+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Pochettino Protes Keras Keputusan VAR\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-25T04:42:53+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-25T04:43:08+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-11-25T04:43:08+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Gagal: Graph API 102254338861969/photos: 403 {\"error\":{\"message\":\"(#200) Unpublished posts must be posted to a page as the page itself.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AUMHYhPffBL84iRYzIB9Jgu\"}}",
+     "ok": false,
+     "t": "2026-11-25T04:43:09+07:00"
+    }
+   ],
+   "error": "Graph API 102254338861969/photos: 403 {\"error\":{\"message\":\"(#200) Unpublished posts must be posted to a page as the page itself.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AUMHYhPffBL84iRYzIB9Jgu\"}}",
+   "gw": 12,
+   "title": "Pochettino Protes Keras Keputusan VAR",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Parah banget sih ini, Setali tiga uang sama kejadian sebelumnya, MU lagi-lagi dirugikan keputusan VAR yang gak masuk akal! Leny Yoro sempat dikartu merah, tapi akhirnya dibatalkan FA karena emang terbukti salah. Bikin Emosi kan? Menurut kalian, wasit Liga Inggris sengaja atau emang kurang teliti nih?\n\n📰 Sumber: feeds.bbci.co.uk\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #mufc #unitedgo ",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261125_0440.jpg",
+   "finished": "2026-11-25T04:43:09+07:00"
   }
  ],
  "news_used": [
-  "Carrick says it's 'crazy' but he's looking forward to Roma game",
   "Carrick 'looking forward' to Roma game despite struggles",
   "Fernandes critical of media 'lies' about Carrick relationship",
   "Real Madrid confident of signing Man Utd's Gabriel",
@@ -2500,12 +2490,13 @@
   "'Not the right time' - Fernandes pauses Man Utd contract talks",
   "What is the root cause of Man Utd’s poor defence?",
   "Was Isak denied a goalscoring opportunity?",
-  "Why was Yoro's red card overturned?"
+  "Why was Yoro's red card overturned?",
+  "Pochettino leads Man Utd fury at Yoro red card ruling"
  ],
  "weights": {
   "mu_news": 1.67,
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
