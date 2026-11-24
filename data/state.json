@@ -1,6 +1,6 @@
 {
- "post_count": 224,
- "cta_idx": 213,
+ "post_count": 225,
+ "cta_idx": 214,
  "log": [
   {
    "date": "20261007_2106",
@@ -1315,63 +1315,6 @@
  "replied": [],
  "runs": [
   {
-   "id": "20261120_2051_fpl_differential",
-   "task": "post",
-   "kind": "fpl_differential",
-   "label": "Differential FPL",
-   "started": "2026-11-20T20:51:24+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:51 WIB: Differential FPL",
-     "ok": true,
-     "t": "2026-11-20T20:51:24+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW11: 324 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-11-20T20:51:24+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Pemain Differential GW11\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-20T20:53:32+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, poster tipografi)",
-     "ok": true,
-     "t": "2026-11-20T20:53:35+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-11-20T20:53:35+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-20T20:54:32+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 11,
-   "title": "Pemain Differential GW11",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Mager pakai pemain pasaran di FPL? Nih, admin kasih rekomendasi differential dengan kepemilikan di bawah 10% buat GW11! Dari McBurnie sampai Le Fee, semuanya punya modal form 7.3 yang lumayan panas buat mendongkrak rank kamu. Walau beberapa ketemu lawan agak berat, potensi poinnya tetep menarik buat dicoba. Siapa nih yang bakal kamu angkut ke skuad sebelum deadline? Coba tulis di kolom komentar ya, Lur!\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/uni",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261120_2051.jpg",
-   "facebook": "102254338861969_1168661955553060",
-   "instagram": "18360891973171925",
-   "dry_run": false,
-   "finished": "2026-11-20T20:54:35+07:00"
-  },
-  {
    "id": "20261121_0033_mu_news",
    "task": "post",
    "kind": "mu_news",
@@ -2441,10 +2384,63 @@
    "slides": 7,
    "cover": "covers/20261124_2227.jpg",
    "finished": "2026-11-24T22:29:13+07:00"
+  },
+  {
+   "id": "20261125_0257_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-25T02:57:56+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 02:57 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-25T02:57:56+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW12: 332 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-11-25T02:57:57+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"KARTU MERAH YORO DIBATALKAN\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-25T02:58:53+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "4 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-25T02:59:17+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-11-25T02:59:17+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Gagal: Graph API 102254338861969/photos: 403 {\"error\":{\"message\":\"(#200) Unpublished posts must be posted to a page as the page itself.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"Al6XVstT0RRYrkS4ktjsbk-\"}}",
+     "ok": false,
+     "t": "2026-11-25T02:59:18+07:00"
+    }
+   ],
+   "error": "Graph API 102254338861969/photos: 403 {\"error\":{\"message\":\"(#200) Unpublished posts must be posted to a page as the page itself.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"Al6XVstT0RRYrkS4ktjsbk-\"}}",
+   "gw": 12,
+   "title": "KARTU MERAH YORO DIBATALKAN",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Ada kabar seputar Leny Yoro nih, pendukung Setan Merah! Kartu merah yang sempat dia terima pas lawan Liverpool akhirnya resmi dibatalkan. Tapi, kepala wasit Howard Webb ternyata tetap ngerasa kalau keputusan awal buat ngusir bek kita itu udah bener. Wah, gimana nih menurut kalian soal keputusan ini? Coba komen di bawah ya!\n\n📰 Sumber: feeds.bbci.co.uk\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterU",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 4,
+   "cover": "covers/20261125_0257.jpg",
+   "finished": "2026-11-25T02:59:19+07:00"
   }
  ],
  "news_used": [
-  "Sometimes managers need sacking for own good - Neville",
   "Carrick says it's 'crazy' but he's looking forward to Roma game",
   "Carrick 'looking forward' to Roma game despite struggles",
   "Fernandes critical of media 'lies' about Carrick relationship",
@@ -2503,12 +2499,13 @@
   "'No-one's coming to save us' - but how can Man Utd save themselves?",
   "'Not the right time' - Fernandes pauses Man Utd contract talks",
   "What is the root cause of Man Utd’s poor defence?",
-  "Was Isak denied a goalscoring opportunity?"
+  "Was Isak denied a goalscoring opportunity?",
+  "Why was Yoro's red card overturned?"
  ],
  "weights": {
   "mu_news": 1.67,
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "hitam_emas"
+ "last_theme": "merah"
 }
