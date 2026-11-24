@@ -1,6 +1,6 @@
 {
- "post_count": 222,
- "cta_idx": 211,
+ "post_count": 223,
+ "cta_idx": 212,
  "log": [
   {
    "date": "20261007_2106",
@@ -1315,63 +1315,6 @@
  "replied": [],
  "runs": [
   {
-   "id": "20261120_0243_promo_tool",
-   "task": "post",
-   "kind": "promo_tool",
-   "label": "Promo FPL Squad Hack",
-   "started": "2026-11-20T02:43:19+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 02:43 WIB: Promo FPL Squad Hack",
-     "ok": true,
-     "t": "2026-11-20T02:43:19+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW11: 323 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-11-20T02:43:19+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Cek Skuad FPL Gratis\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-20T02:45:31+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, poster tipografi)",
-     "ok": true,
-     "t": "2026-11-20T02:45:33+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-11-20T02:45:33+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-20T02:46:25+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 11,
-   "title": "Cek Skuad FPL Gratis",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Pusing tiap deadline FPL karena poin stuck di situ-situ aja? Tenang, Red Devils! Sekarang kalian bisa pakai tool 'FPL Squad Hack' secara gratis buat ngecek rating skuad, dapet rekomendasi transfer akurat, sampai strategi chip paling pas buat ngejar rank tinggi. Pas banget buat kalian yang pengen ngebut di mini league bareng temen-temen. Langsung cek link di bio kita ya! Kalau kalian, siapa nih pemain yang bakal jadi kapten minggu ini?\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link d",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261120_0243.jpg",
-   "facebook": "102254338861969_1167895312296391",
-   "instagram": "17937431112142473",
-   "dry_run": false,
-   "finished": "2026-11-20T02:46:27+07:00"
-  },
-  {
    "id": "20261120_1517_mu_news",
    "task": "post",
    "kind": "mu_news",
@@ -2453,10 +2396,63 @@
    "instagram": null,
    "dry_run": true,
    "finished": "2026-11-24T08:23:22+07:00"
+  },
+  {
+   "id": "20261124_1746_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-24T17:46:38+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 17:46 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-24T17:46:38+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW12: 332 pemain, 10 laga, 7 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-11-24T17:46:39+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Kartu Merah Leny Yoro\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-24T17:48:43+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-24T17:50:16+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-11-24T17:50:16+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Gagal: Graph API 102254338861969/photos: 403 {\"error\":{\"message\":\"(#200) Unpublished posts must be posted to a page as the page itself.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AWrNX4JCgs1EDO0kCwsFOkC\"}}",
+     "ok": false,
+     "t": "2026-11-24T17:50:16+07:00"
+    }
+   ],
+   "error": "Graph API 102254338861969/photos: 403 {\"error\":{\"message\":\"(#200) Unpublished posts must be posted to a page as the page itself.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AWrNX4JCgs1EDO0kCwsFOkC\"}}",
+   "gw": 12,
+   "title": "Kartu Merah Leny Yoro",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo Reds! Ada pembahasan menarik nih soal insiden kartu merah Leny Yoro waktu bertandang ke markas Liverpool. Selain itu, Rio Ferdinand juga nyorot gimana atmosfer stadion yang terkenal angker buat skuad kita. Gimana nih tanggapan kalian soal jalannya laga kemarin? Coba komen di bawah ya!\n\n📰 Sumber: feeds.bbci.co.uk\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #mufc #manchesterunited #unitedgo #liga",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261124_1746.jpg",
+   "finished": "2026-11-24T17:50:17+07:00"
   }
  ],
  "news_used": [
-  "'I don't need any assurances'",
   "Sometimes managers need sacking for own good - Neville",
   "Carrick says it's 'crazy' but he's looking forward to Roma game",
   "Carrick 'looking forward' to Roma game despite struggles",
@@ -2515,12 +2511,13 @@
   "Comm Cam - Liverpool thrash Manchester United",
   "'No-one's coming to save us' - but how can Man Utd save themselves?",
   "'Not the right time' - Fernandes pauses Man Utd contract talks",
-  "What is the root cause of Man Utd’s poor defence?"
+  "What is the root cause of Man Utd’s poor defence?",
+  "Was Isak denied a goalscoring opportunity?"
  ],
  "weights": {
   "mu_news": 1.67,
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "hitam_emas"
+ "last_theme": "merah"
 }
