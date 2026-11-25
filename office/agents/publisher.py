@@ -22,10 +22,11 @@ G = f"https://graph.facebook.com/{GV}"
 class Publisher:
     def __init__(self, cfg: dict):
         self.cfg = cfg
-        self.token = os.getenv("META_PAGE_TOKEN")
-        self.page = os.getenv("META_PAGE_ID")
-        self.ig = os.getenv("META_IG_USER_ID")
-        self.dry = not (self.token and self.page)
+        from office.meta_token import clean, page_token
+        self.page = clean(os.getenv("META_PAGE_ID"))
+        self.ig = clean(os.getenv("META_IG_USER_ID"))
+        self.dry = not (os.getenv("META_PAGE_TOKEN") and self.page)
+        self.token = None if self.dry else page_token(os.getenv("META_PAGE_TOKEN"), self.page)
         if self.dry:
             print("[publisher] Token Meta belum ada → MODE DRAFT (tidak memposting)")
 

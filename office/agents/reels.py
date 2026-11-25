@@ -707,7 +707,8 @@ def build_caption(script: dict, cfg: dict) -> str:
 # ---------------------------------------------------------------- 6. posting
 class ReelsPublisher:
     def __init__(self):
-        self.token = os.getenv("META_PAGE_TOKEN")
+        from office.meta_token import page_token
+        self.token = page_token(os.getenv("META_PAGE_TOKEN"), os.getenv("META_PAGE_ID")) or None
         self.page = os.getenv("META_PAGE_ID")
         self.ig = os.getenv("META_IG_USER_ID")
         self.dry = not (self.token and self.page)

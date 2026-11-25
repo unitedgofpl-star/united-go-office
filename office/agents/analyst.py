@@ -16,7 +16,8 @@ REPORT = Path(__file__).resolve().parents[2] / "output" / "laporan_mingguan.md"
 class Analyst:
     def __init__(self, state: dict):
         self.state = state
-        self.token = os.getenv("META_PAGE_TOKEN")
+        from office.meta_token import page_token
+        self.token = page_token(os.getenv("META_PAGE_TOKEN"), os.getenv("META_PAGE_ID")) or None
 
     def _metrics(self, media_id: str) -> dict | None:
         base = f"https://graph.facebook.com/{GV}/{media_id}"
