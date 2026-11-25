@@ -9,7 +9,8 @@
   "Even international rugby stars get starstruck!",
   "Pochettino's first Man Utd training session filmed by drone operator",
   "Man Utd fan criticism has gone too far at times - Berrada",
-  "Rio Ferdinand: Anfield is a cauldron for United"
+  "Rio Ferdinand: Anfield is a cauldron for United",
+  "'We need to start winning games' before any new contract talks"
  ],
  "log": [
   {
@@ -83,6 +84,12 @@
    "instagram": "https://www.instagram.com/reel/DgA0syeherS/",
    "facebook": "https://www.facebook.com/reel/2743503186099151",
    "dry_run": false
+  },
+  {
+   "date": "20261125_2105",
+   "judul": "Tolak Kontrak Baru Demi MU!",
+   "detik": 32,
+   "draft": true
   }
  ]
 }
