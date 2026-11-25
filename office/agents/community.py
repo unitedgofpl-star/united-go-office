@@ -16,7 +16,8 @@ MAX_REPLIES = int(os.getenv("MAX_REPLIES", "15"))
 class Community:
     def __init__(self, cfg: dict, state: dict):
         self.cfg, self.state = cfg, state
-        self.token = os.getenv("META_PAGE_TOKEN")
+        from office.meta_token import page_token
+        self.token = page_token(os.getenv("META_PAGE_TOKEN"), os.getenv("META_PAGE_ID")) or None
         self.ig = os.getenv("META_IG_USER_ID")
         self.state.setdefault("replied", [])
 
