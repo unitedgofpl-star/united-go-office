@@ -9,6 +9,12 @@ export type Media = {
   h?: number;
 };
 
+export type Team = { short: string; name: string; crest?: string | null; score?: number | null };
+
+export type Card =
+  | { type: "skor"; label: string; home: Team; away: Team; info?: string }
+  | { type: "form"; title: string; rows: { home: Team; away: Team; res: "W" | "D" | "L" }[] };
+
 export type Scene = {
   kind: "hook" | "body" | "end";
   title: string;
@@ -16,12 +22,14 @@ export type Scene = {
   durMs: number;
   media: Media;
   credit?: string;
-  n?: number; // nomor adegan isi
+  n?: number | null; // nomor adegan isi
+  card?: Card | null;
 };
 
 export type ReelProps = {
   handle: string;
   chip: string;
+  headline?: string;
   scenes: Scene[];
   captions: Caption[];
   audio?: string | null;

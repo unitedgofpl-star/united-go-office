@@ -2,13 +2,13 @@
 name: United Go Reels
 
 on:
-  schedule:
-    - cron: "0 11 * * *"    # 18:00 WIB setiap hari → 1 reels berita MU
+  # Jadwal 3 video/hari (09:00, 17:30, 21:30 WIB) dijalankan tepat waktu oleh Cloudflare Worker (bot Telegram).
   workflow_dispatch:
     inputs:
       tugas: { description: "buat / posting / batal", default: "buat" }
       topik: { description: "topik khusus (opsional), mis. Mainoo", default: "" }
       mode:  { description: "kosong = ikut config · draft · langsung", default: "" }
+      ke:    { description: "video ke-1 (berita terbaru) · 2 (laga & data) · 3 (transfer & opini)", default: "1" }
 
 permissions:
   contents: write
@@ -54,9 +54,10 @@ jobs:
           IN_TUGAS: ${{ inputs.tugas }}
           IN_TOPIK: ${{ inputs.topik }}
           IN_MODE: ${{ inputs.mode }}
+          IN_KE: ${{ inputs.ke }}
         run: |
           T="${IN_TUGAS:-buat}"
-          python reels_run.py "$T" --topik "$IN_TOPIK" --mode "$IN_MODE"
+          python reels_run.py "$T" --topik "$IN_TOPIK" --mode "$IN_MODE" --ke "${IN_KE:-1}"
 
       - name: Simpan video (unduh di halaman ini)
         if: always()

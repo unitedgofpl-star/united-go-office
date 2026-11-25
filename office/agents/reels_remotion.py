@@ -55,7 +55,44 @@ def _clip(src: Path, dest: Path, seconds: float) -> dict:
     return {"type": "clip", "src": f"job/{dest.name}"}
 
 
-def render_remotion(plan: list, segs: list, audio: Path | None, music: Path | None, rc: dict, cfg: dict, out_dir: Path) -> dict | None:
+def _crest(url: str | None, job: Path, cache: dict) -> str | None:
+    if not url:
+        return None
+    if url in cache:
+        return cache[url]
+    try:
+        import requests
+        r = requests.get(url, timeout=20, headers={"User-Agent": "Mozilla/5.0"})
+        r.raise_for_status()
+        name = f"crest_{len(cache)}.png"
+        (job / name).write_bytes(r.content)
+        cache[url] = f"job/{name}"
+    except Exception as e:
+        print(f"[reza] logo klub gagal: {e}")
+        cache[url] = None
+    return cache[url]
+
+
+def _team(t: dict, job: Path, cache: dict) -> dict:
+    return {"short": t.get("short", ""), "name": t.get("name", ""), "score": t.get("score"), "crest": _crest(t.get("crest"), job, cache)}
+
+
+def _card(kind: str | None, match: dict | None, job: Path, cache: dict) -> dict | None:
+    if not kind or not match:
+        return None
+    if kind == "skor" and match.get("last"):
+        L = match["last"]
+        return {"type": "skor", "label": "FULL-TIME", "info": f"PREMIER LEAGUE · GW{L.get('gw') or ''}".strip(" ·"),
+                "home": _team(L["home"], job, cache), "away": _team(L["away"], job, cache)}
+    if kind == "form" and match.get("form"):
+        return {"type": "form", "title": f"{len(match['form'])} LAGA TERAKHIR",
+                "rows": [{"home": _team(r["home"], job, cache), "away": _team(r["away"], job, cache), "res": r["res"]}
+                         for r in match["form"]]}
+    return None
+
+
+def render_remotion(plan: list, segs: list, audio: Path | None, music: Path | None, rc: dict, cfg: dict, out_dir: Path,
+                    cards: list | None = None, match: dict | None = None, headline: str | None = None) -> dict | None:
     if not (RDIR / "package.json").exists():
         print("[reza] folder reels-remotion/ tidak ada → mesin cadangan")
         return None
@@ -66,7 +103,7 @@ def render_remotion(plan: list, segs: list, audio: Path | None, music: Path | No
     shutil.rmtree(job, ignore_errors=True)
     job.mkdir(parents=True)
 
-    scenes, faces = [], {}
+    scenes, faces, crests = [], {}, {}
     for i, (kind, m, title, seg, _seed) in enumerate(plan):
         media = {"type": "design"}
         if m and m.get("type") == "photo" and m.get("img") is not None:
@@ -81,7 +118,8 @@ def render_remotion(plan: list, segs: list, audio: Path | None, music: Path | No
                 print(f"[reza] klip {i} gagal diproses: {e}")
         scenes.append({"kind": kind, "title": title or "", "startMs": round(seg["start"] * 1000), "durMs": round(seg["dur"] * 1000),
                        "media": media, "credit": (m or {}).get("credit", "") if media["type"] != "design" else "",
-                       "n": i if kind == "body" else None})
+                       "n": i if kind == "body" else None,
+                       "card": _card((cards or [None] * len(plan))[i] if cards and i < len(cards) else None, match, job, crests)})
 
     captions = []
     for seg in segs:
@@ -96,7 +134,8 @@ def render_remotion(plan: list, segs: list, audio: Path | None, music: Path | No
     if music:
         shutil.copy(music, job / f"musik{Path(music).suffix}")
     total_ms = round(sum(s["dur"] for s in segs) * 1000)
-    props = {"handle": cfg["brand"]["handle"], "chip": (rc.get("chip") or "KABAR MU").upper(), "scenes": scenes,
+    props = {"handle": cfg["brand"]["handle"], "chip": (rc.get("chip") or "BERITA MU").upper(), "scenes": scenes,
+             "headline": (headline or "").strip()[:40],
              "captions": captions, "audio": "job/narasi.m4a" if audio else None,
              "music": f"job/musik{Path(music).suffix}" if music else None,
              "musicVolume": float(rc.get("musik_volume", 0.12)), "totalMs": total_ms}

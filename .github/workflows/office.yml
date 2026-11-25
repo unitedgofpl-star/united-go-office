@@ -3,21 +3,23 @@
 name: United Go Office
 
 on:
+  # JADWAL UTAMA dijalankan Cloudflare Worker (bot Telegram) tepat waktu, 8 konten/hari:
+  #   06:30 gambar · 09:00 video · 12:00 gambar · 15:30 gambar · 17:30 video · 19:00 gambar · 20:30 FPL · 21:30 video
+  # Cron GitHub di bawah hanya CADANGAN: otomatis dilewati bila Worker sudah aktif menjalankan jadwal.
   schedule:
-    - cron: "0 1 * * *"     # 08:00 WIB → slot 0 (berita MU)
-    - cron: "0 5 * * *"     # 12:00 WIB → slot 1
-    - cron: "0 9 * * *"     # 16:00 WIB → slot 2 (berita MU)
-    - cron: "0 12 * * *"    # 19:00 WIB → slot 3 (prime time)
-    - cron: "30 */3 * * *"  # tiap 3 jam → balas komentar
-    - cron: "0 2 * * 1"     # Senin 09:00 WIB → laporan Analyst
+    - cron: "0 1 * * *"     # cadangan slot 0
+    - cron: "0 5 * * *"     # cadangan slot 1
+    - cron: "0 12 * * *"    # cadangan slot 3
   workflow_dispatch:
     inputs:
       task: { description: "post / draft / publish / cancel / analyze / reply", default: "post" }
       kind: { description: "jenis konten (opsional)", default: "" }
       topic: { description: "topik/arahan khusus (opsional)", default: "" }
+      slot: { description: "nomor slot jadwal 0-4", default: "0" }
 
 permissions:
   contents: write
+  actions: read
 
 concurrency: united-go-office
 
@@ -39,31 +41,40 @@ jobs:
       MARKAS_REPO: ${{ vars.MARKAS_REPO }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12", cache: pip }
-      - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
-
       - name: Tentukan tugas
         id: t
         env:
           IN_TASK: ${{ inputs.task }}
           IN_KIND: ${{ inputs.kind }}
+          IN_SLOT: ${{ inputs.slot }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           S="${{ github.event.schedule }}"
           ARGS=""
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             T="$IN_TASK"
             [ -n "$IN_KIND" ] && ARGS="--kind $IN_KIND"
-          elif [ "$S" = "0 1 * * *" ];  then T=post; ARGS="--slot 0"
-          elif [ "$S" = "0 5 * * *" ];  then T=post; ARGS="--slot 1"
-          elif [ "$S" = "0 9 * * *" ];  then T=post; ARGS="--slot 2"
-          elif [ "$S" = "0 12 * * *" ]; then T=post; ARGS="--slot 3"
-          elif [ "$S" = "0 2 * * 1" ];  then T=analyze
-          else T=reply; fi
+            [ -n "$IN_SLOT" ] && ARGS="$ARGS --slot $IN_SLOT"
+          else
+            # cadangan: lewati bila Worker sudah memicu kerja dalam 8 jam terakhir
+            SINCE=$(date -u -d '8 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+            N=$(gh api "repos/${{ github.repository }}/actions/runs?event=workflow_dispatch&created=>$SINCE&per_page=1" --jq .total_count || echo 0)
+            if [ "$N" != "0" ]; then echo "Worker aktif → cron cadangan dilewati"; T=skip
+            elif [ "$S" = "0 1 * * *" ];  then T=post; ARGS="--slot 0"
+            elif [ "$S" = "0 5 * * *" ];  then T=post; ARGS="--slot 1"
+            else T=post; ARGS="--slot 3"; fi
+          fi
           echo "task=$T" >> "$GITHUB_OUTPUT"
           echo "args=$ARGS" >> "$GITHUB_OUTPUT"
 
+      - uses: actions/setup-python@v5
+        if: steps.t.outputs.task != 'skip'
+        with: { python-version: "3.12", cache: pip }
+      - if: steps.t.outputs.task != 'skip'
+        run: pip install -r requirements.txt   # browser: pakai Google Chrome bawaan runner (hemat ±1-2 menit)
+
       - name: Kerja
+        if: steps.t.outputs.task != 'skip'
         env:
           IN_TOPIC: ${{ inputs.topic }}
         run: python run.py ${{ steps.t.outputs.task }} ${{ steps.t.outputs.args }} --topic "$IN_TOPIC"

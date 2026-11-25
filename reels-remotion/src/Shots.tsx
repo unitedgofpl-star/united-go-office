@@ -1,0 +1,112 @@
+import { Video } from "@remotion/media";
+import React from "react";
+import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { INK, Media, RED } from "./types";
+
+// Gaya kanal berita bola: gambar penuh layar dengan POTONGAN CEPAT (±2 detik) —
+// close-up wajah → lebar → sedang, berganti mendadak, tiap potongan ada gerak pelan.
+const SHOT_SEC = 2.1;
+const FRAMING = [
+  { s: 1.6, label: "close" },
+  { s: 1.0, label: "wide" },
+  { s: 1.28, label: "mid" },
+];
+
+export const Shots: React.FC<{
+  media: Media;
+  kind: "hook" | "body" | "end";
+  seed: number;
+  hasCard?: "skor" | "form" | null;
+}> = ({ media, kind, seed, hasCard }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const shotFrames = Math.round(SHOT_SEC * fps);
+  const shot = Math.floor(frame / shotFrames);
+  const local = frame - shot * shotFrames;
+  const fr = FRAMING[(shot + seed) % FRAMING.length];
+  const drift = interpolate(local, [0, shotFrames], [0, 0.05], { extrapolateRight: "clamp" });
+  const dir = (shot + seed) % 2 ? 1 : -1;
+  const fx = media.x ?? 50;
+  const fy = media.y ?? 30;
+  // kartu skor menutupi bagian atas → foto digeser turun supaya wajah tetap terlihat
+  const push = hasCard === "skor" ? 300 : 0;
+  const end = kind === "end";
+
+  let content: React.ReactNode;
+  if (media.type === "photo" && media.src) {
+    const scale = (hasCard === "skor" ? Math.max(1.12, fr.s * 0.8) : fr.s) + drift;
+    content = (
+      <Img
+        src={staticFile(media.src)}
+        style={{
+          width: "100%",
+          height: "100%",
+          objectFit: "cover",
+          objectPosition: `${fx}% ${fy}%`,
+          transformOrigin: `${fx}% ${fy}%`,
+          scale: end ? 1.15 : scale,
+          translate: `${dir * local * 0.25}px ${push}px`,
+          filter: end ? "blur(24px) brightness(0.55)" : "contrast(1.08) saturate(1.12)",
+        }}
+      />
+    );
+  } else if (media.type === "clip" && media.src) {
+    const scale = (shot % 2 ? 1.2 : 1.0) + drift;
+    content = (
+      <AbsoluteFill style={{ filter: end ? "blur(20px) brightness(0.55)" : "contrast(1.08) saturate(1.15)" }}>
+        <Video
+          src={staticFile(media.src)}
+          muted
+          loop
+          objectFit="cover"
+          style={{ width: "100%", height: "100%", scale, translate: `0px ${push}px` }}
+        />
+      </AbsoluteFill>
+    );
+  } else {
+    content = <Plain seed={seed} />;
+  }
+
+  return (
+    <AbsoluteFill style={{ backgroundColor: INK, overflow: "hidden" }}>
+      {content}
+      {/* gradasi tipis: atas untuk logo, bawah untuk subtitle — wajah di tengah tetap terang */}
+      <AbsoluteFill
+        style={{
+          background:
+            "linear-gradient(180deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0) 14%, rgba(0,0,0,0) 52%, rgba(0,0,0,0.55) 72%, rgba(0,0,0,0.85) 100%)",
+        }}
+      />
+    </AbsoluteFill>
+  );
+};
+
+const Plain: React.FC<{ seed: number }> = ({ seed }) => {
+  const frame = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{ background: `linear-gradient(160deg, #8f0b12 0%, #2a0306 55%, ${INK} 100%)` }}>
+      <AbsoluteFill
+        style={{
+          background: "repeating-linear-gradient(115deg, rgba(255,255,255,0.05) 0 18px, transparent 18px 46px)",
+          translate: `${interpolate(frame, [0, 300], [0, 80 * (seed % 2 ? 1 : -1)])}px 0px`,
+        }}
+      />
+      <div
+        style={{
+          position: "absolute",
+          inset: 0,
+          display: "grid",
+          placeItems: "center",
+          fontFamily: "Anton",
+          fontSize: 260,
+          color: "transparent",
+          WebkitTextStroke: "4px rgba(255,255,255,0.12)",
+          rotate: "-8deg",
+        }}
+      >
+        UNITED
+      </div>
+      <div style={{ position: "absolute", left: -100, right: -100, top: 1480, height: 30, background: RED, rotate: "-8deg" }} />
+    </AbsoluteFill>
+  );
+};
