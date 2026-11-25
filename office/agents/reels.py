@@ -196,6 +196,13 @@ def write_script(cfg: dict, topic: str | None, ke: int = 1) -> dict | None:
     from office.agents.scout import Scout
     st = _state()
     scout = Scout(cfg)
+    if ke not in FORMAT_KE:  # otomatis (1 video/hari): habis laga → Laga & Data, selain itu berita / transfer bergantian
+        try:
+            m0 = mu_matches(cfg)
+        except Exception:
+            m0 = None
+        ke = 2 if m0 and m0.get("last_recent") else (1 if datetime.now(TZ).weekday() % 2 == 0 else 3)
+        step("manager", f"Format video hari ini dipilih otomatis: {FORMAT_KE[ke]['nama']}")
     used = set(st.get("used", []))
     news = [n for n in scout.news(limit=80, topic=topic) if n["title"][:80] not in used][:20]
     news = _pick_news(news, ke) if not topic else news
@@ -857,7 +864,7 @@ def make(cfg: dict, topic: str | None = None, mode: str | None = None, ke: int =
     rc = _cfg(cfg)
     mode = mode or rc["mode"]
     stamp = datetime.now(TZ).strftime("%Y%m%d_%H%M")
-    run_start(f"Reels {ke} · {FORMAT_KE.get(ke, FORMAT_KE[1])['nama']}" + (f" · {topic}" if topic else ""))
+    run_start("Reels " + (FORMAT_KE[ke]["nama"] if ke in FORMAT_KE else "harian") + (f" · {topic}" if topic else ""))
     step("manager", f"Shift Reels {datetime.now(TZ):%H:%M} WIB" + (f" — topik: {topic}" if topic else "") + f" ({mode})")
     script = write_script(cfg, topic, ke)
     if not script:
