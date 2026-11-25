@@ -1,5 +1,5 @@
 {
- "post_count": 226,
+ "post_count": 227,
  "cta_idx": 215,
  "log": [
   {
@@ -1310,73 +1310,18 @@
    "facebook": null,
    "instagram": null,
    "dry_run": true
+  },
+  {
+   "date": "20261125_0926",
+   "kind": "mu_news",
+   "title": "What is the root cause of Man Utd’s poor defence",
+   "facebook": "102254338861969_1173375155081740",
+   "instagram": "18174520798482691",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261121_0228_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-21T02:28:21+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 02:28 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-21T02:28:21+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW11: 332 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-21T02:28:22+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Pochettino Kangen Sepakbola Klub\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-21T02:30:32+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-21T02:31:06+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-11-21T02:31:06+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-21T02:32:06+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-21T02:32:13+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 11,
-   "title": "Pochettino Kangen Sepakbola Klub",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Petualangan baru dimulai, Red Devils! 🔴 Mauricio Pochettino akhirnya balik lagi ke sepakbola level klub setelah dua tahun kemarin sibuk megang timnas Amerika Serikat. Buat dia, waktu latihan langsung di lapangan itu segalanya karena kita adalah 'hewan rumput' yang kangen suasana kompetisi tiap hari. Kehadiran sang bos baru tentu bikin kita penasaran gimana taktik dan sentuhan magisnya bakal bawa perubahan positif buat Setan Merah kedepannya. Gimana nih pendapat kalian, Mates, optimis bakal gacor",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261121_0228.jpg",
-   "facebook": "102254338861969_1168931002192822",
-   "instagram": "17982627141130352",
-   "dry_run": false,
-   "finished": "2026-11-21T02:32:13+07:00"
-  },
   {
    "id": "20261121_1508_mu_news",
    "task": "post",
@@ -2429,6 +2374,50 @@
    "slides": 5,
    "cover": "covers/20261125_0440.jpg",
    "finished": "2026-11-25T04:43:09+07:00"
+  },
+  {
+   "id": "20261125_0926_mu_news",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "title": "What is the root cause of Man Utd’s poor defence",
+   "gw": 12,
+   "topic": "baleba",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "headings": [
+    "Kabar #1",
+    "Kabar #2",
+    "Kabar #3"
+   ],
+   "task": "post",
+   "started": "2026-11-25T09:26:19+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Draft disetujui: What is the root cause of Man Utd’s poor defence",
+     "ok": true,
+     "t": "2026-11-25T09:26:19+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Draft terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-25T09:27:18+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-11-25T09:27:21+07:00"
+    }
+   ],
+   "error": null,
+   "caption": "Update dari Old Trafford, Reds! 🔴\n\nGimana pendapat kalian, Reds? 🔴\n\nSimpan postingan ini buat referensi sebelum deadline 📌\n\n📰 Sumber: feeds.bbci.co.uk\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #MUFCNews #OldTrafford",
+   "facebook": "102254338861969_1173375155081740",
+   "instagram": "18174520798482691",
+   "dry_run": false,
+   "cover": "covers/20261125_0926.jpg",
+   "finished": "2026-11-25T09:27:21+07:00"
   }
  ],
  "news_used": [
