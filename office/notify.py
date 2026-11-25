@@ -4,6 +4,7 @@ Env: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID. Kalau kosong, fungsi ini diam saja.
 Setiap pesan diberi 'tanda tangan' agen supaya terasa seperti chat dengan tiap orang.
 """
 import os
+import time
 from pathlib import Path
 
 import requests
@@ -16,15 +17,21 @@ def _api(method: str, **kw):
     token, chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_CHAT_ID")
     if not (token and chat):
         return None
-    try:
-        r = requests.post(f"https://api.telegram.org/bot{token}/{method}", data={"chat_id": chat, **kw.pop("data", {})},
-                          timeout=60, **kw)
-        if not r.ok:
-            print(f"[notify] Telegram {method} gagal: {r.status_code} {r.text[:150]}")
-        return r
-    except Exception as e:
-        print(f"[notify] Telegram error: {e}")
-        return None
+    data = {"chat_id": chat, **kw.pop("data", {})}
+    files = kw.pop("files", None)
+    for attempt in range(3):  # koneksi ke Telegram kadang putus → coba lagi
+        try:
+            if files:
+                for fh in files.values():
+                    fh.seek(0)
+            r = requests.post(f"https://api.telegram.org/bot{token}/{method}", data=data, files=files, timeout=90, **kw)
+            if not r.ok:
+                print(f"[notify] Telegram {method} gagal: {r.status_code} {r.text[:150]}")
+            return r
+        except Exception as e:
+            print(f"[notify] Telegram error (percobaan {attempt + 1}/3): {e}")
+            time.sleep(5 * (attempt + 1))
+    return None
 
 
 def say(agent: str, text: str):

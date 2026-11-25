@@ -97,10 +97,17 @@ class Scout:
                 for it in root.iter("item"):
                     title = (it.findtext("title") or "").strip()
                     if title:
-                        items.append({"title": title, "link": (it.findtext("link") or "").strip(),
+                        ts = 0.0
+                        try:
+                            from email.utils import parsedate_to_datetime
+                            ts = parsedate_to_datetime(it.findtext("pubDate") or "").timestamp()
+                        except Exception:
+                            pass
+                        items.append({"title": title, "link": (it.findtext("link") or "").strip(), "ts": ts,
                                       "source": url.split("/")[2].replace("www.", "")})
             except Exception as e:
                 print(f"[scout] RSS {url} gagal: {e}")
+        items.sort(key=lambda i: i.get("ts", 0), reverse=True)  # berita terbaru dulu dari semua sumber
         return items
 
     def article(self, url: str, max_chars: int = 2500) -> str:

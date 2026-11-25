@@ -10,7 +10,9 @@ import time
 
 import requests
 
-GEMINI_MODELS = [m for m in [os.getenv("GEMINI_MODEL"), "gemini-flash-latest", "gemini-flash-lite-latest"] if m]
+# beberapa model = beberapa kuota gratis terpisah; kalau satu habis (429) langsung pindah ke berikutnya
+GEMINI_MODELS = [m for m in [os.getenv("GEMINI_MODEL"), "gemini-flash-latest", "gemini-flash-lite-latest",
+                             "gemini-2.5-flash", "gemini-2.5-flash-lite"] if m]
 GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
 RETRY_CODES = {429, 500, 502, 503, 504}  # server sibuk / limit sementara
 LAST = "cadangan"  # AI terakhir yang dipakai (ditampilkan di Markas)
@@ -33,6 +35,9 @@ def _gemini(prompt: str, system: str, json_mode: bool) -> str | None:
         for attempt in range(3):
             try:
                 r = requests.post(url, headers={"x-goog-api-key": key.strip()}, json=body, timeout=55)
+                if r.status_code == 429:
+                    print(f"[llm] {model} kuota habis (429) → pindah model")
+                    break
                 if r.status_code in RETRY_CODES:
                     wait = 5 * (attempt + 1)
                     print(f"[llm] {model} sibuk ({r.status_code}), coba lagi {wait} detik...")

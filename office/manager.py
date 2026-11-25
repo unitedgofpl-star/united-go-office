@@ -116,7 +116,7 @@ class Manager:
             news = []
             if kind == "mu_news":
                 used = set(self.state.get("news_used", []))
-                news = [n for n in scout.news(limit=15, topic=topic) if n["title"][:80] not in used][:8]
+                news = [n for n in scout.news(limit=80, topic=topic) if n["title"][:80] not in used][:8]
                 if news:
                     news[0]["body"] = scout.article(news[0]["link"])
                     self.state["news_used"] = (self.state.get("news_used", []) + [news[0]["title"][:80]])[-60:]

@@ -143,7 +143,7 @@ class PhotoPicker:
             self.used_keys.add(_key(url))
             return None
         q = None
-        if self._qchecks < 30:
+        if self._qchecks < 16:
             self._qchecks += 1
             q = cover_quality(raw, ct)
         if q and (q.get("layak") is False or (need_person and q.get("orang") is False)):
