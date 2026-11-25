@@ -112,15 +112,21 @@ def _tg(method: str, **kw):
     token, chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_CHAT_ID")
     if not (token and chat):
         return None
-    try:
-        r = requests.post(f"https://api.telegram.org/bot{token}/{method}", data={"chat_id": chat, **kw.pop("data", {})},
-                          timeout=180, **kw)
-        if not r.ok:
-            print(f"[reza] Telegram {method} gagal: {r.status_code} {r.text[:200]}")
-        return r
-    except Exception as e:
-        print(f"[reza] Telegram error: {e}")
-        return None
+    data = {"chat_id": chat, **kw.pop("data", {})}
+    files = kw.pop("files", None)
+    for attempt in range(3):  # koneksi ke Telegram kadang putus → coba lagi
+        try:
+            if files:
+                for fh in files.values():
+                    fh.seek(0)
+            r = requests.post(f"https://api.telegram.org/bot{token}/{method}", data=data, files=files, timeout=180, **kw)
+            if not r.ok:
+                print(f"[reza] Telegram {method} gagal: {r.status_code} {r.text[:200]}")
+            return r
+        except Exception as e:
+            print(f"[reza] Telegram error (percobaan {attempt + 1}/3): {e}")
+            time.sleep(5 * (attempt + 1))
+    return None
 
 
 def say(text: str):
@@ -191,7 +197,7 @@ def write_script(cfg: dict, topic: str | None, ke: int = 1) -> dict | None:
     st = _state()
     scout = Scout(cfg)
     used = set(st.get("used", []))
-    news = [n for n in scout.news(limit=20, topic=topic) if n["title"][:80] not in used]
+    news = [n for n in scout.news(limit=80, topic=topic) if n["title"][:80] not in used][:20]
     news = _pick_news(news, ke) if not topic else news
     match = None
     try:
