@@ -3,8 +3,8 @@
 name: United Go Office
 
 on:
-  # JADWAL UTAMA dijalankan Cloudflare Worker (bot Telegram) tepat waktu, 8 konten/hari:
-  #   06:30 gambar · 09:00 video · 12:00 gambar · 15:30 gambar · 17:30 video · 19:00 gambar · 20:30 FPL · 21:30 video
+  # JADWAL UTAMA dijalankan Cloudflare Worker (bot Telegram) tepat waktu, 6 konten/hari:
+  #   06:30 gambar · 12:00 gambar · 15:30 gambar · 17:30 video · 19:00 gambar · 20:30 FPL
   # Cron GitHub di bawah hanya CADANGAN: otomatis dilewati bila Worker sudah aktif menjalankan jadwal.
   schedule:
     - cron: "0 1 * * *"     # cadangan slot 0

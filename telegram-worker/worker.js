@@ -62,7 +62,7 @@ const HELP = `🏢 *Kantor United Go* — panggil agen dengan namanya:
 Jenis konten yang dikenali: kapten, differential, harga, fixture, polling, promo, berita.`;
 
 export default {
-  // Cron Trigger (Cloudflare → Settings → Triggers → Cron: */5 * * * *): jadwal 8 konten/hari + Fajar membalas komentar
+  // Cron Trigger (Cloudflare → Settings → Triggers → Cron: */5 * * * *): jadwal 6 konten/hari + Fajar membalas komentar
   async scheduled(event, env, ctx) {
     ctx.waitUntil(pinDailySchedule(env).catch(() => {}));
     ctx.waitUntil(runSchedule(env, event.scheduledTime).catch(async (e) => {
@@ -232,7 +232,7 @@ async function dispatch(env, task, kind, topic, slot = "0") {
   if (r.status !== 204) throw new Error(`GitHub menolak (${r.status}): ${(await r.text()).slice(0, 200)}`);
 }
 
-async function dispatchReels(env, tugas, topik, mode, ke = "1") {
+async function dispatchReels(env, tugas, topik, mode, ke = "0") {
   const r = await fetch(`https://api.github.com/repos/${env.GH_REPO}/actions/workflows/reels.yml/dispatches`, {
     method: "POST",
     headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "united-go-bot" },
@@ -282,19 +282,17 @@ async function send(env, chat, text) {
 }
 const ok = () => new Response("ok");
 
-/* ---------------- JADWAL KONTEN 8x SEHARI (Telegram + Markas 3D) ---------------- */
+/* ---------------- JADWAL KONTEN 6x SEHARI (Telegram + Markas 3D) ---------------- */
 // Worker inilah yang MENJALANKAN jadwal (cron GitHub sering telat berjam-jam).
 // Cloudflare → Settings → Triggers → Cron: */5 * * * *  (sudah dipasang untuk Fajar).
 // Jam dipilih mengikuti jam ramai Instagram Indonesia (pagi berangkat, istirahat siang, pulang kerja, prime time malam).
 const JADWAL = [
   { t: "06:30", type: "gambar", slot: 0 },
-  { t: "09:00", type: "video", ke: 1 },
   { t: "12:00", type: "gambar", slot: 1 },
   { t: "15:30", type: "gambar", slot: 2 },
-  { t: "17:30", type: "video", ke: 2 },
+  { t: "17:30", type: "video", ke: 0 },
   { t: "19:00", type: "gambar", slot: 3 },
   { t: "20:30", type: "fpl", slot: 4 },
-  { t: "21:30", type: "video", ke: 3 },
 ];
 // Sama dengan config.yaml → calendar (0 = Senin): [06:30, 12:00, 15:30, 19:00, 20:30-FPL]
 const CALENDAR = {
@@ -306,7 +304,7 @@ const CALENDAR = {
   5: ["mu_news", "mu_news", "fixture_preview", "mu_news", "fpl_captain"],
   6: ["mu_news", "mu_news", "engagement_poll", "mu_news", "price_watch"],
 };
-const VIDEO_ID = { 1: "Reels Berita Terbaru", 2: "Reels Laga & Data", 3: "Reels Transfer & Opini" };
+const VIDEO_ID = { 0: "Reels Harian (format otomatis)", 1: "Reels Berita Terbaru", 2: "Reels Laga & Data", 3: "Reels Transfer & Opini" };
 const KIND_ID = { mu_news: "Berita MU", fpl_captain: "Kapten FPL", fpl_differential: "Differential FPL", price_watch: "Price Watch FPL",
   fixture_preview: "Preview Laga", engagement_poll: "Polling Debat", promo_tool: "Promo FPL Squad Hack" };
 const HARI = ["Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu", "Minggu"];
@@ -351,7 +349,7 @@ async function runsToday(env) {
 
 async function scheduleText(env, withWeek = true) {
   const n = wibNow(), runs = await runsToday(env);
-  const lines = [`🗓️ Jadwal konten ${HARI[n.wd]}, ${n.date} (WIB) — 8 konten`];
+  const lines = [`🗓️ Jadwal konten ${HARI[n.wd]}, ${n.date} (WIB) — ${JADWAL.length} konten`];
   const used = new Set();
   let nextMarked = false;
   for (const it of dayItems(n.wd)) {
@@ -369,7 +367,7 @@ async function scheduleText(env, withWeek = true) {
   if (withWeek) {
     lines.push("", "Minggu ini — 15:30 & 20:30 (FPL):");
     for (let d = 0; d < 7; d++) lines.push(`${d === n.wd ? "👉" : "•"} ${HARI[d]}: ${KIND_ID[CALENDAR[d][2]]} · ${KIND_ID[CALENDAR[d][4]]}`);
-    lines.push("(06:30, 12:00, 19:00: Berita MU · 09:00, 17:30, 21:30: Reels)");
+    lines.push("(06:30, 12:00, 19:00: Berita MU · 17:30: Reels)");
   }
   lines.push("", "Lihat kantornya live: " + (env.MARKAS_URL || "-"));
   return lines.join("\n");
