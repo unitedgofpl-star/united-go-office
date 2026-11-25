@@ -39,16 +39,18 @@ G = "https://graph.facebook.com/v21.0"
 STATE = ROOT / "data" / "reels_state.json"
 DRAFT = ROOT / "drafts" / "reels"
 VOICES = {"pria": "id-ID-ArdiNeural", "wanita": "id-ID-GadisNeural"}
-DEFAULTS = {"mode": "langsung", "suara": "pria", "kecepatan": "+10%", "musik_volume": 0.12}
+DEFAULTS = {"mode": "langsung", "suara": "pria", "kecepatan": "+16%", "musik_volume": 0.10}
 RED, YELLOW, WHITE, BLACK = (218, 41, 28), (251, 225, 34), (255, 255, 255), (0, 0, 0)
 
-SYSTEM = """Kamu kreator Reels/TikTok sepak bola Indonesia paling viral, admin akun fans Manchester United @unitedgo.id.
+SYSTEM = """Kamu kreator video pendek berita bola Indonesia paling viral (gaya kanal berita bola YouTube Shorts/Reels),
+admin akun fans Manchester United @unitedgo.id.
 Aturan video FYP:
-- Detik 0-2 = HOOK: bikin penasaran/kaget/kontroversial, maksimal 8 kata, tanpa basa-basi ("Halo guys" DILARANG).
-- Kalimat pendek, gaya ngobrol anak bola Indonesia (boleh "bro", "gila", "parah"), tiap adegan 1-2 kalimat (maks 22 kata).
-- 4 sampai 6 adegan, total narasi 80-110 kata (sekitar 35 detik).
+- Kalimat pertama = HOOK: langsung ke fakta paling heboh/kontroversial, tanpa basa-basi ("Halo guys" DILARANG).
+- Gaya narator berita bola: cepat, padat, dramatis, kalimat pendek, bahasa Indonesia santai (boleh "parah", "gila").
+- 5 sampai 7 adegan, tiap adegan 1-2 kalimat (maks 24 kata), total narasi 110-150 kata (sekitar 45-55 detik).
+- Alur: hook → kronologi/fakta → dampak/angka → reaksi/tekanan → pertanyaan besar.
 - Tutup dengan PERTANYAAN yang memancing debat di komentar + ajakan follow United Go.
-- FAKTA hanya dari artikel yang diberikan. Jangan mengarang skor, angka, kutipan, atau rumor baru. Tulis ulang, jangan menyalin.
+- FAKTA hanya dari artikel/data yang diberikan. Jangan mengarang skor, angka, kutipan, atau rumor baru. Tulis ulang, jangan menyalin.
 - Nama pemain ditulis lengkap dengan ejaan aslinya."""
 
 
@@ -164,37 +166,87 @@ def run_save():
 
 
 # ---------------------------------------------------------------- 1. naskah
-def write_script(cfg: dict, topic: str | None) -> dict | None:
+# 3 video per hari, masing-masing beda sudut pandang supaya tidak mengulang
+FORMAT_KE = {
+    1: {"nama": "Berita Terbaru", "kata": []},
+    2: {"nama": "Laga & Data", "kata": ["beat", "win", "won", "draw", "defeat", "lost", "loss", "victory", "comeback", "rating",
+                                         "match", "game", "goal", "vs", "kalah", "menang", "imbang", "result", "player ratings", "derby"]},
+    3: {"nama": "Transfer & Opini", "kata": ["transfer", "sign", "bid", "target", "contract", "deal", "linked", "rumour", "rumor",
+                                              "agent", "move", "exit", "loan", "january", "why", "verdict", "analysis", "future"]},
+}
+
+
+def _pick_news(news: list, ke: int) -> list:
+    kata = FORMAT_KE.get(ke, FORMAT_KE[1])["kata"]
+    if not kata:
+        return news
+    hit = [n for n in news if any(k in n["title"].lower() for k in kata)]
+    return hit + [n for n in news if n not in hit]
+
+
+def write_script(cfg: dict, topic: str | None, ke: int = 1) -> dict | None:
     from office import llm
+    from office.agents.match_data import describe, mu_matches
     from office.agents.scout import Scout
     st = _state()
     scout = Scout(cfg)
-    news = [n for n in scout.news(limit=15, topic=topic) if n["title"][:80] not in st.get("used", [])]
-    if not news:
+    used = set(st.get("used", []))
+    news = [n for n in scout.news(limit=20, topic=topic) if n["title"][:80] not in used]
+    news = _pick_news(news, ke) if not topic else news
+    match = None
+    try:
+        match = mu_matches(cfg)
+    except Exception as e:
+        print(f"[reza] data laga gagal: {e}")
+    data_txt = describe(match)
+    fmt = FORMAT_KE.get(ke, FORMAT_KE[1])["nama"]
+    if not news and not (ke == 2 and data_txt):
         step("scout", "Belum ada berita MU baru untuk dibuat reels")
         return None
-    main = news[0]
-    step("scout", f"Berita dipilih: {main['title'][:110]} ({main.get('source', '')})")
-    body = scout.article(main["link"])
-    prompt = (f"Buat naskah Reels dari berita ini.\nJudul: {main['title']}\nSumber: {main.get('source', '')}\n"
-              f"Isi artikel:\n{body[:2500]}\n\n" + (f"Arahan khusus dari admin: {topic}\n\n" if topic else "") +
-              'Balas JSON: {"judul": "judul pendek bahasa Indonesia", '
-              '"hook_teks": "teks layar pembuka, 2-6 kata, huruf kapital", '
-              '"hook_narasi": "kalimat pembuka yang diucapkan, maks 12 kata", '
-              '"adegan": [{"teks": "teks layar 2-5 kata", "narasi": "1-2 kalimat lisan", '
+    if news:
+        main = news[0]
+        step("scout", f"Video {ke} ({fmt}) — berita: {main['title'][:100]} ({main.get('source', '')})")
+        body = scout.article(main["link"])
+        sumber = f"Judul: {main['title']}\nSumber: {main.get('source', '')}\nIsi artikel:\n{body[:2600]}"
+    else:  # video data murni: form & laga berikutnya
+        main = {"title": f"Form MU {datetime.now(TZ):%d %b}", "link": "", "source": "Premier League"}
+        step("scout", f"Video {ke} ({fmt}) — tanpa berita baru, pakai data laga resmi")
+        sumber = "Tidak ada artikel. Buat video analisis FORM MU dari DATA RESMI di bawah."
+    kartu_rule = ("Data laga resmi (HANYA pakai angka dari sini):\n" + data_txt +
+                  '\nIsi "kartu" pada adegan yang membahas skor laga terakhir dengan "skor", dan adegan yang membahas '
+                  'performa/tren dengan "form" (masing-masing maksimal sekali). Selain itu kosongkan.\n') if data_txt else \
+        'Kosongkan semua "kartu".\n'
+    prompt = (f"Buat naskah video pendek berita MU format '{fmt}'.\n{sumber}\n\n{kartu_rule}" +
+              (f"Arahan khusus dari admin: {topic}\n\n" if topic else "") +
+              'Balas JSON: {"judul": "judul pendek bahasa Indonesia, gaya clickbait sopan, maks 7 kata", '
+              '"hook_teks": "label pembuka 2-4 kata huruf kapital, mis. MU MAKIN HANCUR!", '
+              '"hook_narasi": "kalimat pembuka yang diucapkan, maks 14 kata, langsung ke inti paling heboh", '
+              '"adegan": [{"teks": "label 2-4 kata", "narasi": "1-2 kalimat lisan (maks 24 kata)", '
               '"foto": "nama lengkap SATU tokoh yang dibahas (ejaan asli, mis. Bruno Fernandes) atau kosong", '
-              '"broll": "2-4 kata BAHASA INGGRIS untuk video stok suasana yang cocok, mis. football stadium night, soccer fans celebrating, referee red card, soccer training"}], '
-              '"hook_broll": "2-4 kata bahasa Inggris untuk video pembuka yang dramatis", '
-              '"penutup_broll": "2-4 kata bahasa Inggris untuk video penutup", '
+              '"kartu": "skor | form | kosong", '
+              '"broll": "2-4 kata BAHASA INGGRIS untuk video stok suasana yang cocok, mis. football stadium night, soccer fans celebrating"}], '
+              '"hook_broll": "2-4 kata bahasa Inggris", "penutup_broll": "2-4 kata bahasa Inggris", '
               '"penutup_teks": "2-5 kata", "penutup_narasi": "pertanyaan debat + ajakan follow United Go", '
               '"caption": "caption Instagram 2-3 kalimat + pertanyaan", "hashtags": ["#..."]}')
     data = llm.ask_json(prompt, SYSTEM, fallback={})
     if not data or not data.get("adegan") or not data.get("hook_narasi"):
         step("reels", f"AI tidak memberi naskah yang valid ({llm.LAST})", ok=False)
         return None
-    data["adegan"] = [a for a in data["adegan"] if a.get("narasi")][:6]
+    data["adegan"] = [a for a in data["adegan"] if a.get("narasi")][:8]
+    # kartu hanya bila datanya benar-benar ada
+    for a in data["adegan"]:
+        k = str(a.get("kartu") or "").strip().lower()
+        a["kartu"] = k if (k == "skor" and match and match.get("last")) or (k == "form" and match and match.get("form")) else ""
+    if ke == 2 and match and not any(a["kartu"] for a in data["adegan"]):
+        if match.get("last_recent") and data["adegan"]:
+            data["adegan"][0]["kartu"] = "skor"
+        if match.get("form") and len(data["adegan"]) > 2:
+            data["adegan"][len(data["adegan"]) // 2]["kartu"] = "form"
+    data["_match"] = match
     data["news"], data["related"], data["source"] = main, news[1:4], main.get("source", "")
-    step("reels", f"Naskah \"{data.get('judul')}\": hook + {len(data['adegan'])} adegan ({llm.LAST})")
+    step("reels", f"Naskah \"{data.get('judul')}\": hook + {len(data['adegan'])} adegan"
+                  + (f", kartu {', '.join(a['kartu'] for a in data['adegan'] if a['kartu'])}" if any(a['kartu'] for a in data['adegan']) else "")
+                  + f" ({llm.LAST})")
     run_update(title=data.get("judul"), llm=llm.LAST)
     return data
 
@@ -578,7 +630,9 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
     if os.getenv("REZA_MESIN", "remotion").lower() != "ffmpeg":
         try:
             from office.agents.reels_remotion import render_remotion
-            got = render_remotion(plan, segs, audio, music_file, rc, cfg, out_dir)
+            cards = [None] + [a.get("kartu") or None for a in scenes_txt] + [None]
+            got = render_remotion(plan, segs, audio, music_file, rc, cfg, out_dir, cards=cards,
+                                  match=script.get("_match"), headline=script.get("hook_teks"))
             if got:
                 step("reels", f"Video {got['seconds']:.0f} dtk 1080×1920 dirender dengan Remotion ({time.time() - t0:.0f} dtk)")
                 return _finish(out_dir, work, got)
@@ -793,13 +847,13 @@ def send_preview(video: Path, text: str):
         say("Video terlalu besar untuk Telegram; unduh dari halaman Actions GitHub (hasil-reels).")
 
 
-def make(cfg: dict, topic: str | None = None, mode: str | None = None) -> dict:
+def make(cfg: dict, topic: str | None = None, mode: str | None = None, ke: int = 1) -> dict:
     rc = _cfg(cfg)
     mode = mode or rc["mode"]
     stamp = datetime.now(TZ).strftime("%Y%m%d_%H%M")
-    run_start("Reels FYP" + (f" · {topic}" if topic else ""))
+    run_start(f"Reels {ke} · {FORMAT_KE.get(ke, FORMAT_KE[1])['nama']}" + (f" · {topic}" if topic else ""))
     step("manager", f"Shift Reels {datetime.now(TZ):%H:%M} WIB" + (f" — topik: {topic}" if topic else "") + f" ({mode})")
-    script = write_script(cfg, topic)
+    script = write_script(cfg, topic, ke)
     if not script:
         say("Belum ada berita MU baru untuk dibuat reels (atau AI sedang tidak tersedia).")
         run_save()

@@ -1,5 +1,6 @@
 import React from "react";
 import { CalculateMetadataFunction, Composition } from "remotion";
+import { News } from "./News";
 import { Reel } from "./Reel";
 import { ReelProps } from "./types";
 
@@ -22,7 +23,8 @@ const demo: ReelProps = {
   music: null,
   scenes: [
     { kind: "hook", title: "MU bikin kejutan besar", startMs: 0, durMs: 3000, media: { type: "design" } },
-    { kind: "body", title: "Fakta pertama yang bikin heboh", startMs: 3000, durMs: 3000, media: { type: "design" }, n: 1 },
+    { kind: "body", title: "Fakta pertama yang bikin heboh", startMs: 3000, durMs: 3000, media: { type: "design" }, n: 1,
+      card: { type: "skor", label: "FULL-TIME", home: { short: "CHE", name: "Chelsea", score: 2 }, away: { short: "MUN", name: "Man Utd", score: 0 } } },
     { kind: "end", title: "Setuju gak, Reds?", startMs: 6000, durMs: 3000, media: { type: "design" } },
   ],
   captions: [
@@ -36,8 +38,19 @@ const demo: ReelProps = {
 
 export const RemotionRoot: React.FC = () => {
   return (
+    <>
     <Composition
       id="UnitedGoReel"
+      component={News}
+      durationInFrames={270}
+      fps={FPS}
+      width={1080}
+      height={1920}
+      defaultProps={demo}
+      calculateMetadata={calculateMetadata}
+    />
+    <Composition
+      id="UnitedGoReelKlasik"
       component={Reel}
       durationInFrames={270}
       fps={FPS}
@@ -46,5 +59,6 @@ export const RemotionRoot: React.FC = () => {
       defaultProps={demo}
       calculateMetadata={calculateMetadata}
     />
+    </>
   );
 };

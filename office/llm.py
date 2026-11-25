@@ -32,7 +32,7 @@ def _gemini(prompt: str, system: str, json_mode: bool) -> str | None:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         for attempt in range(3):
             try:
-                r = requests.post(url, headers={"x-goog-api-key": key.strip()}, json=body, timeout=90)
+                r = requests.post(url, headers={"x-goog-api-key": key.strip()}, json=body, timeout=55)
                 if r.status_code in RETRY_CODES:
                     wait = 5 * (attempt + 1)
                     print(f"[llm] {model} sibuk ({r.status_code}), coba lagi {wait} detik...")
@@ -51,6 +51,8 @@ def _gemini(prompt: str, system: str, json_mode: bool) -> str | None:
                 break
             except Exception as e:
                 print(f"[llm] {model} gagal: {e}")
+                if "timed out" in str(e).lower():
+                    break  # server lambat → langsung coba model berikutnya, jangan buang waktu 3x
                 time.sleep(3)
     return None
 

@@ -51,9 +51,19 @@
         font-weight:800;font-size:23px;border-top:6px solid var(--p)}
   .foot .s{display:flex;align-items:center;gap:8px;white-space:nowrap}
   .foot .sep{width:2px;height:30px;background:#bbb}
+  /* sentuhan grafis: butiran film halus + garis aksen */
+  .grain{position:absolute;inset:0;pointer-events:none;opacity:.09;mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+  .slash{position:absolute;left:-60px;right:-60px;height:14px;background:var(--a);transform:rotate(-6deg);opacity:.9;box-shadow:0 0 30px color-mix(in srgb,var(--a) 60%,transparent)}
+  /* versi 1 gambar (bukan carousel): ringkasan poin di bawah judul */
+  .single .text{bottom:345px}
+  .points{position:absolute;left:50px;right:50px;bottom:112px;display:flex;flex-direction:column;gap:10px}
+  .pt{display:flex;align-items:center;gap:16px;background:rgba(0,0,0,.62);border-left:8px solid var(--p);padding:12px 20px;
+      font-family:Oswald;font-weight:600;font-size:31px;line-height:1.15;text-transform:uppercase;letter-spacing:.5px;backdrop-filter:blur(6px)}
+  .pt b{flex:none;width:46px;height:46px;display:grid;place-items:center;background:var(--a);color:#111;font:900 28px Inter;transform:skewX(-10deg)}
   .ic{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;color:#fff;font:900 20px Inter}
 </style></head>
-<body class="{{ layout }}">
+<body class="{{ layout }}{{ ' single' if points else '' }}">
 {% if layout == 'foto' %}
   <div class="layer photo" style="background-image:url('{{ photo }}');{{ placement }}"></div><div class="layer shade"></div>
 {% else %}
@@ -63,6 +73,8 @@
   {% if layout == 'potong' %}<img class="cut" src="{{ cutout }}"><div class="floor"></div>{% endif %}
 {% endif %}
 
+<div class="grain"></div>
+{% if points %}<div class="slash" style="bottom:{{ 112 + 74 * points|length + 22 }}px"></div>{% endif %}
 <div class="top">
   <div class="logo">UNITED <span>GO</span></div>
   {% if badge %}<div class="badge">{{ badge }}</div>{% endif %}
@@ -75,6 +87,7 @@
   {% if info %}<div><span class="info">{{ info }}</span></div>{% endif %}
 </div>
 
+{% if points %}<div class="points">{% for p in points %}<div class="pt"><b>{{ loop.index }}</b><span>{{ p }}</span></div>{% endfor %}</div>{% endif %}
 <div class="foot">
 {% for s in socials %}
   {% if not loop.first %}<div class="sep"></div>{% endif %}
@@ -85,7 +98,7 @@
 <script>
   // kecilkan judul sampai muat (maks lebar 980px, tinggi sesuai layout)
   const h = document.getElementById('h');
-  const maxH = document.body.classList.contains('tipografi') ? 640 : {{ 360 if layout == 'potong' else 430 }};
+  const maxH = document.body.classList.contains('tipografi') ? 640 : {{ 300 if points else (360 if layout == 'potong' else 430) }};
   let fs = 240;
   while (fs > 70 && (h.scrollWidth > 980 || h.offsetHeight > maxH)) { fs -= 6; h.style.fontSize = fs + 'px'; }
 </script>

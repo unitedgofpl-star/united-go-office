@@ -9,6 +9,7 @@ Warna berganti otomatis (merah, biru, hitam-emas, hijau) supaya feed tidak monot
 Slide berikutnya = isi (templates/slide.html) memakai warna tema yang sama.
 """
 import base64
+import re
 import io
 import html
 import random
@@ -118,7 +119,7 @@ class Designer:
         return Designer._fit(w, h, focal, 1080, 760, face_y=300, head_min=120)
 
     def cover_html(self, post: dict, theme: str, photo: str | None = None, cutout: str | None = None,
-                   gw: int | None = None, focal=None) -> str:
+                   gw: int | None = None, focal=None, points: list | None = None) -> str:
         kind = post.get("kind", "")
         layout = "potong" if cutout else "foto" if photo else "tipografi"
         headline = post.get("headline") or post["title"]
@@ -128,15 +129,19 @@ class Designer:
             fontcss=self.fontcss, t=THEMES[theme], layout=layout, photo=photo, cutout=cutout,
             ghost=GHOST.get(kind, "UNITED"), badge=badge, label=post.get("kicker", ""),
             script=post.get("subline", ""), headline_html=_headline_html(headline), info=info[:70],
-            socials=self.socials, placement=self._placement(photo, focal))
+            socials=self.socials, placement=self._placement(photo, focal), points=points or [])
 
     def render(self, post: dict, cta: str, out_dir: Path, cover: dict | None = None,
-               theme: str = "merah", gw: int | None = None, slide_imgs: list | None = None) -> list[Path]:
-        """slide_imgs: daftar (data_uri, 'photo'|'player', kredit) per slide isi; None = tanpa gambar."""
+               theme: str = "merah", gw: int | None = None, slide_imgs: list | None = None, single: bool = False) -> list[Path]:
+        """slide_imgs: daftar (data_uri, 'photo'|'player', kredit) per slide isi; None = tanpa gambar.
+        single=True → hanya 1 gambar (poster + ringkasan poin), dipakai bila foto relevan kurang."""
         cover = cover or {}
         out_dir.mkdir(parents=True, exist_ok=True)
         t = THEMES[theme]
         body = post["slides"][:8]
+        if single:
+            pts = [re.sub(r"\s+", " ", sl.get("heading", "")).strip()[:46] for sl in body if sl.get("heading")][:3]
+            return self._shoot([self.cover_html(post, theme, cover.get("photo"), cover.get("cutout"), gw, cover.get("focal"), pts)], out_dir)
         pages = [self.cover_html(post, theme, cover.get("photo"), cover.get("cutout"), gw, cover.get("focal"))]
         for i, sl in enumerate(body, 1):
             item = slide_imgs[i - 1] if slide_imgs and i - 1 < len(slide_imgs) and slide_imgs[i - 1] else (None, None, "")
@@ -153,16 +158,30 @@ class Designer:
         pages.append(self.tpl.render(s={"type": "end", "cta": cta}, img=cover.get("photo"), img_kind=None, pos="", zoom=100,
                                      heading_html="", t=t, brand=self.cfg["brand"], fontcss=self.fontcss, socials=self.socials))
 
+        return self._shoot(pages, out_dir)
+
+    @staticmethod
+    def _shoot(pages: list, out_dir: Path) -> list[Path]:
+        """Render 2x (2160x2700, semi-8K detail) lalu diperkecil halus ke Full HD 1080x1350 → teks & foto lebih tajam."""
+        from PIL import Image, ImageFilter
         files = []
         with sync_playwright() as pw:
-            browser = pw.chromium.launch()
-            page = browser.new_page(viewport={"width": 1080, "height": 1350})
+            try:
+                browser = pw.chromium.launch(channel="chrome")  # Google Chrome bawaan runner GitHub
+            except Exception:
+                browser = pw.chromium.launch()
+            page = browser.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=2)
             for i, h in enumerate(pages):
                 page.set_content(h, wait_until="load")
                 page.evaluate("document.fonts.ready")
-                page.wait_for_timeout(200)
+                page.wait_for_timeout(250)
+                raw = out_dir / f"_raw_{i:02d}.png"
+                page.screenshot(path=str(raw), type="png")
+                im = Image.open(raw).convert("RGB").resize((1080, 1350), Image.LANCZOS)
+                im = im.filter(ImageFilter.UnsharpMask(radius=1.2, percent=60, threshold=2))
                 f = out_dir / f"slide_{i:02d}.jpg"  # IG API hanya menerima JPEG
-                page.screenshot(path=str(f), type="jpeg", quality=92)
+                im.save(f, "JPEG", quality=95, subsampling=0, optimize=True)
+                raw.unlink(missing_ok=True)
                 files.append(f)
             browser.close()
         return files

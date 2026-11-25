@@ -161,7 +161,17 @@ class Manager:
             self.state["last_theme"] = theme
             out = ROOT / "output" / f"{stamp}_{kind}"
             slide_imgs = self._slide_images(kind, post, snap, cover, picker)
-            files = Designer(self.cfg).render(post, cta, out, cover, theme, snap.get("gw"), slide_imgs)
+            single = False
+            if picker and slide_imgs is not None:
+                # hanya slide yang punya foto relevan yang dipakai; foto kurang → cukup 1 gambar (bukan carousel)
+                good = [(sl, im) for sl, im in zip(post["slides"][:8], slide_imgs) if im]
+                if len(good) < 2:
+                    single = True
+                    self._step(run, "designer", f"Foto relevan hanya {len(good)} → dibuat 1 gambar (poster + ringkasan poin)")
+                elif len(good) < len(post["slides"][:8]):
+                    self._step(run, "designer", f"{len(good)} slide berfoto relevan dipakai, slide tanpa foto dilewati")
+                    post["slides"], slide_imgs = [g[0] for g in good], [g[1] for g in good]
+            files = Designer(self.cfg).render(post, cta, out, cover, theme, snap.get("gw"), slide_imgs, single=single)
             (out / "caption.txt").write_text(caption)
             run["slides"] = len(files)
             print(f"[designer] {len(files)} slide → {out}")

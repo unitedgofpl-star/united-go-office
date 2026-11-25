@@ -84,6 +84,22 @@ class Publisher:
                 raise
         raise last
 
+    def _ig_single(self, url: str, caption: str) -> str:
+        cid = self._post(f"{self.ig}/media", data={"image_url": url, "caption": caption})["id"]
+        self._wait_ready(cid, "foto", tries=40)
+        time.sleep(3)
+        last = None
+        for i in range(8):
+            try:
+                return self._post(f"{self.ig}/media_publish", data={"creation_id": cid})["id"]
+            except RuntimeError as e:
+                last = e
+                if any(k in str(e) for k in ("9007", "2207027", "not available")):
+                    time.sleep(15)
+                    continue
+                raise
+        raise last
+
     def _wait_ready(self, cid: str, what: str, tries: int = 30):
         for _ in range(tries):
             try:
@@ -124,6 +140,6 @@ class Publisher:
             print(f"[publisher] FB terposting: {result['facebook']}")
         if pub.get("instagram") and self.ig:
             urls = [self._get(pid, fields="images")["images"][0]["source"] for pid in photo_ids]
-            result["instagram"] = self._ig_carousel(urls, caption)
+            result["instagram"] = self._ig_carousel(urls, caption) if len(urls) > 1 else self._ig_single(urls[0], caption)
             print(f"[publisher] IG terposting: {result['instagram']}")
         return result
