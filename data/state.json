@@ -1,6 +1,6 @@
 {
- "post_count": 230,
- "cta_idx": 218,
+ "post_count": 231,
+ "cta_idx": 219,
  "log": [
   {
    "date": "20261007_2106",
@@ -1342,73 +1342,18 @@
    "facebook": "102254338861969_1174736234945632",
    "instagram": "18116477009134951",
    "dry_run": false
+  },
+  {
+   "date": "20261126_2137",
+   "kind": "mu_news",
+   "title": "Keputusan Wasit Bikin Elus Dada",
+   "facebook": "102254338861969_1175012204918035",
+   "instagram": "18001203306023817",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261122_0125_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-22T01:25:17+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 01:25 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-22T01:25:17+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW12: 331 pemain, 10 laga, 7 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-22T01:25:19+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Rio Bahas Emosi Pemain\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-22T01:27:29+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "4 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-22T01:29:38+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-11-22T01:29:38+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-22T01:30:29+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-22T01:30:35+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 12,
-   "title": "Rio Bahas Emosi Pemain",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo Reds! Ada pandangan menarik nih dari Rio Ferdinand soal reaksi emosional Bruno Fernandes dan Martinez di lapangan. Menurut kalian wajar enggak sih pemain nunjukin emosi kayak gitu demi tim? Coba komen di bawah ya!\n\n📰 Sumber: feeds.bbci.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #mufc #unitedgo #rioferdinand #brunofernandes #lisandromartinez #manchesterunited",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 4,
-   "cover": "covers/20261122_0125.jpg",
-   "facebook": "102254338861969_1169932352092687",
-   "instagram": "18106434230035699",
-   "dry_run": false,
-   "finished": "2026-11-22T01:30:35+07:00"
-  },
   {
    "id": "20261122_1453_mu_news",
    "task": "post",
@@ -2442,10 +2387,72 @@
    "instagram": "18116477009134951",
    "dry_run": false,
    "finished": "2026-11-26T16:20:33+07:00"
+  },
+  {
+   "id": "20261126_2137_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-26T21:37:51+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 21:37 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-26T21:37:51+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW12: 332 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-11-26T21:37:52+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Keputusan Wasit Bikin Elus Dada\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-26T21:38:53+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "6 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-26T21:39:34+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-11-26T21:39:34+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-26T21:40:52+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-11-26T21:40:58+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 12,
+   "title": "Keputusan Wasit Bikin Elus Dada",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Parah sih keputusan wasit di laga kontra Sporting kemarin bikin kita semua elus dada! Mulai dari gol Amad yang dianulir sampai kejadian kontroversial lainnya bener-bener bikin 3 poin di depan mata melayang begitu saja. Manajer kita juga terang-terangan nggak habis pikir sama kepemimpinan di lapangan. Kalau posisi kalian di manajemen MU, bakal lapor resmi ke UEFA atau fokus move on aja nih Red Devils?\n\n📰 Sumber: football365.com, independent.co.uk, manchestereveningnews.co.uk\n\n👕 Jersey & merch bol",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 6,
+   "cover": "covers/20261126_2137.jpg",
+   "facebook": "102254338861969_1175012204918035",
+   "instagram": "18001203306023817",
+   "dry_run": false,
+   "finished": "2026-11-26T21:40:58+07:00"
   }
  ],
  "news_used": [
-  "Manchester United beat Roma in epic second-half comeback",
   "Why Man Utd's Roma comeback has echoes of Mourinho and Solskjaer",
   "Real Madrid reach verbal agreement to sign Gabriel",
   "'He'll regret it': The day Alex Ferguson quit Aberdeen for Man Utd",
@@ -2504,12 +2511,13 @@
   "Pochettino leads Man Utd fury at Yoro red card ruling",
   "Are Manchester United this season's Tottenham?",
   "'We need to start winning games' before any new contract talks",
-  "What Manchester United players said to Senne Lammens in dressing room after mist"
+  "What Manchester United players said to Senne Lammens in dressing room after mist",
+  "Reaction to dreadful refereeing display vs Sporting tells Manchester United ever"
  ],
  "weights": {
   "mu_news": 1.67,
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
