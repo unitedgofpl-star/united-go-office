@@ -1,6 +1,6 @@
 {
- "post_count": 232,
- "cta_idx": 220,
+ "post_count": 233,
+ "cta_idx": 221,
  "log": [
   {
    "date": "20261007_2106",
@@ -1358,64 +1358,18 @@
    "facebook": "102254338861969_1175301001555822",
    "instagram": "18121275925800931",
    "dry_run": false
+  },
+  {
+   "date": "20261127_0631",
+   "kind": "mu_news",
+   "title": "Gaji Pemain Premier League",
+   "facebook": "102254338861969_1175406614878594",
+   "instagram": "18485690110112802",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261122_1958_price_watch",
-   "task": "post",
-   "kind": "price_watch",
-   "label": "Price Watch",
-   "started": "2026-11-22T19:58:03+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:58 WIB: Price Watch",
-     "ok": true,
-     "t": "2026-11-22T19:58:03+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW12: 330 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-11-22T19:58:03+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Bursa Transfer FPL\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-22T20:02:59+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, poster tipografi)",
-     "ok": true,
-     "t": "2026-11-22T20:03:02+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-11-22T20:03:02+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
-     "ok": false,
-     "t": "2026-11-22T20:03:02+07:00"
-    }
-   ],
-   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
-   "gw": 12,
-   "title": "Bursa Transfer FPL",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh,, Erling Haaland dan penggawa Manchester City lainnya malah banyak diobral sama para manajer FPL pekan ini, Boss! 🚨 Padahal harganya masih selangit. Di sisi lain, Evanilson lagi laris manis diburu buat ngangkat poin tim.\n\nKira-kira, robot City mau kamu tendang juga dari skuad atau masih disimpen nih? Coba komen di bawah strategi kalian!\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261122_1958.jpg",
-   "finished": "2026-11-22T20:03:03+07:00"
-  },
   {
    "id": "20261122_2354_mu_news",
    "task": "post",
@@ -2464,10 +2418,78 @@
    "instagram": "18121275925800931",
    "dry_run": false,
    "finished": "2026-11-27T03:43:04+07:00"
+  },
+  {
+   "id": "20261127_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-27T06:31:04+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-27T06:31:04+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW12: 333 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-11-27T06:31:06+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Gaji Pemain Premier League\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-27T06:31:18+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "2 slide berfoto relevan dipakai, slide tanpa foto dilewati",
+     "ok": true,
+     "t": "2026-11-27T06:31:29+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "4 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-27T06:31:37+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-11-27T06:31:37+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-27T06:32:51+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-11-27T06:32:57+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 12,
+   "title": "Gaji Pemain Premier League",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Penasaran nggak sih sama perbandingan gaji pemain bintang di Liga Inggris? 💸 Ternyata gap antara klub semenjana sama tim Big Six tuh berasa banget, gengs! Dari data gaji pokok tanpa bonus, klub besar royal banget ngasih minimal 250 ribu pounds seminggu buat pemain kunci mereka. Kalau di klub jagoan kalian, siapa nih pemain yang digaji paling mahal? Coba tulis di kolom komentar ya!\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link ",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 4,
+   "cover": "covers/20261127_0631.jpg",
+   "facebook": "102254338861969_1175406614878594",
+   "instagram": "18485690110112802",
+   "dry_run": false,
+   "finished": "2026-11-27T06:32:57+07:00"
   }
  ],
  "news_used": [
-  "Real Madrid reach verbal agreement to sign Gabriel",
   "'He'll regret it': The day Alex Ferguson quit Aberdeen for Man Utd",
   "Old Trafford crowd can change games - Carrick",
   "Should Manchester United fans be more positive?",
@@ -2526,12 +2548,13 @@
   "'We need to start winning games' before any new contract talks",
   "What Manchester United players said to Senne Lammens in dressing room after mist",
   "Reaction to dreadful refereeing display vs Sporting tells Manchester United ever",
-  "Man Utd striker hunt gets ‘desperate’ boost after Victor Osimhen deal is REJECTE"
+  "Man Utd striker hunt gets ‘desperate’ boost after Victor Osimhen deal is REJECTE",
+  "Every Premier League club’s highest-paid player as Leeds reward Calvert-Lewin"
  ],
  "weights": {
   "mu_news": 1.67,
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "biru"
+ "last_theme": "merah"
 }
