@@ -1,6 +1,6 @@
 {
- "post_count": 237,
- "cta_idx": 224,
+ "post_count": 238,
+ "cta_idx": 225,
  "log": [
   {
    "date": "20261007_2106",
@@ -1390,64 +1390,18 @@
    "facebook": "102254338861969_1176087128143876",
    "instagram": "17880526653573934",
    "dry_run": false
+  },
+  {
+   "date": "20261128_0630",
+   "kind": "mu_news",
+   "title": "Pochettino Panggil Pemain Muda",
+   "facebook": "102254338861969_1176539024765353",
+   "instagram": "18137059678833808",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261124_0353_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-24T03:53:46+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 03:53 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-24T03:53:46+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW12: 332 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-24T03:53:47+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"MU Tumbang di Kandang Lawan\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-24T03:54:40+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-24T03:55:11+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-11-24T03:55:11+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
-     "ok": false,
-     "t": "2026-11-24T03:55:11+07:00"
-    }
-   ],
-   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
-   "gw": 12,
-   "title": "MU Tumbang di Kandang Lawan",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Wah, awal yang bener-bener bikin ngelus dada buat suporter Setan Merah! Debut Mauricio Pochettino harus tercoreng setelah MU digasak empat gol tanpa balas pas bertandang ke markas Liverpool. Dari pantauan kamera, suporter cuma bisa pasrah lihat jalannya laga yang emang jauh dari kata cukup buat menang. PR pelatih baru nih buat benerin performa tim secepatnya! Gimana nih pendapat kalian soal hasil laga semalam, Red Devils?\n\n📰 Sumber: feeds.bbci.co.uk\n\n📩 Kerja sama / endorse? DM atau email ke admi",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261124_0353.jpg",
-   "finished": "2026-11-24T03:55:12+07:00"
-  },
   {
    "id": "20261124_0600_mu_news",
    "task": "post",
@@ -2538,10 +2492,72 @@
    "instagram": "17880526653573934",
    "dry_run": false,
    "finished": "2026-11-27T20:32:46+07:00"
+  },
+  {
+   "id": "20261128_0630_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-28T06:30:56+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:30 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-28T06:30:56+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW13: 333 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-11-28T06:30:59+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Pochettino Panggil Pemain Muda\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-28T06:32:09+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-28T06:34:33+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-11-28T06:34:33+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-28T06:35:22+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-11-28T06:35:28+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 13,
+   "title": "Pochettino Panggil Pemain Muda",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo Reds! Ada kejutan nih dari sesi latihan MU jelang lawan Brentford di Old Trafford akhir pekan ini. Sang juru taktik ngajak striker muda Enzo Kana-Biyik dan beberapa wonderkid lain buat gabung tim utama! Di sisi lain, kondisi sang kapten Bruno Fernandes lagi dipantau ketat karena virus, plus beberapa nama lain yang terancam absen. Gimana nih, kita bakal bisa amankan tiga poin perdana gak ya?\n\n📰 Sumber: feeds.bbci.co.uk, football365.com, manchestereveningnews.co.uk\n\n🔧 Optimasi skuad FPL-mu gr",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261128_0630.jpg",
+   "facebook": "102254338861969_1176539024765353",
+   "instagram": "18137059678833808",
+   "dry_run": false,
+   "finished": "2026-11-28T06:35:28+07:00"
   }
  ],
  "news_used": [
-  "Should Manchester United fans be more positive?",
   "Paul Robinson: Glazers statement is 'garbage'",
   "Will changing Carrick fix things for Manchester United?",
   "Can we play you every week? The day Southend toppled Man United",
@@ -2600,12 +2616,13 @@
   "Man Utd striker hunt gets ‘desperate’ boost after Victor Osimhen deal is REJECTE",
   "Every Premier League club’s highest-paid player as Leeds reward Calvert-Lewin",
   "Man United team up with Liverpool to prepare lucrative legal claim against Man C",
-  "Pochettino sack timeline revealed after Manchester United inexorable ‘dressing r"
+  "Pochettino sack timeline revealed after Manchester United inexorable ‘dressing r",
+  "Forgotten Man United star called up to first-team training by Mauricio Pochettin"
  ],
  "weights": {
   "mu_news": 1.67,
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "hitam_emas"
+ "last_theme": "biru"
 }
