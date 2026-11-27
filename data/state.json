@@ -1,5 +1,5 @@
 {
- "post_count": 234,
+ "post_count": 235,
  "cta_idx": 222,
  "log": [
   {
@@ -1379,60 +1379,6 @@
  "replied": [],
  "runs": [
   {
-   "id": "20261123_0148_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-23T01:48:42+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 01:48 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-23T01:48:42+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW12: 332 pemain, 10 laga, 7 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-23T01:48:43+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Yoro sees red as Ngumoha shines - Liverpool v Ma\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-11-23T01:50:39+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-23T01:52:06+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-11-23T01:52:06+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
-     "ok": false,
-     "t": "2026-11-23T01:52:07+07:00"
-    }
-   ],
-   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
-   "gw": 12,
-   "title": "Yoro sees red as Ngumoha shines - Liverpool v Ma",
-   "llm": "gemini-flash-latest",
-   "caption": "Rangkuman cepat seputar Manchester United 🔴⚪\n\nGimana pendapat kalian, Reds? 🔴\n\nSetuju atau ada pilihan lain? Komen di bawah! 💬\n\n📰 Sumber: feeds.bbci.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #MUFCNews #OldTrafford",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261123_0148.jpg",
-   "finished": "2026-11-23T01:52:08+07:00"
-  },
-  {
    "id": "20261123_1547_mu_news",
    "task": "post",
    "kind": "mu_news",
@@ -2510,6 +2456,60 @@
    "instagram": "18222293170359917",
    "dry_run": false,
    "finished": "2026-11-27T12:02:39+07:00"
+  },
+  {
+   "id": "20261127_1531_promo_tool",
+   "task": "post",
+   "kind": "promo_tool",
+   "label": "Promo FPL Squad Hack",
+   "started": "2026-11-27T15:31:41+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Promo FPL Squad Hack",
+     "ok": true,
+     "t": "2026-11-27T15:31:41+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW12: 333 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-11-27T15:31:41+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Cek Skuad FPL Gratis\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-27T15:33:36+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "6 slide dirender (tema hijau, poster tipografi)",
+     "ok": true,
+     "t": "2026-11-27T15:33:46+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-11-27T15:33:46+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
+     "ok": false,
+     "t": "2026-11-27T15:33:47+07:00"
+    }
+   ],
+   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
+   "gw": 12,
+   "title": "Cek Skuad FPL Gratis",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Mau poin FPL kamu nanjak terus tiap pekan tapi males ribet ngitung statistik? Tenang, admin udah siapin tool 'FPL Squad Hack' spesial buat kalian secara GRATIS! Mulai dari cek rating skuad, rekomendasi transfer pemain on-fire, sampe panduan pasang chip, semuanya lengkap di sini dan udah support bilingual lho. Dijamin makin gampang tembus rank hijau! Penasaran kan? Langsung aja cek link di bio kita ya! Kalau kalian sendiri, siapa nih pemain yang bakal dijadiin kapten di gameweek ini?\n\n🔧 Optimasi ",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 6,
+   "cover": "covers/20261127_1531.jpg",
+   "finished": "2026-11-27T15:33:47+07:00"
   }
  ],
  "news_used": [
@@ -2579,5 +2579,5 @@
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "hitam_emas"
+ "last_theme": "hijau"
 }
