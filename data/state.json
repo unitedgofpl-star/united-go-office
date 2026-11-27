@@ -1,6 +1,6 @@
 {
- "post_count": 233,
- "cta_idx": 221,
+ "post_count": 234,
+ "cta_idx": 222,
  "log": [
   {
    "date": "20261007_2106",
@@ -1366,64 +1366,18 @@
    "facebook": "102254338861969_1175406614878594",
    "instagram": "18485690110112802",
    "dry_run": false
+  },
+  {
+   "date": "20261127_1200",
+   "kind": "mu_news",
+   "title": "Man United team up with Liverpool to prepare luc",
+   "facebook": "102254338861969_1175687288183860",
+   "instagram": "18222293170359917",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261122_2354_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-22T23:54:24+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 23:54 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-22T23:54:24+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW12: 331 pemain, 10 laga, 5 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-22T23:54:25+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Siapa yang Paling Bersinar?\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-22T23:55:15+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-22T23:56:05+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-11-22T23:56:05+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
-     "ok": false,
-     "t": "2026-11-22T23:56:05+07:00"
-    }
-   ],
-   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
-   "gw": 12,
-   "title": "Siapa yang Paling Bersinar?",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo Red Devils! Lagi ramai dibahas nih soal siapa aja pemain yang bakal Paling gacor kalau dilatih sama Mauricio Pochettino. Menurut pandangan Paul Robinson, bakal ada beberapa nama yang performanya meroket drastis karena cocok sama gaya mainnya. Tapi ingat ya, ini masih sebatas obrolan dan rumor di luar sana. Kalau menurut Pendapat kalian sendiri, kira-kira siapa pemain yang paling pas buat taktiknya? Coba tulis di kolom komentar ya!\n\n📰 Sumber: feeds.bbci.co.uk\n\n📩 Kerja sama / endorse? DM atau",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261122_2354.jpg",
-   "finished": "2026-11-22T23:56:05+07:00"
-  },
   {
    "id": "20261123_0148_mu_news",
    "task": "post",
@@ -2487,10 +2441,78 @@
    "instagram": "18485690110112802",
    "dry_run": false,
    "finished": "2026-11-27T06:32:57+07:00"
+  },
+  {
+   "id": "20261127_1200_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-27T12:00:58+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:00 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-27T12:00:58+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW12: 333 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-11-27T12:01:01+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Man United team up with Liverpool to prepare luc\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-11-27T12:01:19+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Foto relevan hanya 0 → dibuat 1 gambar (poster + ringkasan poin)",
+     "ok": true,
+     "t": "2026-11-27T12:02:15+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "1 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-27T12:02:18+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-11-27T12:02:18+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-27T12:02:35+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-11-27T12:02:39+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 12,
+   "title": "Man United team up with Liverpool to prepare luc",
+   "llm": "gemini-flash-latest",
+   "caption": "Kabar terbaru Setan Merah minggu ini 👹\n\nGimana pendapat kalian, Reds? 🔴\n\nSetuju atau ada pilihan lain? Komen di bawah! 💬\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #MUFCNews #OldTrafford",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 1,
+   "cover": "covers/20261127_1200.jpg",
+   "facebook": "102254338861969_1175687288183860",
+   "instagram": "18222293170359917",
+   "dry_run": false,
+   "finished": "2026-11-27T12:02:39+07:00"
   }
  ],
  "news_used": [
-  "'He'll regret it': The day Alex Ferguson quit Aberdeen for Man Utd",
   "Old Trafford crowd can change games - Carrick",
   "Should Manchester United fans be more positive?",
   "Paul Robinson: Glazers statement is 'garbage'",
@@ -2549,12 +2571,13 @@
   "What Manchester United players said to Senne Lammens in dressing room after mist",
   "Reaction to dreadful refereeing display vs Sporting tells Manchester United ever",
   "Man Utd striker hunt gets ‘desperate’ boost after Victor Osimhen deal is REJECTE",
-  "Every Premier League club’s highest-paid player as Leeds reward Calvert-Lewin"
+  "Every Premier League club’s highest-paid player as Leeds reward Calvert-Lewin",
+  "Man United team up with Liverpool to prepare lucrative legal claim against Man C"
  ],
  "weights": {
   "mu_news": 1.67,
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
