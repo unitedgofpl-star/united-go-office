@@ -1,6 +1,6 @@
 {
- "post_count": 236,
- "cta_idx": 223,
+ "post_count": 237,
+ "cta_idx": 224,
  "log": [
   {
    "date": "20261007_2106",
@@ -1382,64 +1382,18 @@
    "facebook": "102254338861969_1176011381484784",
    "instagram": "18139996709496663",
    "dry_run": false
+  },
+  {
+   "date": "20261127_2031",
+   "kind": "fpl_captain",
+   "title": "Rekomendasi Kapten GW12",
+   "facebook": "102254338861969_1176087128143876",
+   "instagram": "17880526653573934",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261123_2236_fpl_differential",
-   "task": "post",
-   "kind": "fpl_differential",
-   "label": "Differential FPL",
-   "started": "2026-11-23T22:36:00+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 22:36 WIB: Differential FPL",
-     "ok": true,
-     "t": "2026-11-23T22:36:00+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW12: 331 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-11-23T22:36:00+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Pemain Anti-Mainstream\" (cadangan)",
-     "ok": true,
-     "t": "2026-11-23T22:37:06+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide dirender (tema merah, poster tipografi)",
-     "ok": true,
-     "t": "2026-11-23T22:37:08+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-11-23T22:37:08+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
-     "ok": false,
-     "t": "2026-11-23T22:37:09+07:00"
-    }
-   ],
-   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
-   "gw": 12,
-   "title": "Pemain Anti-Mainstream",
-   "llm": "cadangan",
-   "caption": "Mau salip rival di mini-league? Kuncinya pemain yang JARANG dipakai orang 🕵️\n\n💎 Hill (BOU) — 4.0% owned, form 8.8\n💎 McBurnie (HUL) — 1.9% owned, form 8.8\n💎 Wirtz (LIV) — 8.7% owned, form 8.8\n💎 Roefs (SUN) — 2.0% owned, form 7.5\n\nTag teman satu mini-league kamu biar nggak ketinggalan 👀\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #FPL #FantasyPremierLeague #GW12",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 6,
-   "cover": "covers/20261123_2236.jpg",
-   "finished": "2026-11-23T22:37:09+07:00"
-  },
   {
    "id": "20261124_0353_mu_news",
    "task": "post",
@@ -2527,6 +2481,63 @@
    "instagram": "18139996709496663",
    "dry_run": false,
    "finished": "2026-11-27T19:03:53+07:00"
+  },
+  {
+   "id": "20261127_2031_fpl_captain",
+   "task": "post",
+   "kind": "fpl_captain",
+   "label": "Kapten FPL",
+   "started": "2026-11-27T20:31:02+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Kapten FPL",
+     "ok": true,
+     "t": "2026-11-27T20:31:02+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW12: 330 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-11-27T20:31:02+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Rekomendasi Kapten GW12\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-27T20:31:41+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, poster tipografi)",
+     "ok": true,
+     "t": "2026-11-27T20:31:49+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-11-27T20:31:49+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-27T20:32:44+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 12,
+   "title": "Rekomendasi Kapten GW12",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo para manajer FPL! Udah nentuin ban kapten buat Gameweek 12 belum nih? Deretan opsi di atas punya potensi masing-masing buat ngehasilin poin ngeri di pekan ini. Wirtz, Barry, atau malah naruh kepercayaan ke Evanilson nih? Coba tulis di kolom komentar, siapa yang bakal jadi jagoan kalian buat nge-captain minggu ini?\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #FantasyPremierLeague #FPLGW12 #Premi",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261127_2031.jpg",
+   "facebook": "102254338861969_1176087128143876",
+   "instagram": "17880526653573934",
+   "dry_run": false,
+   "finished": "2026-11-27T20:32:46+07:00"
   }
  ],
  "news_used": [
@@ -2596,5 +2607,5 @@
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
