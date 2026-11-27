@@ -1,6 +1,6 @@
 {
- "post_count": 235,
- "cta_idx": 222,
+ "post_count": 236,
+ "cta_idx": 223,
  "log": [
   {
    "date": "20261007_2106",
@@ -1374,64 +1374,18 @@
    "facebook": "102254338861969_1175687288183860",
    "instagram": "18222293170359917",
    "dry_run": false
+  },
+  {
+   "date": "20261127_1901",
+   "kind": "mu_news",
+   "title": "Kutukan Ruang Ganti MU",
+   "facebook": "102254338861969_1176011381484784",
+   "instagram": "18139996709496663",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261123_1547_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-23T15:47:42+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:47 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-23T15:47:42+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW12: 332 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-23T15:47:43+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Wonderkid MU Pilih Madrid\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-23T15:48:20+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari pemain)",
-     "ok": true,
-     "t": "2026-11-23T15:48:29+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-11-23T15:48:29+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
-     "ok": false,
-     "t": "2026-11-23T15:48:29+07:00"
-    }
-   ],
-   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
-   "gw": 12,
-   "title": "Wonderkid MU Pilih Madrid",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Wah, ada berita hangat nih Reds soal wonderkid MU yang mendadak mutusin buat cabut! Padahal usianya baru aja menginjak 16 tahun dan sempat diprediksi bakal jadi pemain termuda yang debut di tim utama. Sekarang, arah tujuannya justru dikabarkan mendekat ke raksasa Spanyol, Real Madrid, demi mengejar mimpi besar mereka. Gimana nih pendapat kalian soal kepergian talenta muda satu ini? Coba tulis di komentar ya!\n\n📰 Sumber: feeds.bbci.co.uk\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Gr",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261123_1547.jpg",
-   "finished": "2026-11-23T15:48:29+07:00"
-  },
   {
    "id": "20261123_2236_fpl_differential",
    "task": "post",
@@ -2510,10 +2464,72 @@
    "slides": 6,
    "cover": "covers/20261127_1531.jpg",
    "finished": "2026-11-27T15:33:47+07:00"
+  },
+  {
+   "id": "20261127_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-27T19:01:00+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-27T19:01:00+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW12: 332 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-11-27T19:01:02+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Kutukan Ruang Ganti MU\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-27T19:02:21+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-27T19:02:51+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-11-27T19:02:51+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-27T19:03:44+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-11-27T19:03:53+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 12,
+   "title": "Kutukan Ruang Ganti MU",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, baru juga beberapa hari gabung, Mauricio Pochettino langsung dapet rapor bagus dari ruang ganti MU! Katanya para pemain suka sama karisma dan menu latihan kerasnya. Tapi, tenang dulu, lur... Media Inggris malah ngingetin soal kutukan 'mood positif' yang dulu juga kejadian di era Ruben Amorim dan Michael Carrick sebelum akhirnya nasib mereka apes. Wah, beneran bakal kejadian lagi nih atau bakal beda cerita? Coba komen di bawah, abang-abang sekalian pada optimis gak nih?\n\n📰 Sumber: football",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261127_1901.jpg",
+   "facebook": "102254338861969_1176011381484784",
+   "instagram": "18139996709496663",
+   "dry_run": false,
+   "finished": "2026-11-27T19:03:53+07:00"
   }
  ],
  "news_used": [
-  "Old Trafford crowd can change games - Carrick",
   "Should Manchester United fans be more positive?",
   "Paul Robinson: Glazers statement is 'garbage'",
   "Will changing Carrick fix things for Manchester United?",
@@ -2572,12 +2588,13 @@
   "Reaction to dreadful refereeing display vs Sporting tells Manchester United ever",
   "Man Utd striker hunt gets ‘desperate’ boost after Victor Osimhen deal is REJECTE",
   "Every Premier League club’s highest-paid player as Leeds reward Calvert-Lewin",
-  "Man United team up with Liverpool to prepare lucrative legal claim against Man C"
+  "Man United team up with Liverpool to prepare lucrative legal claim against Man C",
+  "Pochettino sack timeline revealed after Manchester United inexorable ‘dressing r"
  ],
  "weights": {
   "mu_news": 1.67,
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "hijau"
+ "last_theme": "merah"
 }
