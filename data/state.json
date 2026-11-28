@@ -1,5 +1,5 @@
 {
- "post_count": 242,
+ "post_count": 243,
  "cta_idx": 229,
  "log": [
   {
@@ -1430,64 +1430,18 @@
    "facebook": null,
    "instagram": null,
    "dry_run": true
+  },
+  {
+   "date": "20261128_2022",
+   "kind": "mu_news",
+   "title": "Pochettino Jalani Debut Kandang",
+   "facebook": "102254338861969_1177126991373223",
+   "instagram": "18025552643943669",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261124_1746_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-24T17:46:38+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 17:46 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-24T17:46:38+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW12: 332 pemain, 10 laga, 7 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-24T17:46:39+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Kartu Merah Leny Yoro\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-24T17:48:43+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-24T17:50:16+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-11-24T17:50:16+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Gagal: Graph API 102254338861969/photos: 403 {\"error\":{\"message\":\"(#200) Unpublished posts must be posted to a page as the page itself.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AWrNX4JCgs1EDO0kCwsFOkC\"}}",
-     "ok": false,
-     "t": "2026-11-24T17:50:16+07:00"
-    }
-   ],
-   "error": "Graph API 102254338861969/photos: 403 {\"error\":{\"message\":\"(#200) Unpublished posts must be posted to a page as the page itself.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AWrNX4JCgs1EDO0kCwsFOkC\"}}",
-   "gw": 12,
-   "title": "Kartu Merah Leny Yoro",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo Reds! Ada pembahasan menarik nih soal insiden kartu merah Leny Yoro waktu bertandang ke markas Liverpool. Selain itu, Rio Ferdinand juga nyorot gimana atmosfer stadion yang terkenal angker buat skuad kita. Gimana nih tanggapan kalian soal jalannya laga kemarin? Coba komen di bawah ya!\n\n📰 Sumber: feeds.bbci.co.uk\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #mufc #manchesterunited #unitedgo #liga",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261124_1746.jpg",
-   "finished": "2026-11-24T17:50:17+07:00"
-  },
   {
    "id": "20261124_2227_price_watch",
    "task": "post",
@@ -2624,6 +2578,50 @@
    "instagram": null,
    "dry_run": true,
    "finished": "2026-11-28T20:21:37+07:00"
+  },
+  {
+   "id": "20261128_2022_mu_news",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "title": "Pochettino Jalani Debut Kandang",
+   "gw": 13,
+   "topic": "match day Manchester united vs Bournemouth",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "headings": [
+    "BURU KEMENANGAN PERDANA",
+    "KABAR BRUNO FERNANDES",
+    "SITUASI SKUAD TERKINI"
+   ],
+   "task": "post",
+   "started": "2026-11-28T20:22:43+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Draft disetujui: Pochettino Jalani Debut Kandang",
+     "ok": true,
+     "t": "2026-11-28T20:22:43+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Draft terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-28T20:23:47+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-11-28T20:23:51+07:00"
+    }
+   ],
+   "error": null,
+   "caption": "Halo Red Devils! Hari pertandingan yang seru akhirnya tiba nih buat kita semua. Di Old Trafford, Mauricio Pochettino bakal menjalani debut kandangnya sebagai juru taktik MU buat ngincar kemenangan perdana ngelawan Brentford. Sayangnya, ada sedikit drama karena Bruno Fernandes lagi diragukan tampil akibat virus, sementara Marcus Rashford juga masih absen. Tapi tenang, ada kabar baik karena Luke Shaw punya kans buat balik starter! Kira-kira skuad kita bakal mulus nggak nih ngamanin tiga poin di ka",
+   "facebook": "102254338861969_1177126991373223",
+   "instagram": "18025552643943669",
+   "dry_run": false,
+   "cover": "covers/20261128_2022.jpg",
+   "finished": "2026-11-28T20:23:51+07:00"
   }
  ],
  "news_used": [
