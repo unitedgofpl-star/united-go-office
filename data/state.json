@@ -1,6 +1,6 @@
 {
- "post_count": 238,
- "cta_idx": 225,
+ "post_count": 239,
+ "cta_idx": 226,
  "log": [
   {
    "date": "20261007_2106",
@@ -1398,64 +1398,18 @@
    "facebook": "102254338861969_1176539024765353",
    "instagram": "18137059678833808",
    "dry_run": false
+  },
+  {
+   "date": "20261128_1201",
+   "kind": "mu_news",
+   "title": "Visi Baru Pochettino",
+   "facebook": "102254338861969_1176750568077532",
+   "instagram": "18109147262627263",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261124_0600_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-24T06:00:51+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:00 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-24T06:00:51+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW12: 331 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-24T06:00:52+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Poch Mulai Berat\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-24T06:03:14+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-24T06:04:18+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-11-24T06:04:18+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
-     "ok": false,
-     "t": "2026-11-24T06:04:19+07:00"
-    }
-   ],
-   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
-   "gw": 12,
-   "title": "Poch Mulai Berat",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Mental Setan Merah bener-bener diuji nih Red Devils! Masih di awal era Mauricio Pochettino, skuad kita udah harus ngerasain kekalahan pahit 4-0 di kandang Liverpool. Kobbie Mainoo juga udah jujur kalau tim lagi ada di titik terendah dan gak ada penyelamat dari luar, jadi mau gak mau harus berjuang bareng-bareng dari dalam. Gimana nih menurut kalian, apa solusi paling cepet buat keluar dari situasi sesulit ini?\n\n📰 Sumber: feeds.bbci.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — lin",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261124_0600.jpg",
-   "finished": "2026-11-24T06:04:19+07:00"
-  },
   {
    "id": "20261124_0741_mu_news",
    "task": "draft",
@@ -2555,10 +2509,72 @@
    "instagram": "18137059678833808",
    "dry_run": false,
    "finished": "2026-11-28T06:35:28+07:00"
+  },
+  {
+   "id": "20261128_1201_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-28T12:01:04+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-28T12:01:04+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW13: 333 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-11-28T12:01:06+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Visi Baru Pochettino\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-28T12:01:07+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-28T12:01:27+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-11-28T12:01:27+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-28T12:02:47+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-11-28T12:02:53+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 13,
+   "title": "Visi Baru Pochettino",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo Reds! Akhirnya hari yang ditunggu tiba juga nih. Mauricio Pochettino bakal menjalani debut kandangnya bareng Manchester United di Old Trafford buat ngadepin Brentford. Misi utamanya jelas: sikat tiga poin penuh biar posisi kita bisa terdongkrak naik dari zona bawah klasemen! Kondisi skuad lagi dipantau ketat, termasuk status Bruno Fernandes yang sempat absen latihan. Siapa nih FPL manager yang udah siapin pemain MU buat weekend ini? Coba komen di bawah ya!\n\n📰 Sumber: football365.com, manche",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261128_1201.jpg",
+   "facebook": "102254338861969_1176750568077532",
+   "instagram": "18109147262627263",
+   "dry_run": false,
+   "finished": "2026-11-28T12:02:53+07:00"
   }
  ],
  "news_used": [
-  "Paul Robinson: Glazers statement is 'garbage'",
   "Will changing Carrick fix things for Manchester United?",
   "Can we play you every week? The day Southend toppled Man United",
   "'Bruno's as good as ever' - Carrick backs Man Utd captain",
@@ -2617,12 +2633,13 @@
   "Every Premier League club’s highest-paid player as Leeds reward Calvert-Lewin",
   "Man United team up with Liverpool to prepare lucrative legal claim against Man C",
   "Pochettino sack timeline revealed after Manchester United inexorable ‘dressing r",
-  "Forgotten Man United star called up to first-team training by Mauricio Pochettin"
+  "Forgotten Man United star called up to first-team training by Mauricio Pochettin",
+  "Manchester United line-up vs Brentford predicted as Bruno Fernandes call made an"
  ],
  "weights": {
   "mu_news": 1.67,
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "biru"
+ "last_theme": "merah"
 }
