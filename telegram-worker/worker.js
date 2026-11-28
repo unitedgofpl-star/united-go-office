@@ -428,7 +428,13 @@ Aturan:
 
 function metaReady(env) { return !!(env.META_PAGE_TOKEN && (env.META_IG_USER_ID || env.META_PAGE_ID) && env.GEMINI_API_KEY); }
 
-const cleanTok = (t) => String(t || "").replace(/^["'\s]+|["',\s]+$/g, "").replace(/\s+/g, "");
+// Bersihkan token yang tersalin berantakan: spasi, enter, tanda kutip, karakter tak terlihat,
+// atau teks lain yang ikut tertempel (mis. "access_token=EAA...", "Bearer EAA..."). Token Meta selalu diawali "EAA".
+const cleanTok = (t) => {
+  const s = String(t || "").replace(/[\u200B-\u200D\uFEFF\u00A0]/g, "").replace(/\s+/g, "");
+  const m = s.match(/EAA[A-Za-z0-9]{20,}/);
+  return m ? m[0] : s.replace(/^["']+|["',]+$/g, "");
+};
 
 async function graph(env, path, params = {}, method = "GET", token = null) {
   const url = new URL(`https://graph.facebook.com/${GV}/${path}`);
@@ -572,7 +578,10 @@ function fajarSummary(r) {
 async function tokenCheck(env) {
   const L = [], raw = String(env.META_PAGE_TOKEN || "");
   if (!raw) return "META_PAGE_TOKEN belum diisi di Cloudflare.";
-  L.push(`Token: ${cleanTok(raw).slice(0, 6)}… (${cleanTok(raw).length} karakter)` + (raw !== cleanTok(raw) ? " — ada spasi/tanda kutip ikut tersalin (sudah aku bersihkan otomatis)" : ""));
+  const ct = cleanTok(raw);
+  L.push(`Token: ${ct.slice(0, 6)}… (${ct.length} karakter)` + (raw !== ct ? " — ada spasi/tanda kutip/teks lain ikut tersalin (sudah aku bersihkan otomatis)" : ""));
+  if (!ct.startsWith("EAA")) L.push("❌ Isi META_PAGE_TOKEN di Cloudflare BUKAN token Meta (token asli selalu diawali EAA). Tempel ulang tokennya.");
+  else if (ct.length < 100) L.push("⚠️ Token terlalu pendek — kemungkinan terpotong saat disalin. Tempel ulang tokennya utuh.");
   try {
     const me = await graph(env, "me", { fields: "id,name" });
     L.push(String(me.id) === String(env.META_PAGE_ID) ? `✅ Jenis: token HALAMAN (${me.name})` : `ℹ️ Jenis: token AKUN / System User (${me.name}) — bukan token halaman`);
