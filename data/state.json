@@ -1,6 +1,6 @@
 {
- "post_count": 240,
- "cta_idx": 227,
+ "post_count": 241,
+ "cta_idx": 228,
  "log": [
   {
    "date": "20261007_2106",
@@ -1414,44 +1414,18 @@
    "facebook": "102254338861969_1176903134728942",
    "instagram": "17941000551401728",
    "dry_run": false
+  },
+  {
+   "date": "20261128_1901",
+   "kind": "mu_news",
+   "title": "Kabar Terbaru Bruno Fernandes",
+   "facebook": "102254338861969_1177057351380187",
+   "instagram": "18124134482062947",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261124_0748_mu_news",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "title": "Bruno Tunda Kontrak Baru",
-   "gw": 12,
-   "topic": "Bruno Fernandes",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "headings": [
-    "Tawaran Sudah Ada",
-    "Tolak Tawaran Lain",
-    "Belum Ada Negosiasi"
-   ],
-   "task": "post",
-   "started": "2026-11-24T07:48:36+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Draft disetujui: Bruno Tunda Kontrak Baru",
-     "ok": true,
-     "t": "2026-11-24T07:48:36+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Gagal: Graph API 102254338861969/photos: 403 {\"error\":{\"message\":\"(#200) Unpublished posts must be posted to a page as the page itself.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ANWnbZupPb9BkfNuJrX2gTi\"}}",
-     "ok": false,
-     "t": "2026-11-24T07:48:37+07:00"
-    }
-   ],
-   "error": "Graph API 102254338861969/photos: 403 {\"error\":{\"message\":\"(#200) Unpublished posts must be posted to a page as the page itself.\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ANWnbZupPb9BkfNuJrX2gTi\"}}",
-   "caption": "Halo Reds! Kapten Bruno Fernandes buka suara soal status kontraknya nih di Old Trafford. Dia bilang pihak klub udah nawarin kontrak baru, tapi dia ngerasa waktunya belum pas buat ngobrolin itu sekarang. Bruno juga cerita kalau beberapa musim lalu dia sebenernya punya kesempatan buat gabung klub lain yang nawarin cuan lebih gede dan cuaca lebih hangat, tapi kecintaannya ke United bikin dia tetep bertahan. Gimana nih, Reds, setuju kan kalau kapten kita emang loyal banget? Coba tulis pendapat kalia",
-   "finished": "2026-11-24T07:48:37+07:00"
-  },
   {
    "id": "20261124_0821_mu_news",
    "task": "draft",
@@ -2579,10 +2553,72 @@
    "instagram": "17941000551401728",
    "dry_run": false,
    "finished": "2026-11-28T15:32:55+07:00"
+  },
+  {
+   "id": "20261128_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-28T19:01:02+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-28T19:01:02+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW13: 333 pemain, 10 laga, 8 berita (independent.co.uk)",
+     "ok": true,
+     "t": "2026-11-28T19:01:05+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Kabar Terbaru Bruno Fernandes\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-28T19:02:08+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-28T19:02:37+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-11-28T19:02:37+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-28T19:03:27+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-11-28T19:03:34+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 13,
+   "title": "Kabar Terbaru Bruno Fernandes",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, persiapan MU jelang lawan Brentford agak deg-degan nih Red Devils! Sang kapten Bruno Fernandes dikabarkan kena virus dan diragukan tampil, padahal tenaganya lagi dibutuhin banget buat bantu Pochettino ngejar kemenangan perdana di liga. Di sisi lain, Brentford lagi anteng di papan atas klasemen. Kira-kira anak-anak asuh kita bakal bisa ngasih kejutan positif gak ya di Old Trafford nanti? Coba tulis prediksinya di kolom komentar!\n\n📰 Sumber: feeds.bbci.co.uk, football365.com, independent.co.",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261128_1901.jpg",
+   "facebook": "102254338861969_1177057351380187",
+   "instagram": "18124134482062947",
+   "dry_run": false,
+   "finished": "2026-11-28T19:03:34+07:00"
   }
  ],
  "news_used": [
-  "Will changing Carrick fix things for Manchester United?",
   "Can we play you every week? The day Southend toppled Man United",
   "'Bruno's as good as ever' - Carrick backs Man Utd captain",
   "My dream is to win Ballon d'Or - Gabriel",
@@ -2641,12 +2677,13 @@
   "Man United team up with Liverpool to prepare lucrative legal claim against Man C",
   "Pochettino sack timeline revealed after Manchester United inexorable ‘dressing r",
   "Forgotten Man United star called up to first-team training by Mauricio Pochettin",
-  "Manchester United line-up vs Brentford predicted as Bruno Fernandes call made an"
+  "Manchester United line-up vs Brentford predicted as Bruno Fernandes call made an",
+  "Man United latest: Last-minute Bruno Fernandes decision ahead of Brentford clash"
  ],
  "weights": {
   "mu_news": 1.67,
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "hijau"
+ "last_theme": "biru"
 }
