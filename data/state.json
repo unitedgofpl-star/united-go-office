@@ -1,6 +1,6 @@
 {
- "post_count": 239,
- "cta_idx": 226,
+ "post_count": 240,
+ "cta_idx": 227,
  "log": [
   {
    "date": "20261007_2106",
@@ -1406,68 +1406,18 @@
    "facebook": "102254338861969_1176750568077532",
    "instagram": "18109147262627263",
    "dry_run": false
+  },
+  {
+   "date": "20261128_1531",
+   "kind": "fixture_preview",
+   "title": "Preview FPL GW13",
+   "facebook": "102254338861969_1176903134728942",
+   "instagram": "17941000551401728",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261124_0741_mu_news",
-   "task": "draft",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-24T07:41:45+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 07:41 WIB: Kabar MU — topik: Bruno Fernandes",
-     "ok": true,
-     "t": "2026-11-24T07:41:45+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW12: 331 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-24T07:41:47+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Bruno Tunda Kontrak Baru\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-24T07:42:56+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-24T07:44:49+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-11-24T07:44:49+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Draft disimpan, menunggu persetujuan admin",
-     "ok": true,
-     "t": "2026-11-24T07:44:49+07:00"
-    }
-   ],
-   "error": null,
-   "topic": "Bruno Fernandes",
-   "gw": 12,
-   "title": "Bruno Tunda Kontrak Baru",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo Reds! Kapten Bruno Fernandes buka suara soal status kontraknya nih di Old Trafford. Dia bilang pihak klub udah nawarin kontrak baru, tapi dia ngerasa waktunya belum pas buat ngobrolin itu sekarang. Bruno juga cerita kalau beberapa musim lalu dia sebenernya punya kesempatan buat gabung klub lain yang nawarin cuan lebih gede dan cuaca lebih hangat, tapi kecintaannya ke United bikin dia tetep bertahan. Gimana nih, Reds, setuju kan kalau kapten kita emang loyal banget? Coba tulis pendapat kalia",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261124_0741.jpg",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true,
-   "finished": "2026-11-24T07:44:52+07:00"
-  },
   {
    "id": "20261124_0748_mu_news",
    "kind": "mu_news",
@@ -2572,6 +2522,63 @@
    "instagram": "18109147262627263",
    "dry_run": false,
    "finished": "2026-11-28T12:02:53+07:00"
+  },
+  {
+   "id": "20261128_1531_fixture_preview",
+   "task": "post",
+   "kind": "fixture_preview",
+   "label": "Preview Fixture",
+   "started": "2026-11-28T15:31:07+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Preview Fixture",
+     "ok": true,
+     "t": "2026-11-28T15:31:07+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW13: 333 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-11-28T15:31:07+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Preview FPL GW13\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-28T15:31:43+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hijau, poster tipografi)",
+     "ok": true,
+     "t": "2026-11-28T15:32:00+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-11-28T15:32:00+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-28T15:32:53+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 13,
+   "title": "Preview FPL GW13",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo manajer FPL @unitedgo.id! Gimana persiapan kalian buat menyambut Gameweek 13? Deretan jadwal di atas harus banget jadi acuan sebelum kalian melakukan transfer pemain minggu ini. Jangan sampai salah pilih kapten yang berujung zonok ya! Kalau kalian, siapa nih pemain yang bakal di-captain-in akhir pekan ini? Coba tulis di kolom komentar ya!\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU ",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261128_1531.jpg",
+   "facebook": "102254338861969_1176903134728942",
+   "instagram": "17941000551401728",
+   "dry_run": false,
+   "finished": "2026-11-28T15:32:55+07:00"
   }
  ],
  "news_used": [
@@ -2641,5 +2648,5 @@
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "merah"
+ "last_theme": "hijau"
 }
