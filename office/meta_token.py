@@ -14,7 +14,11 @@ _CACHE: dict = {}
 
 
 def clean(tok: str | None) -> str:
-    return (tok or "").strip().strip('"').strip("'").replace("\n", "").replace(" ", "")
+    """Bersihkan token yang tersalin berantakan; token Meta selalu diawali 'EAA'."""
+    import re
+    s = re.sub(r"[\u200B-\u200D\uFEFF\u00A0\s]", "", tok or "")
+    m = re.search(r"EAA[A-Za-z0-9]{20,}", s)
+    return m.group(0) if m else s.strip('"').strip("'").rstrip(",")
 
 
 def page_token(token: str | None, page_id: str | None) -> str:
