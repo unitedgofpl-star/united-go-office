@@ -19,6 +19,14 @@
          background-size:{{ zoom }}%;background-position:{{ pos }}}
   .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 55%,var(--base) 100%)}
   .slash{position:absolute;left:-60px;right:-60px;top:700px;height:26px;background:var(--p);transform:rotate(-3deg);box-shadow:0 10px 0 var(--sh)}
+  /* foto pendukung dalam bingkai proporsional */
+  .frame{position:absolute;left:64px;right:64px;top:170px;height:{{ frame_h or 0 }}px;background-repeat:no-repeat;border:6px solid #fff;
+         box-shadow:14px 14px 0 var(--sh),0 20px 50px rgba(0,0,0,.45);transform:rotate(-1.2deg);z-index:2}
+  .frame::after{content:"";position:absolute;left:-6px;bottom:-34px;width:220px;height:22px;background:var(--a);transform:skewX(-20deg)}
+  .has-frame .content{bottom:160px}
+  .has-frame .ghost{display:none}
+  .has-frame .label{display:none}
+  .has-frame .num{font-size:52px;margin-bottom:14px}
   /* foto pemain (kartu bulat) */
   .player{position:absolute;right:70px;top:190px;width:430px;height:430px;border-radius:50%;overflow:hidden;
           background:radial-gradient(circle at 50% 35%,color-mix(in srgb,var(--p) 70%,#fff 20%),var(--p) 60%,var(--base));
@@ -61,7 +69,7 @@
   .foot .sep{width:2px;height:30px;background:#bbb}
   .ic{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;color:#fff;font:900 20px Inter}
 </style></head>
-{% set cls = 'end' if s.type == 'end' else ('has-photo' if img_kind == 'photo' else ('has-player' if img_kind == 'player' else 'noimg')) %}
+{% set cls = 'end' if s.type == 'end' else ('has-photo' if img_kind == 'photo' else ('has-player' if img_kind == 'player' else ('has-frame' if img_kind == 'frame' else 'noimg'))) %}
 <body class="{{ cls }}">
 <div class="layer bg"></div><div class="layer rays"></div><div class="layer dots"></div>
 {% if s.type == 'end' %}
@@ -77,6 +85,7 @@
   {% if img_kind == 'photo' %}<div class="photo" style="background-image:url('{{ img }}');{{ placement }}"></div><div class="slash"></div>{% endif %}
   <div class="ghost">{{ '%02d' % s.n }}</div>
   {% if img_kind == 'player' %}<div class="player"><img src="{{ img }}"></div>{% endif %}
+  {% if img_kind == 'frame' %}<div class="frame" style="background-image:url('{{ img }}');{{ placement }}"></div>{% endif %}
   <div class="top"><div class="logo">UNITED <span>GO</span></div><div class="page">{{ s.n }}/{{ s.total }}</div></div>
   <div class="content">
     {% if s.kicker %}<div class="label">{{ s.kicker }}</div>{% endif %}
@@ -94,14 +103,21 @@
 {% endfor %}
 </div>
 <script>
+function fit(){
   const h = document.getElementById('h'), c = document.querySelector('.content');
   if (h) {
-    const maxC = document.body.classList.contains('has-photo') ? 560 : 820;
+    const B = document.body.classList, fr = document.querySelector('.frame');
+    // bingkai foto boleh memendek sampai 300 px agar teks penjelasan tetap muat (proporsional)
+    const room = () => fr ? (1350 - 160 - 170 - 70 - 300) : (B.contains('has-photo') ? 560 : 820);
     let fs = 120, bs = 44;
-    while (fs > 56 && (h.scrollWidth > 960 || c.offsetHeight > maxC)) { fs -= 4; h.style.fontSize = fs + 'px';
+    h.style.fontSize = fs + 'px'; const b0 = document.getElementById('b'); if (b0) b0.style.fontSize = bs + 'px';
+    while (fs > 56 && (h.scrollWidth > 960 || c.offsetHeight > room())) { fs -= 4; h.style.fontSize = fs + 'px';
       if (fs < 90 && bs > 34) { bs -= 1; const b = document.getElementById('b'); if (b) b.style.fontSize = bs + 'px'; } }
+    if (fr) { const avail = 1350 - 160 - 170 - 70 - c.offsetHeight; fr.style.height = Math.max(300, Math.min({{ frame_h or 560 }}, avail)) + 'px'; }
   }
   const hd = document.querySelector('.handle');
   if (hd) { let f = 150; while (f > 60 && hd.scrollWidth > 980) { f -= 6; hd.style.fontSize = f + 'px'; } }
+}
+fit(); if (document.fonts) document.fonts.ready.then(fit);
 </script>
 </body></html>

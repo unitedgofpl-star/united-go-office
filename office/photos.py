@@ -363,8 +363,10 @@ NOT_PERSON = {"old", "trafford", "carrington", "stadium", "stadion", "manchester
 
 
 def _is_person(subject: str) -> bool:
+    """Nama orang = 2-4 kata berhuruf kapital (Bruno Fernandes), bukan kata kunci foto ('football injury treatment')."""
     w = tokens(subject)
-    return bool(w) and not (w & NOT_PERSON)
+    words = [x for x in re.split(r"\s+", (subject or "").strip()) if x]
+    return bool(w) and not (w & NOT_PERSON) and 1 <= len(words) <= 4 and all(x[:1].isupper() for x in words)
 
 
 def identity_ok(raw: bytes, mime: str, subject: str) -> bool | None:

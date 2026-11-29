@@ -116,6 +116,19 @@ class Designer:
         return f"background-size:{W:.0f}px {H:.0f}px;background-position:{x:.0f}px {y:.0f}px"
 
     @staticmethod
+    def _frame_placement(photo: str | None, focal) -> tuple[str, int]:
+        """Foto pendukung di bingkai proporsional: tinggi bingkai mengikuti rasio foto (maks 560 px, lebar 952 px);
+        bingkai otomatis dipendekkan bila teks slide panjang (lihat skrip di isi.html)."""
+        f = tuple(focal or ()) + (None, None)
+        pos = f"{f[0] if f[0] is not None else 50}% {f[1] if f[1] is not None else 35}%"
+        try:
+            from PIL import Image
+            w, h = Image.open(io.BytesIO(base64.b64decode(photo.split(",", 1)[1]))).size
+        except Exception:
+            return f"background-size:cover;background-position:{pos}", 500
+        return f"background-size:cover;background-position:{pos}", int(max(400, min(560, 952 * h / w)))
+
+    @staticmethod
     def _slide_placement(photo: str | None, focal) -> str:
         if not photo:
             return ""
@@ -160,7 +173,9 @@ class Designer:
             pages.append(self.tpl.render(
                 s={"type": "body", "kicker": post.get("kicker", ""), "body": sl.get("body", ""), "n": i, "total": len(body)},
                 heading_html=_headline_html(sl.get("heading", "")), img=img, img_kind=kind, pos="center 20%", credit=credit,
-                placement=self._slide_placement(img, focal) if kind == "photo" else "",
+                placement=(self._slide_placement(img, focal) if kind == "photo" else
+                           self._frame_placement(img, focal)[0] if kind == "frame" else ""),
+                frame_h=self._frame_placement(img, focal)[1] if kind == "frame" else 0,
                 zoom=100, t=t, brand=self.cfg["brand"],
                 fontcss=self.fontcss, socials=self.socials))
         pages.append(self.tpl.render(s={"type": "end", "cta": cta}, img=cover.get("photo"), img_kind=None, pos="", zoom=100,
