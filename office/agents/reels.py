@@ -243,7 +243,14 @@ def write_script(cfg: dict, topic: str | None, ke: int = 1) -> dict | None:
         '"dari" dan "ke" (nama klub).\n'
         '- "angka": adegan dengan SATU angka penting dari artikel (mis. biaya transfer, jumlah laga) → isi "angka" (mis. £60 JUTA) '
         'dan "angka_label" (2-4 kata).\n')
-    prompt = (f"Buat naskah video pendek berita MU format '{fmt}'.\n{sumber}\n\n{kartu_rule}\n"
+    # skuad MU musim ini (data FPL resmi) → AI tidak menyebut pemain yang sudah pergi (mis. Onana)
+    try:
+        squad = [p.get("full") or p["name"] for p in scout.fpl_snapshot().get("players", []) if p.get("is_mu")]
+    except Exception:
+        squad = []
+    squad_txt = ("Skuad Manchester United SAAT INI (gunakan nama dari sini atau yang disebut di artikel untuk \"foto\"; "
+                 "JANGAN menyebut pemain yang sudah tidak di MU): " + ", ".join(squad[:40]) + "\n") if squad else ""
+    prompt = (f"Buat naskah video pendek berita MU format '{fmt}'.\n{sumber}\n\n{squad_txt}{kartu_rule}\n"
               'Pilih "gaya" video yang PALING SESUAI isi: "breaking" (kabar mendadak/heboh: pemecatan, cedera parah, '
               'kartu merah, keputusan besar), "laga" (laporan/hasil/preview pertandingan), "transfer" (bursa transfer, kontrak, '
               'rumor pemain datang/pergi), "debat" (opini kontroversial, perbandingan, pertanyaan untuk fans), '
@@ -270,6 +277,21 @@ def write_script(cfg: dict, topic: str | None, ke: int = 1) -> dict | None:
         step("reels", f"AI tidak memberi naskah yang valid ({llm.LAST})", ok=False)
         return None
     data["adegan"] = [a for a in data["adegan"] if a.get("narasi")][:8]
+
+    # ---- validasi tokoh foto: harus ada di artikel atau skuad MU saat ini ----
+    from office.photos import _key_tokens, tokens as _tok
+    known = _tok(body_src) | set().union(*[_tok(x) for x in squad]) if squad else _tok(body_src)
+    def _valid(name):
+        k = _key_tokens(name or "")
+        return bool(k) and k <= known
+    pool = [x for x in (data.get("tokoh_lain") or []) + squad if _valid(x)]
+    for a in data["adegan"]:
+        if a.get("foto") and not _valid(a["foto"]):
+            print(f"[reza] tokoh '{a['foto']}' tidak ada di artikel/skuad MU → diganti")
+            a["foto"] = next((x for x in pool if x not in [b.get("foto") for b in data["adegan"]]), "")
+    if data.get("tokoh_utama") and not _valid(data["tokoh_utama"]):
+        data["tokoh_utama"] = ""
+    data["tokoh_lain"] = [x for x in (data.get("tokoh_lain") or []) if _valid(x)]
 
     # ---- validasi kartu: hanya data yang benar-benar ada (tidak dikarang) ----
     def _n(t):
@@ -751,6 +773,24 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
             print(f"[reza] foto berita gagal: {e}")
             return None
 
+    def match_photo(text: str) -> dict | None:
+        """Foto pertandingan/berita dari media olahraga yang cocok dengan narasi adegan (dicek AI), walau bukan close-up tokoh."""
+        if not picker:
+            return None
+        try:
+            got = picker.pick("", text, need_person=True)
+            if not got or got[1] != "photo":
+                return None
+            uri, kind, credit, focal = got
+            img = Image.open(io.BytesIO(base64.b64decode(uri.split(",", 1)[1]))).convert("RGB")
+            m = {"type": "photo", "img": img, "credit": credit, "src": "foto pertandingan/berita"}
+            if focal:
+                m["focal"] = (focal[0], focal[1])
+            return m
+        except Exception as e:
+            print(f"[reza] foto pertandingan gagal: {e}")
+            return None
+
     def seg_len(sg):
         return float(sg.get("dur", 0))
 
@@ -767,7 +807,8 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
             if alt:
                 subj = alt
         used_subj.add(subj.lower())
-        m = news_photo(subj, a["narasi"]) or media_for(k, subj, (a.get("broll") or "").strip(), a["narasi"], prefer_video=not subj)
+        m = news_photo(subj, a["narasi"]) or match_photo(a["narasi"]) or \
+            media_for(k, subj, (a.get("broll") or "").strip(), a["narasi"], prefer_video=not subj)
         if m and m.get("type") in ("photo", "cutout") and seg_len(segs[k]) >= 4.0:
             alt = news_photo(subj, a["narasi"])  # foto ke-2 tokoh yang sama → gambar bergantian di adegan ini
             if alt and alt.get("type") == "photo":
