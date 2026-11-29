@@ -61,13 +61,13 @@ const HELP = `🏢 *Kantor United Go* — panggil agen dengan namanya:
 
 Jenis konten yang dikenali: kapten, differential, harga, fixture, polling, promo, berita.
 
-⌨️ *Perintah cepat:* /jadwal /status /berita /posting /batal /langsung /reels /reels\\_posting /reels\\_batal /kapten /differential /harga /fixture /polling /promo /laporan /komentar /fajar /token /prompt /cta`;
+⌨️ *Perintah cepat:* /jadwal /status /berita /posting /batal /langsung /reels /reels\\_posting /reels\\_batal /kapten /differential /harga /fixture /polling /promo /laporan /komentar /fajar /token /prompt /cta /menu /tutup`;
 
 export default {
   // Cron Trigger (Cloudflare → Settings → Triggers → Cron: */5 * * * *): jadwal 6 konten/hari + Fajar membalas komentar
   async scheduled(event, env, ctx) {
     ctx.waitUntil(pinDailySchedule(env).catch(() => {}));
-    ctx.waitUntil((async () => { if (await onceEvery("menu-perintah-v2", 24)) await registerMenu(env); })().catch(() => {}));
+    ctx.waitUntil((async () => { if (await onceEvery("menu-perintah-v3", 24)) await registerMenu(env); })().catch(() => {}));
     ctx.waitUntil(runSchedule(env, event.scheduledTime).catch(async (e) => {
       if (env.OWNER_CHAT_ID && await onceEvery("jadwalerr:" + String(e.message || e).slice(0, 40), 3))
         await say(env, env.OWNER_CHAT_ID, "raka", `⚠️ Jadwal otomatis gagal memanggil GitHub: ${String(e.message || e).slice(0, 200)}`);
@@ -112,7 +112,8 @@ export default {
 /* ---------------- MENU PERINTAH (tombol "/" di Telegram + tombol keyboard) ---------------- */
 // [perintah, keterangan di menu, kalimat yang dijalankan]
 export const COMMANDS = [
-  ["menu", "Tampilkan menu & tombol", "menu"],
+  ["menu", "Tampilkan tombol menu", "menu"],
+  ["tutup", "Sembunyikan tombol menu", "tutup menu"],
   ["jadwal", "Jadwal konten hari ini", "Raka, jadwal"],
   ["status", "Status kerja terakhir", "Raka, status"],
   ["berita", "Draft berita MU terbaru", "Dimas, berita"],
@@ -142,9 +143,11 @@ const BUTTONS = [
   [["🎬 Reels", "Reza, buat reels"], ["✅ Posting Reels", "Reza, posting"], ["🗑️ Batal Reels", "Reza, batal"]],
   [["⚽ Kapten FPL", "Sari, kapten"], ["💎 Differential", "Sari, differential"], ["💹 Harga", "Sari, harga"]],
   [["💬 Balas komentar", "Fajar, balas komentar"], ["🔑 Cek token", "Fajar, cek token"], ["📈 Laporan", "Nadia, laporan"]],
+  [["🔽 Tutup menu", "tutup menu"]],
 ];
 const BUTTON_MAP = Object.fromEntries(BUTTONS.flat());
-const KEYBOARD = { keyboard: BUTTONS.map((r) => r.map(([label]) => ({ text: label }))), resize_keyboard: true, is_persistent: true };
+// tidak permanen: bisa disembunyikan dengan tombol ⌨️ di Telegram, atau "🔽 Tutup menu" / ketik /tutup; muncul lagi dengan /menu
+const KEYBOARD = { keyboard: BUTTONS.map((r) => r.map(([label]) => ({ text: label }))), resize_keyboard: true, is_persistent: false };
 
 // "/reels_posting@UnitedGoBot topik" atau "📅 Jadwal" → kalimat perintah biasa
 export function normalize(text) {
@@ -176,6 +179,7 @@ export function parse(text) {
   do { prev = topic; topic = topic.replace(/^(tolong|tulis|buat(kan)?|bikin(kan)?|berita|cari(kan)?|langsung|sekarang|posting|draft|prompt|soal|tentang|konten|dong|ya|video|reels?)\b[\s:,-]*/i, "").trim(); } while (topic !== prev);
   // kata jenis konten saja ("kapten", "harga FPL") bukan topik
   if (kind && /^(fpl\s*)?(kapten|captain|differential|diferensial|harga|price( watch)?|fixture|preview|polling|debat|voting|vote|promo|squad hack|tool|berita|news|kabar)(\s*fpl)?$/i.test(topic)) topic = "";
+  if (/^(tutup|sembunyikan|hide)( menu)?$/i.test(t)) return { action: "hide_menu" };
   if (!agent || /^\/?(start|help|menu|bantuan)$/i.test(t)) return { action: "help" };
   switch (agent) {
     case "raka":
@@ -244,9 +248,11 @@ async function handle(env, chat, msg) {
     return say(env, chat, "bima", `Foto diterima ✅ ${gaya} untuk postingan berikutnya.\nMau langsung dibuatkan? Ketik: "Sari, tulis <topik>"\nTips: kirim foto dengan keterangan "potong, Sari tulis berita soal Mainoo" biar sekali jalan.`);
   }
   const p = parse(msg.text || msg.caption || "");
+  if (p.action === "hide_menu")
+    return tg(env, "sendMessage", { chat_id: chat, text: "Menu disembunyikan 👍 Ketik /menu untuk menampilkannya lagi.", reply_markup: { remove_keyboard: true } });
   if (p.action === "help") {
     await registerMenu(env).catch(() => {});
-    const r = await tg(env, "sendMessage", { chat_id: chat, text: HELP + "\n\n👇 Pakai tombol di bawah, atau ketuk tombol *Menu* / ketik */* untuk daftar perintah.",
+    const r = await tg(env, "sendMessage", { chat_id: chat, text: HELP + "\n\n👇 Pakai tombol di bawah, atau ketuk tombol *Menu* / ketik */* untuk daftar perintah. Sembunyikan tombol: 🔽 Tutup menu atau /tutup — tampilkan lagi: /menu",
       parse_mode: "Markdown", reply_markup: KEYBOARD, disable_web_page_preview: true });
     if (!r.ok) await tg(env, "sendMessage", { chat_id: chat, text: HELP.replace(/[*_`]/g, ""), reply_markup: KEYBOARD });
     return;
