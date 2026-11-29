@@ -1,7 +1,7 @@
 import type { Caption } from "@remotion/captions";
 
 export type Media = {
-  type: "photo" | "clip" | "design";
+  type: "photo" | "clip" | "design" | "cutout"; // cutout = foto resmi pemain berlatar transparan
   src?: string; // path di dalam public/, mis. "job/m1.jpg"
   x?: number; // titik wajah, persen dari kiri
   y?: number; // titik wajah, persen dari atas

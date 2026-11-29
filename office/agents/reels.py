@@ -244,11 +244,12 @@ def write_script(cfg: dict, topic: str | None, ke: int = 1) -> dict | None:
               '"berita" (kabar umum lainnya).\n' +
               (f"Arahan khusus dari admin: {topic}\n\n" if topic else "") +
               'Balas JSON: {"gaya": "berita|breaking|laga|transfer|debat", '
+              '"tokoh_utama": "nama lengkap orang utama berita (untuk foto pembuka)", '
               '"judul": "judul pendek bahasa Indonesia, gaya clickbait sopan, maks 7 kata", '
               '"hook_teks": "label pembuka 2-4 kata huruf kapital, mis. MU MAKIN HANCUR!", '
               '"hook_narasi": "kalimat pembuka yang diucapkan, maks 14 kata, langsung ke inti paling heboh", '
               '"adegan": [{"teks": "label 2-4 kata", "narasi": "1-2 kalimat lisan (maks 24 kata)", '
-              '"foto": "nama lengkap SATU tokoh yang dibahas (ejaan asli, mis. Bruno Fernandes) atau kosong", '
+              '"foto": "WAJIB: nama lengkap SATU orang paling relevan di adegan ini (pemain/pelatih, ejaan asli, mis. Bruno Fernandes)", '
               '"kartu": "skor|form|pemain|kutipan|transfer|angka|kosong", "kutipan": "", "kutipan_oleh": "", '
               '"status_transfer": 0, "dari": "", "ke": "", "angka": "", "angka_label": "", '
               '"broll": "2-4 kata BAHASA INGGRIS untuk video stok suasana yang cocok, mis. football stadium night"}], '
@@ -287,19 +288,27 @@ def write_script(cfg: dict, topic: str | None, ke: int = 1) -> dict | None:
         a["kartu"] = k if ok and k not in seen else ""
         if a["kartu"]:
             seen.add(k)
-    if ke == 2 and match and not ({"skor", "form"} & seen):
-        if match.get("last_recent") and data["adegan"] and not data["adegan"][0]["kartu"]:
-            data["adegan"][0]["kartu"] = "skor"
-        mid = len(data["adegan"]) // 2
-        if match.get("form") and len(data["adegan"]) > 2 and not data["adegan"][mid]["kartu"]:
-            data["adegan"][mid]["kartu"] = "form"
+    # ---- maksimal 1 kartu grafis per video; kartu data (skor/form/angka) tidak dipakai 2 video berturut-turut ----
+    prio = ["pemain", "transfer", "kutipan", "skor", "angka", "form"]
+    data_cards = {"skor", "form", "angka"}
+    last_cards = set(st.get("kartu_terakhir", []))
+    chosen = None
+    for k in prio:
+        if k in seen and not (k in data_cards and last_cards & data_cards):
+            chosen = k
+            break
+    for a in data["adegan"]:  # tiap jenis kartu hanya ada di 1 adegan (sudah dijamin di atas)
+        if a["kartu"] != chosen:
+            a["kartu"] = ""
+    seen = {chosen} if chosen else set()
+    st["kartu_terakhir"] = list(seen)
     # ---- gaya video sesuai isi (dan tidak sama terus) ----
     gaya = str(data.get("gaya") or "").strip().lower()
     if gaya not in ("berita", "breaking", "laga", "transfer", "debat"):
         gaya = {2: "laga", 3: "transfer"}.get(ke, "berita")
     if "transfer" in seen and gaya == "berita":
         gaya = "transfer"
-    if ({"skor", "form"} & seen) and gaya == "berita":
+    if "skor" in seen and gaya == "berita":
         gaya = "laga"
     last = st.get("gaya_terakhir", [])
     if gaya == "berita" and last[-1:] == ["berita"]:
@@ -676,19 +685,61 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
                 return {"type": "clip", "path": v[0], "credit": v[1], "src": f"video stok '{broll}'"}
         return None
 
-    hook_media = media_for(0, "", script.get("hook_broll") or "football stadium crowd night", script["hook_narasi"], True)
+    # ---- FOTO BERITA (sama seperti postingan gambar): foto artikel + foto resmi pemain, orangnya dicek benar ----
+    picker = None
+    try:
+        from office import photos as ph
+        from office.agents.scout import Scout
+        snap_players = Scout(cfg).fpl_snapshot().get("players", [])
+        picker = ph.PhotoPicker((script.get("news") or {}).get("link"), script.get("related"), snap_players)
+    except Exception as e:
+        print(f"[reza] pemilih foto berita gagal: {e}")
+
+    def news_photo(subject: str, text: str, cover: bool = False) -> dict | None:
+        if not picker:
+            return None
+        try:
+            if cover:
+                got = picker.cover(subject)
+                if got:
+                    uri, credit, focal, kind = got
+                else:
+                    return None
+            else:
+                got = picker.pick(subject, text, need_person=True) if subject else None
+                if not got:
+                    return None
+                uri, kind, credit, focal = got
+            raw = base64.b64decode(uri.split(",", 1)[1])
+            img = Image.open(io.BytesIO(raw))
+            if kind == "player":  # foto resmi pemain berlatar transparan → tampil "cutout" di atas latar bergaya
+                return {"type": "cutout", "img": img.convert("RGBA"), "credit": credit, "src": f"foto resmi '{subject}'"}
+            m = {"type": "photo", "img": img.convert("RGB"), "credit": credit, "src": f"foto berita '{subject or 'utama'}'"}
+            if focal:
+                m["focal"] = (focal[0], focal[1])
+            return m
+        except Exception as e:
+            print(f"[reza] foto berita gagal: {e}")
+            return None
+
+    main_subject = (script.get("tokoh_utama") or "").strip() or next((a.get("foto") for a in scenes_txt if a.get("foto")), "")
+    hook_media = news_photo(main_subject, script["hook_narasi"], cover=True) or \
+        media_for(0, main_subject, script.get("hook_broll") or "football stadium crowd night", script["hook_narasi"], True)
     plan = [("hook", hook_media, script.get("hook_teks") or script.get("judul", ""), segs[0], 1)]
     for k, a in enumerate(scenes_txt, 1):
-        m = media_for(k, (a.get("foto") or "").strip(), (a.get("broll") or "").strip(), a["narasi"], prefer_video=not a.get("foto"))
-        print(f"[reza] adegan {k}: tokoh={a.get('foto', '')!r} broll={a.get('broll', '')!r} → {m['src'] + ' · ' + m['credit'] if m else 'latar desain'}")
+        subj = (a.get("foto") or "").strip() or main_subject
+        m = news_photo(subj, a["narasi"]) or media_for(k, subj, (a.get("broll") or "").strip(), a["narasi"], prefer_video=not subj)
+        if not m and hook_media and hook_media.get("type") in ("photo", "cutout"):
+            m = hook_media  # lebih baik foto berita utama (dipotong beda) daripada latar kosong
+        print(f"[reza] adegan {k}: tokoh={subj!r} → {m['src'] + ' · ' + m['credit'] if m else 'latar desain'}")
         plan.append(("body", m, a.get("teks", ""), segs[k], k + 1))
-    end_media = media_for(99, "", script.get("penutup_broll") or "football fans cheering stadium", "", True) or hook_media
+    end_media = hook_media or media_for(99, "", script.get("penutup_broll") or "football fans cheering stadium", "", True)
     if end_media and end_media["type"] == "clip" and end_media is hook_media:
         end_media = dict(end_media)
     plan.append(("end", end_media, script.get("penutup_teks") or "KOMEN DI BAWAH", segs[-1], 99))
     script["_credits"] = list(dict.fromkeys(fm.credits))
-    srcs = [{"clip": "video", "photo": "foto"}.get((m or {}).get("type"), "desain") for _, m, _, _, _ in plan]
-    step("reels", f"Visual bebas lisensi: {srcs.count('video')} video, {srcs.count('foto')} foto, {srcs.count('desain')} latar desain")
+    srcs = [{"clip": "video", "photo": "foto", "cutout": "foto"}.get((m or {}).get("type"), "desain") for _, m, _, _, _ in plan]
+    step("reels", f"Visual: {srcs.count('foto')} foto berita/pemain, {srcs.count('video')} video, {srcs.count('desain')} latar desain")
     music = sorted([*ROOT.glob("musik/*.mp3"), *ROOT.glob("musik/*.m4a")])
     music_file = random.choice(music) if music else None
 
@@ -708,7 +759,13 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
             print(f"[reza] Remotion gagal → pakai mesin cadangan: {e}")
             step("reels", f"Remotion gagal ({str(e)[:80]}), pakai mesin cadangan", ok=False)
 
-    scenes = [Scene(kind, m, title, seg, seed) for kind, m, title, seg, seed in plan]
+    def _flat(m):  # mesin cadangan belum mengenal "cutout" → tempel ke latar gelap
+        if m and m.get("type") == "cutout":
+            bg = Image.new("RGB", m["img"].size, (20, 12, 14))
+            bg.paste(m["img"], (0, 0), m["img"])
+            return {**m, "type": "photo", "img": bg}
+        return m
+    scenes = [Scene(kind, _flat(m), title, seg, seed) for kind, m, title, seg, seed in plan]
     painter = Painter(cfg["brand"]["handle"])
     total = sum(s.n for s in scenes)
     video = out_dir / "reels.mp4"
