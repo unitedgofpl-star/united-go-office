@@ -107,7 +107,16 @@ def _card(spec, match: dict | None, job: Path, cache: dict, cfg: dict | None = N
         if pc:
             photo = None
             if pc.get("photo_code"):
-                photo = _crest(f"https://resources.premierleague.com/premierleague/photos/players/250x250/p{pc['photo_code']}.png", job, cache)
+                try:
+                    import base64
+                    from office.cover_ai import player_photo
+                    uri = player_photo(pc["photo_code"])
+                    if uri:
+                        name = f"pemain_{pc['photo_code']}.png"
+                        (job / name).write_bytes(base64.b64decode(uri.split(",", 1)[1]))
+                        photo = f"job/{name}"
+                except Exception as e:
+                    print(f"[reza] foto pemain kartu gagal: {e}")
             return {"type": "pemain", "name": pc["name"], "pos": pc["pos"], "stats": pc["stats"], "photo": photo,
                     "team": {**pc["team"], "crest": _crest(pc["team"]["crest"], job, cache)}}
         return None

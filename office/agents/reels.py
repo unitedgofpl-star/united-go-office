@@ -672,7 +672,11 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
                 return {"type": "clip", "path": v[0], "credit": v[1], "src": f"video tokoh '{subject}'"}
             got = fm.photo_of(subject, text)
             if got:
-                return {"type": "photo", "img": Image.open(io.BytesIO(got[0])).convert("RGB"), "credit": got[1], "src": "foto tokoh"}
+                from office.photos import _is_person, identity_ok
+                if _is_person(subject) and identity_ok(got[0], "image/png" if got[0][:4] == b"\x89PNG" else "image/jpeg", subject) is False:
+                    print(f"[reza] foto bebas '{subject}' ditolak: orangnya bukan {subject}")
+                else:
+                    return {"type": "photo", "img": Image.open(io.BytesIO(got[0])).convert("RGB"), "credit": got[1], "src": "foto tokoh"}
         broll = broll or "soccer stadium"
         if prefer_video or subject:  # tokoh tanpa foto bebas → video suasana yang sesuai
             v = fm.video(broll, f"klip{k}", min_sec=3, text=text)
