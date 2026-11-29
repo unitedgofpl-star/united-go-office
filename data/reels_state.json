@@ -12,7 +12,8 @@
   "Rio Ferdinand: Anfield is a cauldron for United",
   "'We need to start winning games' before any new contract talks",
   "Whitwell reveals THREE reasons Man Utd could sign Branthwaite as release clause ",
-  "Man Utd trigger Fernandes' one-year contract extension"
+  "Man Utd trigger Fernandes' one-year contract extension",
+  "'We need to accept the reality' - Poch reacts to 4-0 defeat to Brentford"
  ],
  "log": [
   {
@@ -108,6 +109,15 @@
    "instagram": "https://www.instagram.com/reel/DgSDP64q6qB/",
    "facebook": "https://www.facebook.com/reel/1457956659864180",
    "dry_run": false
+  },
+  {
+   "date": "20261129_1033",
+   "judul": "MU Dibantai Brentford 4-0 Tanpa Balas",
+   "detik": 33,
+   "draft": true
   }
+ ],
+ "gaya_terakhir": [
+  "laga"
  ]
 }
