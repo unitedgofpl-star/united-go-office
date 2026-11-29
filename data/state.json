@@ -1,6 +1,6 @@
 {
- "post_count": 248,
- "cta_idx": 234,
+ "post_count": 249,
+ "cta_idx": 235,
  "log": [
   {
    "date": "20261007_2106",
@@ -1478,67 +1478,18 @@
    "facebook": "102254338861969_1178095134609742",
    "instagram": "18118195853057779",
    "dry_run": false
+  },
+  {
+   "date": "20261129_2031",
+   "kind": "price_watch",
+   "title": "Update Harga FPL",
+   "facebook": "102254338861969_1178172071268715",
+   "instagram": "18604775335069705",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261125_2111_mu_news",
-   "task": "draft",
-   "kind": "engagement_poll",
-   "label": "Polling Debat",
-   "started": "2026-11-25T21:11:04+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 21:11 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-25T21:11:04+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW12: 333 pemain, 10 laga, 7 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-11-25T21:11:07+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"McBurnie atau Evanilson?\" (cadangan)",
-     "ok": true,
-     "t": "2026-11-25T21:14:05+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, poster tipografi)",
-     "ok": true,
-     "t": "2026-11-25T21:14:19+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-11-25T21:14:19+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Draft disimpan, menunggu persetujuan admin",
-     "ok": true,
-     "t": "2026-11-25T21:14:19+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 12,
-   "title": "McBurnie atau Evanilson?",
-   "llm": "cadangan",
-   "caption": "Voting dibuka! 🗳️ Siapa lebih layak di skuad kamu GW12?\n\n🅰️ McBurnie (vs CRY (A) · laga mudah)\n🅱️ Evanilson (vs FUL (A) · laga sedang)\nKomen A atau B!\n\nTag teman satu mini-league kamu biar nggak ketinggalan 👀\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #FPL #FantasyPremierLeague #GW12",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261125_2111.jpg",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true,
-   "finished": "2026-11-25T21:14:23+07:00"
-  },
   {
    "id": "20261126_1618_mu_news",
    "task": "post",
@@ -2708,6 +2659,63 @@
    "instagram": "18118195853057779",
    "dry_run": false,
    "finished": "2026-11-29T19:04:25+07:00"
+  },
+  {
+   "id": "20261129_2031_price_watch",
+   "task": "post",
+   "kind": "price_watch",
+   "label": "Price Watch",
+   "started": "2026-11-29T20:31:21+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Price Watch",
+     "ok": true,
+     "t": "2026-11-29T20:31:21+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW13: 335 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-11-29T20:31:21+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Update Harga FPL\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-29T20:31:23+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hijau, poster tipografi)",
+     "ok": true,
+     "t": "2026-11-29T20:31:40+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-11-29T20:31:40+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-29T20:32:52+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 13,
+   "title": "Update Harga FPL",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, skuad FPL kalian udah aman belum nih jelang deadline? 🚨 Deretan pemain bintang kayak Wirtz lagi rame banget diboyong, sementara Palmer sama Mbeumo malah banyak yang lego gara-gara performanya lagi seret. Jangan sampai salah ambil keputusan transfer ya biar rank kalian nggak anjlok! Coba komen di bawah, siapa nih pemain yang paling kalian pengen angkut minggu ini?\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261129_2031.jpg",
+   "facebook": "102254338861969_1178172071268715",
+   "instagram": "18604775335069705",
+   "dry_run": false,
+   "finished": "2026-11-29T20:32:54+07:00"
   }
  ],
  "news_used": [
@@ -2777,5 +2785,5 @@
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "biru"
+ "last_theme": "hijau"
 }
