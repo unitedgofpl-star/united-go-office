@@ -14,7 +14,8 @@
   "Whitwell reveals THREE reasons Man Utd could sign Branthwaite as release clause ",
   "Man Utd trigger Fernandes' one-year contract extension",
   "'We need to accept the reality' - Poch reacts to 4-0 defeat to Brentford",
-  "'It's mindblowing!' Merse gives verdict after Man Utd lose 4-0 to Brentford"
+  "'It's mindblowing!' Merse gives verdict after Man Utd lose 4-0 to Brentford",
+  "Manchester United are showing all the traits of a team destined for relegation"
  ],
  "log": [
   {
@@ -122,13 +123,20 @@
    "judul": "MU Dibantai Brentford Empat Kosong!",
    "detik": 37,
    "draft": true
+  },
+  {
+   "date": "20261129_1048",
+   "judul": "MU Menuju Degradasi Parah!",
+   "detik": 35,
+   "draft": true
   }
  ],
  "gaya_terakhir": [
   "laga",
+  "laga",
   "laga"
  ],
  "kartu_terakhir": [
-  "kutipan"
+  "pemain"
  ]
 }
