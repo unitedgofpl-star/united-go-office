@@ -163,14 +163,15 @@ class Manager:
             slide_imgs = self._slide_images(kind, post, snap, cover, picker)
             single = False
             if picker and slide_imgs is not None:
-                # hanya slide yang punya foto relevan yang dipakai; foto kurang → cukup 1 gambar (bukan carousel)
-                good = [(sl, im) for sl, im in zip(post["slides"][:8], slide_imgs) if im]
-                if len(good) < 2:  # foto orang yang benar kurang dari 2 → cukup 1 gambar, tanpa carousel
+                # Carousel tetap utuh: cover → slide isi (foto orang yang BENAR, atau slide teks berdesain bila fotonya
+                # tidak ada) → slide promo/CTA di akhir. Hanya berita yang isinya cuma 1 poin yang jadi 1 gambar.
+                n_photo = sum(1 for im in slide_imgs if im)
+                if len(post["slides"][:8]) < 2:
                     single = True
-                    self._step(run, "designer", f"Foto relevan hanya {len(good)} → dibuat 1 gambar (poster + ringkasan poin)")
-                elif len(good) < len(post["slides"][:8]):
-                    self._step(run, "designer", f"{len(good)} slide berfoto relevan dipakai, slide tanpa foto dilewati")
-                    post["slides"], slide_imgs = [g[0] for g in good], [g[1] for g in good]
+                    self._step(run, "designer", "Isi berita hanya 1 poin → dibuat 1 gambar")
+                else:
+                    self._step(run, "designer", f"Carousel {len(post['slides'][:8])} slide isi: {n_photo} berfoto, "
+                                                f"{len(post['slides'][:8]) - n_photo} slide teks + slide promo di akhir")
             files = Designer(self.cfg).render(post, cta, out, cover, theme, snap.get("gw"), slide_imgs, single=single)
             (out / "caption.txt").write_text(caption)
             run["slides"] = len(files)
