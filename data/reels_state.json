@@ -17,7 +17,8 @@
   "'It's mindblowing!' Merse gives verdict after Man Utd lose 4-0 to Brentford",
   "Manchester United are showing all the traits of a team destined for relegation",
   "Man United are rotten to the core and history won’t save them",
-  "Rio Ferdinand names Man Utd star who must ‘now start’ after Brentford loss – ‘he"
+  "Rio Ferdinand names Man Utd star who must ‘now start’ after Brentford loss – ‘he",
+  "Man Utd latest: Club needs better defenders, says Nev"
  ],
  "log": [
   {
@@ -145,16 +146,22 @@
    "judul": "Shea Lacey Harus Jadi Starter MU!",
    "detik": 34,
    "draft": true
+  },
+  {
+   "date": "20261130_0530",
+   "judul": "MU Dihajar Brentford Empat Gol Tanpa Balas",
+   "detik": 39,
+   "draft": true
   }
  ],
  "gaya_terakhir": [
   "laga",
   "laga",
-  "laga",
   "debat",
-  "debat"
+  "debat",
+  "laga"
  ],
  "kartu_terakhir": [
-  "pemain"
+  "skor"
  ]
 }
