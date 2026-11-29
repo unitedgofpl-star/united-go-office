@@ -16,11 +16,17 @@ export const Shots: React.FC<{
   media: Media;
   kind: "hook" | "body" | "end";
   seed: number;
-  hasCard?: "skor" | "form" | null;
-}> = ({ media, kind, seed, hasCard }) => {
+  hasCard?: string | null;
+  shotSec?: number;
+  grade?: string;
+  p?: string;
+  word?: string;
+}> = ({ media, kind, seed, hasCard, shotSec = SHOT_SEC, grade = "contrast(1.08) saturate(1.12)", p = RED, word = "UNITED" }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const shotFrames = Math.round(SHOT_SEC * fps);
+  const shotFrames = Math.round(shotSec * fps);
+  // kartu besar di tengah (profil, kutipan, transfer, angka) → foto jadi latar redup
+  const dimmed = !!hasCard && hasCard !== "skor" && hasCard !== "form";
   const shot = Math.floor(frame / shotFrames);
   const local = frame - shot * shotFrames;
   const fr = FRAMING[(shot + seed) % FRAMING.length];
@@ -46,14 +52,14 @@ export const Shots: React.FC<{
           transformOrigin: `${fx}% ${fy}%`,
           scale: end ? 1.15 : scale,
           translate: `${dir * local * 0.25}px ${push}px`,
-          filter: end ? "blur(24px) brightness(0.55)" : "contrast(1.08) saturate(1.12)",
+          filter: end ? "blur(24px) brightness(0.55)" : dimmed ? `${grade} blur(6px) brightness(0.5)` : grade,
         }}
       />
     );
   } else if (media.type === "clip" && media.src) {
     const scale = (shot % 2 ? 1.2 : 1.0) + drift;
     content = (
-      <AbsoluteFill style={{ filter: end ? "blur(20px) brightness(0.55)" : "contrast(1.08) saturate(1.15)" }}>
+      <AbsoluteFill style={{ filter: end ? "blur(20px) brightness(0.55)" : dimmed ? `${grade} blur(6px) brightness(0.5)` : grade }}>
         <Video
           src={staticFile(media.src)}
           muted
@@ -64,7 +70,7 @@ export const Shots: React.FC<{
       </AbsoluteFill>
     );
   } else {
-    content = <Plain seed={seed} />;
+    content = <Plain seed={seed} p={p} word={word} />;
   }
 
   return (
@@ -81,10 +87,10 @@ export const Shots: React.FC<{
   );
 };
 
-const Plain: React.FC<{ seed: number }> = ({ seed }) => {
+const Plain: React.FC<{ seed: number; p: string; word: string }> = ({ seed, p, word }) => {
   const frame = useCurrentFrame();
   return (
-    <AbsoluteFill style={{ background: `linear-gradient(160deg, #8f0b12 0%, #2a0306 55%, ${INK} 100%)` }}>
+    <AbsoluteFill style={{ background: `linear-gradient(160deg, ${p} 0%, #1a1a1a 60%, ${INK} 100%)` }}>
       <AbsoluteFill
         style={{
           background: "repeating-linear-gradient(115deg, rgba(255,255,255,0.05) 0 18px, transparent 18px 46px)",
@@ -104,9 +110,9 @@ const Plain: React.FC<{ seed: number }> = ({ seed }) => {
           rotate: "-8deg",
         }}
       >
-        UNITED
+        {word}
       </div>
-      <div style={{ position: "absolute", left: -100, right: -100, top: 1480, height: 30, background: RED, rotate: "-8deg" }} />
+      <div style={{ position: "absolute", left: -100, right: -100, top: 1480, height: 30, background: p, rotate: "-8deg" }} />
     </AbsoluteFill>
   );
 };

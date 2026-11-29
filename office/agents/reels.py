@@ -225,19 +225,34 @@ def write_script(cfg: dict, topic: str | None, ke: int = 1) -> dict | None:
         main = {"title": f"Form MU {datetime.now(TZ):%d %b}", "link": "", "source": "Premier League"}
         step("scout", f"Video {ke} ({fmt}) — tanpa berita baru, pakai data laga resmi")
         sumber = "Tidak ada artikel. Buat video analisis FORM MU dari DATA RESMI di bawah."
-    kartu_rule = ("Data laga resmi (HANYA pakai angka dari sini):\n" + data_txt +
-                  '\nIsi "kartu" pada adegan yang membahas skor laga terakhir dengan "skor", dan adegan yang membahas '
-                  'performa/tren dengan "form" (masing-masing maksimal sekali). Selain itu kosongkan.\n') if data_txt else \
-        'Kosongkan semua "kartu".\n'
-    prompt = (f"Buat naskah video pendek berita MU format '{fmt}'.\n{sumber}\n\n{kartu_rule}" +
+    body_src = body if news else ""
+    kartu_rule = (
+        ("Data laga resmi (HANYA pakai angka dari sini):\n" + data_txt + "\n") if data_txt else "") + (
+        'KARTU GRAFIS per adegan (pilih yang paling cocok dengan isi adegan, boleh kosong, tiap jenis maksimal sekali):\n'
+        + ('- "skor": adegan membahas skor laga terakhir.\n- "form": adegan membahas tren hasil/performa tim.\n' if data_txt else '')
+        + '- "pemain": adegan fokus ke SATU pemain (isi "foto" dengan nama lengkapnya) → kartu statistik musim ini.\n'
+        '- "kutipan": adegan berisi ucapan tokoh → isi "kutipan" dengan kalimat ASLI yang PERSIS ada di artikel (bahasa aslinya, '
+        'maks 25 kata) dan "kutipan_oleh" nama tokohnya. Jangan mengarang kutipan.\n'
+        '- "transfer": adegan membahas transfer/kontrak → isi "status_transfer" 0=rumor,1=negosiasi,2=sepakat,3=resmi, '
+        '"dari" dan "ke" (nama klub).\n'
+        '- "angka": adegan dengan SATU angka penting dari artikel (mis. biaya transfer, jumlah laga) → isi "angka" (mis. £60 JUTA) '
+        'dan "angka_label" (2-4 kata).\n')
+    prompt = (f"Buat naskah video pendek berita MU format '{fmt}'.\n{sumber}\n\n{kartu_rule}\n"
+              'Pilih "gaya" video yang PALING SESUAI isi: "breaking" (kabar mendadak/heboh: pemecatan, cedera parah, '
+              'kartu merah, keputusan besar), "laga" (laporan/hasil/preview pertandingan), "transfer" (bursa transfer, kontrak, '
+              'rumor pemain datang/pergi), "debat" (opini kontroversial, perbandingan, pertanyaan untuk fans), '
+              '"berita" (kabar umum lainnya).\n' +
               (f"Arahan khusus dari admin: {topic}\n\n" if topic else "") +
-              'Balas JSON: {"judul": "judul pendek bahasa Indonesia, gaya clickbait sopan, maks 7 kata", '
+              'Balas JSON: {"gaya": "berita|breaking|laga|transfer|debat", '
+              '"judul": "judul pendek bahasa Indonesia, gaya clickbait sopan, maks 7 kata", '
               '"hook_teks": "label pembuka 2-4 kata huruf kapital, mis. MU MAKIN HANCUR!", '
               '"hook_narasi": "kalimat pembuka yang diucapkan, maks 14 kata, langsung ke inti paling heboh", '
               '"adegan": [{"teks": "label 2-4 kata", "narasi": "1-2 kalimat lisan (maks 24 kata)", '
               '"foto": "nama lengkap SATU tokoh yang dibahas (ejaan asli, mis. Bruno Fernandes) atau kosong", '
-              '"kartu": "skor | form | kosong", '
-              '"broll": "2-4 kata BAHASA INGGRIS untuk video stok suasana yang cocok, mis. football stadium night, soccer fans celebrating"}], '
+              '"kartu": "skor|form|pemain|kutipan|transfer|angka|kosong", "kutipan": "", "kutipan_oleh": "", '
+              '"status_transfer": 0, "dari": "", "ke": "", "angka": "", "angka_label": "", '
+              '"broll": "2-4 kata BAHASA INGGRIS untuk video stok suasana yang cocok, mis. football stadium night"}], '
+              '"poll": {"a": "pilihan A maks 5 kata", "b": "pilihan B maks 5 kata"} (isi bila gaya debat, selain itu null), '
               '"hook_broll": "2-4 kata bahasa Inggris", "penutup_broll": "2-4 kata bahasa Inggris", '
               '"penutup_teks": "2-5 kata", "penutup_narasi": "pertanyaan debat + ajakan follow United Go", '
               '"caption": "caption Instagram 2-3 kalimat + pertanyaan", "hashtags": ["#..."]}')
@@ -246,18 +261,57 @@ def write_script(cfg: dict, topic: str | None, ke: int = 1) -> dict | None:
         step("reels", f"AI tidak memberi naskah yang valid ({llm.LAST})", ok=False)
         return None
     data["adegan"] = [a for a in data["adegan"] if a.get("narasi")][:8]
-    # kartu hanya bila datanya benar-benar ada
+
+    # ---- validasi kartu: hanya data yang benar-benar ada (tidak dikarang) ----
+    def _n(t):
+        return re.sub(r"[^a-z0-9 ]", "", re.sub(r"\s+", " ", str(t or "").lower())).strip()
+    src_n = _n(body_src)
+    seen = set()
     for a in data["adegan"]:
         k = str(a.get("kartu") or "").strip().lower()
-        a["kartu"] = k if (k == "skor" and match and match.get("last")) or (k == "form" and match and match.get("form")) else ""
-    if ke == 2 and match and not any(a["kartu"] for a in data["adegan"]):
-        if match.get("last_recent") and data["adegan"]:
+        ok = False
+        if k == "skor":
+            ok = bool(match and match.get("last"))
+        elif k == "form":
+            ok = bool(match and match.get("form"))
+        elif k == "pemain":
+            ok = bool((a.get("foto") or "").strip())
+        elif k == "kutipan":
+            q = _n(a.get("kutipan"))
+            ok = len(q.split()) >= 5 and q in src_n and bool(a.get("kutipan_oleh"))
+        elif k == "transfer":
+            ok = str(a.get("status_transfer", "")).strip() in ("0", "1", "2", "3")
+        elif k == "angka":
+            digits = re.findall(r"\d+", str(a.get("angka") or ""))
+            ok = bool(digits) and all(d in (body_src + data_txt) for d in digits)
+        a["kartu"] = k if ok and k not in seen else ""
+        if a["kartu"]:
+            seen.add(k)
+    if ke == 2 and match and not ({"skor", "form"} & seen):
+        if match.get("last_recent") and data["adegan"] and not data["adegan"][0]["kartu"]:
             data["adegan"][0]["kartu"] = "skor"
-        if match.get("form") and len(data["adegan"]) > 2:
-            data["adegan"][len(data["adegan"]) // 2]["kartu"] = "form"
+        mid = len(data["adegan"]) // 2
+        if match.get("form") and len(data["adegan"]) > 2 and not data["adegan"][mid]["kartu"]:
+            data["adegan"][mid]["kartu"] = "form"
+    # ---- gaya video sesuai isi (dan tidak sama terus) ----
+    gaya = str(data.get("gaya") or "").strip().lower()
+    if gaya not in ("berita", "breaking", "laga", "transfer", "debat"):
+        gaya = {2: "laga", 3: "transfer"}.get(ke, "berita")
+    if "transfer" in seen and gaya == "berita":
+        gaya = "transfer"
+    if ({"skor", "form"} & seen) and gaya == "berita":
+        gaya = "laga"
+    last = st.get("gaya_terakhir", [])
+    if gaya == "berita" and last[-1:] == ["berita"]:
+        gaya = "debat" if data.get("poll") else "breaking"  # hindari tampilan yang sama 2 hari berturut-turut
+    data["gaya"] = gaya
+    st["gaya_terakhir"] = (last + [gaya])[-5:]
+    _save_state(st)
+    poll = data.get("poll") if isinstance(data.get("poll"), dict) else None
+    data["poll"] = poll if gaya == "debat" and poll and poll.get("a") and poll.get("b") else None
     data["_match"] = match
     data["news"], data["related"], data["source"] = main, news[1:4], main.get("source", "")
-    step("reels", f"Naskah \"{data.get('judul')}\": hook + {len(data['adegan'])} adegan"
+    step("reels", f"Naskah \"{data.get('judul')}\" · gaya {data['gaya'].upper()}: hook + {len(data['adegan'])} adegan"
                   + (f", kartu {', '.join(a['kartu'] for a in data['adegan'] if a['kartu'])}" if any(a['kartu'] for a in data['adegan']) else "")
                   + f" ({llm.LAST})")
     run_update(title=data.get("judul"), llm=llm.LAST)
@@ -643,9 +697,10 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
     if os.getenv("REZA_MESIN", "remotion").lower() != "ffmpeg":
         try:
             from office.agents.reels_remotion import render_remotion
-            cards = [None] + [a.get("kartu") or None for a in scenes_txt] + [None]
+            cards = [None] + [a if a.get("kartu") else None for a in scenes_txt] + [None]
             got = render_remotion(plan, segs, audio, music_file, rc, cfg, out_dir, cards=cards,
-                                  match=script.get("_match"), headline=script.get("hook_teks"))
+                                  match=script.get("_match"), headline=script.get("hook_teks"),
+                                  gaya=script.get("gaya"), poll=script.get("poll"))
             if got:
                 step("reels", f"Video {got['seconds']:.0f} dtk 1080×1920 dirender dengan Remotion ({time.time() - t0:.0f} dtk)")
                 return _finish(out_dir, work, got)

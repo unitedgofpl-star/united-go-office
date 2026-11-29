@@ -77,22 +77,51 @@ def _team(t: dict, job: Path, cache: dict) -> dict:
     return {"short": t.get("short", ""), "name": t.get("name", ""), "score": t.get("score"), "crest": _crest(t.get("crest"), job, cache)}
 
 
-def _card(kind: str | None, match: dict | None, job: Path, cache: dict) -> dict | None:
-    if not kind or not match:
+def _card(spec, match: dict | None, job: Path, cache: dict, cfg: dict | None = None) -> dict | None:
+    """spec: dict adegan dari naskah (punya "kartu") atau string jenis kartu."""
+    if not spec:
         return None
-    if kind == "skor" and match.get("last"):
+    a = spec if isinstance(spec, dict) else {"kartu": spec}
+    kind = a.get("kartu")
+    if kind == "skor" and match and match.get("last"):
         L = match["last"]
         return {"type": "skor", "label": "FULL-TIME", "info": f"PREMIER LEAGUE · GW{L.get('gw') or ''}".strip(" ·"),
                 "home": _team(L["home"], job, cache), "away": _team(L["away"], job, cache)}
-    if kind == "form" and match.get("form"):
+    if kind == "form" and match and match.get("form"):
         return {"type": "form", "title": f"{len(match['form'])} LAGA TERAKHIR",
                 "rows": [{"home": _team(r["home"], job, cache), "away": _team(r["away"], job, cache), "res": r["res"]}
                          for r in match["form"]]}
+    if kind == "pemain" and cfg:
+        from office.agents.match_data import player_card
+        try:
+            pc = player_card(cfg, a.get("foto") or "")
+        except Exception as e:
+            print(f"[reza] data pemain gagal: {e}")
+            pc = None
+        if pc:
+            photo = None
+            if pc.get("photo_code"):
+                photo = _crest(f"https://resources.premierleague.com/premierleague/photos/players/250x250/p{pc['photo_code']}.png", job, cache)
+            return {"type": "pemain", "name": pc["name"], "pos": pc["pos"], "stats": pc["stats"], "photo": photo,
+                    "team": {**pc["team"], "crest": _crest(pc["team"]["crest"], job, cache)}}
+        return None
+    if kind == "kutipan" and a.get("kutipan"):
+        return {"type": "kutipan", "text": str(a["kutipan"]).strip().strip('"“”')[:220], "who": str(a.get("kutipan_oleh") or "")[:40]}
+    if kind == "transfer":
+        try:
+            stv = max(0, min(3, int(a.get("status_transfer", 0))))
+        except Exception:
+            stv = 0
+        return {"type": "transfer", "name": (a.get("foto") or a.get("teks") or "")[:30], "status": stv,
+                "from": str(a.get("dari") or "")[:24], "to": str(a.get("ke") or "")[:24]}
+    if kind == "angka" and a.get("angka"):
+        return {"type": "angka", "value": str(a["angka"]).upper()[:14], "label": str(a.get("angka_label") or "")[:28]}
     return None
 
 
 def render_remotion(plan: list, segs: list, audio: Path | None, music: Path | None, rc: dict, cfg: dict, out_dir: Path,
-                    cards: list | None = None, match: dict | None = None, headline: str | None = None) -> dict | None:
+                    cards: list | None = None, match: dict | None = None, headline: str | None = None,
+                    gaya: str | None = None, poll: dict | None = None) -> dict | None:
     if not (RDIR / "package.json").exists():
         print("[reza] folder reels-remotion/ tidak ada → mesin cadangan")
         return None
@@ -119,7 +148,7 @@ def render_remotion(plan: list, segs: list, audio: Path | None, music: Path | No
         scenes.append({"kind": kind, "title": title or "", "startMs": round(seg["start"] * 1000), "durMs": round(seg["dur"] * 1000),
                        "media": media, "credit": (m or {}).get("credit", "") if media["type"] != "design" else "",
                        "n": i if kind == "body" else None,
-                       "card": _card((cards or [None] * len(plan))[i] if cards and i < len(cards) else None, match, job, crests)})
+                       "card": _card(cards[i] if cards and i < len(cards) else None, match, job, crests, cfg)})
 
     captions = []
     for seg in segs:
@@ -134,8 +163,8 @@ def render_remotion(plan: list, segs: list, audio: Path | None, music: Path | No
     if music:
         shutil.copy(music, job / f"musik{Path(music).suffix}")
     total_ms = round(sum(s["dur"] for s in segs) * 1000)
-    props = {"handle": cfg["brand"]["handle"], "chip": (rc.get("chip") or "BERITA MU").upper(), "scenes": scenes,
-             "headline": (headline or "").strip()[:40],
+    props = {"handle": cfg["brand"]["handle"], "chip": "",  # label pembuka mengikuti gaya video "scenes": scenes,
+             "headline": (headline or "").strip()[:40], "gaya": gaya or "berita", "poll": poll,
              "captions": captions, "audio": "job/narasi.m4a" if audio else None,
              "music": f"job/musik{Path(music).suffix}" if music else None,
              "musicVolume": float(rc.get("musik_volume", 0.12)), "totalMs": total_ms}

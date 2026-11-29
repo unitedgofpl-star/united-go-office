@@ -78,3 +78,37 @@ def describe(m: dict | None) -> str:
         n = m["next"]
         out.append(f"Laga berikutnya: {n['home']['name']} vs {n['away']['name']} (GW{n['gw']}).")
     return "\n".join(out)
+
+
+def player_card(cfg: dict, name: str) -> dict | None:
+    """Statistik musim ini untuk kartu profil pemain (Premier League, data FPL resmi). Nama harus cocok penuh."""
+    import re
+    import unicodedata
+
+    def toks(t):
+        t = unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode().lower()
+        return {w for w in re.split(r"[^a-z]+", t) if len(w) > 2}
+
+    want = toks(name)
+    if not want:
+        return None
+    boot = _get(cfg, "bootstrap-static/")
+    if not boot:
+        return None
+    teams = {t["id"]: t for t in boot["teams"]}
+    best = None
+    for p in boot["elements"]:
+        full = toks(f"{p.get('first_name', '')} {p.get('second_name', '')} {p.get('web_name', '')}")
+        if want <= full and (best is None or p["total_points"] > best["total_points"]):
+            best = p
+    if not best:
+        return None
+    t = teams[best["team"]]
+    pos = ["", "KIPER", "BEK", "GELANDANG", "PENYERANG"][best["element_type"]]
+    stats = [("Gol", best["goals_scored"]), ("Assist", best["assists"]), ("Main", best.get("starts", 0) or round(best["minutes"] / 90)),
+             ("Poin FPL", best["total_points"])]
+    if best["element_type"] == 1:
+        stats = [("Clean sheet", best["clean_sheets"]), ("Penyelamatan", best["saves"]), ("Main", best.get("starts", 0)), ("Poin FPL", best["total_points"])]
+    return {"name": best["web_name"], "pos": pos, "photo_code": best.get("code"),
+            "team": {"short": t["short_name"], "name": t["name"], "crest": CREST.format(code=t["code"])},
+            "stats": [{"label": k, "value": str(v)} for k, v in stats]}
