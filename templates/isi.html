@@ -83,7 +83,6 @@
   </div>
 {% else %}
   {% if img_kind == 'photo' %}<div class="photo" style="background-image:url('{{ img }}');{{ placement }}"></div><div class="slash"></div>{% endif %}
-  <div class="ghost">{{ '%02d' % s.n }}</div>
   {% if img_kind == 'player' %}<div class="player"><img src="{{ img }}"></div>{% endif %}
   {% if img_kind == 'frame' %}<div class="frame" style="background-image:url('{{ img }}');{{ placement }}"></div>{% endif %}
   <div class="top"><div class="logo">UNITED <span>GO</span></div><div class="page">{{ s.n }}/{{ s.total }}</div></div>

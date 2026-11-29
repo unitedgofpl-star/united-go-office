@@ -7,6 +7,7 @@ export type Media = {
   y?: number; // titik wajah, persen dari atas
   w?: number;
   h?: number;
+  alt?: Media; // foto kedua: tampil bergantian tiap potongan gambar
 };
 
 export type Team = { short: string; name: string; crest?: string | null; score?: number | null };

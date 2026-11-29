@@ -151,11 +151,17 @@ def render_remotion(plan: list, segs: list, audio: Path | None, music: Path | No
     for i, (kind, m, title, seg, _seed) in enumerate(plan):
         media = {"type": "design"}
         if m and m.get("type") in ("photo", "cutout") and m.get("img") is not None:
-            key = id(m)
+            key = id(m.get("img"))
             if key not in faces:
                 faces[key] = _cutout(m["img"], job / f"m{i}") if m["type"] == "cutout" else \
                     _photo(m["img"], job / f"m{i}.jpg", m.get("focal"))
-            media = faces[key]
+            media = dict(faces[key])
+            alt = m.get("alt")
+            if alt and alt.get("img") is not None:  # foto kedua untuk adegan yang sama
+                ak = id(alt["img"])
+                if ak not in faces:
+                    faces[ak] = _photo(alt["img"], job / f"m{i}b.jpg", alt.get("focal"))
+                media["alt"] = faces[ak]
         elif m and m.get("type") == "clip" and m.get("path"):
             try:
                 media = _clip(Path(m["path"]), job / f"c{i}.mp4", seg["dur"])
