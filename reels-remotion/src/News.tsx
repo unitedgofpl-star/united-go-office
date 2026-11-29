@@ -1,6 +1,6 @@
 import { Audio } from "@remotion/media";
 import React from "react";
-import { AbsoluteFill, Easing, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Easing, Img, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { FormCard, ScoreCard } from "./Cards";
 import "./fonts";
 import { Shots } from "./Shots";
@@ -125,12 +125,10 @@ const Credit: React.FC<{ text: string }> = ({ text }) => (
   </div>
 );
 
+// Logo resmi United Go di pojok kiri atas setiap video
 const Logo: React.FC = () => (
-  <div style={{ position: "absolute", top: 64, left: 46, opacity: 0.92 }}>
-    <div style={{ fontFamily: "Anton", fontSize: 40, lineHeight: 0.95, color: "#fff", textShadow: "0 3px 8px rgba(0,0,0,.7)", letterSpacing: 1 }}>
-      UNITED
-      <br />
-      <span style={{ color: YELLOW }}>GO</span>
-    </div>
-  </div>
+  <Img
+    src={staticFile("logo.webp")}
+    style={{ position: "absolute", top: 52, left: 40, width: 150, height: 160, objectFit: "contain", filter: "drop-shadow(0 6px 14px rgba(0,0,0,.6))" }}
+  />
 );

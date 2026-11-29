@@ -44,6 +44,7 @@ class Scout:
                 continue
             players.append({
                 "name": p["web_name"],
+                "full": f"{p.get('first_name', '')} {p.get('second_name', '')}".strip(),
                 "team": teams[p["team"]],
                 "pos": ["", "GK", "DEF", "MID", "FWD"][p["element_type"]],
                 "price": p["now_cost"] / 10,

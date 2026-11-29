@@ -74,7 +74,7 @@ class Manager:
             for sl in slides:
                 text = f"{sl.get('heading', '')}. {sl.get('body', '')}"
                 subject = (sl.get("foto") or "").strip() or photos.guess_subject(text)
-                got = picker.pick(subject, text)
+                got = picker.pick(subject, text, need_person=True)  # slide carousel wajib ada orangnya
                 print(f"[foto] slide '{sl.get('heading', '')[:30]}' → subjek '{subject}': {got[2] if got else 'tidak ketemu'}")
                 out.append(got)  # None → slide desain tanpa foto (lebih baik daripada foto yang salah)
             return out
@@ -165,7 +165,7 @@ class Manager:
             if picker and slide_imgs is not None:
                 # hanya slide yang punya foto relevan yang dipakai; foto kurang → cukup 1 gambar (bukan carousel)
                 good = [(sl, im) for sl, im in zip(post["slides"][:8], slide_imgs) if im]
-                if len(good) < 2:
+                if len(good) < 2:  # foto orang yang benar kurang dari 2 → cukup 1 gambar, tanpa carousel
                     single = True
                     self._step(run, "designer", f"Foto relevan hanya {len(good)} → dibuat 1 gambar (poster + ringkasan poin)")
                 elif len(good) < len(post["slides"][:8]):
