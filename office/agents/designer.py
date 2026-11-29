@@ -49,6 +49,14 @@ def _font_css() -> str:
         if p.exists():
             b = base64.b64encode(p.read_bytes()).decode()
             css.append(f"@font-face{{font-family:'{fam}';font-weight:{w};src:url(data:font/woff2;base64,{b}) format('woff2')}}")
+    # LOGO RESMI United Go di setiap konten (menggantikan tulisan "UNITED GO")
+    logo = ROOT / "templates" / "assets" / "logo.webp"
+    if logo.exists():
+        b = base64.b64encode(logo.read_bytes()).decode()
+        css.append(".logo{background:url(data:image/webp;base64," + b + ") no-repeat center/contain !important;"
+                   "width:132px !important;height:141px !important;padding:0 !important;font-size:0 !important;"
+                   "color:transparent !important;transform:none !important;box-shadow:none !important;"
+                   "filter:drop-shadow(0 6px 14px rgba(0,0,0,.55))}.logo span{display:none !important}")
     return "\n".join(css)
 
 

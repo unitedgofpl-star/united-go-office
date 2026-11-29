@@ -166,9 +166,12 @@ class PhotoPicker:
         if not got:
             return None
         self._checks += 1
-        q = (f"Ini foto untuk slide berita sepak bola Manchester United. Isi slide: \"{slide_text[:200]}\". "
-             f"Apakah foto ini benar-benar menampilkan {subject}" + (" atau sangat jelas berkaitan dengan isi slide itu?" if not strict else "?"))
-        ok = llm.vision_check(got[0], got[1], q)
+        if _is_person(subject):
+            ok = identity_ok(got[0], got[1], subject)
+        else:
+            q = (f"Ini foto untuk slide berita sepak bola Manchester United. Isi slide: \"{slide_text[:200]}\". "
+                 f"Apakah foto ini benar-benar menampilkan {subject}" + (" atau sangat jelas berkaitan dengan isi slide itu?" if not strict else "?"))
+            ok = llm.vision_check(got[0], got[1], q)
         if ok or (ok is None and not strict):
             return self._accept(url, got)
         if ok is False:
@@ -212,9 +215,13 @@ class PhotoPicker:
 
     # ---------- sumber 3: foto pemain PL ----------
     def _player(self, subject: str) -> str | None:
+        # SEMUA kata nama subjek harus ada di nama lengkap pemain (Bruno Fernandes ≠ Bruno Guimarães)
         st = tokens(subject)
+        if not st:
+            return None
         for p in sorted(self.players, key=lambda p: -p.get("owned", 0)):
-            if p.get("code") and tokens(p["name"]) and tokens(p["name"]) <= st:
+            full = tokens(p.get("full") or "") | tokens(p["name"])
+            if p.get("code") and st <= full and _key_tokens(subject) <= full:
                 from office.cover_ai import player_photo
                 return player_photo(p["code"])
         return None
@@ -248,8 +255,13 @@ class PhotoPicker:
                 continue
             focal = (q["x"], q["y"], q["atas"]) if q else (50, 30, 15)
             if q and q.get("orang") is False:
-                backup = backup or (c, got, focal)  # layak tapi tanpa orang → cadangan
-                continue
+                continue  # cover wajib ada orangnya
+            # orangnya harus BENAR subjek berita (bukan pemain lain bernama mirip / klub lain)
+            if _is_person(subject) and not (_key_tokens(subject) <= c["tok"]):
+                if identity_ok(got[0], got[1], subject) is not True:
+                    print(f"[foto] cover ditolak: bukan {subject}")
+                    self.used_keys.add(_key(c["url"]))
+                    continue
             return self._use(c["url"], *got), c["credit"], focal, "photo"
         # tidak ada foto artikel yang menampilkan orang → foto subjek berita
         if subject:
@@ -257,10 +269,7 @@ class PhotoPicker:
             if got:
                 print(f"[foto] cover memakai foto subjek '{subject}' ({got[1]})")
                 return got[0], got[2], got[3] or (50, 30, 15), got[1]
-        if backup:
-            c, got, focal = backup
-            return self._use(c["url"], *got), c["credit"], focal, "photo"
-        return None
+        return None  # tanpa foto orang yang benar → poster tipografi (lebih baik daripada orang yang salah)
 
     def pick(self, subject: str, slide_text: str, need_person: bool = False) -> tuple | None:
         """Kembalikan (data_uri, 'photo'|'player', kredit, focal), atau None bila tidak ada foto yang benar-benar cocok
@@ -342,6 +351,49 @@ def cover_quality(raw: bytes, mime: str) -> dict | None:
             return d
         except Exception as e:
             print(f"[foto] cek cover gagal ({model}): {e}")
+    return None
+
+
+NOT_PERSON = {"old", "trafford", "carrington", "stadium", "stadion", "manchester", "united", "fans", "suporter", "isi", "slide"}
+
+
+def _is_person(subject: str) -> bool:
+    w = tokens(subject)
+    return bool(w) and not (w & NOT_PERSON)
+
+
+def identity_ok(raw: bytes, mime: str, subject: str) -> bool | None:
+    """Pastikan orang di foto BENAR-BENAR subjek (bukan pemain lain dengan nama depan sama, bukan klub lain).
+    True = yakin cocok · False = bukan · None = tidak bisa dicek."""
+    import json
+    import os
+    key = os.getenv("GEMINI_API_KEY")
+    if not key or len(raw) > 6_000_000:
+        return None
+    q = (f"Apakah orang utama di foto ini adalah {subject} (pesepak bola / pelatih)? "
+         "Hati-hati dengan pemain lain yang nama depannya sama (contoh: Bruno Fernandes dari Manchester United "
+         "BERBEDA dengan Bruno Guimarães dari Newcastle). Perhatikan wajah, nama/nomor di jersey, dan klub dari warna jersey. "
+         'Balas JSON: {"cocok": true/false, "yakin": 0-100, "siapa": "tebakanmu siapa orangnya", "jersey": "klub di jersey atau tidak terlihat"}. '
+         "cocok=true HANYA bila kamu yakin itu orangnya.")
+    body = {"contents": [{"parts": [{"inline_data": {"mime_type": mime, "data": base64.b64encode(raw).decode()}}, {"text": q}]}],
+            "generationConfig": {"temperature": 0, "responseMimeType": "application/json", "maxOutputTokens": 120}}
+    for model in ("gemini-flash-latest", "gemini-flash-lite-latest", "gemini-2.5-flash"):
+        try:
+            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                              headers={"x-goog-api-key": key.strip()}, json=body, timeout=40)
+            if not r.ok:
+                continue
+            txt = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
+            d = json.loads(re.search(r"\{.*\}", txt, re.S).group(0))
+            siapa = str(d.get("siapa", ""))
+            ok = bool(d.get("cocok")) and float(d.get("yakin", 0) or 0) >= 60
+            # tebakan nama berbeda (nama belakang tidak sama) → tolak
+            if ok and siapa and tokens(siapa) and not (_key_tokens(subject) & tokens(siapa)):
+                ok = False
+            print(f"[foto] cek identitas '{subject}': {'COCOK' if ok else 'BUKAN'} (AI: {siapa[:40]}, jersey {str(d.get('jersey', ''))[:25]})")
+            return ok
+        except Exception as e:
+            print(f"[foto] cek identitas gagal ({model}): {e}")
     return None
 
 

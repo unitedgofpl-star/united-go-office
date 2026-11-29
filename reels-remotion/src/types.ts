@@ -13,7 +13,11 @@ export type Team = { short: string; name: string; crest?: string | null; score?:
 
 export type Card =
   | { type: "skor"; label: string; home: Team; away: Team; info?: string }
-  | { type: "form"; title: string; rows: { home: Team; away: Team; res: "W" | "D" | "L" }[] };
+  | { type: "form"; title: string; rows: { home: Team; away: Team; res: "W" | "D" | "L" }[] }
+  | { type: "pemain"; name: string; team: Team; pos: string; stats: { label: string; value: string }[]; photo?: string | null }
+  | { type: "kutipan"; text: string; who: string }
+  | { type: "transfer"; name: string; status: 0 | 1 | 2 | 3; from?: string; to?: string }
+  | { type: "angka"; value: string; label: string };
 
 export type Scene = {
   kind: "hook" | "body" | "end";
@@ -27,6 +31,8 @@ export type Scene = {
 };
 
 export type ReelProps = {
+  gaya?: string; // berita | breaking | laga | transfer | debat
+  poll?: { a: string; b: string } | null; // pilihan debat di akhir video
   handle: string;
   chip: string;
   headline?: string;
