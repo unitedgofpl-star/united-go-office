@@ -1,6 +1,6 @@
 {
- "post_count": 246,
- "cta_idx": 232,
+ "post_count": 247,
+ "cta_idx": 233,
  "log": [
   {
    "date": "20261007_2106",
@@ -1462,54 +1462,18 @@
    "facebook": "102254338861969_1177788961307026",
    "instagram": "18147318019718093",
    "dry_run": false
+  },
+  {
+   "date": "20261129_1531",
+   "kind": "engagement_poll",
+   "title": "Debat FPL GW Ini",
+   "facebook": "102254338861969_1177932877959301",
+   "instagram": "18182179924449000",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261125_0926_mu_news",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "title": "What is the root cause of Man Utd’s poor defence",
-   "gw": 12,
-   "topic": "baleba",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "headings": [
-    "Kabar #1",
-    "Kabar #2",
-    "Kabar #3"
-   ],
-   "task": "post",
-   "started": "2026-11-25T09:26:19+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Draft disetujui: What is the root cause of Man Utd’s poor defence",
-     "ok": true,
-     "t": "2026-11-25T09:26:19+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Draft terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-25T09:27:18+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-25T09:27:21+07:00"
-    }
-   ],
-   "error": null,
-   "caption": "Update dari Old Trafford, Reds! 🔴\n\nGimana pendapat kalian, Reds? 🔴\n\nSimpan postingan ini buat referensi sebelum deadline 📌\n\n📰 Sumber: feeds.bbci.co.uk\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #MUFCNews #OldTrafford",
-   "facebook": "102254338861969_1173375155081740",
-   "instagram": "18174520798482691",
-   "dry_run": false,
-   "cover": "covers/20261125_0926.jpg",
-   "finished": "2026-11-25T09:27:21+07:00"
-  },
   {
    "id": "20261125_1642_mu_news",
    "task": "post",
@@ -2673,6 +2637,63 @@
    "instagram": "18147318019718093",
    "dry_run": false,
    "finished": "2026-11-29T12:02:26+07:00"
+  },
+  {
+   "id": "20261129_1531_engagement_poll",
+   "task": "post",
+   "kind": "engagement_poll",
+   "label": "Polling Debat",
+   "started": "2026-11-29T15:31:09+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Polling Debat",
+     "ok": true,
+     "t": "2026-11-29T15:31:09+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW13: 331 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-11-29T15:31:09+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Debat FPL GW Ini\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-29T15:32:06+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, poster tipografi)",
+     "ok": true,
+     "t": "2026-11-29T15:32:14+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-11-29T15:32:14+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-29T15:33:06+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 13,
+   "title": "Debat FPL GW Ini",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waktunya adu argumen buat FPL GW ini, Reds! Di satu sisi ada Evanilson yang jadi langganan banyak tim meski ketemu Brighton. Di sisi lain, Wirtz punya potensi poin lebat lawan Sunderland di kandang sendiri. Harganya juga beda tipis buat ukuran potensi poin. Kalau kalian jadi pelatihnya, bakal angkut penyerang Bournemouth atau gelandang Liverpool nih? Coba tulis alasan jagoannya di kolom komentar ya!\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261129_1531.jpg",
+   "facebook": "102254338861969_1177932877959301",
+   "instagram": "18182179924449000",
+   "dry_run": false,
+   "finished": "2026-11-29T15:33:08+07:00"
   }
  ],
  "news_used": [
@@ -2742,5 +2763,5 @@
   "engagement_poll": 0.46,
   "price_watch": 1.16
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
