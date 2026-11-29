@@ -56,6 +56,31 @@ export const Shots: React.FC<{
         }}
       />
     );
+  } else if (media.type === "cutout" && media.src) {
+    // foto resmi pemain (latar transparan): berdiri di atas latar bergaya + nama samar di belakang
+    const zoom = 1 + drift + (shot % 2 ? 0.08 : 0);
+    content = (
+      <AbsoluteFill>
+        <Plain seed={seed} p={p} word={word} />
+        <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 45%, ${p}66 0%, transparent 55%)` }} />
+        <Img
+          src={staticFile(media.src)}
+          style={{
+            position: "absolute",
+            left: "50%",
+            top: hasCard === "skor" ? 620 : 330,
+            width: 1000,
+            height: 1000,
+            objectFit: "contain",
+            objectPosition: "50% 100%",
+            translate: "-50% 0",
+            scale: end ? 1 : zoom,
+            transformOrigin: "50% 100%",
+            filter: end ? "blur(18px) brightness(0.55)" : dimmed ? "blur(6px) brightness(0.5)" : "drop-shadow(0 30px 40px rgba(0,0,0,.6))",
+          }}
+        />
+      </AbsoluteFill>
+    );
   } else if (media.type === "clip" && media.src) {
     const scale = (shot % 2 ? 1.2 : 1.0) + drift;
     content = (

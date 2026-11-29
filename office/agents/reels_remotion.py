@@ -37,12 +37,18 @@ def _focal(img) -> tuple[float, float]:
     return 50.0, 30.0
 
 
-def _photo(img, dest: Path) -> dict:
+def _cutout(img, dest: Path) -> dict:
+    img = img.convert("RGBA")
+    img.save(dest.with_suffix(".png"), "PNG")
+    return {"type": "cutout", "src": f"job/{dest.with_suffix('.png').name}", "w": img.width, "h": img.height}
+
+
+def _photo(img, dest: Path, focal=None) -> dict:
     img = img.convert("RGB")
     if img.height > 2400:
         img = img.resize((int(img.width * 2400 / img.height), 2400))
     img.save(dest, "JPEG", quality=92)
-    x, y = _focal(img)
+    x, y = focal if focal else _focal(img)
     return {"type": "photo", "src": f"job/{dest.name}", "x": round(x, 1), "y": round(y, 1), "w": img.width, "h": img.height}
 
 
@@ -135,10 +141,11 @@ def render_remotion(plan: list, segs: list, audio: Path | None, music: Path | No
     scenes, faces, crests = [], {}, {}
     for i, (kind, m, title, seg, _seed) in enumerate(plan):
         media = {"type": "design"}
-        if m and m.get("type") == "photo" and m.get("img") is not None:
+        if m and m.get("type") in ("photo", "cutout") and m.get("img") is not None:
             key = id(m)
             if key not in faces:
-                faces[key] = _photo(m["img"], job / f"m{i}.jpg")
+                faces[key] = _cutout(m["img"], job / f"m{i}") if m["type"] == "cutout" else \
+                    _photo(m["img"], job / f"m{i}.jpg", m.get("focal"))
             media = faces[key]
         elif m and m.get("type") == "clip" and m.get("path"):
             try:
