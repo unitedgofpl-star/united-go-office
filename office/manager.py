@@ -64,6 +64,32 @@ class Manager:
         (ROOT / "output").mkdir(exist_ok=True)
         (ROOT / "output" / "status.json").write_text(json.dumps(status, ensure_ascii=False, indent=1))
 
+    def _topic_image(self, sl: dict, text: str, picker) -> tuple | None:
+        """Foto pendukung non-orang (stadion, suasana, cedera, dll.) dari artikel atau sumber bebas lisensi,
+        dicek AI cocok dengan isi slide. Ditampilkan dalam bingkai proporsional ('frame')."""
+        q = (sl.get("gambar") or "").strip()
+        if not q:
+            return None
+        try:
+            got = picker.pick(q, text, need_person=False)
+            if got and got[1] == "photo":
+                return got[0], "frame", got[2], got[3]
+        except Exception as e:
+            print(f"[foto] foto pendukung artikel gagal: {e}")
+        try:
+            import base64
+            import tempfile
+            from office.media_bebas import FreeMedia
+            if not hasattr(self, "_fm"):
+                self._fm = FreeMedia(self.cfg, Path(tempfile.mkdtemp()))
+            got = self._fm.topic_photo(q, text)
+            if got:
+                mime = "image/png" if got[0][:4] == b"\x89PNG" else "image/jpeg"
+                return f"data:{mime};base64," + base64.b64encode(got[0]).decode(), "frame", got[1], None
+        except Exception as e:
+            print(f"[foto] foto pendukung bebas lisensi gagal: {e}")
+        return None
+
     def _slide_images(self, kind: str, post: dict, snap: dict, cover: dict, picker=None) -> list | None:
         """Gambar tiap slide isi → daftar (data_uri, 'photo'|'player', kredit).
         Berita MU: foto berbeda & relevan per slide (PhotoPicker). FPL: foto pemain yang dibahas."""
@@ -74,9 +100,12 @@ class Manager:
             for sl in slides:
                 text = f"{sl.get('heading', '')}. {sl.get('body', '')}"
                 subject = (sl.get("foto") or "").strip() or photos.guess_subject(text)
-                got = picker.pick(subject, text, need_person=True)  # slide carousel wajib ada orangnya
-                print(f"[foto] slide '{sl.get('heading', '')[:30]}' → subjek '{subject}': {got[2] if got else 'tidak ketemu'}")
-                out.append(got)  # None → slide desain tanpa foto (lebih baik daripada foto yang salah)
+                got = picker.pick(subject, text, need_person=True) if subject else None  # 1) foto orang yang BENAR
+                if not got:
+                    got = self._topic_image(sl, text, picker)  # 2) foto pendukung yang relevan (tempat/suasana)
+                print(f"[foto] slide '{sl.get('heading', '')[:30]}' → subjek '{subject}': "
+                      f"{(got[1] + ' · ' + got[2]) if got else 'slide teks'}")
+                out.append(got)  # None → slide teks berdesain (lebih baik daripada foto yang salah)
             return out
         flag = (self.cfg.get("desain") or {}).get("foto_dari_berita")
         if kind == "mu_news" or not flag:
@@ -165,7 +194,7 @@ class Manager:
             if picker and slide_imgs is not None:
                 # Carousel tetap utuh: cover → slide isi (foto orang yang BENAR, atau slide teks berdesain bila fotonya
                 # tidak ada) → slide promo/CTA di akhir. Hanya berita yang isinya cuma 1 poin yang jadi 1 gambar.
-                n_photo = sum(1 for im in slide_imgs if im)
+                n_photo = sum(1 for im in slide_imgs if im)  # foto orang + foto pendukung
                 if len(post["slides"][:8]) < 2:
                     single = True
                     self._step(run, "designer", "Isi berita hanya 1 poin → dibuat 1 gambar")

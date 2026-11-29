@@ -368,6 +368,14 @@ class FreeMedia:
                 return raw, c["credit"]
         return None
 
+    def topic_photo(self, query: str, text: str) -> tuple[bytes, str] | None:
+        """Foto pendukung slide (tempat/suasana/benda) yang DICEK AI cocok dengan isi slide. Untuk slide tanpa foto orang."""
+        for c in self._openverse(query)[:8] + self._pexels_photos(query)[:6]:
+            raw = self._accept(c["url"], query, text, c["credit"], verify=True)
+            if raw:
+                return raw, c["credit"]
+        return None
+
     def atmosphere(self, query: str, text: str) -> tuple[bytes, str] | None:
         """Foto suasana (stadion, suporter, bola) yang cocok dengan isi adegan."""
         for c in self._pexels_photos(query)[:8] + self._openverse(query, portrait=True)[:8]:
