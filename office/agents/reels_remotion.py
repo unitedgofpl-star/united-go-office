@@ -179,6 +179,17 @@ def render_remotion(plan: list, segs: list, audio: Path | None, music: Path | No
     if music:
         shutil.copy(music, job / f"musik{Path(music).suffix}")
     total_ms = round(sum(s["dur"] for s in segs) * 1000)
+    # pengaman: video minimal sepanjang narasi asli + 0,6 dtk (adegan terakhir diperpanjang)
+    if audio:
+        try:
+            from office.agents.reels import _duration
+            real = round(_duration(Path(audio)) * 1000) + 600
+            if real > total_ms and scenes:
+                scenes[-1]["durMs"] += real - total_ms
+                print(f"[reza] video diperpanjang {real - total_ms} ms agar narasi tidak terpotong")
+                total_ms = real
+        except Exception as e:
+            print(f"[reza] cek durasi narasi gagal: {e}")
     props = {"handle": cfg["brand"]["handle"], "chip": "",  # label pembuka mengikuti gaya video "scenes": scenes,
              "headline": (headline or "").strip()[:40], "gaya": gaya or "berita", "poll": poll,
              "captions": captions, "audio": "job/narasi.m4a" if audio else None,

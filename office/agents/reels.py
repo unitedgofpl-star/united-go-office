@@ -82,7 +82,13 @@ def _ffmpeg() -> str:
 
 
 def _duration(path: Path) -> float:
-    out = subprocess.run([_ffmpeg(), "-i", str(path)], capture_output=True, text=True).stderr
+    """Durasi ASLI audio dengan cara memutar (decode) seluruh file. Angka 'Duration' di header MP3 dari edge-tts
+    hanya perkiraan dari bitrate dan sering lebih pendek → dulu video selesai duluan padahal narasi masih jalan."""
+    out = subprocess.run([_ffmpeg(), "-v", "info", "-i", str(path), "-f", "null", "-"], capture_output=True, text=True).stderr
+    times = re.findall(r"time=(\d+):(\d+):([\d.]+)", out)
+    if times:
+        h, m, sec = times[-1]
+        return int(h) * 3600 + int(m) * 60 + float(sec)
     m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", out)
     return int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3]) if m else 0.0
 
@@ -392,7 +398,8 @@ def voice_segments(texts: list[str], rc: dict, work: Path) -> tuple[Path | None,
             args += ["-i", str(f)]
         else:
             args += ["-f", "lavfi", "-t", f"{d:.3f}", "-i", "anullsrc=r=48000:cl=mono"]
-        filt.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=mono,apad=whole_dur={d:.3f}[a{i}]")
+        # tiap segmen dibuat PERSIS d detik (dipad lalu dipotong) → narasi selalu sinkron dengan adegan
+        filt.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=mono,apad=whole_dur={d:.3f},atrim=0:{d:.3f}[a{i}]")
     filt.append("".join(f"[a{i}]" for i in range(len(files))) + f"concat=n={len(files)}:v=0:a=1[out]")
     args += ["-filter_complex", ";".join(filt), "-map", "[out]", "-c:a", "aac", "-b:a", "160k", str(out)]
     subprocess.run(args, check=True, capture_output=True)
