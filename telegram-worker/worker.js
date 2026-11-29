@@ -59,12 +59,15 @@ const HELP = `🏢 *Kantor United Go* — panggil agen dengan namanya:
 💬 *Fajar* — balas komentar IG & FB otomatis tiap 5 menit · "Fajar, balas komentar" (cek sekarang) · "Fajar, status" · "Fajar, cek token" · "Fajar, ambil token halaman"
 🎬 *Reza* — "Reza, buat reels" · "Reza, buat reels soal Mainoo" (draft dulu) · "Reza, posting" · "Reza, batal" · "Reza, langsung <topik>"
 
-Jenis konten yang dikenali: kapten, differential, harga, fixture, polling, promo, berita.`;
+Jenis konten yang dikenali: kapten, differential, harga, fixture, polling, promo, berita.
+
+⌨️ *Perintah cepat:* /jadwal /status /berita /posting /batal /langsung /reels /reels\\_posting /reels\\_batal /kapten /differential /harga /fixture /polling /promo /laporan /komentar /fajar /token /prompt /cta`;
 
 export default {
   // Cron Trigger (Cloudflare → Settings → Triggers → Cron: */5 * * * *): jadwal 6 konten/hari + Fajar membalas komentar
   async scheduled(event, env, ctx) {
     ctx.waitUntil(pinDailySchedule(env).catch(() => {}));
+    ctx.waitUntil((async () => { if (await onceEvery("menu-perintah-v2", 24)) await registerMenu(env); })().catch(() => {}));
     ctx.waitUntil(runSchedule(env, event.scheduledTime).catch(async (e) => {
       if (env.OWNER_CHAT_ID && await onceEvery("jadwalerr:" + String(e.message || e).slice(0, 40), 3))
         await say(env, env.OWNER_CHAT_ID, "raka", `⚠️ Jadwal otomatis gagal memanggil GitHub: ${String(e.message || e).slice(0, 200)}`);
@@ -106,9 +109,64 @@ export default {
   },
 };
 
+/* ---------------- MENU PERINTAH (tombol "/" di Telegram + tombol keyboard) ---------------- */
+// [perintah, keterangan di menu, kalimat yang dijalankan]
+export const COMMANDS = [
+  ["menu", "Tampilkan menu & tombol", "menu"],
+  ["jadwal", "Jadwal konten hari ini", "Raka, jadwal"],
+  ["status", "Status kerja terakhir", "Raka, status"],
+  ["berita", "Draft berita MU terbaru", "Dimas, berita"],
+  ["posting", "Tayangkan draft gambar terakhir", "Yoga, posting"],
+  ["batal", "Buang draft gambar terakhir", "Yoga, batal"],
+  ["langsung", "Buat & langsung tayang berita MU", "Yoga, langsung berita"],
+  ["reels", "Buat video Reels (draft dulu)", "Reza, buat reels"],
+  ["reels_posting", "Tayangkan draft Reels", "Reza, posting"],
+  ["reels_batal", "Buang draft Reels", "Reza, batal"],
+  ["kapten", "Draft rekomendasi kapten FPL", "Sari, kapten"],
+  ["differential", "Draft differential FPL", "Sari, differential"],
+  ["harga", "Draft price watch FPL", "Sari, harga"],
+  ["fixture", "Draft preview laga", "Sari, fixture"],
+  ["polling", "Draft polling debat", "Sari, polling"],
+  ["promo", "Draft promo FPL Squad Hack", "Sari, promo"],
+  ["laporan", "Laporan performa (Nadia)", "Nadia, laporan"],
+  ["komentar", "Balas komentar IG & FB sekarang", "Fajar, balas komentar"],
+  ["fajar", "Status balas komentar otomatis", "Fajar, status"],
+  ["token", "Cek token Meta", "Fajar, cek token"],
+  ["prompt", "Prompt gambar untuk ChatGPT", "Bima, prompt"],
+  ["cta", "Info CTA & monetisasi", "Tari, cta"],
+];
+// tombol keyboard di bawah kolom ketik (label → kalimat)
+const BUTTONS = [
+  [["📅 Jadwal", "Raka, jadwal"], ["📊 Status", "Raka, status"], ["📰 Berita", "Dimas, berita"]],
+  [["✅ Posting draft", "Yoga, posting"], ["🗑️ Batal draft", "Yoga, batal"], ["⚡ Langsung", "Yoga, langsung berita"]],
+  [["🎬 Reels", "Reza, buat reels"], ["✅ Posting Reels", "Reza, posting"], ["🗑️ Batal Reels", "Reza, batal"]],
+  [["⚽ Kapten FPL", "Sari, kapten"], ["💎 Differential", "Sari, differential"], ["💹 Harga", "Sari, harga"]],
+  [["💬 Balas komentar", "Fajar, balas komentar"], ["🔑 Cek token", "Fajar, cek token"], ["📈 Laporan", "Nadia, laporan"]],
+];
+const BUTTON_MAP = Object.fromEntries(BUTTONS.flat());
+const KEYBOARD = { keyboard: BUTTONS.map((r) => r.map(([label]) => ({ text: label }))), resize_keyboard: true, is_persistent: true };
+
+// "/reels_posting@UnitedGoBot topik" atau "📅 Jadwal" → kalimat perintah biasa
+export function normalize(text) {
+  const t = (text || "").trim();
+  if (BUTTON_MAP[t]) return BUTTON_MAP[t];
+  const m = t.match(/^\/([a-z_]+)(?:@\w+)?\s*(.*)$/is);
+  if (!m) return t;
+  const c = COMMANDS.find(([cmd]) => cmd === m[1].toLowerCase());
+  if (!c) return t;
+  return m[2] ? `${c[2]} ${m[2]}` : c[2];
+}
+
+async function registerMenu(env) {
+  const commands = COMMANDS.map(([command, description]) => ({ command, description }));
+  const r = await tg(env, "setMyCommands", { commands });
+  await tg(env, "setChatMenuButton", { menu_button: { type: "commands" } });
+  return r;
+}
+
 /* ---------------- logika perintah (bisa dites tanpa Telegram) ---------------- */
 export function parse(text) {
-  const t = (text || "").trim();
+  const t = normalize(text);
   const m = t.match(/^\/?(raka|dimas|sari|bima|tari|yoga|nadia|fajar|reza)\b[\s,:.!-]*(.*)$/is);
   const agent = m ? m[1].toLowerCase() : null;
   const rest = (m ? m[2] : t).trim();
@@ -116,6 +174,8 @@ export function parse(text) {
   const kind = (KINDS.find(([re]) => re.test(low)) || [])[1] || null;
   let topic = rest, prev;
   do { prev = topic; topic = topic.replace(/^(tolong|tulis|buat(kan)?|bikin(kan)?|berita|cari(kan)?|langsung|sekarang|posting|draft|prompt|soal|tentang|konten|dong|ya|video|reels?)\b[\s:,-]*/i, "").trim(); } while (topic !== prev);
+  // kata jenis konten saja ("kapten", "harga FPL") bukan topik
+  if (kind && /^(fpl\s*)?(kapten|captain|differential|diferensial|harga|price( watch)?|fixture|preview|polling|debat|voting|vote|promo|squad hack|tool|berita|news|kabar)(\s*fpl)?$/i.test(topic)) topic = "";
   if (!agent || /^\/?(start|help|menu|bantuan)$/i.test(t)) return { action: "help" };
   switch (agent) {
     case "raka":
@@ -184,7 +244,13 @@ async function handle(env, chat, msg) {
     return say(env, chat, "bima", `Foto diterima ✅ ${gaya} untuk postingan berikutnya.\nMau langsung dibuatkan? Ketik: "Sari, tulis <topik>"\nTips: kirim foto dengan keterangan "potong, Sari tulis berita soal Mainoo" biar sekali jalan.`);
   }
   const p = parse(msg.text || msg.caption || "");
-  if (p.action === "help") return send(env, chat, HELP);
+  if (p.action === "help") {
+    await registerMenu(env).catch(() => {});
+    const r = await tg(env, "sendMessage", { chat_id: chat, text: HELP + "\n\n👇 Pakai tombol di bawah, atau ketuk tombol *Menu* / ketik */* untuk daftar perintah.",
+      parse_mode: "Markdown", reply_markup: KEYBOARD, disable_web_page_preview: true });
+    if (!r.ok) await tg(env, "sendMessage", { chat_id: chat, text: HELP.replace(/[*_`]/g, ""), reply_markup: KEYBOARD });
+    return;
+  }
   if (p.action === "prompt")
     return say(env, chat, "bima", `Salin prompt ini ke ChatGPT Go, lalu kirim gambarnya ke sini:\n\n${chatgptPrompt(p.topic)}`);
   if (p.action === "cta")
@@ -266,7 +332,8 @@ async function status(env) {
 
 async function setup(url, env) {
   const r = await tg(env, "setWebhook", { url: `${url.origin}/tg`, secret_token: env.TELEGRAM_SECRET, allowed_updates: ["message"] });
-  return new Response(r.ok ? "Webhook terpasang ✅ Sekarang chat bot-mu di Telegram." : `Gagal: ${JSON.stringify(r)}`,
+  const m = await registerMenu(env).catch((e) => ({ ok: false, description: String(e) }));
+  return new Response(r.ok ? `Webhook terpasang ✅ Menu perintah ${m.ok ? "terpasang ✅" : "gagal: " + (m.description || "")}. Sekarang chat bot-mu di Telegram dan ketik /menu.` : `Gagal: ${JSON.stringify(r)}`,
     { headers: { "content-type": "text/plain; charset=utf-8" } });
 }
 
@@ -275,10 +342,11 @@ async function tg(env, method, body) {
     { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
   return r.json();
 }
-const say = (env, chat, agent, text) => send(env, chat, `${AGENTS[agent].emoji} *${agent[0].toUpperCase() + agent.slice(1)}*: ${text}`);
+const esc = (t) => String(t).replace(/([_*`\[])/g, "\\$1");
+const say = (env, chat, agent, text) => send(env, chat, `${AGENTS[agent].emoji} *${agent[0].toUpperCase() + agent.slice(1)}*: ${esc(text)}`);
 async function send(env, chat, text) {
   const r = await tg(env, "sendMessage", { chat_id: chat, text, parse_mode: "Markdown", disable_web_page_preview: true });
-  if (!r.ok) await tg(env, "sendMessage", { chat_id: chat, text: text.replace(/[*_`]/g, "") }); // cadangan bila Markdown gagal
+  if (!r.ok) await tg(env, "sendMessage", { chat_id: chat, text: text.replace(/\\([_*`\[])/g, "$1").replace(/[*`]/g, "") }); // cadangan bila Markdown gagal
 }
 const ok = () => new Response("ok");
 
