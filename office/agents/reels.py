@@ -245,11 +245,13 @@ def write_script(cfg: dict, topic: str | None, ke: int = 1) -> dict | None:
               (f"Arahan khusus dari admin: {topic}\n\n" if topic else "") +
               'Balas JSON: {"gaya": "berita|breaking|laga|transfer|debat", '
               '"tokoh_utama": "nama lengkap orang utama berita (untuk foto pembuka)", '
+              '"tokoh_lain": ["3-5 nama lengkap pemain/pelatih MU lain yang relevan dengan berita, untuk variasi foto"], '
               '"judul": "judul pendek bahasa Indonesia, gaya clickbait sopan, maks 7 kata", '
               '"hook_teks": "label pembuka 2-4 kata huruf kapital, mis. MU MAKIN HANCUR!", '
               '"hook_narasi": "kalimat pembuka yang diucapkan, maks 14 kata, langsung ke inti paling heboh", '
               '"adegan": [{"teks": "label 2-4 kata", "narasi": "1-2 kalimat lisan (maks 24 kata)", '
-              '"foto": "WAJIB: nama lengkap SATU orang paling relevan di adegan ini (pemain/pelatih, ejaan asli, mis. Bruno Fernandes)", '
+              '"foto": "WAJIB: nama lengkap SATU orang paling relevan di adegan ini (ejaan asli, mis. Bruno Fernandes). Utamakan pemain/pelatih MU '
+              'yang dibahas; usahakan orang BERBEDA tiap adegan; jangan pundit/jurnalis/komentator kecuali dia inti berita", '
               '"kartu": "skor|form|pemain|kutipan|transfer|angka|kosong", "kutipan": "", "kutipan_oleh": "", '
               '"status_transfer": 0, "dari": "", "ke": "", "angka": "", "angka_label": "", '
               '"broll": "2-4 kata BAHASA INGGRIS untuk video stok suasana yang cocok, mis. football stadium night"}], '
@@ -726,10 +728,20 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
     hook_media = news_photo(main_subject, script["hook_narasi"], cover=True) or \
         media_for(0, main_subject, script.get("hook_broll") or "football stadium crowd night", script["hook_narasi"], True)
     plan = [("hook", hook_media, script.get("hook_teks") or script.get("judul", ""), segs[0], 1)]
+    extra = [str(x).strip() for x in (script.get("tokoh_lain") or []) if str(x).strip()]
+    used_subj = {main_subject.lower()} if main_subject else set()
     for k, a in enumerate(scenes_txt, 1):
         subj = (a.get("foto") or "").strip() or main_subject
+        if subj.lower() in used_subj:  # tokoh sudah tampil → pakai tokoh relevan lain agar foto tidak sama terus
+            alt = next((x for x in extra if x.lower() not in used_subj), None)
+            if alt:
+                subj = alt
+        used_subj.add(subj.lower())
         m = news_photo(subj, a["narasi"]) or media_for(k, subj, (a.get("broll") or "").strip(), a["narasi"], prefer_video=not subj)
-        if not m and hook_media and hook_media.get("type") in ("photo", "cutout"):
+        prev = plan[-1][1] if plan else None
+        if m and prev and m is not prev and m.get("credit") and m.get("credit") == prev.get("credit") and m.get("type") == "photo":
+            m = None  # foto yang sama persis dengan adegan sebelumnya → cari pengganti
+        if not m and hook_media and hook_media.get("type") in ("photo", "cutout") and plan[-1][1] is not hook_media:
             m = hook_media  # lebih baik foto berita utama (dipotong beda) daripada latar kosong
         print(f"[reza] adegan {k}: tokoh={subj!r} → {m['src'] + ' · ' + m['credit'] if m else 'latar desain'}")
         plan.append(("body", m, a.get("teks", ""), segs[k], k + 1))

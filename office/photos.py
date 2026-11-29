@@ -162,6 +162,10 @@ class PhotoPicker:
         strict=True: kalau AI tidak bisa mengecek, foto DITOLAK (sumber kurang terpercaya)."""
         if self._checks >= 18:  # batas hemat kuota per postingan
             return None if strict else self._take(url)
+        fails = getattr(self, "_fails", {})
+        self._fails = fails
+        if fails.get(subject, 0) >= 4:  # sudah 4x salah orang → berhenti mencari subjek ini (hemat kuota AI)
+            return None
         got = self._fetch(url)
         if not got:
             return None
@@ -175,6 +179,7 @@ class PhotoPicker:
         if ok or (ok is None and not strict):
             return self._accept(url, got)
         if ok is False:
+            self._fails[subject] = self._fails.get(subject, 0) + 1
             print(f"[foto] ditolak AI (bukan {subject}): {url[:70]}")
             self.used_keys.add(_key(url))
         return None
