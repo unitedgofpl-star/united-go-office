@@ -95,7 +95,7 @@ class Writer:
             'Here we go!, Akhirnya resmi, Wajib pasang). DILARANG: Update terbaru Red Devils, Kabar terbaru",'
             ' "title": "judul cover max 6 kata", "kicker": "label kecil di atas judul max 3 kata",'
             ' "foto": "nama lengkap (ejaan Inggris) ORANG UTAMA berita untuk foto cover, contoh: Bruno Fernandes",'
-            ' "slides": [{"heading": "max 5 kata", "body": "max 25 kata",'
+            ' "slides": [{"heading": "max 5 kata", "body": "18-35 kata yang MENJELASKAN poin ini (fakta + konteks dari artikel)",'
             ' "foto": "nama lengkap (ejaan Inggris) SATU orang yang dibahas di slide ini, persis seperti di artikel, contoh: Lisandro Martinez, Ruben Amorim. Boleh nama stadion (Old Trafford) bila slide membahas stadion. Kosongkan \"\" bila slide tidak membahas orang/tempat tertentu"}],'
             ' "caption": "caption 60-120 kata dengan hook kuat di kalimat pertama dan pertanyaan di akhir",'
             ' "hashtags": ["#..."]}\nSlides 3 sampai 5 buah.'
