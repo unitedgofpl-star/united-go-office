@@ -18,7 +18,8 @@
   "Manchester United are showing all the traits of a team destined for relegation",
   "Man United are rotten to the core and history won’t save them",
   "Rio Ferdinand names Man Utd star who must ‘now start’ after Brentford loss – ‘he",
-  "Man Utd latest: Club needs better defenders, says Nev"
+  "Man Utd latest: Club needs better defenders, says Nev",
+  "Go karting, Laser Quest! - Keane solution for Man Utd's problems"
  ],
  "log": [
   {
@@ -152,16 +153,22 @@
    "judul": "MU Dihajar Brentford Empat Gol Tanpa Balas",
    "detik": 39,
    "draft": true
+  },
+  {
+   "date": "20261130_0537",
+   "judul": "Solusi Nyeleneh Roy Keane Untuk MU!",
+   "detik": 31,
+   "draft": true
   }
  ],
  "gaya_terakhir": [
   "laga",
+  "debat",
+  "debat",
   "laga",
-  "debat",
-  "debat",
-  "laga"
+  "debat"
  ],
  "kartu_terakhir": [
-  "skor"
+  "kutipan"
  ]
 }
