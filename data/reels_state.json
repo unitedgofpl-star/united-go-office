@@ -15,7 +15,8 @@
   "Man Utd trigger Fernandes' one-year contract extension",
   "'We need to accept the reality' - Poch reacts to 4-0 defeat to Brentford",
   "'It's mindblowing!' Merse gives verdict after Man Utd lose 4-0 to Brentford",
-  "Manchester United are showing all the traits of a team destined for relegation"
+  "Manchester United are showing all the traits of a team destined for relegation",
+  "Man United are rotten to the core and history won’t save them"
  ],
  "log": [
   {
@@ -129,14 +130,23 @@
    "judul": "MU Menuju Degradasi Parah!",
    "detik": 35,
    "draft": true
+  },
+  {
+   "date": "20261129_1731",
+   "judul": "MU Hancur Lebur, Sejarah Tak Menolong!",
+   "detik": 40,
+   "instagram": "https://www.instagram.com/reel/DgUoSTJtTvT/",
+   "facebook": "https://www.facebook.com/reel/2108141246489745",
+   "dry_run": false
   }
  ],
  "gaya_terakhir": [
   "laga",
   "laga",
-  "laga"
+  "laga",
+  "debat"
  ],
  "kartu_terakhir": [
-  "pemain"
+  "kutipan"
  ]
 }
