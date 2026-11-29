@@ -13,7 +13,8 @@
   "'We need to start winning games' before any new contract talks",
   "Whitwell reveals THREE reasons Man Utd could sign Branthwaite as release clause ",
   "Man Utd trigger Fernandes' one-year contract extension",
-  "'We need to accept the reality' - Poch reacts to 4-0 defeat to Brentford"
+  "'We need to accept the reality' - Poch reacts to 4-0 defeat to Brentford",
+  "'It's mindblowing!' Merse gives verdict after Man Utd lose 4-0 to Brentford"
  ],
  "log": [
   {
@@ -115,9 +116,19 @@
    "judul": "MU Dibantai Brentford 4-0 Tanpa Balas",
    "detik": 33,
    "draft": true
+  },
+  {
+   "date": "20261129_1043",
+   "judul": "MU Dibantai Brentford Empat Kosong!",
+   "detik": 37,
+   "draft": true
   }
  ],
  "gaya_terakhir": [
+  "laga",
   "laga"
+ ],
+ "kartu_terakhir": [
+  "kutipan"
  ]
 }
