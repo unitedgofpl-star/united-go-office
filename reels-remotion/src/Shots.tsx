@@ -21,13 +21,15 @@ export const Shots: React.FC<{
   grade?: string;
   p?: string;
   word?: string;
-}> = ({ media, kind, seed, hasCard, shotSec = SHOT_SEC, grade = "contrast(1.08) saturate(1.12)", p = RED, word = "UNITED" }) => {
+}> = ({ media: base, kind, seed, hasCard, shotSec = SHOT_SEC, grade = "contrast(1.08) saturate(1.12)", p = RED, word = "UNITED" }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const shotFrames = Math.round(shotSec * fps);
   // kartu besar di tengah (profil, kutipan, transfer, angka) → foto jadi latar redup
   const dimmed = !!hasCard && hasCard !== "skor" && hasCard !== "form";
   const shot = Math.floor(frame / shotFrames);
+  // dua foto dalam satu adegan → bergantian tiap potongan (foto ke-2 di potongan genap)
+  const media: Media = base.alt && shot % 2 === 1 ? base.alt : base;
   const local = frame - shot * shotFrames;
   const fr = FRAMING[(shot + seed) % FRAMING.length];
   const drift = interpolate(local, [0, shotFrames], [0, 0.05], { extrapolateRight: "clamp" });

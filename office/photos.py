@@ -95,7 +95,23 @@ class PhotoPicker:
             cap = fig.get_text(" ") if fig else ""
             self._add(u, f"{img.get('alt', '')} {cap}", credit, boost)
 
+    def extend(self, items: list[dict], limit: int = 3):
+        """Tambah kandidat foto dari artikel media olahraga lain (mis. berita lain tentang tokoh yang sama)."""
+        done = getattr(self, "_scanned", set())
+        self._scanned = done
+        n = 0
+        for it in items:
+            u = it.get("link")
+            if not u or u in done:
+                continue
+            done.add(u)
+            self._scan(u, title=it.get("title", ""), boost=0)
+            n += 1
+            if n >= limit:
+                break
+
     def _add(self, url, text, credit, boost=0, og=False):
+        url = _hires(url)
         if any(_key(c["url"]) == _key(url) for c in self.cands):
             return
         self.cands.append({"url": url, "text": text, "tok": tokens(text), "credit": credit, "boost": boost, "og": og})
@@ -104,12 +120,17 @@ class PhotoPicker:
     def _fetch(self, url: str, min_bytes: int = 15000) -> tuple[bytes, str] | None:
         if _key(url) in self.used_keys:
             return None
-        try:
-            r = requests.get(url, headers=H, timeout=30)
-            ct = r.headers.get("content-type", "image/jpeg").split(";")[0]
-            if not r.ok or not ct.startswith("image/") or "svg" in ct or len(r.content) < min_bytes:
-                return None
-        except Exception:
+        r = None
+        for u in [url] + ([_ORIG[url]] if url in _ORIG else []):  # versi Full HD dulu, kalau gagal pakai ukuran asli
+            try:
+                r = requests.get(u, headers=H, timeout=30)
+                ct = r.headers.get("content-type", "image/jpeg").split(";")[0]
+                if r.ok and ct.startswith("image/") and "svg" not in ct and len(r.content) >= min_bytes:
+                    break
+            except Exception:
+                pass
+            r = None
+        if r is None:
             return None
         h = _ahash(r.content)
         if h is not None and any(bin(h ^ x).count("1") <= 6 for x in self.used_hash):
@@ -138,7 +159,7 @@ class PhotoPicker:
             w, h = Image.open(io.BytesIO(raw)).size
         except Exception:
             return None
-        if max(w, h) < 700:
+        if max(w, h) < 1000:  # minimal mendekati Full HD (foto kecil terlihat pecah)
             print(f"[foto] ditolak: resolusi kecil {w}x{h} — {url[:60]}")
             self.used_keys.add(_key(url))
             return None
@@ -249,7 +270,7 @@ class PhotoPicker:
                 w, h = Image.open(io.BytesIO(got[0])).size
             except Exception:
                 continue
-            if max(w, h) < 900:
+            if max(w, h) < 1200:
                 print(f"[foto] cover ditolak: resolusi kecil {w}x{h}")
                 self.used_keys.add(_key(c["url"]))
                 continue
@@ -357,6 +378,26 @@ def cover_quality(raw: bytes, mime: str) -> dict | None:
         except Exception as e:
             print(f"[foto] cek cover gagal ({model}): {e}")
     return None
+
+
+_ORIG: dict = {}
+
+
+def _hires(u: str) -> str:
+    """Minta versi resolusi tinggi (Full HD) dari CDN media olahraga yang umum."""
+    orig = u
+    try:
+        u = re.sub(r"/ALTERNATES/s\d+/", "/ALTERNATES/s1200/", u)  # Manchester Evening News / Reach
+        u = re.sub(r"(ichef\.bbci\.co\.uk/(?:news|ace/standard|ace/ws|images/ic)/)\d{2,4}(x\d{2,4})?/", r"\g<1>1536/", u)
+        u = re.sub(r"(365dm\.com/.+?/)\d{3,4}x\d{3,4}/", r"\g<1>1600x900/", u)  # Sky Sports
+        u = re.sub(r"([?&](?:width|w))=\d{2,4}", r"\1=2048", u)
+        u = re.sub(r"([?&](?:height|h))=\d{2,4}", r"\1=0", u) if re.search(r"[?&](?:width|w)=2048", u) else u
+        u = re.sub(r"/(?:thumb|small|medium)/", "/large/", u) if "reachimg" in u or "independent" in u else u
+    except Exception:
+        pass
+    if u != orig:
+        _ORIG[u] = orig
+    return u
 
 
 NOT_PERSON = {"old", "trafford", "carrington", "stadium", "stadion", "manchester", "united", "fans", "suporter", "isi", "slide"}

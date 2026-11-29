@@ -703,10 +703,25 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
     try:
         from office import photos as ph
         from office.agents.scout import Scout
-        snap_players = Scout(cfg).fpl_snapshot().get("players", [])
+        sc = Scout(cfg)
+        snap_players = sc.fpl_snapshot().get("players", [])
         picker = ph.PhotoPicker((script.get("news") or {}).get("link"), script.get("related"), snap_players)
+        all_news = sc.news(limit=80)  # untuk mencari foto tokoh dari artikel media olahraga lain
     except Exception as e:
         print(f"[reza] pemilih foto berita gagal: {e}")
+        all_news = []
+    searched: set = set()
+
+    def more_articles(subject: str):
+        """Tambah foto dari berita lain di media olahraga yang menyebut tokoh ini (BBC, Sky, MEN, dll.)."""
+        if not picker or not subject or subject in searched:
+            return
+        searched.add(subject)
+        from office.photos import _key_tokens, tokens as _tok
+        key = _key_tokens(subject)
+        hits = [n for n in all_news if key and key <= _tok(n["title"])]
+        if hits:
+            picker.extend(hits, limit=2)
 
     def news_photo(subject: str, text: str, cover: bool = False) -> dict | None:
         if not picker:
@@ -719,6 +734,7 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
                 else:
                     return None
             else:
+                more_articles(subject)
                 got = picker.pick(subject, text, need_person=True) if subject else None
                 if not got:
                     return None
@@ -735,6 +751,9 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
             print(f"[reza] foto berita gagal: {e}")
             return None
 
+    def seg_len(sg):
+        return float(sg.get("dur", 0))
+
     main_subject = (script.get("tokoh_utama") or "").strip() or next((a.get("foto") for a in scenes_txt if a.get("foto")), "")
     hook_media = news_photo(main_subject, script["hook_narasi"], cover=True) or \
         media_for(0, main_subject, script.get("hook_broll") or "football stadium crowd night", script["hook_narasi"], True)
@@ -749,6 +768,10 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
                 subj = alt
         used_subj.add(subj.lower())
         m = news_photo(subj, a["narasi"]) or media_for(k, subj, (a.get("broll") or "").strip(), a["narasi"], prefer_video=not subj)
+        if m and m.get("type") in ("photo", "cutout") and seg_len(segs[k]) >= 4.0:
+            alt = news_photo(subj, a["narasi"])  # foto ke-2 tokoh yang sama → gambar bergantian di adegan ini
+            if alt and alt.get("type") == "photo":
+                m = {**m, "alt": alt}
         prev = plan[-1][1] if plan else None
         if m and prev and m is not prev and m.get("credit") and m.get("credit") == prev.get("credit") and m.get("type") == "photo":
             m = None  # foto yang sama persis dengan adegan sebelumnya → cari pengganti
