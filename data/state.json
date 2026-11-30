@@ -1,6 +1,6 @@
 {
- "post_count": 253,
- "cta_idx": 239,
+ "post_count": 254,
+ "cta_idx": 240,
  "log": [
   {
    "date": "20261007_2106",
@@ -1690,64 +1690,18 @@
    "facebook": "102254338861969_1179110864508169",
    "instagram": "17918978154550867",
    "dry_run": false
+  },
+  {
+   "date": "20261130_2031",
+   "kind": "price_watch",
+   "title": "Prediksi Harga FPL Pekan Ini",
+   "facebook": "102254338861969_1179192344500021",
+   "instagram": "18141311125653588",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261127_1531_promo_tool",
-   "task": "post",
-   "kind": "promo_tool",
-   "label": "Promo FPL Squad Hack",
-   "started": "2026-11-27T15:31:41+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Promo FPL Squad Hack",
-     "ok": true,
-     "t": "2026-11-27T15:31:41+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW12: 333 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-11-27T15:31:41+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Cek Skuad FPL Gratis\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-27T15:33:36+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide dirender (tema hijau, poster tipografi)",
-     "ok": true,
-     "t": "2026-11-27T15:33:46+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-11-27T15:33:46+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
-     "ok": false,
-     "t": "2026-11-27T15:33:47+07:00"
-    }
-   ],
-   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
-   "gw": 12,
-   "title": "Cek Skuad FPL Gratis",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Mau poin FPL kamu nanjak terus tiap pekan tapi males ribet ngitung statistik? Tenang, admin udah siapin tool 'FPL Squad Hack' spesial buat kalian secara GRATIS! Mulai dari cek rating skuad, rekomendasi transfer pemain on-fire, sampe panduan pasang chip, semuanya lengkap di sini dan udah support bilingual lho. Dijamin makin gampang tembus rank hijau! Penasaran kan? Langsung aja cek link di bio kita ya! Kalau kalian sendiri, siapa nih pemain yang bakal dijadiin kapten di gameweek ini?\n\n🔧 Optimasi ",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 6,
-   "cover": "covers/20261127_1531.jpg",
-   "finished": "2026-11-27T15:33:47+07:00"
-  },
   {
    "id": "20261127_1901_mu_news",
    "task": "post",
@@ -2864,6 +2818,63 @@
    "instagram": "17918978154550867",
    "dry_run": false,
    "finished": "2026-11-30T19:03:39+07:00"
+  },
+  {
+   "id": "20261130_2031_price_watch",
+   "task": "post",
+   "kind": "price_watch",
+   "label": "Price Watch",
+   "started": "2026-11-30T20:31:10+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Price Watch",
+     "ok": true,
+     "t": "2026-11-30T20:31:10+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW13: 335 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-11-30T20:31:11+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Prediksi Harga FPL Pekan Ini\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-30T20:31:50+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hijau, poster tipografi)",
+     "ok": true,
+     "t": "2026-11-30T20:32:07+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-11-30T20:32:07+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-30T20:33:06+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 13,
+   "title": "Prediksi Harga FPL Pekan Ini",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, gimana nih skuad FPL kalian, Reds? Ada yang lagi cuci piring eh cuci gudang juga kayak manajer lain? Florian Wirtz lagi laris manis dibeli karena lagi on fire, sementara Mbeumo dan Palmer malah jadi langganan dijual karena poinnya lagi seret. Pastikan kalian cek pergerakan harga pemain sebelum melakukan transfer ya biar budget nggak jebol. Siapa nih pemain yang bakal kalian angkut minggu ini? Coba tulis di kolom komentar ya!\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 ht",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261130_2031.jpg",
+   "facebook": "102254338861969_1179192344500021",
+   "instagram": "18141311125653588",
+   "dry_run": false,
+   "finished": "2026-11-30T20:33:10+07:00"
   }
  ],
  "news_used": [
@@ -2932,5 +2943,5 @@
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "biru"
+ "last_theme": "hijau"
 }
