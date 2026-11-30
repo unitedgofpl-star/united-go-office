@@ -1,6 +1,6 @@
 {
- "post_count": 254,
- "cta_idx": 240,
+ "post_count": 255,
+ "cta_idx": 241,
  "log": [
   {
    "date": "20261007_2106",
@@ -1698,73 +1698,18 @@
    "facebook": "102254338861969_1179192344500021",
    "instagram": "18141311125653588",
    "dry_run": false
+  },
+  {
+   "date": "20261201_0631",
+   "kind": "mu_news",
+   "title": "Eks Pelatih MU Merapat ke Blackpool",
+   "facebook": "102254338861969_1179647397787849",
+   "instagram": "18356419585268510",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261127_1901_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-27T19:01:00+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-27T19:01:00+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW12: 332 pemain, 10 laga, 8 berita (football365.com)",
-     "ok": true,
-     "t": "2026-11-27T19:01:02+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Kutukan Ruang Ganti MU\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-27T19:02:21+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-27T19:02:51+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-11-27T19:02:51+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-27T19:03:44+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-27T19:03:53+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 12,
-   "title": "Kutukan Ruang Ganti MU",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, baru juga beberapa hari gabung, Mauricio Pochettino langsung dapet rapor bagus dari ruang ganti MU! Katanya para pemain suka sama karisma dan menu latihan kerasnya. Tapi, tenang dulu, lur... Media Inggris malah ngingetin soal kutukan 'mood positif' yang dulu juga kejadian di era Ruben Amorim dan Michael Carrick sebelum akhirnya nasib mereka apes. Wah, beneran bakal kejadian lagi nih atau bakal beda cerita? Coba komen di bawah, abang-abang sekalian pada optimis gak nih?\n\n📰 Sumber: football",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261127_1901.jpg",
-   "facebook": "102254338861969_1176011381484784",
-   "instagram": "18139996709496663",
-   "dry_run": false,
-   "finished": "2026-11-27T19:03:53+07:00"
-  },
   {
    "id": "20261127_2031_fpl_captain",
    "task": "post",
@@ -2875,10 +2820,78 @@
    "instagram": "18141311125653588",
    "dry_run": false,
    "finished": "2026-11-30T20:33:10+07:00"
+  },
+  {
+   "id": "20261201_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-01T06:31:09+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-01T06:31:09+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW13: 333 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-01T06:31:10+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Eks Pelatih MU Merapat ke Blackpool\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-01T06:31:39+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-01T06:31:59+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-01T06:32:18+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-01T06:32:18+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-01T06:33:23+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-01T06:33:30+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 13,
+   "title": "Eks Pelatih MU Merapat ke Blackpool",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo Red Devils! Ada kabar terbaru nih dari mantan staf pelatih MU kita. Travis Binnion yang sempat menemani perjalanan tim muda sampai promosi ke tim utama, kini siap mengambil tantangan baru sebagai manajer kepala di Blackpool. Setelah sempat pisah jalan gara-gara perombakan staf di Old Trafford, semoga sukses ya buat babak baru kariernya di League One! Gimana nih tanggapan kalian, Reds?\n\n📰 Sumber: independent.co.uk, manchestereveningnews.co.uk, skysports.com\n\n🔧 Optimasi skuad FPL-mu gratis pa",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261201_0631.jpg",
+   "facebook": "102254338861969_1179647397787849",
+   "instagram": "18356419585268510",
+   "dry_run": false,
+   "finished": "2026-12-01T06:33:30+07:00"
   }
  ],
  "news_used": [
-  "The Monaco summit that will decide the future of Carrick and Man Utd",
   "Man Utd job 'always been present' for Pochettino",
   "How Pochettino came on Man Utd's radar - and what Carrick was told when",
   "Pochettino leads US training",
@@ -2937,11 +2950,12 @@
   "Mauricio Pochettino admits job ‘tougher than expected’ after Man United slump to",
   "Man Utd latest: Club needs better defenders, says Nev",
   "Go karting, Laser Quest! - Keane solution for Man Utd's problems",
-  "Man Utd legend makes takeover claim after Beckham tipped to buy Glazers out – ‘h"
+  "Man Utd legend makes takeover claim after Beckham tipped to buy Glazers out – ‘h",
+  "Axed Man United coach lands exciting new job after Mauricio Pochettino appointme"
  ],
  "weights": {
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "hijau"
+ "last_theme": "hitam_emas"
 }
