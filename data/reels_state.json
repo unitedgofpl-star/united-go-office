@@ -25,7 +25,8 @@
   "Man Utd: Neville names Red Devils duo who Poch cannot play together again",
   "Crystal Palace remain rock bottom despite grandstand finish against Hull",
   "Man Utd boost as top target ‘made for’ Pochettino’s side ‘loses £10m off his fee",
-  "Man Utd board react to Pochettino start as Berrada and Wilcox are being ‘blamed’"
+  "Man Utd board react to Pochettino start as Berrada and Wilcox are being ‘blamed’",
+  "Man Utd: Pochettino makes huge ‘transfer call’ on selling £36.5m star in January"
  ],
  "log": [
   {
@@ -201,14 +202,22 @@
    "judul": "Pochettino Datang, MU Makin Hancur!",
    "detik": 40,
    "draft": true
+  },
+  {
+   "date": "20261130_1731",
+   "judul": "Pochettino Tolak Jual Joshua Zirkzee!",
+   "detik": 36,
+   "instagram": null,
+   "facebook": "https://www.facebook.com/reel/1116365958069853",
+   "dry_run": false
   }
  ],
  "gaya_terakhir": [
   "debat",
-  "debat",
   "berita",
   "transfer",
-  "breaking"
+  "breaking",
+  "transfer"
  ],
  "kartu_terakhir": [
   "kutipan"
