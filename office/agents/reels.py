@@ -757,7 +757,7 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
                     return None
             else:
                 more_articles(subject)
-                got = picker.pick(subject, text, need_person=True) if subject else None
+                got = picker.pick(subject, text, need_person=True, prefer_photo=True) if subject else None
                 if not got:
                     return None
                 uri, kind, credit, focal = got
@@ -791,6 +791,18 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
             print(f"[reza] foto pertandingan gagal: {e}")
             return None
 
+    def player_cutout(subject: str) -> dict | None:
+        if not picker or not subject:
+            return None
+        try:
+            uri = picker.player(subject)
+            if uri:
+                img = Image.open(io.BytesIO(base64.b64decode(uri.split(",", 1)[1]))).convert("RGBA")
+                return {"type": "cutout", "img": img, "credit": "Foto: Premier League", "src": f"foto resmi '{subject}'"}
+        except Exception as e:
+            print(f"[reza] foto resmi gagal: {e}")
+        return None
+
     def seg_len(sg):
         return float(sg.get("dur", 0))
 
@@ -807,8 +819,9 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
             if alt:
                 subj = alt
         used_subj.add(subj.lower())
+        # urutan: foto tokoh dari media olahraga → foto pertandingan artikel → foto bebas/klip → foto resmi profil
         m = news_photo(subj, a["narasi"]) or match_photo(a["narasi"]) or \
-            media_for(k, subj, (a.get("broll") or "").strip(), a["narasi"], prefer_video=not subj)
+            media_for(k, subj, (a.get("broll") or "").strip(), a["narasi"], prefer_video=not subj) or player_cutout(subj)
         if m and m.get("type") in ("photo", "cutout") and seg_len(segs[k]) >= 4.0:
             alt = news_photo(subj, a["narasi"])  # foto ke-2 tokoh yang sama → gambar bergantian di adegan ini
             if alt and alt.get("type") == "photo":

@@ -240,6 +240,9 @@ class PhotoPicker:
         return out
 
     # ---------- sumber 3: foto pemain PL ----------
+    def player(self, subject: str) -> str | None:
+        return self._player(subject)
+
     def _player(self, subject: str) -> str | None:
         # SEMUA kata nama subjek harus ada di nama lengkap pemain (Bruno Fernandes ≠ Bruno Guimarães)
         st = tokens(subject)
@@ -297,7 +300,7 @@ class PhotoPicker:
                 return got[0], got[2], got[3] or (50, 30, 15), got[1]
         return None  # tanpa foto orang yang benar → poster tipografi (lebih baik daripada orang yang salah)
 
-    def pick(self, subject: str, slide_text: str, need_person: bool = False) -> tuple | None:
+    def pick(self, subject: str, slide_text: str, need_person: bool = False, prefer_photo: bool = False) -> tuple | None:
         """Kembalikan (data_uri, 'photo'|'player', kredit, focal), atau None bila tidak ada foto yang benar-benar cocok
         (slide lalu memakai desain tanpa foto — lebih baik daripada foto yang salah)."""
         st, ht = tokens(subject), tokens(slide_text)
@@ -315,8 +318,8 @@ class PhotoPicker:
                     uri = None
                 if uri:
                     return uri, "photo", c["credit"], self.last_focal
-            # 2) foto resmi pemain (pasti orangnya)
-            uri = self._player(subject)
+            # 2) foto resmi pemain (pasti orangnya) — untuk video dilewati dulu: foto asli lebih hidup dari potongan foto profil
+            uri = None if prefer_photo else self._player(subject)
             if uri:
                 return uri, "player", "Foto: Premier League", None
             # 3) Wikimedia Commons — wajib lolos cek AI
