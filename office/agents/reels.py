@@ -831,6 +831,9 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
             m = None  # foto yang sama persis dengan adegan sebelumnya → cari pengganti
         if not m and hook_media and hook_media.get("type") in ("photo", "cutout") and plan[-1][1] is not hook_media:
             m = hook_media  # lebih baik foto berita utama (dipotong beda) daripada latar kosong
+        if not m:  # jangan pernah latar kosong: pakai ulang foto adegan sebelumnya (bukan yang persis sebelumnya)
+            m = next((pm for _, pm, _, _, _ in reversed(plan[:-1]) if pm and pm.get("type") in ("photo", "cutout")), None) or \
+                next((pm for _, pm, _, _, _ in plan if pm and pm.get("type") in ("photo", "cutout")), None)
         print(f"[reza] adegan {k}: tokoh={subj!r} → {m['src'] + ' · ' + m['credit'] if m else 'latar desain'}")
         plan.append(("body", m, a.get("teks", ""), segs[k], k + 1))
     end_media = hook_media or media_for(99, "", script.get("penutup_broll") or "football fans cheering stadium", "", True)

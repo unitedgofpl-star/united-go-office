@@ -24,6 +24,8 @@ import re
 import unicodedata
 from pathlib import Path
 
+import time
+
 import requests
 
 UA = {"User-Agent": "UnitedGoReels/1.0 (fan media bot; github actions) python-requests"}
@@ -193,6 +195,12 @@ class FreeMedia:
     def _download_video(self, url: str, name: str) -> Path | None:
         path = self.work / f"{name}.mp4"
         try:
+            for wait in (0, 6, 15):  # Wikimedia kadang membatasi (429) → tunggu sebentar lalu coba lagi
+                if wait:
+                    time.sleep(wait)
+                with requests.head(url, headers=UA, timeout=30, allow_redirects=True) as hr:
+                    if hr.status_code != 429:
+                        break
             with requests.get(url, headers=UA, timeout=180, stream=True) as r:
                 r.raise_for_status()
                 size = 0
