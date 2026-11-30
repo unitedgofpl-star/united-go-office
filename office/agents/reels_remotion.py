@@ -206,6 +206,11 @@ def render_remotion(plan: list, segs: list, audio: Path | None, music: Path | No
              "captions": captions, "audio": "job/narasi.m4a" if audio else None,
              "music": f"job/musik{Path(music).suffix}" if music else None,
              "musicVolume": float(rc.get("musik_volume", 0.12)), "totalMs": total_ms}
+    for sc in scenes:  # ringkasan adegan di log (untuk pengecekan)
+        md = sc["media"]
+        print(f"[reza] props {sc['kind']:4} {sc['startMs']:>6}+{sc['durMs']:<5} media={md.get('type')}:{md.get('src')} "
+              f"alt={(md.get('alt') or {}).get('src')} kartu={(sc.get('card') or {}).get('type')} file_ada="
+              f"{(RDIR / 'public' / md['src']).exists() if md.get('src') else '-'}")
     pfile = job / "props.json"
     pfile.write_text(json.dumps(props, ensure_ascii=False))
 
