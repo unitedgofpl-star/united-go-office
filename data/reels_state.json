@@ -20,7 +20,8 @@
   "Rio Ferdinand names Man Utd star who must ‘now start’ after Brentford loss – ‘he",
   "Man Utd latest: Club needs better defenders, says Nev",
   "Go karting, Laser Quest! - Keane solution for Man Utd's problems",
-  "Man Utd want staggering transfer for Tottenham outcast in on-brand January signi"
+  "Man Utd want staggering transfer for Tottenham outcast in on-brand January signi",
+  "'It's painful' - Should Man Utd stop doing laps of honour at Old Trafford?"
  ],
  "log": [
   {
@@ -166,14 +167,20 @@
    "judul": "MU Incar Striker Tottenham Parah!",
    "detik": 40,
    "draft": true
+  },
+  {
+   "date": "20261130_1209",
+   "judul": "Hentikan Laps of Honour MU!",
+   "detik": 37,
+   "draft": true
   }
  ],
  "gaya_terakhir": [
   "debat",
-  "debat",
   "laga",
   "debat",
-  "transfer"
+  "transfer",
+  "debat"
  ],
  "kartu_terakhir": [
   "pemain"
