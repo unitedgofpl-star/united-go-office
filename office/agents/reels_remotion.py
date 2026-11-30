@@ -201,7 +201,8 @@ def render_remotion(plan: list, segs: list, audio: Path | None, music: Path | No
                 total_ms = real
         except Exception as e:
             print(f"[reza] cek durasi narasi gagal: {e}")
-    props = {"handle": cfg["brand"]["handle"], "chip": "",  # label pembuka mengikuti gaya video "scenes": scenes,
+    # chip kosong = label pembuka mengikuti gaya video
+    props = {"handle": cfg["brand"]["handle"], "chip": "", "scenes": scenes,
              "headline": (headline or "").strip()[:40], "gaya": gaya or "berita", "poll": poll,
              "captions": captions, "audio": "job/narasi.m4a" if audio else None,
              "music": f"job/musik{Path(music).suffix}" if music else None,
@@ -211,6 +212,9 @@ def render_remotion(plan: list, segs: list, audio: Path | None, music: Path | No
         print(f"[reza] props {sc['kind']:4} {sc['startMs']:>6}+{sc['durMs']:<5} media={md.get('type')}:{md.get('src')} "
               f"alt={(md.get('alt') or {}).get('src')} kartu={(sc.get('card') or {}).get('type')} file_ada="
               f"{(RDIR / 'public' / md['src']).exists() if md.get('src') else '-'}")
+    # pengaman: tanpa daftar adegan Remotion akan memakai adegan contoh → hentikan, jangan kirim video yang salah
+    if not props.get("scenes") or not props.get("captions"):
+        raise RuntimeError("props video tidak lengkap (adegan/teks kosong)")
     pfile = job / "props.json"
     pfile.write_text(json.dumps(props, ensure_ascii=False))
 
