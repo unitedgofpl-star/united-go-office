@@ -705,9 +705,14 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
                 return {"type": "clip", "path": v[0], "credit": v[1], "src": f"video tokoh '{subject}'"}
             got = fm.photo_of(subject, text)
             if got:
-                from office.photos import _is_person, identity_ok
-                if _is_person(subject) and identity_ok(got[0], "image/png" if got[0][:4] == b"\x89PNG" else "image/jpeg", subject) is False:
-                    print(f"[reza] foto bebas '{subject}' ditolak: orangnya bukan {subject}")
+                from office.photos import _is_person, cover_quality, identity_ok
+                mime = "image/png" if got[0][:4] == b"\x89PNG" else "image/jpeg"
+                idr = identity_ok(got[0], mime, subject) if _is_person(subject) else True
+                if idr is None:  # identitas tidak bisa dipastikan → minimal harus foto orang yang jelas
+                    q = cover_quality(got[0], mime)
+                    idr = bool(q and q.get("orang") is True and q.get("layak") is not False)
+                if not idr:
+                    print(f"[reza] foto bebas '{subject}' ditolak: bukan foto {subject} yang jelas")
                 else:
                     return {"type": "photo", "img": Image.open(io.BytesIO(got[0])).convert("RGB"), "credit": got[1], "src": "foto tokoh"}
         broll = broll or "soccer stadium"
