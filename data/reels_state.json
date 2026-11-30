@@ -24,7 +24,8 @@
   "'It's painful' - Should Man Utd stop doing laps of honour at Old Trafford?",
   "Man Utd: Neville names Red Devils duo who Poch cannot play together again",
   "Crystal Palace remain rock bottom despite grandstand finish against Hull",
-  "Man Utd boost as top target ‘made for’ Pochettino’s side ‘loses £10m off his fee"
+  "Man Utd boost as top target ‘made for’ Pochettino’s side ‘loses £10m off his fee",
+  "Man Utd board react to Pochettino start as Berrada and Wilcox are being ‘blamed’"
  ],
  "log": [
   {
@@ -194,16 +195,22 @@
    "judul": "Harga Incaran MU Anjlok Parah!",
    "detik": 34,
    "draft": true
+  },
+  {
+   "date": "20261130_1251",
+   "judul": "Pochettino Datang, MU Makin Hancur!",
+   "detik": 40,
+   "draft": true
   }
  ],
  "gaya_terakhir": [
-  "transfer",
   "debat",
   "debat",
   "berita",
-  "transfer"
+  "transfer",
+  "breaking"
  ],
  "kartu_terakhir": [
-  "transfer"
+  "kutipan"
  ]
 }
