@@ -1,6 +1,6 @@
 {
- "post_count": 251,
- "cta_idx": 237,
+ "post_count": 252,
+ "cta_idx": 238,
  "log": [
   {
    "date": "20261007_2106",
@@ -1687,75 +1687,6 @@
  "replied": [],
  "runs": [
   {
-   "id": "20261127_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-27T06:31:04+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-27T06:31:04+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW12: 333 pemain, 10 laga, 8 berita (football365.com)",
-     "ok": true,
-     "t": "2026-11-27T06:31:06+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Gaji Pemain Premier League\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-27T06:31:18+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "2 slide berfoto relevan dipakai, slide tanpa foto dilewati",
-     "ok": true,
-     "t": "2026-11-27T06:31:29+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "4 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-27T06:31:37+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-11-27T06:31:37+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-27T06:32:51+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-27T06:32:57+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 12,
-   "title": "Gaji Pemain Premier League",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Penasaran nggak sih sama perbandingan gaji pemain bintang di Liga Inggris? 💸 Ternyata gap antara klub semenjana sama tim Big Six tuh berasa banget, gengs! Dari data gaji pokok tanpa bonus, klub besar royal banget ngasih minimal 250 ribu pounds seminggu buat pemain kunci mereka. Kalau di klub jagoan kalian, siapa nih pemain yang digaji paling mahal? Coba tulis di kolom komentar ya!\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link ",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 4,
-   "cover": "covers/20261127_0631.jpg",
-   "facebook": "102254338861969_1175406614878594",
-   "instagram": "18485690110112802",
-   "dry_run": false,
-   "finished": "2026-11-27T06:32:57+07:00"
-  },
-  {
    "id": "20261127_1200_mu_news",
    "task": "post",
    "kind": "mu_news",
@@ -2871,6 +2802,60 @@
    "instagram": "17903206173612627",
    "dry_run": false,
    "finished": "2026-11-30T12:04:09+07:00"
+  },
+  {
+   "id": "20261130_1531_engagement_poll",
+   "task": "post",
+   "kind": "engagement_poll",
+   "label": "Polling Debat",
+   "started": "2026-11-30T15:31:01+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Polling Debat",
+     "ok": true,
+     "t": "2026-11-30T15:31:01+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW13: 335 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-11-30T15:31:02+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Debat Panas FPL Pekan Ini\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-30T15:32:35+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, poster tipografi)",
+     "ok": true,
+     "t": "2026-11-30T15:32:59+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-11-30T15:32:59+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Gagal: Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
+     "ok": false,
+     "t": "2026-11-30T15:33:00+07:00"
+    }
+   ],
+   "error": "Graph API 102254338861969/photos: 400 {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthExcep",
+   "gw": 13,
+   "title": "Debat Panas FPL Pekan Ini",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Bingung mau angkut siapa buat skuad FPL kalian pekan ini, Reds? Di satu sisi ada Wirtz yang jadi langganan banyak manajer dengan jadwal home enteng, tapi di sisi lain McBurnie lagi on fire banget dan harganya ramah di kantong buat dijadiin differential!\n\nKalau budget kalian ngepas dan butuh beda poin dari rival satu mini-liga, siapa yang bakal dipasang sebagai starter di lini depan? Coba tulis alasan jagoan kalian di kolom komentar ya!\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Gr",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261130_1531.jpg",
+   "finished": "2026-11-30T15:33:00+07:00"
   }
  ],
  "news_used": [
@@ -2939,5 +2924,5 @@
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "hitam_emas"
+ "last_theme": "merah"
 }
