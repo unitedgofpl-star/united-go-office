@@ -227,6 +227,15 @@ def render_remotion(plan: list, segs: list, audio: Path | None, music: Path | No
                    cwd=RDIR, capture_output=True, text=True, timeout=300)
     if not thumb.exists():  # cadangan: ambil frame dari video
         subprocess.run([_ffmpeg(), "-y", "-loglevel", "error", "-ss", "0.7", "-i", str(video), "-frames:v", "1", str(thumb)])
+    # lembar pratinjau 8 bingkai (untuk Markas & pengecekan) → output/covers/reels_preview.jpg
+    try:
+        prev = ROOT / "output" / "covers" / "reels_preview.jpg"
+        prev.parent.mkdir(parents=True, exist_ok=True)
+        fps_s = max(0.2, 8 / max(1.0, total_ms / 1000))
+        subprocess.run([_ffmpeg(), "-y", "-loglevel", "error", "-i", str(video), "-vf",
+                        f"fps={fps_s:.3f},scale=270:480,tile=8x1", "-frames:v", "1", str(prev)], timeout=120)
+    except Exception as e:
+        print(f"[reza] pratinjau gagal: {e}")
     shutil.rmtree(job, ignore_errors=True)
     secs = total_ms / 1000
     print(f"[reza] Remotion selesai: {secs:.1f} dtk → {video}")
