@@ -207,7 +207,7 @@ def write_script(cfg: dict, topic: str | None, ke: int = 1) -> dict | None:
             m0 = mu_matches(cfg)
         except Exception:
             m0 = None
-        ke = 2 if m0 and m0.get("last_recent") else (1 if datetime.now(TZ).weekday() % 2 == 0 else 3)
+        ke = 1 if datetime.now(TZ).weekday() % 2 == 0 else 3  # berita terbaru / transfer & opini bergantian
         step("manager", f"Format video hari ini dipilih otomatis: {FORMAT_KE[ke]['nama']}")
     used = set(st.get("used", []))
     news = [n for n in scout.news(limit=80, topic=topic) if n["title"][:80] not in used][:20]
@@ -302,9 +302,13 @@ def write_script(cfg: dict, topic: str | None, ke: int = 1) -> dict | None:
         k = str(a.get("kartu") or "").strip().lower()
         ok = False
         if k == "skor":
-            ok = bool(match and match.get("last"))
+            # kartu skor HANYA bila berita ini memang soal laga terakhir itu (lawannya disebut di judul) dan baru saja selesai
+            L = (match or {}).get("last") or {}
+            opp = [t for t in (L.get("home"), L.get("away")) if t and t.get("short") != "MUN"]
+            title_tok = _tok((data.get("news") or main or {}).get("title", "") + " " + str(data.get("judul", "")))
+            ok = bool(L and match.get("last_recent") and opp and (_tok(opp[0].get("name", "")) & title_tok))
         elif k == "form":
-            ok = bool(match and match.get("form"))
+            ok = False  # daftar 5 hasil terakhir terlalu sering berulang → tidak dipakai
         elif k == "pemain":
             ok = bool((a.get("foto") or "").strip())
         elif k == "kutipan":
@@ -807,8 +811,11 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
         return float(sg.get("dur", 0))
 
     main_subject = (script.get("tokoh_utama") or "").strip() or next((a.get("foto") for a in scenes_txt if a.get("foto")), "")
-    hook_media = news_photo(main_subject, script["hook_narasi"], cover=True) or \
-        media_for(0, main_subject, script.get("hook_broll") or "football stadium crowd night", script["hook_narasi"], True)
+    # pembuka WAJIB bergambar: foto berita tokoh utama → foto pertandingan → foto tokoh → klip suasana → foto resmi
+    hook_media = news_photo(main_subject, script["hook_narasi"], cover=True) or match_photo(script["hook_narasi"]) or \
+        (news_photo(main_subject, script["hook_narasi"]) if main_subject else None) or \
+        media_for(0, main_subject, script.get("hook_broll") or "football stadium crowd night", script["hook_narasi"], True) or \
+        player_cutout(main_subject)
     plan = [("hook", hook_media, script.get("hook_teks") or script.get("judul", ""), segs[0], 1)]
     extra = [str(x).strip() for x in (script.get("tokoh_lain") or []) if str(x).strip()]
     used_subj = {main_subject.lower()} if main_subject else set()
@@ -840,7 +847,11 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
                 next((pm for _, pm, _, _, _ in plan if pm and pm.get("type") in ("photo", "cutout")), None)
         print(f"[reza] adegan {k}: tokoh={subj!r} → {m['src'] + ' · ' + m['credit'] if m else 'latar desain'}")
         plan.append(("body", m, a.get("teks", ""), segs[k], k + 1))
-    end_media = hook_media or media_for(99, "", script.get("penutup_broll") or "football fans cheering stadium", "", True)
+    end_media = media_for(99, "", script.get("penutup_broll") or "football fans cheering stadium", "", True) or hook_media or \
+        next((pm for _, pm, _, _, _ in plan if pm and pm.get("type") in ("photo", "cutout", "clip")), None)
+    if not hook_media:  # bila pembuka tetap kosong, pakai gambar adegan pertama yang ada
+        first = next((pm for _, pm, _, _, _ in plan if pm), None) or end_media
+        plan[0] = (plan[0][0], first, plan[0][2], plan[0][3], plan[0][4])
     if end_media and end_media["type"] == "clip" and end_media is hook_media:
         end_media = dict(end_media)
     plan.append(("end", end_media, script.get("penutup_teks") or "KOMEN DI BAWAH", segs[-1], 99))
