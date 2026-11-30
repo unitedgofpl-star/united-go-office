@@ -21,7 +21,8 @@
   "Man Utd latest: Club needs better defenders, says Nev",
   "Go karting, Laser Quest! - Keane solution for Man Utd's problems",
   "Man Utd want staggering transfer for Tottenham outcast in on-brand January signi",
-  "'It's painful' - Should Man Utd stop doing laps of honour at Old Trafford?"
+  "'It's painful' - Should Man Utd stop doing laps of honour at Old Trafford?",
+  "Man Utd: Neville names Red Devils duo who Poch cannot play together again"
  ],
  "log": [
   {
@@ -173,16 +174,22 @@
    "judul": "Hentikan Laps of Honour MU!",
    "detik": 37,
    "draft": true
+  },
+  {
+   "date": "20261130_1229",
+   "judul": "Neville Larang Duet Gelandang Ini!",
+   "detik": 31,
+   "draft": true
   }
  ],
  "gaya_terakhir": [
-  "debat",
   "laga",
   "debat",
   "transfer",
+  "debat",
   "debat"
  ],
  "kartu_terakhir": [
-  "pemain"
+  "kutipan"
  ]
 }
