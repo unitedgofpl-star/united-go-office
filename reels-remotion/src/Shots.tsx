@@ -54,7 +54,7 @@ export const Shots: React.FC<{
           transformOrigin: `${fx}% ${fy}%`,
           scale: end ? 1.15 : scale,
           translate: `${dir * local * 0.25}px ${push}px`,
-          filter: end ? "blur(24px) brightness(0.55)" : dimmed ? `${grade} blur(6px) brightness(0.5)` : grade,
+          filter: end ? "blur(24px) brightness(0.55)" : dimmed ? `${grade} brightness(0.62)` : grade,
         }}
       />
     );
@@ -78,7 +78,7 @@ export const Shots: React.FC<{
             translate: "-50% 0",
             scale: end ? 1 : zoom,
             transformOrigin: "50% 100%",
-            filter: end ? "blur(18px) brightness(0.55)" : dimmed ? "blur(6px) brightness(0.5)" : "drop-shadow(0 30px 40px rgba(0,0,0,.6))",
+            filter: end ? "blur(18px) brightness(0.55)" : dimmed ? "brightness(0.62)" : "drop-shadow(0 30px 40px rgba(0,0,0,.6))",
           }}
         />
       </AbsoluteFill>
@@ -86,7 +86,7 @@ export const Shots: React.FC<{
   } else if (media.type === "clip" && media.src) {
     const scale = (shot % 2 ? 1.2 : 1.0) + drift;
     content = (
-      <AbsoluteFill style={{ filter: end ? "blur(20px) brightness(0.55)" : dimmed ? `${grade} blur(6px) brightness(0.5)` : grade }}>
+      <AbsoluteFill style={{ filter: end ? "blur(20px) brightness(0.55)" : dimmed ? `${grade} brightness(0.62)` : grade }}>
         <Video
           src={staticFile(media.src)}
           muted
