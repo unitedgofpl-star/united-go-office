@@ -1,6 +1,6 @@
 {
- "post_count": 252,
- "cta_idx": 238,
+ "post_count": 253,
+ "cta_idx": 239,
  "log": [
   {
    "date": "20261007_2106",
@@ -1682,79 +1682,18 @@
    "facebook": "102254338861969_1178822664536989",
    "instagram": "17903206173612627",
    "dry_run": false
+  },
+  {
+   "date": "20261130_1901",
+   "kind": "mu_news",
+   "title": "Sheringham Dukung Beckham",
+   "facebook": "102254338861969_1179110864508169",
+   "instagram": "17918978154550867",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261127_1200_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-27T12:00:58+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:00 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-27T12:00:58+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW12: 333 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-11-27T12:01:01+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Man United team up with Liverpool to prepare luc\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-11-27T12:01:19+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Foto relevan hanya 0 → dibuat 1 gambar (poster + ringkasan poin)",
-     "ok": true,
-     "t": "2026-11-27T12:02:15+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "1 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-27T12:02:18+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-11-27T12:02:18+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-27T12:02:35+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-27T12:02:39+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 12,
-   "title": "Man United team up with Liverpool to prepare luc",
-   "llm": "gemini-flash-latest",
-   "caption": "Kabar terbaru Setan Merah minggu ini 👹\n\nGimana pendapat kalian, Reds? 🔴\n\nSetuju atau ada pilihan lain? Komen di bawah! 💬\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #MUFCNews #OldTrafford",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 1,
-   "cover": "covers/20261127_1200.jpg",
-   "facebook": "102254338861969_1175687288183860",
-   "instagram": "18222293170359917",
-   "dry_run": false,
-   "finished": "2026-11-27T12:02:39+07:00"
-  },
   {
    "id": "20261127_1531_promo_tool",
    "task": "post",
@@ -2856,10 +2795,78 @@
    "slides": 5,
    "cover": "covers/20261130_1531.jpg",
    "finished": "2026-11-30T15:33:00+07:00"
+  },
+  {
+   "id": "20261130_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-11-30T19:01:03+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-11-30T19:01:03+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW13: 335 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-11-30T19:01:05+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Sheringham Dukung Beckham\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-11-30T19:01:13+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-11-30T19:02:11+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-11-30T19:02:28+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-11-30T19:02:28+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-11-30T19:03:29+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-11-30T19:03:39+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 13,
+   "title": "Sheringham Dukung Beckham",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, gimana nih Reds? Legenda kita, Teddy Sheringham, blak-blakan dukung David Beckham buat ambil alih MU dan nyingkirin Glazer serta Sir Jim Ratcliffe! Katanya sih kalau kejadian, Becks bakal jadi pahlawan terbesar klub gara-gara pengalamannya ngurus Inter Miami. Tapi ya namanya Old Trafford, urusannya pasti rumit mulai dari pemain bintang sampai atap stadion bocor. Kalau menurut kalian sendiri, bakal keren nggak kalau Becks yang pegang kendali?\n\n📰 Sumber: football365.com, manchestereveningne",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261130_1901.jpg",
+   "facebook": "102254338861969_1179110864508169",
+   "instagram": "17918978154550867",
+   "dry_run": false,
+   "finished": "2026-11-30T19:03:39+07:00"
   }
  ],
  "news_used": [
-  "Pochettino, Howe, Emery... or Carrick? Man Utd's managerial options",
   "The Monaco summit that will decide the future of Carrick and Man Utd",
   "Man Utd job 'always been present' for Pochettino",
   "How Pochettino came on Man Utd's radar - and what Carrick was told when",
@@ -2918,11 +2925,12 @@
   "Mauricio Pochettino makes Manchester United job admission after disastrous start",
   "Mauricio Pochettino admits job ‘tougher than expected’ after Man United slump to",
   "Man Utd latest: Club needs better defenders, says Nev",
-  "Go karting, Laser Quest! - Keane solution for Man Utd's problems"
+  "Go karting, Laser Quest! - Keane solution for Man Utd's problems",
+  "Man Utd legend makes takeover claim after Beckham tipped to buy Glazers out – ‘h"
  ],
  "weights": {
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "merah"
+ "last_theme": "biru"
 }
