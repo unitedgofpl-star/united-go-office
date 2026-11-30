@@ -22,7 +22,8 @@
   "Go karting, Laser Quest! - Keane solution for Man Utd's problems",
   "Man Utd want staggering transfer for Tottenham outcast in on-brand January signi",
   "'It's painful' - Should Man Utd stop doing laps of honour at Old Trafford?",
-  "Man Utd: Neville names Red Devils duo who Poch cannot play together again"
+  "Man Utd: Neville names Red Devils duo who Poch cannot play together again",
+  "Crystal Palace remain rock bottom despite grandstand finish against Hull"
  ],
  "log": [
   {
@@ -180,16 +181,22 @@
    "judul": "Neville Larang Duet Gelandang Ini!",
    "detik": 31,
    "draft": true
+  },
+  {
+   "date": "20261130_1240",
+   "judul": "MU Selamat Dari Dasar Klasemen!",
+   "detik": 33,
+   "draft": true
   }
  ],
  "gaya_terakhir": [
-  "laga",
   "debat",
   "transfer",
   "debat",
-  "debat"
+  "debat",
+  "berita"
  ],
  "kartu_terakhir": [
-  "kutipan"
+  "angka"
  ]
 }
