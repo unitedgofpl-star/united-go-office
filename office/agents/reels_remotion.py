@@ -157,7 +157,12 @@ def render_remotion(plan: list, segs: list, audio: Path | None, music: Path | No
                     _photo(m["img"], job / f"m{i}.jpg", m.get("focal"))
             media = dict(faces[key])
             alt = m.get("alt")
-            if alt and alt.get("img") is not None:  # foto kedua untuk adegan yang sama
+            if alt and alt.get("type") == "clip" and alt.get("path"):  # klip video stok bergantian dengan foto
+                try:
+                    media["alt"] = _clip(Path(alt["path"]), job / f"c{i}b.mp4", seg["dur"])
+                except Exception as e:
+                    print(f"[reza] klip pendamping {i} gagal: {e}")
+            elif alt and alt.get("img") is not None:  # foto kedua untuk adegan yang sama
                 ak = id(alt["img"])
                 if ak not in faces:
                     faces[ak] = _photo(alt["img"], job / f"m{i}b.jpg", alt.get("focal"))

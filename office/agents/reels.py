@@ -822,9 +822,13 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
         # urutan: foto tokoh dari media olahraga → foto pertandingan artikel → foto bebas/klip → foto resmi profil
         m = news_photo(subj, a["narasi"]) or match_photo(a["narasi"]) or \
             media_for(k, subj, (a.get("broll") or "").strip(), a["narasi"], prefer_video=not subj) or player_cutout(subj)
-        if m and m.get("type") in ("photo", "cutout") and seg_len(segs[k]) >= 4.0:
+        if m and m.get("type") in ("photo", "cutout") and seg_len(segs[k]) >= 3.5:
             alt = news_photo(subj, a["narasi"])  # foto ke-2 tokoh yang sama → gambar bergantian di adegan ini
-            if alt and alt.get("type") == "photo":
+            if not (alt and alt.get("type") == "photo") and (a.get("broll") or "").strip():
+                # klip video stok (Pixabay/Pexels) yang cocok dengan suasana adegan → bergantian dengan foto tokoh
+                alt = media_for(100 + k, "", a["broll"].strip(), a["narasi"], True)
+                alt = alt if alt and alt.get("type") == "clip" else None
+            if alt:
                 m = {**m, "alt": alt}
         prev = plan[-1][1] if plan else None
         if m and prev and m is not prev and m.get("credit") and m.get("credit") == prev.get("credit") and m.get("type") == "photo":
@@ -842,7 +846,9 @@ def render(script: dict, cfg: dict, out_dir: Path) -> dict:
     plan.append(("end", end_media, script.get("penutup_teks") or "KOMEN DI BAWAH", segs[-1], 99))
     script["_credits"] = list(dict.fromkeys(fm.credits))
     srcs = [{"clip": "video", "photo": "foto", "cutout": "foto"}.get((m or {}).get("type"), "desain") for _, m, _, _, _ in plan]
-    step("reels", f"Visual: {srcs.count('foto')} foto berita/pemain, {srcs.count('video')} video, {srcs.count('desain')} latar desain")
+    n_altclip = sum(1 for _, m, _, _, _ in plan if m and (m.get("alt") or {}).get("type") == "clip")
+    step("reels", f"Visual: {srcs.count('foto')} foto berita/pemain, {srcs.count('video') + n_altclip} klip video, "
+                  f"{srcs.count('desain')} latar desain")
     music = sorted([*ROOT.glob("musik/*.mp3"), *ROOT.glob("musik/*.m4a")])
     music_file = random.choice(music) if music else None
 
