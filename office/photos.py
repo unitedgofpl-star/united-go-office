@@ -164,7 +164,7 @@ class PhotoPicker:
             self.used_keys.add(_key(url))
             return None
         q = None
-        if self._qchecks < 16:
+        if self._qchecks < 30:
             self._qchecks += 1
             q = cover_quality(raw, ct)
         if q and (q.get("layak") is False or (need_person and q.get("orang") is False)):
@@ -173,9 +173,9 @@ class PhotoPicker:
             return None
         if q:
             self.last_focal = (q["x"], q["y"], q["atas"])
-            self.last_person = q.get("orang") is not False
+            self.last_person = q.get("orang") is True
         else:
-            self.last_person = True
+            self.last_person = None  # belum dicek → dianggap belum pasti ada orangnya
         return self._use(url, raw, ct)
 
     def _verified(self, url: str, subject: str, slide_text: str, strict: bool) -> str | None:
