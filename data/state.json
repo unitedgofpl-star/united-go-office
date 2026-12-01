@@ -1,6 +1,6 @@
 {
  "post_count": 261,
- "cta_idx": 247,
+ "cta_idx": 246,
  "log": [
   {
    "date": "20261007_2106",
@@ -1748,11 +1748,11 @@
    "dry_run": true
   },
   {
-   "date": "20261202_0631",
+   "date": "20261202_0634",
    "kind": "mu_news",
-   "title": "Petuah Petit Untuk MU",
-   "facebook": "102254338861969_1180680037684585",
-   "instagram": "17959502196276092",
+   "title": "Jason Wilcox Resmi Cabut",
+   "facebook": "102254338861969_1180681167684472",
+   "instagram": "18650705362029979",
    "dry_run": false
   }
  ],
@@ -2906,73 +2906,48 @@
    "finished": "2026-12-02T06:26:07+07:00"
   },
   {
-   "id": "20261202_0631_mu_news",
-   "task": "post",
+   "id": "20261202_0634_mu_news",
    "kind": "mu_news",
    "label": "Kabar MU",
-   "started": "2026-12-02T06:31:00+07:00",
+   "title": "Jason Wilcox Resmi Cabut",
+   "gw": 14,
+   "topic": "Pemecatan James Wilcox",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "headings": [
+    "Direktur Sepak Bola Pergi",
+    "Fokus Duel Konta Newcastle",
+    "Misi Bangkit di Laga Tandang"
+   ],
+   "task": "post",
+   "started": "2026-12-02T06:34:45+07:00",
    "steps": [
     {
      "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
+     "msg": "Draft disetujui: Jason Wilcox Resmi Cabut",
      "ok": true,
-     "t": "2026-12-02T06:31:00+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW14: 334 pemain, 10 laga, 8 berita (football365.com)",
-     "ok": true,
-     "t": "2026-12-02T06:31:01+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Petuah Petit Untuk MU\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-02T06:31:10+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-02T06:32:58+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-02T06:33:14+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-02T06:33:14+07:00"
+     "t": "2026-12-02T06:34:45+07:00"
     },
     {
      "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
+     "msg": "Draft terposting di Instagram & Facebook",
      "ok": true,
-     "t": "2026-12-02T06:34:07+07:00"
+     "t": "2026-12-02T06:35:40+07:00"
     },
     {
      "agent": "publisher",
      "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
      "ok": true,
-     "t": "2026-12-02T06:34:12+07:00"
+     "t": "2026-12-02T06:35:43+07:00"
     }
    ],
    "error": null,
-   "gw": 14,
-   "title": "Petuah Petit Untuk MU",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Wah, gawat banget nih Reds! Legenda sepak bola Emmanuel Petit melontarkan peringatan keras kalau Manchester United bisa saja terancam degradasi musim ini kalau manajemen nggak gerak cepat. Menurutnya, pelatih Mauricio Pochettino wajib banget dibackup dengan tiga amunisi baru pada bursa transfer Januari nanti. Situasi di papan bawah emang bikin deg-degan setelah awal musim yang berat. Gimana menurut kalian, apakah manajemen bakal nurutin saran ini demi selamatkan musim?\n\n📰 Sumber: feeds.bbci.co.u",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261202_0631.jpg",
-   "facebook": "102254338861969_1180680037684585",
-   "instagram": "17959502196276092",
+   "caption": "Ada gonjang-ganjing panas nih di Old Trafford, Red Devils! 🚨 Direktur sepak bola Jason Wilcox resmi cabut dari klub setelah dapat banyak tekanan dari berbagai arah, termasuk suporter dan petinggi. Di sisi lain, pelatih Mauricio Pochettino dan anak asuhnya harus tetap fokus menatap laga tandang berikutnya kontra Newcastle demi bangkit dari keterpurukan dan ngejar tiga poin perdana mereka. Wah, bakal kayak gimana ya arah manajemen kita selanjutnya? Coba tulis pendapat kalian di kolom komentar ya! ",
+   "facebook": "102254338861969_1180681167684472",
+   "instagram": "18650705362029979",
    "dry_run": false,
-   "finished": "2026-12-02T06:34:12+07:00"
+   "cover": "covers/20261202_0634.jpg",
+   "finished": "2026-12-02T06:35:43+07:00"
   }
  ],
  "news_used": [
