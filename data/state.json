@@ -1,6 +1,6 @@
 {
- "post_count": 258,
- "cta_idx": 244,
+ "post_count": 259,
+ "cta_idx": 245,
  "log": [
   {
    "date": "20261007_2106",
@@ -1730,67 +1730,18 @@
    "facebook": "102254338861969_1180165844402671",
    "instagram": "18374947816243541",
    "dry_run": false
+  },
+  {
+   "date": "20261201_2031",
+   "kind": "fpl_differential",
+   "title": "Pilihan Differential FPL GW13",
+   "facebook": "102254338861969_1180241917728397",
+   "instagram": "18033812000872924",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261128_1531_fixture_preview",
-   "task": "post",
-   "kind": "fixture_preview",
-   "label": "Preview Fixture",
-   "started": "2026-11-28T15:31:07+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Preview Fixture",
-     "ok": true,
-     "t": "2026-11-28T15:31:07+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW13: 333 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-11-28T15:31:07+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Preview FPL GW13\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-28T15:31:43+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hijau, poster tipografi)",
-     "ok": true,
-     "t": "2026-11-28T15:32:00+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-11-28T15:32:00+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-28T15:32:53+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 13,
-   "title": "Preview FPL GW13",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo manajer FPL @unitedgo.id! Gimana persiapan kalian buat menyambut Gameweek 13? Deretan jadwal di atas harus banget jadi acuan sebelum kalian melakukan transfer pemain minggu ini. Jangan sampai salah pilih kapten yang berujung zonok ya! Kalau kalian, siapa nih pemain yang bakal di-captain-in akhir pekan ini? Coba tulis di kolom komentar ya!\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU ",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261128_1531.jpg",
-   "facebook": "102254338861969_1176903134728942",
-   "instagram": "17941000551401728",
-   "dry_run": false,
-   "finished": "2026-11-28T15:32:55+07:00"
-  },
   {
    "id": "20261128_1901_mu_news",
    "task": "post",
@@ -2937,6 +2888,63 @@
    "instagram": "18374947816243541",
    "dry_run": false,
    "finished": "2026-12-01T19:06:02+07:00"
+  },
+  {
+   "id": "20261201_2031_fpl_differential",
+   "task": "post",
+   "kind": "fpl_differential",
+   "label": "Differential FPL",
+   "started": "2026-12-01T20:31:08+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Differential FPL",
+     "ok": true,
+     "t": "2026-12-01T20:31:08+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW13: 333 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-01T20:31:08+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Pilihan Differential FPL GW13\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-01T20:31:11+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hijau, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-01T20:31:26+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-01T20:31:26+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-01T20:32:21+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 13,
+   "title": "Pilihan Differential FPL GW13",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Mau ngejar poin di mini league tapi bosan pakai pemain pasaran? Deretan differential GW13 ini bisa jadi senjata rahasia buat melesat di klasemen FPL kalian! Mulai dari McBurnie yang lagi gacor sampai Alysson si gelandang super murah, semuanya punya potensi bikin kejutan pekan ini. Buat yang suka ambil risiko, Okafor sama Hill juga bisa jadi opsi pengisi skuad. Siapa nih yang bakal kalian angkut buat jadi pembeda di GW13? Coba tulis di kolom komentar ya!\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL ",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261201_2031.jpg",
+   "facebook": "102254338861969_1180241917728397",
+   "instagram": "18033812000872924",
+   "dry_run": false,
+   "finished": "2026-12-01T20:32:23+07:00"
   }
  ],
  "news_used": [
@@ -3005,5 +3013,5 @@
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "biru"
+ "last_theme": "hijau"
 }
