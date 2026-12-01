@@ -1,6 +1,6 @@
 {
- "post_count": 259,
- "cta_idx": 245,
+ "post_count": 260,
+ "cta_idx": 246,
  "log": [
   {
    "date": "20261007_2106",
@@ -1738,73 +1738,18 @@
    "facebook": "102254338861969_1180241917728397",
    "instagram": "18033812000872924",
    "dry_run": false
+  },
+  {
+   "date": "20261202_0625",
+   "kind": "mu_news",
+   "title": "Jason Wilcox Resmi Cabut",
+   "facebook": null,
+   "instagram": null,
+   "dry_run": true
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261128_1901_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-28T19:01:02+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-28T19:01:02+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW13: 333 pemain, 10 laga, 8 berita (independent.co.uk)",
-     "ok": true,
-     "t": "2026-11-28T19:01:05+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Kabar Terbaru Bruno Fernandes\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-28T19:02:08+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-28T19:02:37+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-11-28T19:02:37+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-28T19:03:27+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-28T19:03:34+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 13,
-   "title": "Kabar Terbaru Bruno Fernandes",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, persiapan MU jelang lawan Brentford agak deg-degan nih Red Devils! Sang kapten Bruno Fernandes dikabarkan kena virus dan diragukan tampil, padahal tenaganya lagi dibutuhin banget buat bantu Pochettino ngejar kemenangan perdana di liga. Di sisi lain, Brentford lagi anteng di papan atas klasemen. Kira-kira anak-anak asuh kita bakal bisa ngasih kejutan positif gak ya di Old Trafford nanti? Coba tulis prediksinya di kolom komentar!\n\n📰 Sumber: feeds.bbci.co.uk, football365.com, independent.co.",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261128_1901.jpg",
-   "facebook": "102254338861969_1177057351380187",
-   "instagram": "18124134482062947",
-   "dry_run": false,
-   "finished": "2026-11-28T19:03:34+07:00"
-  },
   {
    "id": "20261128_2020_mu_news",
    "task": "draft",
@@ -2945,10 +2890,73 @@
    "instagram": "18033812000872924",
    "dry_run": false,
    "finished": "2026-12-01T20:32:23+07:00"
+  },
+  {
+   "id": "20261202_0625_mu_news",
+   "task": "draft",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-02T06:25:10+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:25 WIB: Kabar MU — topik: Pemecatan James Wilcox",
+     "ok": true,
+     "t": "2026-12-02T06:25:10+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW14: 334 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-02T06:25:14+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Jason Wilcox Resmi Cabut\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-02T06:25:16+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-02T06:25:46+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-02T06:26:03+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-02T06:26:03+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Draft disimpan, menunggu persetujuan admin",
+     "ok": true,
+     "t": "2026-12-02T06:26:03+07:00"
+    }
+   ],
+   "error": null,
+   "topic": "Pemecatan James Wilcox",
+   "gw": 14,
+   "title": "Jason Wilcox Resmi Cabut",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Ada gonjang-ganjing panas nih di Old Trafford, Red Devils! 🚨 Direktur sepak bola Jason Wilcox resmi cabut dari klub setelah dapat banyak tekanan dari berbagai arah, termasuk suporter dan petinggi. Di sisi lain, pelatih Mauricio Pochettino dan anak asuhnya harus tetap fokus menatap laga tandang berikutnya kontra Newcastle demi bangkit dari keterpurukan dan ngejar tiga poin perdana mereka. Wah, bakal kayak gimana ya arah manajemen kita selanjutnya? Coba tulis pendapat kalian di kolom komentar ya! ",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261202_0625.jpg",
+   "facebook": null,
+   "instagram": null,
+   "dry_run": true,
+   "finished": "2026-12-02T06:26:07+07:00"
   }
  ],
  "news_used": [
-  "Carrick sacking 'a new low for Manchester United'",
   "Pochettino defends USA exit to take Man Utd job",
   "Fitness obsessed & 'control freak' - what can Man Utd expect from Pochettino?",
   "How Ferguson-inspired Pochettino can succeed where Carrick failed at Man Utd",
@@ -3007,11 +3015,12 @@
   "Axed Man United coach lands exciting new job after Mauricio Pochettino appointme",
   "Carrington protest is only the start for angry Manchester United fans",
   "Man Utd, Man Utd signings, Xabi Alonso, Jacquet, Maddison and other things we we",
-  "Liverpool and Manchester United left ‘furious’ as statement given over disgracef"
+  "Liverpool and Manchester United left ‘furious’ as statement given over disgracef",
+  "Man United news LIVE: Jason Wilcox ‘points finger of blame’ as Omar Berrada upda"
  ],
  "weights": {
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "hijau"
+ "last_theme": "hitam_emas"
 }
