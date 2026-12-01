@@ -1,6 +1,6 @@
 {
- "post_count": 257,
- "cta_idx": 243,
+ "post_count": 258,
+ "cta_idx": 244,
  "log": [
   {
    "date": "20261007_2106",
@@ -1722,73 +1722,18 @@
    "facebook": "102254338861969_1180003811085541",
    "instagram": "18183131659433351",
    "dry_run": false
+  },
+  {
+   "date": "20261201_1901",
+   "kind": "mu_news",
+   "title": "Prangko MU Kena Skip",
+   "facebook": "102254338861969_1180165844402671",
+   "instagram": "18374947816243541",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261128_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-28T12:01:04+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-28T12:01:04+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW13: 333 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-11-28T12:01:06+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Visi Baru Pochettino\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-28T12:01:07+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-28T12:01:27+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-11-28T12:01:27+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-28T12:02:47+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-28T12:02:53+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 13,
-   "title": "Visi Baru Pochettino",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo Reds! Akhirnya hari yang ditunggu tiba juga nih. Mauricio Pochettino bakal menjalani debut kandangnya bareng Manchester United di Old Trafford buat ngadepin Brentford. Misi utamanya jelas: sikat tiga poin penuh biar posisi kita bisa terdongkrak naik dari zona bawah klasemen! Kondisi skuad lagi dipantau ketat, termasuk status Bruno Fernandes yang sempat absen latihan. Siapa nih FPL manager yang udah siapin pemain MU buat weekend ini? Coba komen di bawah ya!\n\n📰 Sumber: football365.com, manche",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261128_1201.jpg",
-   "facebook": "102254338861969_1176750568077532",
-   "instagram": "18109147262627263",
-   "dry_run": false,
-   "finished": "2026-11-28T12:02:53+07:00"
-  },
   {
    "id": "20261128_1531_fixture_preview",
    "task": "post",
@@ -2923,10 +2868,78 @@
    "instagram": "18183131659433351",
    "dry_run": false,
    "finished": "2026-12-01T15:34:40+07:00"
+  },
+  {
+   "id": "20261201_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-01T19:01:11+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-01T19:01:11+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW13: 333 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-01T19:01:13+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Prangko MU Kena Skip\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-01T19:02:16+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-01T19:04:44+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-01T19:05:00+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-01T19:05:00+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-01T19:05:55+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-01T19:06:02+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 13,
+   "title": "Prangko MU Kena Skip",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Ada-ada saja nih Reds Devils! Pendukung MU dan Liverpool mendadak jadi sorotan setelah protes soal prangko spesial. Padahal, kehebohan ini ternyata cuma bersumber dari satu orang suporter doang yang nggak terima klubnya dilewatkan. Ada yang ngerasa aneh juga nggak sama pemilihan prangko ini? Coba komen di bawah ya!\n\n📰 Sumber: football365.com, skysports.com\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261201_1901.jpg",
+   "facebook": "102254338861969_1180165844402671",
+   "instagram": "18374947816243541",
+   "dry_run": false,
+   "finished": "2026-12-01T19:06:02+07:00"
   }
  ],
  "news_used": [
-  "Pochettino leads US training",
   "Carrick sacking 'a new low for Manchester United'",
   "Pochettino defends USA exit to take Man Utd job",
   "Fitness obsessed & 'control freak' - what can Man Utd expect from Pochettino?",
@@ -2985,11 +2998,12 @@
   "Man Utd legend makes takeover claim after Beckham tipped to buy Glazers out – ‘h",
   "Axed Man United coach lands exciting new job after Mauricio Pochettino appointme",
   "Carrington protest is only the start for angry Manchester United fans",
-  "Man Utd, Man Utd signings, Xabi Alonso, Jacquet, Maddison and other things we we"
+  "Man Utd, Man Utd signings, Xabi Alonso, Jacquet, Maddison and other things we we",
+  "Liverpool and Manchester United left ‘furious’ as statement given over disgracef"
  ],
  "weights": {
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "merah"
+ "last_theme": "biru"
 }
