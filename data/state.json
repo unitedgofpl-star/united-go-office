@@ -1,6 +1,6 @@
 {
- "post_count": 256,
- "cta_idx": 242,
+ "post_count": 257,
+ "cta_idx": 243,
  "log": [
   {
    "date": "20261007_2106",
@@ -1714,73 +1714,18 @@
    "facebook": "102254338861969_1179866391099283",
    "instagram": "18128530096932214",
    "dry_run": false
+  },
+  {
+   "date": "20261201_1531",
+   "kind": "mu_news",
+   "title": "Performa MU Bikin Kaget",
+   "facebook": "102254338861969_1180003811085541",
+   "instagram": "18183131659433351",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261128_0630_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-28T06:30:56+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:30 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-28T06:30:56+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW13: 333 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-11-28T06:30:59+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Pochettino Panggil Pemain Muda\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-28T06:32:09+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-28T06:34:33+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-11-28T06:34:33+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-28T06:35:22+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-28T06:35:28+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 13,
-   "title": "Pochettino Panggil Pemain Muda",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo Reds! Ada kejutan nih dari sesi latihan MU jelang lawan Brentford di Old Trafford akhir pekan ini. Sang juru taktik ngajak striker muda Enzo Kana-Biyik dan beberapa wonderkid lain buat gabung tim utama! Di sisi lain, kondisi sang kapten Bruno Fernandes lagi dipantau ketat karena virus, plus beberapa nama lain yang terancam absen. Gimana nih, kita bakal bisa amankan tiga poin perdana gak ya?\n\n📰 Sumber: feeds.bbci.co.uk, football365.com, manchestereveningnews.co.uk\n\n🔧 Optimasi skuad FPL-mu gr",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261128_0630.jpg",
-   "facebook": "102254338861969_1176539024765353",
-   "instagram": "18137059678833808",
-   "dry_run": false,
-   "finished": "2026-11-28T06:35:28+07:00"
-  },
   {
    "id": "20261128_1201_mu_news",
    "task": "post",
@@ -2909,10 +2854,78 @@
    "instagram": "18128530096932214",
    "dry_run": false,
    "finished": "2026-12-01T12:03:29+07:00"
+  },
+  {
+   "id": "20261201_1531_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-01T15:31:05+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-01T15:31:05+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW13: 333 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-01T15:31:09+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Performa MU Bikin Kaget\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-01T15:32:05+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 2 slide isi: 1 berfoto, 1 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-01T15:33:11+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "4 slide dirender (tema merah, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-01T15:33:24+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-01T15:33:24+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-01T15:34:33+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-01T15:34:40+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 13,
+   "title": "Performa MU Bikin Kaget",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Parah banget kan, Reds? Performa MU musim ini benar-benar bikin banyak orang salah prediksi dan elus dada. Dari yang tadinya sempat meragukan sampai sekarang malah dihadapkan sama situasi yang bikin kaget banyak pihak. Gimana nih menurut kalian, apa jalan keluarnya?\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk, skysports.com\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #mufc #u",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 4,
+   "cover": "covers/20261201_1531.jpg",
+   "facebook": "102254338861969_1180003811085541",
+   "instagram": "18183131659433351",
+   "dry_run": false,
+   "finished": "2026-12-01T15:34:40+07:00"
   }
  ],
  "news_used": [
-  "How Pochettino came on Man Utd's radar - and what Carrick was told when",
   "Pochettino leads US training",
   "Carrick sacking 'a new low for Manchester United'",
   "Pochettino defends USA exit to take Man Utd job",
@@ -2971,11 +2984,12 @@
   "Go karting, Laser Quest! - Keane solution for Man Utd's problems",
   "Man Utd legend makes takeover claim after Beckham tipped to buy Glazers out – ‘h",
   "Axed Man United coach lands exciting new job after Mauricio Pochettino appointme",
-  "Carrington protest is only the start for angry Manchester United fans"
+  "Carrington protest is only the start for angry Manchester United fans",
+  "Man Utd, Man Utd signings, Xabi Alonso, Jacquet, Maddison and other things we we"
  ],
  "weights": {
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "biru"
+ "last_theme": "merah"
 }
