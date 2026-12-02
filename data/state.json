@@ -1,6 +1,6 @@
 {
- "post_count": 268,
- "cta_idx": 253,
+ "post_count": 269,
+ "cta_idx": 254,
  "log": [
   {
    "date": "20261007_2106",
@@ -1810,79 +1810,18 @@
    "facebook": null,
    "instagram": null,
    "dry_run": true
+  },
+  {
+   "date": "20261203_0631",
+   "kind": "mu_news",
+   "title": "Taktik Disorot Legenda",
+   "facebook": "102254338861969_1181726164246639",
+   "instagram": "18347133568258370",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261130_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-30T06:31:07+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-30T06:31:07+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW13: 335 pemain, 10 laga, 8 berita (skysports.com)",
-     "ok": true,
-     "t": "2026-11-30T06:31:09+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Neville Sorot Lini Belakang MU\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-30T06:32:06+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-11-30T06:32:26+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-30T06:32:36+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-11-30T06:32:36+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-30T06:33:53+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-30T06:34:00+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 13,
-   "title": "Neville Sorot Lini Belakang MU",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Wah, komentar Gary Neville ada benernya juga nggak sih, Reds? Lini belakang MU emang kerasa banget perlu suntikan tenaga baru biar makin kokoh. Kalau menurut pandangan kalian, siapa nih bek yang pas banget diboyong ke Old Trafford musim ini? Coba tulis pendapat kalian di kolom komentar ya! 👇⚽\n\n📰 Sumber: football365.com, skysports.com\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #mufc #manchesterunite",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261130_0631.jpg",
-   "facebook": "102254338861969_1178610314558224",
-   "instagram": "17980146864174680",
-   "dry_run": false,
-   "finished": "2026-11-30T06:34:00+07:00"
-  },
   {
    "id": "20261130_1016_analyze",
    "task": "analyze",
@@ -3030,10 +2969,78 @@
    "instagram": null,
    "dry_run": true,
    "finished": "2026-12-03T05:59:42+07:00"
+  },
+  {
+   "id": "20261203_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-03T06:31:04+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-03T06:31:04+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW14: 340 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-03T06:31:06+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Taktik Disorot Legenda\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-03T06:31:15+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-03T06:32:06+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-03T06:32:16+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-03T06:32:16+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-03T06:33:16+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-03T06:33:23+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 14,
+   "title": "Taktik Disorot Legenda",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, awal era Pochettino di Old Trafford bener-bener lagi diuji banget nih Red Devils! 😭 Dilibas Newcastle kemarin bikin posisi MU makin disorot tajam, apalagi strategi garis pertahanan tingginya dikritik pedas sama Gary Neville karena dianggap blunder fatal di lapangan. Tapi pelatih asal Argentina itu berdalih kalau para pemainnya cuma nggak nurutin instruksi kompak yang udah disiapin. Wah, kira-kira taktik ini bakal bisa jalan nggak ya ke depannya? Coba tulis pendapat kalian di kolom komenta",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261203_0631.jpg",
+   "facebook": "102254338861969_1181726164246639",
+   "instagram": "18347133568258370",
+   "dry_run": false,
+   "finished": "2026-12-03T06:33:23+07:00"
   }
  ],
  "news_used": [
-  "Emotional Pochettino in tears at USA press conference",
   "Man Utd fan thinks Mauricio Pochettino is what club needs",
   "What do Man Utd fans think of Pochettino?",
   "Does Alderweireld think Pochettino is right for Man Utd?",
@@ -3092,11 +3099,12 @@
   "Rashford, Mazraoui, Sesko - Man United injury news as Mauricio Pochettino clarif",
   "2026/27 Premier League player stats: New boys Van Hecke, Anderson and Trafford s",
   "Mauricio Pochettino put on spot for freezing out Man United duo – 'What've they ",
-  "What Manchester United fans sang at Newcastle shows how real relegation threat i"
+  "What Manchester United fans sang at Newcastle shows how real relegation threat i",
+  "Pochettino reveals Man Utd stars ignoring tactics after Gary Neville claims his "
  ],
  "weights": {
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "biru"
+ "last_theme": "merah"
 }
