@@ -2,6 +2,7 @@
 <html><head><meta charset="utf-8">
 <style>
 {{ fontcss }}
+{{ fut_css|safe }}
   :root{--base:{{t.base}};--p:{{t.primary}};--a:{{t.accent}};--sh:{{t.shadow}};--l:#fff}
   *{margin:0;padding:0;box-sizing:border-box}
   body{width:1080px;height:1350px;overflow:hidden;position:relative;background:var(--base);color:var(--l);font-family:Inter,Arial,sans-serif}
@@ -71,6 +72,7 @@
   <div class="ghost">{{ ghost }}</div>
   {% if layout == 'tipografi' %}<div class="stripes"></div>{% endif %}
   {% if layout == 'potong' %}<img class="cut" src="{{ cutout }}"><div class="floor"></div>{% endif %}
+  {% if card %}{{ card|safe }}{% endif %}
 {% endif %}
 
 <div class="grain"></div>
