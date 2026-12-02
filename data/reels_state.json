@@ -27,7 +27,8 @@
   "Man Utd boost as top target ‘made for’ Pochettino’s side ‘loses £10m off his fee",
   "Man Utd board react to Pochettino start as Berrada and Wilcox are being ‘blamed’",
   "Man Utd: Pochettino makes huge ‘transfer call’ on selling £36.5m star in January",
-  "Man Utd: Romano confirms striker ‘offer’ as he outlines latest transfer plan"
+  "Man Utd: Romano confirms striker ‘offer’ as he outlines latest transfer plan",
+  "Yoro red card unanimously backed by panel"
  ],
  "log": [
   {
@@ -219,16 +220,24 @@
    "instagram": null,
    "facebook": "https://www.facebook.com/reel/1582573840293499",
    "dry_run": false
+  },
+  {
+   "date": "20261202_1731",
+   "judul": "Keputusan Kartu Merah Yoro Picu Debat!",
+   "detik": 31,
+   "instagram": "https://www.instagram.com/reel/DgcXNlSpjyX/",
+   "facebook": "https://www.facebook.com/reel/1661224509082377",
+   "dry_run": false
   }
  ],
  "gaya_terakhir": [
-  "berita",
   "transfer",
   "breaking",
   "transfer",
-  "transfer"
+  "transfer",
+  "breaking"
  ],
  "kartu_terakhir": [
-  "transfer"
+  "kutipan"
  ]
 }
