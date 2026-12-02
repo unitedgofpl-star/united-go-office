@@ -1,6 +1,6 @@
 {
- "post_count": 261,
- "cta_idx": 246,
+ "post_count": 262,
+ "cta_idx": 247,
  "log": [
   {
    "date": "20261007_2106",
@@ -1754,54 +1754,18 @@
    "facebook": "102254338861969_1180681167684472",
    "instagram": "18650705362029979",
    "dry_run": false
+  },
+  {
+   "date": "20261202_1201",
+   "kind": "mu_news",
+   "title": "Rashford, Mazraoui, Sesko - Man United injury ne",
+   "facebook": "102254338861969_1180892960996626",
+   "instagram": "18134738713829743",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261128_2022_mu_news",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "title": "Pochettino Jalani Debut Kandang",
-   "gw": 13,
-   "topic": "match day Manchester united vs Bournemouth",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "headings": [
-    "BURU KEMENANGAN PERDANA",
-    "KABAR BRUNO FERNANDES",
-    "SITUASI SKUAD TERKINI"
-   ],
-   "task": "post",
-   "started": "2026-11-28T20:22:43+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Draft disetujui: Pochettino Jalani Debut Kandang",
-     "ok": true,
-     "t": "2026-11-28T20:22:43+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Draft terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-28T20:23:47+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-28T20:23:51+07:00"
-    }
-   ],
-   "error": null,
-   "caption": "Halo Red Devils! Hari pertandingan yang seru akhirnya tiba nih buat kita semua. Di Old Trafford, Mauricio Pochettino bakal menjalani debut kandangnya sebagai juru taktik MU buat ngincar kemenangan perdana ngelawan Brentford. Sayangnya, ada sedikit drama karena Bruno Fernandes lagi diragukan tampil akibat virus, sementara Marcus Rashford juga masih absen. Tapi tenang, ada kabar baik karena Luke Shaw punya kans buat balik starter! Kira-kira skuad kita bakal mulus nggak nih ngamanin tiga poin di ka",
-   "facebook": "102254338861969_1177126991373223",
-   "instagram": "18025552643943669",
-   "dry_run": false,
-   "cover": "covers/20261128_2022.jpg",
-   "finished": "2026-11-28T20:23:51+07:00"
-  },
   {
    "id": "20261128_2031_fpl_captain",
    "task": "post",
@@ -2948,10 +2912,78 @@
    "dry_run": false,
    "cover": "covers/20261202_0634.jpg",
    "finished": "2026-12-02T06:35:43+07:00"
+  },
+  {
+   "id": "20261202_1201_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-02T12:01:05+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-02T12:01:05+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW14: 334 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-02T12:01:07+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Rashford, Mazraoui, Sesko - Man United injury ne\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-02T12:01:09+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-02T12:01:33+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-02T12:01:49+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-02T12:01:49+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-02T12:02:46+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-02T12:02:52+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 14,
+   "title": "Rashford, Mazraoui, Sesko - Man United injury ne",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Update dari Old Trafford, Reds! 🔴\n\nGimana pendapat kalian, Reds? 🔴\n\nSimpan postingan ini buat referensi sebelum deadline 📌\n\n📰 Sumber: football365.com, independent.co.uk, manchestereveningnews.co.uk\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #MUFCNews #OldTrafford",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261202_1201.jpg",
+   "facebook": "102254338861969_1180892960996626",
+   "instagram": "18134738713829743",
+   "dry_run": false,
+   "finished": "2026-12-02T12:02:52+07:00"
   }
  ],
  "news_used": [
-  "Fitness obsessed & 'control freak' - what can Man Utd expect from Pochettino?",
   "How Ferguson-inspired Pochettino can succeed where Carrick failed at Man Utd",
   "Carrick sacked by Manchester United",
   "Tearful Pochettino on 'difficult' decision to leave USA for Man Utd",
@@ -3010,11 +3042,12 @@
   "Man Utd, Man Utd signings, Xabi Alonso, Jacquet, Maddison and other things we we",
   "Liverpool and Manchester United left ‘furious’ as statement given over disgracef",
   "Man United news LIVE: Jason Wilcox ‘points finger of blame’ as Omar Berrada upda",
-  "Ratcliffe told Man Utd will get relegated without three Pochettino signings in J"
+  "Ratcliffe told Man Utd will get relegated without three Pochettino signings in J",
+  "Rashford, Mazraoui, Sesko - Man United injury news as Mauricio Pochettino clarif"
  ],
  "weights": {
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "biru"
+ "last_theme": "hitam_emas"
 }
