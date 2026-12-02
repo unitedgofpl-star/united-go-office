@@ -17,6 +17,7 @@ from office.agents.analyst import Analyst
 from office.agents.community import Community
 from office.agents.designer import Designer, pick_theme
 from office.agents.monetizer import Monetizer, load_state, save_state
+from office.agents import fut_card
 from office.agents.publisher import Publisher
 from office.agents.scout import Scout
 from office.agents.writer import Writer
@@ -173,6 +174,11 @@ class Manager:
             stage = "designer"
             post["kind"] = kind
             cover = cover_ai.get_cover(post["title"], kind, topic)
+            if kind.startswith(("fpl", "price", "promo")) and not cover.get("photo"):
+                # cover FPL: foto pemain yang dibahas + kartu gaya FUT (data FPL)
+                fut = fut_card.build(post, snap)
+                if fut:
+                    cover.update(cutout=fut["cutout"], card=fut["card"], src="pemain")
             picker = None
             if kind == "mu_news" and news and (self.cfg.get("desain") or {}).get("foto_dari_berita"):
                 picker = photos.PhotoPicker(news[0]["link"], news[1:4], snap.get("players"))
