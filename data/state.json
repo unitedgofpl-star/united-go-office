@@ -1,6 +1,6 @@
 {
- "post_count": 267,
- "cta_idx": 252,
+ "post_count": 268,
+ "cta_idx": 253,
  "log": [
   {
    "date": "20261007_2106",
@@ -1802,67 +1802,18 @@
    "facebook": null,
    "instagram": null,
    "dry_run": true
+  },
+  {
+   "date": "20261203_0559",
+   "kind": "fpl_captain",
+   "title": "Rekomendasi Kapten GW14",
+   "facebook": null,
+   "instagram": null,
+   "dry_run": true
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261129_2031_price_watch",
-   "task": "post",
-   "kind": "price_watch",
-   "label": "Price Watch",
-   "started": "2026-11-29T20:31:21+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:31 WIB: Price Watch",
-     "ok": true,
-     "t": "2026-11-29T20:31:21+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW13: 335 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-11-29T20:31:21+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Update Harga FPL\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-29T20:31:23+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hijau, poster tipografi)",
-     "ok": true,
-     "t": "2026-11-29T20:31:40+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-11-29T20:31:40+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-29T20:32:52+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 13,
-   "title": "Update Harga FPL",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, skuad FPL kalian udah aman belum nih jelang deadline? 🚨 Deretan pemain bintang kayak Wirtz lagi rame banget diboyong, sementara Palmer sama Mbeumo malah banyak yang lego gara-gara performanya lagi seret. Jangan sampai salah ambil keputusan transfer ya biar rank kalian nggak anjlok! Coba komen di bawah, siapa nih pemain yang paling kalian pengen angkut minggu ini?\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261129_2031.jpg",
-   "facebook": "102254338861969_1178172071268715",
-   "instagram": "18604775335069705",
-   "dry_run": false,
-   "finished": "2026-11-29T20:32:54+07:00"
-  },
   {
    "id": "20261130_0631_mu_news",
    "task": "post",
@@ -3022,6 +2973,63 @@
    "instagram": null,
    "dry_run": true,
    "finished": "2026-12-03T05:37:52+07:00"
+  },
+  {
+   "id": "20261203_0559_fpl_captain",
+   "task": "draft",
+   "kind": "fpl_captain",
+   "label": "Kapten FPL",
+   "started": "2026-12-03T05:59:11+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 05:59 WIB: Kapten FPL",
+     "ok": true,
+     "t": "2026-12-03T05:59:11+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW14: 340 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-03T05:59:11+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Rekomendasi Kapten GW14\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-03T05:59:20+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-03T05:59:38+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-03T05:59:38+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Draft disimpan, menunggu persetujuan admin",
+     "ok": true,
+     "t": "2026-12-03T05:59:38+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 14,
+   "title": "Rekomendasi Kapten GW14",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo manajer FPL United Indonesia! Udah pusing belum mikirin ban kapten buat Gameweek 14? Wirtz emang lagi gila-gilaannya dengan form 11.0, tapi lawatan ke kandang Chelsea bakal jadi ujian berat. Kalau mau cari aman di kandang sendiri, Barnes lawan Sunderland atau Barry yang menjamu Fulham bisa jadi opsi differential yang ciamik buat mendongkrak poin kalian minggu ini. Kira-kira siapa nih yang bakal kalian pasangin ban kapten di tim FPL kalian?\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hac",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261203_0559.jpg",
+   "facebook": null,
+   "instagram": null,
+   "dry_run": true,
+   "finished": "2026-12-03T05:59:42+07:00"
   }
  ],
  "news_used": [
@@ -3090,5 +3098,5 @@
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "merah"
+ "last_theme": "biru"
 }
