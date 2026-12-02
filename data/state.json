@@ -1,6 +1,6 @@
 {
- "post_count": 264,
- "cta_idx": 249,
+ "post_count": 265,
+ "cta_idx": 250,
  "log": [
   {
    "date": "20261007_2106",
@@ -1778,79 +1778,18 @@
    "facebook": "102254338861969_1181190150966907",
    "instagram": "18139041772670968",
    "dry_run": false
+  },
+  {
+   "date": "20261202_2030",
+   "kind": "price_watch",
+   "title": "Bursa Transfer FPL Membara",
+   "facebook": "102254338861969_1181271800958742",
+   "instagram": "18100310777673903",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261129_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-11-29T12:01:07+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-11-29T12:01:07+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW13: 331 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-11-29T12:01:09+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Start Horor Pochettino\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-29T12:01:16+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Foto relevan hanya 0 → dibuat 1 gambar (poster + ringkasan poin)",
-     "ok": true,
-     "t": "2026-11-29T12:01:40+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "1 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-11-29T12:01:58+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-11-29T12:01:58+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-29T12:02:21+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-11-29T12:02:26+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 13,
-   "title": "Start Horor Pochettino",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, awal kepemimpinan Mauricio Pochettino di United bener-bener diuji banget nih Red Devils! 🔴 Beliau jujur ngaku kalau tantangan di Old Trafford jauh lebih berat dari yang dibayangkan setelah dua kekalahan beruntun. Tapi, kita harus tetap support tim buat bangkit dan kerja keras lagi ke depannya. Gimana nih, Reds, masih optimis skuad kita bisa segera keluar dari tren negatif ini?\n\n📰 Sumber: feeds.bbci.co.uk, football365.com, manchestereveningnews.co.uk, skysports.com\n\n📩 Kerja sama / endorse?",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 1,
-   "cover": "covers/20261129_1201.jpg",
-   "facebook": "102254338861969_1177788961307026",
-   "instagram": "18147318019718093",
-   "dry_run": false,
-   "finished": "2026-11-29T12:02:26+07:00"
-  },
   {
    "id": "20261129_1531_engagement_poll",
    "task": "post",
@@ -3003,6 +2942,63 @@
    "instagram": "18139041772670968",
    "dry_run": false,
    "finished": "2026-12-02T19:03:18+07:00"
+  },
+  {
+   "id": "20261202_2030_price_watch",
+   "task": "post",
+   "kind": "price_watch",
+   "label": "Price Watch",
+   "started": "2026-12-02T20:30:59+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:30 WIB: Price Watch",
+     "ok": true,
+     "t": "2026-12-02T20:30:59+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW14: 334 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-02T20:31:00+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Bursa Transfer FPL Membara\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-02T20:31:02+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-02T20:31:09+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-02T20:31:09+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-02T20:32:14+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 14,
+   "title": "Bursa Transfer FPL Membara",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, skuad FPL kalian udah aman belum nih, Reds? Pergerakan harga pemain minggu ini seru banget! Florian Wirtz lagi jadi rebutan banyak manajer karena harganya yang masih oke dengan poin yang menjanjikan, sementara nama-nama besar kayak Cole Palmer malah banyak yang 'dipecat' dari skuad akibat lagi seret poin. Kalau kalian, termasuk tim yang gercep ngebungkus Wirtz atau malah sabar nahan jagoan lama? Coba tumpahin pilihan kalian di kolom komentar ya!\n\n💎 Mau tips FPL eksklusif + chip strategy t",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261202_2030.jpg",
+   "facebook": "102254338861969_1181271800958742",
+   "instagram": "18100310777673903",
+   "dry_run": false,
+   "finished": "2026-12-02T20:32:16+07:00"
   }
  ],
  "news_used": [
@@ -3071,5 +3067,5 @@
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "merah"
+ "last_theme": "biru"
 }
