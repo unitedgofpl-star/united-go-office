@@ -28,7 +28,8 @@
   "Man Utd board react to Pochettino start as Berrada and Wilcox are being ‘blamed’",
   "Man Utd: Pochettino makes huge ‘transfer call’ on selling £36.5m star in January",
   "Man Utd: Romano confirms striker ‘offer’ as he outlines latest transfer plan",
-  "Yoro red card unanimously backed by panel"
+  "Yoro red card unanimously backed by panel",
+  "Manchester United teen sensation JJ Gabriel moves step closer to Real Madrid tra"
  ],
  "log": [
   {
@@ -228,16 +229,24 @@
    "instagram": "https://www.instagram.com/reel/DgcXNlSpjyX/",
    "facebook": "https://www.facebook.com/reel/1661224509082377",
    "dry_run": false
+  },
+  {
+   "date": "20261203_1731",
+   "judul": "Bintang Muda MU Dibajak Real Madrid!",
+   "detik": 39,
+   "instagram": null,
+   "facebook": "https://www.facebook.com/reel/2005112790462539",
+   "dry_run": false
   }
  ],
  "gaya_terakhir": [
-  "transfer",
   "breaking",
   "transfer",
   "transfer",
-  "breaking"
+  "breaking",
+  "transfer"
  ],
  "kartu_terakhir": [
-  "kutipan"
+  "transfer"
  ]
 }
