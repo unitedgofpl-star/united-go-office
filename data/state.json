@@ -1,6 +1,6 @@
 {
- "post_count": 273,
- "cta_idx": 258,
+ "post_count": 274,
+ "cta_idx": 259,
  "log": [
   {
    "date": "20261007_2106",
@@ -1850,67 +1850,18 @@
    "facebook": "102254338861969_1182226474196608",
    "instagram": "17915476494310874",
    "dry_run": false
+  },
+  {
+   "date": "20261203_2031",
+   "kind": "fpl_differential",
+   "title": "Pemain Differential GW14",
+   "facebook": "102254338861969_1182304844188771",
+   "instagram": "18101957252444668",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261130_2031_price_watch",
-   "task": "post",
-   "kind": "price_watch",
-   "label": "Price Watch",
-   "started": "2026-11-30T20:31:10+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:31 WIB: Price Watch",
-     "ok": true,
-     "t": "2026-11-30T20:31:10+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW13: 335 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-11-30T20:31:11+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Prediksi Harga FPL Pekan Ini\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-11-30T20:31:50+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hijau, poster tipografi)",
-     "ok": true,
-     "t": "2026-11-30T20:32:07+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-11-30T20:32:07+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-11-30T20:33:06+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 13,
-   "title": "Prediksi Harga FPL Pekan Ini",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, gimana nih skuad FPL kalian, Reds? Ada yang lagi cuci piring eh cuci gudang juga kayak manajer lain? Florian Wirtz lagi laris manis dibeli karena lagi on fire, sementara Mbeumo dan Palmer malah jadi langganan dijual karena poinnya lagi seret. Pastikan kalian cek pergerakan harga pemain sebelum melakukan transfer ya biar budget nggak jebol. Siapa nih pemain yang bakal kalian angkut minggu ini? Coba tulis di kolom komentar ya!\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 ht",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261130_2031.jpg",
-   "facebook": "102254338861969_1179192344500021",
-   "instagram": "18141311125653588",
-   "dry_run": false,
-   "finished": "2026-11-30T20:33:10+07:00"
-  },
   {
    "id": "20261201_0631_mu_news",
    "task": "post",
@@ -3120,6 +3071,63 @@
    "instagram": "17915476494310874",
    "dry_run": false,
    "finished": "2026-12-03T19:04:34+07:00"
+  },
+  {
+   "id": "20261203_2031_fpl_differential",
+   "task": "post",
+   "kind": "fpl_differential",
+   "label": "Differential FPL",
+   "started": "2026-12-03T20:31:10+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Differential FPL",
+     "ok": true,
+     "t": "2026-12-03T20:31:10+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW14: 339 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-03T20:31:10+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Pemain Differential GW14\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-03T20:31:12+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-03T20:31:32+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-03T20:31:32+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-03T20:32:27+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 14,
+   "title": "Pemain Differential GW14",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Mau naik rank FPL tapi bosan pakai pemain yang itu-itu aja? Deretan differential di atas bisa jadi penyelamat tim kalian buat GW14 nanti! Mulai dari Hill yang harganya terjangkau sampai Alysson yang super murah meriah. Siapa nih yang bakal langsung kalian angkut ke skuad utama buat akhir pekan ini? Coba sebut di kolom komentar ya, Lur!\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #Fantasy",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261203_2031.jpg",
+   "facebook": "102254338861969_1182304844188771",
+   "instagram": "18101957252444668",
+   "dry_run": false,
+   "finished": "2026-12-03T20:32:30+07:00"
   }
  ],
  "news_used": [
@@ -3188,5 +3196,5 @@
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "merah"
+ "last_theme": "biru"
 }
