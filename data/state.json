@@ -1,6 +1,6 @@
 {
- "post_count": 274,
- "cta_idx": 259,
+ "post_count": 275,
+ "cta_idx": 260,
  "log": [
   {
    "date": "20261007_2106",
@@ -1858,79 +1858,18 @@
    "facebook": "102254338861969_1182304844188771",
    "instagram": "18101957252444668",
    "dry_run": false
+  },
+  {
+   "date": "20261204_0631",
+   "kind": "mu_news",
+   "title": "Andrey Santos Dikabarkan Marah Besar",
+   "facebook": "102254338861969_1182743040811618",
+   "instagram": "18134708683693657",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261201_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-01T06:31:09+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-01T06:31:09+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW13: 333 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-01T06:31:10+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Eks Pelatih MU Merapat ke Blackpool\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-01T06:31:39+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-01T06:31:59+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-01T06:32:18+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-01T06:32:18+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-01T06:33:23+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-01T06:33:30+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 13,
-   "title": "Eks Pelatih MU Merapat ke Blackpool",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo Red Devils! Ada kabar terbaru nih dari mantan staf pelatih MU kita. Travis Binnion yang sempat menemani perjalanan tim muda sampai promosi ke tim utama, kini siap mengambil tantangan baru sebagai manajer kepala di Blackpool. Setelah sempat pisah jalan gara-gara perombakan staf di Old Trafford, semoga sukses ya buat babak baru kariernya di League One! Gimana nih tanggapan kalian, Reds?\n\n📰 Sumber: independent.co.uk, manchestereveningnews.co.uk, skysports.com\n\n🔧 Optimasi skuad FPL-mu gratis pa",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261201_0631.jpg",
-   "facebook": "102254338861969_1179647397787849",
-   "instagram": "18356419585268510",
-   "dry_run": false,
-   "finished": "2026-12-01T06:33:30+07:00"
-  },
   {
    "id": "20261201_1201_mu_news",
    "task": "post",
@@ -3128,10 +3067,78 @@
    "instagram": "18101957252444668",
    "dry_run": false,
    "finished": "2026-12-03T20:32:30+07:00"
+  },
+  {
+   "id": "20261204_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-04T06:31:08+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-04T06:31:08+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW14: 336 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-04T06:31:09+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Andrey Santos Dikabarkan Marah Besar\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-04T06:31:17+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-04T06:32:14+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-04T06:32:34+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-04T06:32:34+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-04T06:33:22+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-04T06:33:27+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 14,
+   "title": "Andrey Santos Dikabarkan Marah Besar",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Wah, ada drama baru lagi nih Red Devils! Andrey Santos kabarnya lagi gak happy sama perlakuan yang dia dapet di Old Trafford musim ini. Datang dengan ekspektasi tinggi, tapi kenyataannya malah minim jam terbang dan bikin sang pemain meradang di pinggir lapangan. Gimana nih menurut kalian, apa emang lebih baik Santos dikasih kesempatan lebih banyak buat buktiin diri? Coba komen di bawah ya!\n\n📰 Sumber: football365.com, skysports.com\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 htt",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261204_0631.jpg",
+   "facebook": "102254338861969_1182743040811618",
+   "instagram": "18134708683693657",
+   "dry_run": false,
+   "finished": "2026-12-04T06:33:27+07:00"
   }
  ],
  "news_used": [
-  "Fernandes rejects second Man Utd contract offer",
   "What does Pochettino need to succeed at Man Utd?",
   "Could Pochettino bring USA players to Man Utd?",
   "Man Utd fan: 'I wish those above Carrick would lose jobs'",
@@ -3190,11 +3197,12 @@
   "Pochettino reveals Man Utd stars ignoring tactics after Gary Neville claims his ",
   "Man United narrowly avoid rock bottom in latest calamitous defeat",
   "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
-  "Newcastle journalist says Man Utd star is ‘stroppy, egotistical, whiny’"
+  "Newcastle journalist says Man Utd star is ‘stroppy, egotistical, whiny’",
+  "Man Utd insider claims that star ‘furious’ and ‘livid’ at treatment since Old Tr"
  ],
  "weights": {
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "biru"
+ "last_theme": "merah"
 }
