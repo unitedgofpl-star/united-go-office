@@ -1,6 +1,6 @@
 {
- "post_count": 275,
- "cta_idx": 260,
+ "post_count": 276,
+ "cta_idx": 261,
  "log": [
   {
    "date": "20261007_2106",
@@ -1866,79 +1866,18 @@
    "facebook": "102254338861969_1182743040811618",
    "instagram": "18134708683693657",
    "dry_run": false
+  },
+  {
+   "date": "20261204_1201",
+   "kind": "mu_news",
+   "title": "Trio MU Siap Hengkang",
+   "facebook": "102254338861969_1182966994122556",
+   "instagram": "17951603058072605",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261201_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-01T12:01:11+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-01T12:01:11+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW13: 333 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-01T12:01:14+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Aksi Suporter Belum Usai\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-01T12:01:16+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-01T12:02:20+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-01T12:02:31+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-01T12:02:31+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-01T12:03:23+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-01T12:03:29+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 13,
-   "title": "Aksi Suporter Belum Usai",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Makin panas aja nih hubungan suporter sama manajemen klub, Red Devils! Aksi di Carrington kemarin jadi bukti kalau fans nggak bakal tinggal diam dan terus nyari cara buat natekan petinggi klub. Gimana menurut kalian soal aksi kawan-kawan kita di sana? Coba tulis pendapat kalian di kolom komentar ya!\n\n📰 Sumber: independent.co.uk, manchestereveningnews.co.uk\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #Manch",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261201_1201.jpg",
-   "facebook": "102254338861969_1179866391099283",
-   "instagram": "18128530096932214",
-   "dry_run": false,
-   "finished": "2026-12-01T12:03:29+07:00"
-  },
   {
    "id": "20261201_1531_mu_news",
    "task": "post",
@@ -3136,10 +3075,78 @@
    "instagram": "18134708683693657",
    "dry_run": false,
    "finished": "2026-12-04T06:33:27+07:00"
+  },
+  {
+   "id": "20261204_1201_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-04T12:01:08+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-04T12:01:08+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW14: 336 pemain, 10 laga, 8 berita (skysports.com)",
+     "ok": true,
+     "t": "2026-12-04T12:01:09+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Trio MU Siap Hengkang\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-04T12:02:06+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-04T12:03:37+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-04T12:04:02+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-04T12:04:02+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-04T12:05:09+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-04T12:05:14+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 14,
+   "title": "Trio MU Siap Hengkang",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, bursa transfer Januari nanti diprediksi bakal panas nih buat pendukung Setan Merah! Berdasarkan laporan media Inggris, ada tiga pemain yang kabarnya berpeluang buat angkat kaki dari Old Trafford menyusul performa tim yang masih naik turun di Premier League. Mulai dari lini serang sampai lini belakang, situasinya bakal menarik buat dipantau. Kalau menurut pendapat kalian, siapa nih yang paling beneran harus dilepas manajemen klub?\n\n📰 Sumber: football365.com, skysports.com\n\n🔧 Optimasi skuad",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261204_1201.jpg",
+   "facebook": "102254338861969_1182966994122556",
+   "instagram": "17951603058072605",
+   "dry_run": false,
+   "finished": "2026-12-04T12:05:14+07:00"
   }
  ],
  "news_used": [
-  "What does Pochettino need to succeed at Man Utd?",
   "Could Pochettino bring USA players to Man Utd?",
   "Man Utd fan: 'I wish those above Carrick would lose jobs'",
   "Pochettino says he would tell Guardiola to take USA job",
@@ -3198,11 +3205,12 @@
   "Man United narrowly avoid rock bottom in latest calamitous defeat",
   "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
   "Newcastle journalist says Man Utd star is ‘stroppy, egotistical, whiny’",
-  "Man Utd insider claims that star ‘furious’ and ‘livid’ at treatment since Old Tr"
+  "Man Utd insider claims that star ‘furious’ and ‘livid’ at treatment since Old Tr",
+  "Papers: Trio of Man Utd stars heading for Old Trafford exit in January"
  ],
  "weights": {
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "merah"
+ "last_theme": "biru"
 }
