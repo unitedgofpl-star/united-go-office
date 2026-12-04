@@ -1,5 +1,5 @@
 {
- "post_count": 276,
+ "post_count": 277,
  "cta_idx": 261,
  "log": [
   {
@@ -1874,79 +1874,18 @@
    "facebook": "102254338861969_1182966994122556",
    "instagram": "17951603058072605",
    "dry_run": false
+  },
+  {
+   "date": "20261204_1531",
+   "kind": "promo_tool",
+   "title": "Cek Rapor Tim FPL-mu",
+   "facebook": "102254338861969_1183114524107803",
+   "instagram": "18120231059019645",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261201_1531_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-01T15:31:05+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-01T15:31:05+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW13: 333 pemain, 10 laga, 8 berita (football365.com)",
-     "ok": true,
-     "t": "2026-12-01T15:31:09+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Performa MU Bikin Kaget\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-01T15:32:05+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 2 slide isi: 1 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-01T15:33:11+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "4 slide dirender (tema merah, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-01T15:33:24+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-01T15:33:24+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-01T15:34:33+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-01T15:34:40+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 13,
-   "title": "Performa MU Bikin Kaget",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Parah banget kan, Reds? Performa MU musim ini benar-benar bikin banyak orang salah prediksi dan elus dada. Dari yang tadinya sempat meragukan sampai sekarang malah dihadapkan sama situasi yang bikin kaget banyak pihak. Gimana nih menurut kalian, apa jalan keluarnya?\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk, skysports.com\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #mufc #u",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 4,
-   "cover": "covers/20261201_1531.jpg",
-   "facebook": "102254338861969_1180003811085541",
-   "instagram": "18183131659433351",
-   "dry_run": false,
-   "finished": "2026-12-01T15:34:40+07:00"
-  },
   {
    "id": "20261201_1901_mu_news",
    "task": "post",
@@ -3144,6 +3083,63 @@
    "instagram": "17951603058072605",
    "dry_run": false,
    "finished": "2026-12-04T12:05:14+07:00"
+  },
+  {
+   "id": "20261204_1531_promo_tool",
+   "task": "post",
+   "kind": "promo_tool",
+   "label": "Promo FPL Squad Hack",
+   "started": "2026-12-04T15:31:00+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Promo FPL Squad Hack",
+     "ok": true,
+     "t": "2026-12-04T15:31:00+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW14: 336 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-04T15:31:01+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Cek Rapor Tim FPL-mu\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-04T15:32:07+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hijau, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-04T15:32:16+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-04T15:32:16+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-04T15:33:11+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 14,
+   "title": "Cek Rapor Tim FPL-mu",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo, bro! Mau ngebut di mini league FPL tapi masih bingung nentuin transfer sama kapan harus pake chip? Tenang, UnitedGo punya solusinya buat kalian semua! Kita nyiapin tool gratis 'FPL Squad Hack' yang siap ngecek rating skuad kalian biar makin gacor tiap pekannya. Udah gitu, fiturnya lengkap dan support dua bahasa lagi, jadi makin gampang dipahami. Penasaran kan sebagus apa skuad kalian sekarang? Coba cek link di bio kita ya! Kalau tim kalian sendiri, udah siap buat nge-lock kapten siapa nih ",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261204_1531.jpg",
+   "facebook": "102254338861969_1183114524107803",
+   "instagram": "18120231059019645",
+   "dry_run": false,
+   "finished": "2026-12-04T15:33:13+07:00"
   }
  ],
  "news_used": [
@@ -3212,5 +3208,5 @@
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "biru"
+ "last_theme": "hijau"
 }
