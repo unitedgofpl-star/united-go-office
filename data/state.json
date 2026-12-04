@@ -1,6 +1,6 @@
 {
- "post_count": 277,
- "cta_idx": 261,
+ "post_count": 278,
+ "cta_idx": 262,
  "log": [
   {
    "date": "20261007_2106",
@@ -1882,79 +1882,18 @@
    "facebook": "102254338861969_1183114524107803",
    "instagram": "18120231059019645",
    "dry_run": false
+  },
+  {
+   "date": "20261204_1901",
+   "kind": "mu_news",
+   "title": "Fans MU Tolak Pindah",
+   "facebook": "102254338861969_1183286737423915",
+   "instagram": "18233069281327545",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261201_1901_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-01T19:01:11+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-01T19:01:11+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW13: 333 pemain, 10 laga, 8 berita (football365.com)",
-     "ok": true,
-     "t": "2026-12-01T19:01:13+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Prangko MU Kena Skip\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-01T19:02:16+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-01T19:04:44+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-01T19:05:00+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-01T19:05:00+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-01T19:05:55+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-01T19:06:02+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 13,
-   "title": "Prangko MU Kena Skip",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Ada-ada saja nih Reds Devils! Pendukung MU dan Liverpool mendadak jadi sorotan setelah protes soal prangko spesial. Padahal, kehebohan ini ternyata cuma bersumber dari satu orang suporter doang yang nggak terima klubnya dilewatkan. Ada yang ngerasa aneh juga nggak sama pemilihan prangko ini? Coba komen di bawah ya!\n\n📰 Sumber: football365.com, skysports.com\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261201_1901.jpg",
-   "facebook": "102254338861969_1180165844402671",
-   "instagram": "18374947816243541",
-   "dry_run": false,
-   "finished": "2026-12-01T19:06:02+07:00"
-  },
   {
    "id": "20261201_2031_fpl_differential",
    "task": "post",
@@ -3140,10 +3079,78 @@
    "instagram": "18120231059019645",
    "dry_run": false,
    "finished": "2026-12-04T15:33:13+07:00"
+  },
+  {
+   "id": "20261204_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-04T19:01:05+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-04T19:01:05+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW14: 338 pemain, 10 laga, 8 berita (independent.co.uk)",
+     "ok": true,
+     "t": "2026-12-04T19:01:08+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Fans MU Tolak Pindah\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-04T19:02:34+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-04T19:04:25+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-04T19:04:34+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-04T19:04:34+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-04T19:05:42+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-04T19:05:49+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 14,
+   "title": "Fans MU Tolak Pindah",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Wah, suporter Setali Pulo alias Match-Going United lagi kompak banget nih nolak wacana pindah dari Old Trafford! Berdasarkan survei mereka, sebagian besar fans ternyata kangen sejarah dan ogah klub pindah kandang. Rencananya bakal ada aksi kumpul bareng sebelum laga akhir pekan ini, Reds. Kalau kalian sendiri tim tetap di Old Trafford atau setuju bikin stadion baru yang megah? Coba komen di bawah ya!\n\n📰 Sumber: football365.com, independent.co.uk, skysports.com\n\n💎 Mau tips FPL eksklusif + chip st",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261204_1901.jpg",
+   "facebook": "102254338861969_1183286737423915",
+   "instagram": "18233069281327545",
+   "dry_run": false,
+   "finished": "2026-12-04T19:05:49+07:00"
   }
  ],
  "news_used": [
-  "Could Pochettino bring USA players to Man Utd?",
   "Man Utd fan: 'I wish those above Carrick would lose jobs'",
   "Pochettino says he would tell Guardiola to take USA job",
   "Rooney says he considered taking his own life at Man Utd",
@@ -3202,11 +3209,12 @@
   "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
   "Newcastle journalist says Man Utd star is ‘stroppy, egotistical, whiny’",
   "Man Utd insider claims that star ‘furious’ and ‘livid’ at treatment since Old Tr",
-  "Papers: Trio of Man Utd stars heading for Old Trafford exit in January"
+  "Papers: Trio of Man Utd stars heading for Old Trafford exit in January",
+  "Manchester United fans organise protest against plans to leave Old Trafford"
  ],
  "weights": {
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "hijau"
+ "last_theme": "biru"
 }
