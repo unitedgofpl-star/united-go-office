@@ -1,6 +1,6 @@
 {
- "post_count": 278,
- "cta_idx": 262,
+ "post_count": 279,
+ "cta_idx": 263,
  "log": [
   {
    "date": "20261007_2106",
@@ -1890,67 +1890,18 @@
    "facebook": "102254338861969_1183286737423915",
    "instagram": "18233069281327545",
    "dry_run": false
+  },
+  {
+   "date": "20261204_2031",
+   "kind": "fpl_captain",
+   "title": "Kandidat Kapten Terkuat",
+   "facebook": "102254338861969_1183365120749410",
+   "instagram": "18091172657335037",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261201_2031_fpl_differential",
-   "task": "post",
-   "kind": "fpl_differential",
-   "label": "Differential FPL",
-   "started": "2026-12-01T20:31:08+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:31 WIB: Differential FPL",
-     "ok": true,
-     "t": "2026-12-01T20:31:08+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW13: 333 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-01T20:31:08+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Pilihan Differential FPL GW13\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-01T20:31:11+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hijau, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-01T20:31:26+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-01T20:31:26+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-01T20:32:21+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 13,
-   "title": "Pilihan Differential FPL GW13",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Mau ngejar poin di mini league tapi bosan pakai pemain pasaran? Deretan differential GW13 ini bisa jadi senjata rahasia buat melesat di klasemen FPL kalian! Mulai dari McBurnie yang lagi gacor sampai Alysson si gelandang super murah, semuanya punya potensi bikin kejutan pekan ini. Buat yang suka ambil risiko, Okafor sama Hill juga bisa jadi opsi pengisi skuad. Siapa nih yang bakal kalian angkut buat jadi pembeda di GW13? Coba tulis di kolom komentar ya!\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL ",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261201_2031.jpg",
-   "facebook": "102254338861969_1180241917728397",
-   "instagram": "18033812000872924",
-   "dry_run": false,
-   "finished": "2026-12-01T20:32:23+07:00"
-  },
   {
    "id": "20261202_0625_mu_news",
    "task": "draft",
@@ -3148,6 +3099,63 @@
    "instagram": "18233069281327545",
    "dry_run": false,
    "finished": "2026-12-04T19:05:49+07:00"
+  },
+  {
+   "id": "20261204_2031_fpl_captain",
+   "task": "post",
+   "kind": "fpl_captain",
+   "label": "Kapten FPL",
+   "started": "2026-12-04T20:31:03+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Kapten FPL",
+     "ok": true,
+     "t": "2026-12-04T20:31:03+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW14: 338 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-04T20:31:03+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Kandidat Kapten Terkuat\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-04T20:31:12+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hijau, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-04T20:31:29+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-04T20:31:29+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-04T20:32:37+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 14,
+   "title": "Kandidat Kapten Terkuat",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Salah pilih kapten = poin melayang. Ini kandidat terkuat GW14 versi data 📊\n\n1. Wirtz — vs CHE (A) · laga sulit\n2. Barnes — vs SUN (H) · laga mudah\n3. Barry — vs FUL (H) · laga mudah\n\nSimpan postingan ini buat referensi sebelum deadline 📌\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #FPL #FantasyPremierLeague #GW14",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261204_2031.jpg",
+   "facebook": "102254338861969_1183365120749410",
+   "instagram": "18091172657335037",
+   "dry_run": false,
+   "finished": "2026-12-04T20:32:39+07:00"
   }
  ],
  "news_used": [
@@ -3216,5 +3224,5 @@
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "biru"
+ "last_theme": "hijau"
 }
