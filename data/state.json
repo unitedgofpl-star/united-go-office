@@ -1,6 +1,6 @@
 {
- "post_count": 284,
- "cta_idx": 268,
+ "post_count": 285,
+ "cta_idx": 269,
  "log": [
   {
    "date": "20261007_2106",
@@ -1938,67 +1938,18 @@
    "facebook": "102254338861969_1184460360639886",
    "instagram": "18151094341500275",
    "dry_run": false
+  },
+  {
+   "date": "20261206_0532",
+   "kind": "mu_news",
+   "title": "Manchester United vs Coventry RECAP after first ",
+   "facebook": null,
+   "instagram": null,
+   "dry_run": true
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261202_2030_price_watch",
-   "task": "post",
-   "kind": "price_watch",
-   "label": "Price Watch",
-   "started": "2026-12-02T20:30:59+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:30 WIB: Price Watch",
-     "ok": true,
-     "t": "2026-12-02T20:30:59+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW14: 334 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-02T20:31:00+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Bursa Transfer FPL Membara\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-02T20:31:02+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-02T20:31:09+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-02T20:31:09+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-02T20:32:14+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 14,
-   "title": "Bursa Transfer FPL Membara",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, skuad FPL kalian udah aman belum nih, Reds? Pergerakan harga pemain minggu ini seru banget! Florian Wirtz lagi jadi rebutan banyak manajer karena harganya yang masih oke dengan poin yang menjanjikan, sementara nama-nama besar kayak Cole Palmer malah banyak yang 'dipecat' dari skuad akibat lagi seret poin. Kalau kalian, termasuk tim yang gercep ngebungkus Wirtz atau malah sabar nahan jagoan lama? Coba tumpahin pilihan kalian di kolom komentar ya!\n\n💎 Mau tips FPL eksklusif + chip strategy t",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261202_2030.jpg",
-   "facebook": "102254338861969_1181271800958742",
-   "instagram": "18100310777673903",
-   "dry_run": false,
-   "finished": "2026-12-02T20:32:16+07:00"
-  },
   {
    "id": "20261203_0515_mu_news",
    "task": "post",
@@ -3214,10 +3165,73 @@
    "instagram": "18151094341500275",
    "dry_run": false,
    "finished": "2026-12-05T20:33:15+07:00"
+  },
+  {
+   "id": "20261206_0532_mu_news",
+   "task": "draft",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-06T05:32:03+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 05:32 WIB: Kabar MU — topik: kemenangan  Manchester United 3 : 1 Coventry City",
+     "ok": true,
+     "t": "2026-12-06T05:32:03+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 338 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-06T05:32:05+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Manchester United vs Coventry RECAP after first \" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-12-06T05:32:22+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-06T05:32:42+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-06T05:32:50+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-06T05:32:50+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Draft disimpan, menunggu persetujuan admin",
+     "ok": true,
+     "t": "2026-12-06T05:32:50+07:00"
+    }
+   ],
+   "error": null,
+   "topic": "kemenangan  Manchester United 3 : 1 Coventry City",
+   "gw": 15,
+   "title": "Manchester United vs Coventry RECAP after first ",
+   "llm": "gemini-flash-latest",
+   "caption": "Kabar terbaru Setan Merah minggu ini 👹\n\nGimana pendapat kalian, Reds? 🔴\n\nTag teman satu mini-league kamu biar nggak ketinggalan 👀\n\n📰 Sumber: manchestereveningnews.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #MUFCNews #OldTrafford",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261206_0532.jpg",
+   "facebook": null,
+   "instagram": null,
+   "dry_run": true,
+   "finished": "2026-12-06T05:32:54+07:00"
   }
  ],
  "news_used": [
-  "Madrid-bound Gabriel posts farewell Man Utd message",
   "Fernandes and Brooks exchange early goals",
   "Even international rugby stars get starstruck!",
   "How Premier League's big six keep getting richer",
@@ -3276,11 +3290,12 @@
   "Manchester United fans organise protest against plans to leave Old Trafford",
   "Man Utd decide how much they want to sell Joshua Zirkzee in January",
   "Mauricio Pochettino tells Bruno Fernandes to change approach at Manchester Unite",
-  "Man United protests LIVE: Carrington targeted again as Coventry clash could be d"
+  "Man United protests LIVE: Carrington targeted again as Coventry clash could be d",
+  "Manchester United vs Coventry RECAP after first Premier League win since August"
  ],
  "weights": {
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "hijau"
+ "last_theme": "hitam_emas"
 }
