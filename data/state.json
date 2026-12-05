@@ -1,6 +1,6 @@
 {
- "post_count": 283,
- "cta_idx": 267,
+ "post_count": 284,
+ "cta_idx": 268,
  "log": [
   {
    "date": "20261007_2106",
@@ -1930,79 +1930,18 @@
    "facebook": "102254338861969_1184379190648003",
    "instagram": "18100117214676921",
    "dry_run": false
+  },
+  {
+   "date": "20261205_2031",
+   "kind": "fpl_captain",
+   "title": "Rekomendasi Kapten FPL GW15",
+   "facebook": "102254338861969_1184460360639886",
+   "instagram": "18151094341500275",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261202_1901_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-02T19:01:07+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-02T19:01:07+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW14: 334 pemain, 10 laga, 8 berita (football365.com)",
-     "ok": true,
-     "t": "2026-12-02T19:01:09+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Muka Baru Beraksi\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-02T19:01:45+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 2 slide isi: 1 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-02T19:01:52+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "4 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-02T19:02:31+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-02T19:02:31+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-02T19:03:12+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-02T19:03:18+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 14,
-   "title": "Muka Baru Beraksi",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo Red Devils! Buat kalian yang hobi banget memantau data dan statistik, Premier League baru saja nge-update berbagai catatan penting sampai pekan ke-12 kemarin nih. Menariknya, beberapa pemain anyar seperti Van Hecke, Anderson, dan Trafford langsung ngebut nunjukin kualitas terbaik mereka di atas lapangan. Dari duel udara sampai catatan penyelamatan kiper, semuanya lengkap dibahas. Kalau kalian tim yang demen nonton bola sambil nyatet statistik, siapa nih pemain baru yang paling bikin kalian ",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 4,
-   "cover": "covers/20261202_1901.jpg",
-   "facebook": "102254338861969_1181190150966907",
-   "instagram": "18139041772670968",
-   "dry_run": false,
-   "finished": "2026-12-02T19:03:18+07:00"
-  },
   {
    "id": "20261202_2030_price_watch",
    "task": "post",
@@ -3218,6 +3157,63 @@
    "instagram": "18100117214676921",
    "dry_run": false,
    "finished": "2026-12-05T19:03:58+07:00"
+  },
+  {
+   "id": "20261205_2031_fpl_captain",
+   "task": "post",
+   "kind": "fpl_captain",
+   "label": "Kapten FPL",
+   "started": "2026-12-05T20:31:01+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Kapten FPL",
+     "ok": true,
+     "t": "2026-12-05T20:31:01+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 334 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-05T20:31:01+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Rekomendasi Kapten FPL GW15\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-05T20:31:59+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hijau, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-05T20:32:21+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-05T20:32:21+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-05T20:33:13+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Rekomendasi Kapten FPL GW15",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Bingung mau pasang ban kapten siapa buat FPL GW15, Reds? Nih kita pilihin tiga opsi gelandang gacor yang bisa jadi pembeda di mini league kamu! Mulai dari Wirtz yang main kandang, Barnes yang ketemu lawan relatif mudah, sampe Gibbs-White yang siap kasih kejutan tandang. Harganya juga bervariasi banget dari yang murah meriah sampe yang agak mahal. Kalian paling mantap pasang ban kapten ke siapa nih di GW ini? Coba drop pilihan kalian di kolom komentar ya!\n\n📩 Kerja sama / endorse? DM atau email ke",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261205_2031.jpg",
+   "facebook": "102254338861969_1184460360639886",
+   "instagram": "18151094341500275",
+   "dry_run": false,
+   "finished": "2026-12-05T20:33:15+07:00"
   }
  ],
  "news_used": [
@@ -3286,5 +3282,5 @@
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "hitam_emas"
+ "last_theme": "hijau"
 }
