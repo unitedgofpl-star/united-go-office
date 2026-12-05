@@ -1,6 +1,6 @@
 {
- "post_count": 285,
- "cta_idx": 269,
+ "post_count": 286,
+ "cta_idx": 270,
  "log": [
   {
    "date": "20261007_2106",
@@ -1946,79 +1946,18 @@
    "facebook": null,
    "instagram": null,
    "dry_run": true
+  },
+  {
+   "date": "20261206_0631",
+   "kind": "mu_news",
+   "title": "Protes Suporter Bikin Laga Nyaris Batal",
+   "facebook": "102254338861969_1184933520592570",
+   "instagram": "18655792942046789",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261203_0515_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-03T05:15:50+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 05:15 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-03T05:15:50+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW14: 336 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-03T05:15:52+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Pochettino Bikin Bingung\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-03T05:15:55+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 4 slide isi: 4 berfoto, 0 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-03T05:16:34+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-03T05:16:52+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-03T05:16:52+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-03T05:17:48+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-03T05:17:54+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 14,
-   "title": "Pochettino Bikin Bingung",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Ada yang sepemikiran sama Gary Neville nggak nih Reds? Keputusan Mauricio Pochettino yang nyadangin Bryan Mbeumo dan Matheus Cunha pas lawan Newcastle kemarin bener-bener bikin geleng-geleng kepala. Padahal mereka berdua digadang-gadang jadi tumpuan lini depan, tapi malah diparkir dua pertandingan berturut-turut demi Amad, Josh Zirkzee, dan Patrick Dorgu. Baru masuk babak kedua, permainan langsung agak ngebantu meski akhirnya tetap harus pulang dengan kekalahan. Kira-kira apa ya alasan coach di ",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 6,
-   "cover": "covers/20261203_0515.jpg",
-   "facebook": "102254338861969_1181681520917770",
-   "instagram": "18018523796756503",
-   "dry_run": false,
-   "finished": "2026-12-03T05:17:54+07:00"
-  },
   {
    "id": "20261203_0536_mu_news",
    "task": "draft",
@@ -3229,10 +3168,78 @@
    "instagram": null,
    "dry_run": true,
    "finished": "2026-12-06T05:32:54+07:00"
+  },
+  {
+   "id": "20261206_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-06T06:31:05+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-06T06:31:05+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 338 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-12-06T06:31:09+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Protes Suporter Bikin Laga Nyaris Batal\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-06T06:31:11+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-06T06:35:45+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-06T06:36:03+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-06T06:36:03+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-06T06:37:10+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-06T06:37:17+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Protes Suporter Bikin Laga Nyaris Batal",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Wah, ada-ada saja nih Red Devils! Hari pertandingan kemarin sempat diwarnai drama protes suporter yang bikin bus tim tertahan lama banget sampai laga nyaris batal. Untungnya, pasukan Setan Merah tetap bisa fokus dan mengamankan kemenangan penting 3-1 di bawah arahan Mauricio Pochettino. Gimana tanggapan kalian soal kejadian tegang di Carrington kemarin, lur?\n\n📰 Sumber: feeds.bbci.co.uk, manchestereveningnews.co.uk, skysports.com\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Prem",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261206_0631.jpg",
+   "facebook": "102254338861969_1184933520592570",
+   "instagram": "18655792942046789",
+   "dry_run": false,
+   "finished": "2026-12-06T06:37:17+07:00"
   }
  ],
  "news_used": [
-  "Fernandes and Brooks exchange early goals",
   "Even international rugby stars get starstruck!",
   "How Premier League's big six keep getting richer",
   "Culture, defence, Fernandes - Pochettino's priorities at Man Utd",
@@ -3291,11 +3298,12 @@
   "Man Utd decide how much they want to sell Joshua Zirkzee in January",
   "Mauricio Pochettino tells Bruno Fernandes to change approach at Manchester Unite",
   "Man United protests LIVE: Carrington targeted again as Coventry clash could be d",
-  "Manchester United vs Coventry RECAP after first Premier League win since August"
+  "Manchester United vs Coventry RECAP after first Premier League win since August",
+  "Chaos, confusion and a game that nearly didn't happen"
  ],
  "weights": {
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "hitam_emas"
+ "last_theme": "biru"
 }
