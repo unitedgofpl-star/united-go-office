@@ -1,6 +1,6 @@
 {
- "post_count": 282,
- "cta_idx": 266,
+ "post_count": 283,
+ "cta_idx": 267,
  "log": [
   {
    "date": "20261007_2106",
@@ -1922,67 +1922,18 @@
    "facebook": "102254338861969_1184206763998579",
    "instagram": "18134288197878608",
    "dry_run": false
+  },
+  {
+   "date": "20261205_1901",
+   "kind": "mu_news",
+   "title": "Man United protests LIVE: Carrington targeted ag",
+   "facebook": "102254338861969_1184379190648003",
+   "instagram": "18100117214676921",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261202_1531_fixture_preview",
-   "task": "post",
-   "kind": "fixture_preview",
-   "label": "Preview Fixture",
-   "started": "2026-12-02T15:31:06+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Preview Fixture",
-     "ok": true,
-     "t": "2026-12-02T15:31:06+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW14: 334 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-02T15:31:06+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Preview FPL GW14\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-02T15:33:06+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-02T15:33:16+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-02T15:33:16+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-02T15:34:17+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 14,
-   "title": "Preview FPL GW14",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo, Pejuang FPL United! Pekan ke-14 udah di depan mata dan saatnya kita racik strategi terbaik buat amankan poin maksimal. Laga United lawan Coventry jadi salah satu momen penting buat nentuin kapten, sementara beberapa big match kayak Chelsea vs Liverpool butuh perhitungan ekstra. Jangan lupa cek kondisi pemain andalan kalian sebelum deadline ya! Siapa nih yang udah mantap buat nge-boost timnya minggu ini?\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261202_1531.jpg",
-   "facebook": "102254338861969_1181032730982649",
-   "instagram": "18646780771008218",
-   "dry_run": false,
-   "finished": "2026-12-02T15:34:19+07:00"
-  },
   {
    "id": "20261202_1901_mu_news",
    "task": "post",
@@ -3198,10 +3149,78 @@
    "instagram": "18134288197878608",
    "dry_run": false,
    "finished": "2026-12-05T15:33:19+07:00"
+  },
+  {
+   "id": "20261205_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-05T19:01:07+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-05T19:01:07+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 335 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-05T19:01:09+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Man United protests LIVE: Carrington targeted ag\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-12-05T19:01:26+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-05T19:02:26+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-05T19:02:44+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-05T19:02:44+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-05T19:03:50+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-05T19:03:58+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Man United protests LIVE: Carrington targeted ag",
+   "llm": "gemini-flash-latest",
+   "caption": "Update dari Old Trafford, Reds! 🔴\n\nGimana pendapat kalian, Reds? 🔴\n\nSimpan postingan ini buat referensi sebelum deadline 📌\n\n📰 Sumber: independent.co.uk, manchestereveningnews.co.uk\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #MUFCNews #OldTrafford",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261205_1901.jpg",
+   "facebook": "102254338861969_1184379190648003",
+   "instagram": "18100117214676921",
+   "dry_run": false,
+   "finished": "2026-12-05T19:03:58+07:00"
   }
  ],
  "news_used": [
-  "Rooney says he considered taking his own life at Man Utd",
   "Madrid-bound Gabriel posts farewell Man Utd message",
   "Fernandes and Brooks exchange early goals",
   "Even international rugby stars get starstruck!",
@@ -3260,11 +3279,12 @@
   "Papers: Trio of Man Utd stars heading for Old Trafford exit in January",
   "Manchester United fans organise protest against plans to leave Old Trafford",
   "Man Utd decide how much they want to sell Joshua Zirkzee in January",
-  "Mauricio Pochettino tells Bruno Fernandes to change approach at Manchester Unite"
+  "Mauricio Pochettino tells Bruno Fernandes to change approach at Manchester Unite",
+  "Man United protests LIVE: Carrington targeted again as Coventry clash could be d"
  ],
  "weights": {
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
