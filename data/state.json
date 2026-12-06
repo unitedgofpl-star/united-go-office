@@ -1,6 +1,6 @@
 {
- "post_count": 287,
- "cta_idx": 271,
+ "post_count": 288,
+ "cta_idx": 272,
  "log": [
   {
    "date": "20261007_2106",
@@ -1962,67 +1962,18 @@
    "facebook": "102254338861969_1185169693902286",
    "instagram": "18023476337740958",
    "dry_run": false
+  },
+  {
+   "date": "20261206_1531",
+   "kind": "engagement_poll",
+   "title": "Dilema Panas Lini Serang FPL",
+   "facebook": "102254338861969_1185323417220247",
+   "instagram": "17962919115270208",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261203_0559_fpl_captain",
-   "task": "draft",
-   "kind": "fpl_captain",
-   "label": "Kapten FPL",
-   "started": "2026-12-03T05:59:11+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 05:59 WIB: Kapten FPL",
-     "ok": true,
-     "t": "2026-12-03T05:59:11+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW14: 340 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-03T05:59:11+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Rekomendasi Kapten GW14\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-03T05:59:20+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-03T05:59:38+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-03T05:59:38+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Draft disimpan, menunggu persetujuan admin",
-     "ok": true,
-     "t": "2026-12-03T05:59:38+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 14,
-   "title": "Rekomendasi Kapten GW14",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo manajer FPL United Indonesia! Udah pusing belum mikirin ban kapten buat Gameweek 14? Wirtz emang lagi gila-gilaannya dengan form 11.0, tapi lawatan ke kandang Chelsea bakal jadi ujian berat. Kalau mau cari aman di kandang sendiri, Barnes lawan Sunderland atau Barry yang menjamu Fulham bisa jadi opsi differential yang ciamik buat mendongkrak poin kalian minggu ini. Kira-kira siapa nih yang bakal kalian pasangin ban kapten di tim FPL kalian?\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hac",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261203_0559.jpg",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true,
-   "finished": "2026-12-03T05:59:42+07:00"
-  },
   {
    "id": "20261203_0631_mu_news",
    "task": "post",
@@ -3250,6 +3201,63 @@
    "instagram": "18023476337740958",
    "dry_run": false,
    "finished": "2026-12-06T12:07:13+07:00"
+  },
+  {
+   "id": "20261206_1531_engagement_poll",
+   "task": "post",
+   "kind": "engagement_poll",
+   "label": "Polling Debat",
+   "started": "2026-12-06T15:31:04+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Polling Debat",
+     "ok": true,
+     "t": "2026-12-06T15:31:04+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 338 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-06T15:31:05+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Dilema Panas Lini Serang FPL\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-12-06T15:31:56+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-06T15:32:13+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-06T15:32:13+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-06T15:33:00+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Dilema Panas Lini Serang FPL",
+   "llm": "gemini-flash-latest",
+   "caption": "Pusing tujuh keliling nentuin lini depan pekan ini! Di satu sisi ada Dominic Calvert-Lewin yang harganya cuma £6.2m tapi formnya lagi gacor di angka 6.6, meski harus sowan ke markas Liverpool. Di sisi lain, si robot Erling Haaland (£15.7m) punya kepemilikan raksasa 76.9% jelang bentrok berat kontra Chelsea. Mau hemat dana buat upgrade sektor lain, atau tetap cari aman pasang Haaland biar gak boncos rank? Kalau tim lo, condong pilih siapa nih, Bro? Tulis di komentar!\n\n📩 Kerja sama / endorse? DM a",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261206_1531.jpg",
+   "facebook": "102254338861969_1185323417220247",
+   "instagram": "17962919115270208",
+   "dry_run": false,
+   "finished": "2026-12-06T15:33:02+07:00"
   }
  ],
  "news_used": [
@@ -3318,5 +3326,5 @@
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
