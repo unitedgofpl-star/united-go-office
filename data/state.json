@@ -1,6 +1,6 @@
 {
- "post_count": 289,
- "cta_idx": 273,
+ "post_count": 290,
+ "cta_idx": 274,
  "log": [
   {
    "date": "20261007_2106",
@@ -1978,73 +1978,18 @@
    "facebook": "102254338861969_1185506647201924",
    "instagram": "17956515435294691",
    "dry_run": false
+  },
+  {
+   "date": "20261206_2031",
+   "kind": "price_watch",
+   "title": "Prediksi Harga FPL Pekan Ini",
+   "facebook": "102254338861969_1185580943861161",
+   "instagram": "18336994516263539",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261203_1151_mu_news",
-   "task": "draft",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-03T11:51:07+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 11:51 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-03T11:51:07+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW14: 339 pemain, 10 laga, 8 berita (independent.co.uk)",
-     "ok": true,
-     "t": "2026-12-03T11:51:09+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Setan Merah Tumbang Lagi\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-03T11:51:11+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-03T11:51:49+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-03T11:52:05+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-03T11:52:05+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Draft disimpan, menunggu persetujuan admin",
-     "ok": true,
-     "t": "2026-12-03T11:52:05+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 14,
-   "title": "Setan Merah Tumbang Lagi",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Parah banget Reds, MU makin tenggelam di papan bawah usai kalah tipis dari Newcastle! Gol dari Harvey Barnes bikin skuad asuhan Mauricio Pochettino pulang tanpa poin dan masih berkutat di zona merah. Untung aja posisinya gak jadi paling buncit gara-gara Chelsea menang. Gimana nih, musim masih panjang tapi performa kayak gini bikin sport jantung mulu. Menurut kalian apa yang harus diubah secepatnya sama tim?\n\n📰 Sumber: feeds.bbci.co.uk, independent.co.uk, skysports.com\n\n👕 Jersey & merch bola orig",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261203_1151.jpg",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true,
-   "finished": "2026-12-03T11:52:08+07:00"
-  },
   {
    "id": "20261203_1201_mu_news",
    "task": "post",
@@ -3266,6 +3211,63 @@
    "instagram": "17956515435294691",
    "dry_run": false,
    "finished": "2026-12-06T19:12:18+07:00"
+  },
+  {
+   "id": "20261206_2031_price_watch",
+   "task": "post",
+   "kind": "price_watch",
+   "label": "Price Watch",
+   "started": "2026-12-06T20:31:08+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Price Watch",
+     "ok": true,
+     "t": "2026-12-06T20:31:08+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 340 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-06T20:31:08+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Prediksi Harga FPL Pekan Ini\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-06T20:32:05+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-06T20:32:26+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-06T20:32:26+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-06T20:33:17+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Prediksi Harga FPL Pekan Ini",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, tim FPL kalian udah aman belum nih, Reds? Pasaran lagi rame banget gara-gara banyak manajer berebut pemain on-fire kayak Wirtz, sementara Jackson terpaksa harus disingkirkan karena lagi mandul. Jangan sampai salah ambil langkah transfer minggu ini ya biar poin kalian nggak jeblok! Coba absen dulu di kolom komentar, siapa nih pemain yang paling bikin kalian pusing kepala mau dibeli atau dijual?\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261206_2031.jpg",
+   "facebook": "102254338861969_1185580943861161",
+   "instagram": "18336994516263539",
+   "dry_run": false,
+   "finished": "2026-12-06T20:33:19+07:00"
   }
  ],
  "news_used": [
@@ -3334,5 +3336,5 @@
   "mu_news": 4.71,
   "fpl_captain": 0.76
  },
- "last_theme": "biru"
+ "last_theme": "hitam_emas"
 }
