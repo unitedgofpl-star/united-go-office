@@ -1,6 +1,6 @@
 {
- "post_count": 292,
- "cta_idx": 276,
+ "post_count": 293,
+ "cta_idx": 277,
  "log": [
   {
    "date": "20261007_2106",
@@ -2177,67 +2177,18 @@
    "facebook": "102254338861969_1186305417122047",
    "instagram": "18132317671875607",
    "dry_run": false
+  },
+  {
+   "date": "20261207_1531",
+   "kind": "engagement_poll",
+   "title": "DEBAT PANAS FPL",
+   "facebook": "102254338861969_1186453470440575",
+   "instagram": "18037676351854484",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261203_2031_fpl_differential",
-   "task": "post",
-   "kind": "fpl_differential",
-   "label": "Differential FPL",
-   "started": "2026-12-03T20:31:10+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:31 WIB: Differential FPL",
-     "ok": true,
-     "t": "2026-12-03T20:31:10+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW14: 339 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-03T20:31:10+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Pemain Differential GW14\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-03T20:31:12+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-03T20:31:32+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-03T20:31:32+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-03T20:32:27+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 14,
-   "title": "Pemain Differential GW14",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Mau naik rank FPL tapi bosan pakai pemain yang itu-itu aja? Deretan differential di atas bisa jadi penyelamat tim kalian buat GW14 nanti! Mulai dari Hill yang harganya terjangkau sampai Alysson yang super murah meriah. Siapa nih yang bakal langsung kalian angkut ke skuad utama buat akhir pekan ini? Coba sebut di kolom komentar ya, Lur!\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #Fantasy",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261203_2031.jpg",
-   "facebook": "102254338861969_1182304844188771",
-   "instagram": "18101957252444668",
-   "dry_run": false,
-   "finished": "2026-12-03T20:32:30+07:00"
-  },
   {
    "id": "20261204_0631_mu_news",
    "task": "post",
@@ -3418,6 +3369,63 @@
    "instagram": "18132317671875607",
    "dry_run": false,
    "finished": "2026-12-07T12:03:21+07:00"
+  },
+  {
+   "id": "20261207_1531_engagement_poll",
+   "task": "post",
+   "kind": "engagement_poll",
+   "label": "Polling Debat",
+   "started": "2026-12-07T15:31:08+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Polling Debat",
+     "ok": true,
+     "t": "2026-12-07T15:31:08+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 337 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-07T15:31:08+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"DEBAT PANAS FPL\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-07T15:32:12+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-07T15:32:32+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-07T15:32:32+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-07T15:33:38+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "DEBAT PANAS FPL",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, bikin bimbang banget nih buat anak FPL! Florian Wirtz lagi on fire bersama Liverpool dan main di kandang lawan Leeds. Tapi di sisi lain, Bruno Fernandes si kapten MU bakal sowan ke markas Crystal Palace yang secara diatas kertas jadi lumbung poin. Harganya emang beda jauh, tapi potensi poinnya sama-sama menggoda iman buat dijadiin kapten atau tumpuan lini tengah. Kalau kalian jadi pelatih, lebih mantap ngangkut maestro Liverpool atau ngelepas budget buat sang kapten Setan Merah? Coba tuli",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261207_1531.jpg",
+   "facebook": "102254338861969_1186453470440575",
+   "instagram": "18037676351854484",
+   "dry_run": false,
+   "finished": "2026-12-07T15:33:40+07:00"
   }
  ],
  "news_used": [
@@ -3486,5 +3494,5 @@
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "biru"
+ "last_theme": "merah"
 }
