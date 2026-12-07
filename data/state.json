@@ -1,6 +1,6 @@
 {
- "post_count": 291,
- "cta_idx": 275,
+ "post_count": 292,
+ "cta_idx": 276,
  "log": [
   {
    "date": "20261007_2106",
@@ -2169,79 +2169,18 @@
     "comments": 0,
     "score": 0
    }
+  },
+  {
+   "date": "20261207_1201",
+   "kind": "mu_news",
+   "title": "Aksi Suporter Berlanjut",
+   "facebook": "102254338861969_1186305417122047",
+   "instagram": "18132317671875607",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261203_1901_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-03T19:01:07+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-03T19:01:07+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW14: 339 pemain, 10 laga, 8 berita (football365.com)",
-     "ok": true,
-     "t": "2026-12-03T19:01:09+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Bruno Fernandes Dikritik Jurnalis\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-03T19:01:32+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 4 slide isi: 3 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-03T19:02:45+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-03T19:03:00+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-03T19:03:00+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-03T19:04:27+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-03T19:04:34+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 14,
-   "title": "Bruno Fernandes Dikritik Jurnalis",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Performa Bruno Fernandes di laga kontra Newcastle lagi-lagi jadi sorotan tajam, Red Devils! Mulai dari statistik di lapangan sampai gesturnya yang protes ke wasit bikin banyak pihak geleng kepala, termasuk Gary Neville dan jurnalis media lain. Menurut kalian, apakah kapten kita ini beneran lagi underperform atau cuma apes aja? Coba tulis pendapat kalian di kolom komentar ya! 👇\n\n📰 Sumber: football365.com, independent.co.uk, manchestereveningnews.co.uk\n\n💎 Mau tips FPL eksklusif + chip strategy tia",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 6,
-   "cover": "covers/20261203_1901.jpg",
-   "facebook": "102254338861969_1182226474196608",
-   "instagram": "17915476494310874",
-   "dry_run": false,
-   "finished": "2026-12-03T19:04:34+07:00"
-  },
   {
    "id": "20261203_2031_fpl_differential",
    "task": "post",
@@ -3410,10 +3349,78 @@
    ],
    "error": null,
    "finished": "2026-12-07T10:16:22+07:00"
+  },
+  {
+   "id": "20261207_1201_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-07T12:01:09+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-07T12:01:09+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 337 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-07T12:01:12+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Aksi Suporter Berlanjut\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-07T12:01:22+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-07T12:01:59+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-07T12:02:08+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-07T12:02:08+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-07T12:03:14+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-07T12:03:21+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Aksi Suporter Berlanjut",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Wah, suporter Setali Merah lagi pada panas nih, Reds! 😤 Aksi protes kemarin rupanya belum selesai dan diancam bakal berlanjut lagi pas laga kandang hari Selasa. Mereka dengan tegas melayangkan protes ke arah manajemen dan para petinggi klub gara-gara situasi yang bikin geregetan. Wah, bakal separah apa ya suasananya nanti? Coba tulis komentar kalian di bawah ya! 👇\n\n📰 Sumber: manchestereveningnews.co.uk, skysports.com\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/u",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261207_1201.jpg",
+   "facebook": "102254338861969_1186305417122047",
+   "instagram": "18132317671875607",
+   "dry_run": false,
+   "finished": "2026-12-07T12:03:21+07:00"
   }
  ],
  "news_used": [
-  "Liverpool and Man Utd fans give very 'ambitious' predictions",
   "Man Utd fan criticism has gone too far at times - Berrada",
   "'We are animals of the grass' - Pochettino missed club football",
   "Cost of Man Utd hiring and firing managers nears £100m",
@@ -3472,11 +3479,12 @@
   "Chaos, confusion and a game that nearly didn't happen",
   "Did protest delay help Man Utd 'play angry' against Coventry?",
   "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
-  "Kai Rooney's first car worth £46k shows up dad Wayne after I'm A Celebrity tears"
+  "Kai Rooney's first car worth £46k shows up dad Wayne after I'm A Celebrity tears",
+  "Man United protests could happen again this week after fans made demand clear"
  ],
  "weights": {
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "merah"
+ "last_theme": "biru"
 }
