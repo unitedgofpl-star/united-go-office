@@ -1,6 +1,6 @@
 {
- "post_count": 295,
- "cta_idx": 279,
+ "post_count": 296,
+ "cta_idx": 280,
  "log": [
   {
    "date": "20261007_2106",
@@ -2201,67 +2201,18 @@
    "facebook": "102254338861969_1186698870416035",
    "instagram": "18579528532074965",
    "dry_run": false
+  },
+  {
+   "date": "20261208_0631",
+   "kind": "mu_news",
+   "title": "Ujian Berat Di FA Cup!",
+   "facebook": "102254338861969_1187186190367303",
+   "instagram": "18030093764923968",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261204_1531_promo_tool",
-   "task": "post",
-   "kind": "promo_tool",
-   "label": "Promo FPL Squad Hack",
-   "started": "2026-12-04T15:31:00+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Promo FPL Squad Hack",
-     "ok": true,
-     "t": "2026-12-04T15:31:00+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW14: 336 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-04T15:31:01+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Cek Rapor Tim FPL-mu\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-04T15:32:07+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hijau, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-04T15:32:16+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-04T15:32:16+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-04T15:33:11+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 14,
-   "title": "Cek Rapor Tim FPL-mu",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo, bro! Mau ngebut di mini league FPL tapi masih bingung nentuin transfer sama kapan harus pake chip? Tenang, UnitedGo punya solusinya buat kalian semua! Kita nyiapin tool gratis 'FPL Squad Hack' yang siap ngecek rating skuad kalian biar makin gacor tiap pekannya. Udah gitu, fiturnya lengkap dan support dua bahasa lagi, jadi makin gampang dipahami. Penasaran kan sebagus apa skuad kalian sekarang? Coba cek link di bio kita ya! Kalau tim kalian sendiri, udah siap buat nge-lock kapten siapa nih ",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261204_1531.jpg",
-   "facebook": "102254338861969_1183114524107803",
-   "instagram": "18120231059019645",
-   "dry_run": false,
-   "finished": "2026-12-04T15:33:13+07:00"
-  },
   {
    "id": "20261204_1901_mu_news",
    "task": "post",
@@ -3418,10 +3369,78 @@
    "instagram": "18579528532074965",
    "dry_run": false,
    "finished": "2026-12-07T20:32:39+07:00"
+  },
+  {
+   "id": "20261208_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-08T06:31:06+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-08T06:31:06+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 336 pemain, 10 laga, 8 berita (independent.co.uk)",
+     "ok": true,
+     "t": "2026-12-08T06:31:08+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Ujian Berat Di FA Cup!\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-08T06:31:13+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-08T06:33:04+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-08T06:33:15+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-08T06:33:15+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-08T06:34:28+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-08T06:34:33+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Ujian Berat Di FA Cup!",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Wah, bakal seru banget nih Red Devils! Manchester United langsung dapat ujian berat di babak ketiga FA Cup karena harus tandang ke markas Chelsea awal Januari nanti. Duel sesama tim Premier League ini pasti bakal menguras tenaga, tapi kita tentu berharap anak asuh Ruben Amorim bisa melaju jauh di ajang piala musim ini. Gimana nih prediksi kalian buat laga tandang ke Stamford Bridge nanti, bakal menang gampang atau deg-degan sampai akhir?\n\n📰 Sumber: football365.com, independent.co.uk, manchestere",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261208_0631.jpg",
+   "facebook": "102254338861969_1187186190367303",
+   "instagram": "18030093764923968",
+   "dry_run": false,
+   "finished": "2026-12-08T06:34:33+07:00"
   }
  ],
  "news_used": [
-  "'We are animals of the grass' - Pochettino missed club football",
   "Cost of Man Utd hiring and firing managers nears £100m",
   "Rio Ferdinand: Anfield is a cauldron for United",
   "'That's not just about Arteta, Klopp or Pep' - Ferdinand on Man Utd public outbu",
@@ -3480,11 +3499,12 @@
   "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
   "Kai Rooney's first car worth £46k shows up dad Wayne after I'm A Celebrity tears",
   "Man United protests could happen again this week after fans made demand clear",
-  "Bruno Fernandes: Man Utd captain makes next destination decision as ‘one element"
+  "Bruno Fernandes: Man Utd captain makes next destination decision as ‘one element",
+  "Chelsea to face Man United as six all-Premier League ties made in FA Cup third r"
  ],
  "weights": {
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "merah"
+ "last_theme": "biru"
 }
