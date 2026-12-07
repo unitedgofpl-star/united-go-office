@@ -1,6 +1,6 @@
 {
- "post_count": 294,
- "cta_idx": 278,
+ "post_count": 295,
+ "cta_idx": 279,
  "log": [
   {
    "date": "20261007_2106",
@@ -2193,79 +2193,18 @@
    "facebook": "102254338861969_1186618890424033",
    "instagram": "18099062027666469",
    "dry_run": false
+  },
+  {
+   "date": "20261207_2031",
+   "kind": "price_watch",
+   "title": "Update Harga Pemain FPL Pekan Ini",
+   "facebook": "102254338861969_1186698870416035",
+   "instagram": "18579528532074965",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261204_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-04T12:01:08+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-04T12:01:08+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW14: 336 pemain, 10 laga, 8 berita (skysports.com)",
-     "ok": true,
-     "t": "2026-12-04T12:01:09+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Trio MU Siap Hengkang\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-04T12:02:06+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-04T12:03:37+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-04T12:04:02+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-04T12:04:02+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-04T12:05:09+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-04T12:05:14+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 14,
-   "title": "Trio MU Siap Hengkang",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, bursa transfer Januari nanti diprediksi bakal panas nih buat pendukung Setan Merah! Berdasarkan laporan media Inggris, ada tiga pemain yang kabarnya berpeluang buat angkat kaki dari Old Trafford menyusul performa tim yang masih naik turun di Premier League. Mulai dari lini serang sampai lini belakang, situasinya bakal menarik buat dipantau. Kalau menurut pendapat kalian, siapa nih yang paling beneran harus dilepas manajemen klub?\n\n📰 Sumber: football365.com, skysports.com\n\n🔧 Optimasi skuad",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261204_1201.jpg",
-   "facebook": "102254338861969_1182966994122556",
-   "instagram": "17951603058072605",
-   "dry_run": false,
-   "finished": "2026-12-04T12:05:14+07:00"
-  },
   {
    "id": "20261204_1531_promo_tool",
    "task": "post",
@@ -3422,6 +3361,63 @@
    "instagram": "18099062027666469",
    "dry_run": false,
    "finished": "2026-12-07T19:04:21+07:00"
+  },
+  {
+   "id": "20261207_2031_price_watch",
+   "task": "post",
+   "kind": "price_watch",
+   "label": "Price Watch",
+   "started": "2026-12-07T20:31:07+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Price Watch",
+     "ok": true,
+     "t": "2026-12-07T20:31:07+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 337 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-07T20:31:07+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Update Harga Pemain FPL Pekan Ini\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-07T20:31:27+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-07T20:31:38+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-07T20:31:38+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-07T20:32:37+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Update Harga Pemain FPL Pekan Ini",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo para manajer FPL! Mau tahu siapa saja pemain yang paling laris dibeli dan yang wajib segera dijual minggu ini? Harvey Barnes sama Florian Wirtz lagi panas-panasnya nih, sementara Nicolas Jackson harus rela dilepas banyak orang karena performanya lagi agak seret. Pastikan skuad kalian udah siap buat gempur poin pekan depan ya! Coba tumpahin di kolom komentar, siapa pemain yang bakal kalian angkut masuk skuad utama minggu ini?\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di ",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261207_2031.jpg",
+   "facebook": "102254338861969_1186698870416035",
+   "instagram": "18579528532074965",
+   "dry_run": false,
+   "finished": "2026-12-07T20:32:39+07:00"
   }
  ],
  "news_used": [
@@ -3490,5 +3486,5 @@
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "hitam_emas"
+ "last_theme": "merah"
 }
