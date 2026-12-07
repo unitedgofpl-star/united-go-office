@@ -1,6 +1,6 @@
 {
- "post_count": 293,
- "cta_idx": 277,
+ "post_count": 294,
+ "cta_idx": 278,
  "log": [
   {
    "date": "20261007_2106",
@@ -2185,79 +2185,18 @@
    "facebook": "102254338861969_1186453470440575",
    "instagram": "18037676351854484",
    "dry_run": false
+  },
+  {
+   "date": "20261207_1900",
+   "kind": "engagement_poll",
+   "title": "Debat Panas FPL",
+   "facebook": "102254338861969_1186618890424033",
+   "instagram": "18099062027666469",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261204_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-04T06:31:08+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-04T06:31:08+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW14: 336 pemain, 10 laga, 8 berita (football365.com)",
-     "ok": true,
-     "t": "2026-12-04T06:31:09+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Andrey Santos Dikabarkan Marah Besar\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-04T06:31:17+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-04T06:32:14+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-04T06:32:34+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-04T06:32:34+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-04T06:33:22+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-04T06:33:27+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 14,
-   "title": "Andrey Santos Dikabarkan Marah Besar",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Wah, ada drama baru lagi nih Red Devils! Andrey Santos kabarnya lagi gak happy sama perlakuan yang dia dapet di Old Trafford musim ini. Datang dengan ekspektasi tinggi, tapi kenyataannya malah minim jam terbang dan bikin sang pemain meradang di pinggir lapangan. Gimana nih menurut kalian, apa emang lebih baik Santos dikasih kesempatan lebih banyak buat buktiin diri? Coba komen di bawah ya!\n\n📰 Sumber: football365.com, skysports.com\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 htt",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261204_0631.jpg",
-   "facebook": "102254338861969_1182743040811618",
-   "instagram": "18134708683693657",
-   "dry_run": false,
-   "finished": "2026-12-04T06:33:27+07:00"
-  },
   {
    "id": "20261204_1201_mu_news",
    "task": "post",
@@ -3426,10 +3365,66 @@
    "instagram": "18037676351854484",
    "dry_run": false,
    "finished": "2026-12-07T15:33:40+07:00"
+  },
+  {
+   "id": "20261207_1900_mu_news",
+   "task": "post",
+   "kind": "engagement_poll",
+   "label": "Polling Debat",
+   "started": "2026-12-07T19:00:59+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:00 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-07T19:00:59+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 337 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-07T19:01:01+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Debat Panas FPL\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-07T19:03:25+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-07T19:03:32+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-07T19:03:32+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-07T19:04:18+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Debat Panas FPL",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, bikin pusing kepala nih mau amankan siapa di FPL weekend ini! 🔥 Bruno Fernandes siap ngamuk di kandang Palace, tapi harga dan form Wirtz di Liverpool juga bikin ngiler parah buat yang mau cari aman. Selisih harganya lumayan jauh, bro, jadi harus pinter-pinter atur budget tim nih. Kalau kalian disuruh milih buat jadi jagoan di lini tengah, bakal jemput si kapten MU atau angkut gelandang Liverpool? Coba tulis alasan andalan kalian di kolom komentar ya! 👇\n\n💎 Mau tips FPL eksklusif + chip str",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261207_1900.jpg",
+   "facebook": "102254338861969_1186618890424033",
+   "instagram": "18099062027666469",
+   "dry_run": false,
+   "finished": "2026-12-07T19:04:21+07:00"
   }
  ],
  "news_used": [
-  "Man Utd fan criticism has gone too far at times - Berrada",
   "'We are animals of the grass' - Pochettino missed club football",
   "Cost of Man Utd hiring and firing managers nears £100m",
   "Rio Ferdinand: Anfield is a cauldron for United",
@@ -3488,11 +3483,12 @@
   "Did protest delay help Man Utd 'play angry' against Coventry?",
   "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
   "Kai Rooney's first car worth £46k shows up dad Wayne after I'm A Celebrity tears",
-  "Man United protests could happen again this week after fans made demand clear"
+  "Man United protests could happen again this week after fans made demand clear",
+  "Bruno Fernandes: Man Utd captain makes next destination decision as ‘one element"
  ],
  "weights": {
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
