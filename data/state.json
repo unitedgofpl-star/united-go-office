@@ -1,6 +1,6 @@
 {
- "post_count": 300,
- "cta_idx": 284,
+ "post_count": 301,
+ "cta_idx": 285,
  "log": [
   {
    "date": "20261007_2106",
@@ -2241,67 +2241,18 @@
    "facebook": "102254338861969_1187804226972166",
    "instagram": "18639835777035400",
    "dry_run": false
+  },
+  {
+   "date": "20261209_0543",
+   "kind": "mu_news",
+   "title": "Imbang Kontra Leipzig",
+   "facebook": "102254338861969_1188246143594641",
+   "instagram": "17909751768354198",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261205_1531_fixture_preview",
-   "task": "post",
-   "kind": "fixture_preview",
-   "label": "Preview Fixture",
-   "started": "2026-12-05T15:31:02+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Preview Fixture",
-     "ok": true,
-     "t": "2026-12-05T15:31:02+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW14: 335 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-05T15:31:03+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Preview Jadwal FPL GW14\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-05T15:32:00+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-05T15:32:15+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-05T15:32:15+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-05T15:33:17+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 14,
-   "title": "Preview Jadwal FPL GW14",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo Reds! Siap buat ngebut lagi di FPL GW14 akhir pekan ini? Jadwal kali ini bakal diwarnai beberapa big match panas kayak Chelsea vs Liverpool dan ujian penting buat MU lawan Coventry. Jangan sampai salah pilih kapten biar rank kalian gak terjun bebas ya. Siapa nih pemain andalan yang bakal jadi kapten kalian di GW14?\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261205_1531.jpg",
-   "facebook": "102254338861969_1184206763998579",
-   "instagram": "18134288197878608",
-   "dry_run": false,
-   "finished": "2026-12-05T15:33:19+07:00"
-  },
   {
    "id": "20261205_1901_mu_news",
    "task": "post",
@@ -3470,10 +3421,78 @@
    "instagram": "18639835777035400",
    "dry_run": false,
    "finished": "2026-12-08T20:33:25+07:00"
+  },
+  {
+   "id": "20261209_0543_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-09T05:43:31+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 05:43 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-09T05:43:31+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 339 pemain, 10 laga, 8 berita (independent.co.uk)",
+     "ok": true,
+     "t": "2026-12-09T05:43:33+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Imbang Kontra Leipzig\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-09T05:43:45+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-09T05:44:15+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-09T05:44:24+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-09T05:44:24+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-09T05:45:31+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-09T05:45:38+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Imbang Kontra Leipzig",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, semalem jantung kita kayak mau copot, Reds! 😱 Main di Old Trafford, Setan Merah dipaksa kerja keras banget sama RB Leipzig sampai digempur puluhan tembakan. Untung aja Mason Mount sempat mecahin telur lewat gol kerennya. Walaupun akhirnya harus puas dengan hasil imbang 1-1, setidaknya kita nggak jadi kalah di kandang sendiri. Menurut kalian, apa nih titik lemah paling parah di lini belakang kita semalem? Coba tulis pendapat kalian di komentar ya! 👇\n\n📰 Sumber: independent.co.uk, manchester",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261209_0543.jpg",
+   "facebook": "102254338861969_1188246143594641",
+   "instagram": "17909751768354198",
+   "dry_run": false,
+   "finished": "2026-12-09T05:45:38+07:00"
   }
  ],
  "news_used": [
-  "'He will see what Man Utd are made of' - Pulis on Pochettino's first game",
   "Which three players will thrive the most under Pochettino?",
   "Yoro sees red as Ngumoha shines - Liverpool v Man Utd player ratings",
   "One of football's most-hyped 16-year-olds - what next for JJ Gabriel?",
@@ -3532,11 +3551,12 @@
   "Chelsea to face Man United as six all-Premier League ties made in FA Cup third r",
   "What Matheus Cunha said about Manchester United will be music to Mauricio Pochet",
   "Big Midweek: Barcelona v Man City, Jose Mourinho, Man Utd, Zion Suzuki",
-  "Wayne Rooney discovers Man United’s woes after I’m a Celeb stint: ‘I’m not gonna"
+  "Wayne Rooney discovers Man United’s woes after I’m a Celeb stint: ‘I’m not gonna",
+  "Man United have an unlikely hero as they avoid defeat against RB Leipzig"
  ],
  "weights": {
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "hitam_emas"
+ "last_theme": "biru"
 }
