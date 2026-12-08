@@ -1,6 +1,6 @@
 {
- "post_count": 299,
- "cta_idx": 283,
+ "post_count": 300,
+ "cta_idx": 284,
  "log": [
   {
    "date": "20261007_2106",
@@ -2233,79 +2233,18 @@
    "facebook": "102254338861969_1187722546980334",
    "instagram": "18118870613173954",
    "dry_run": false
+  },
+  {
+   "date": "20261208_2031",
+   "kind": "fpl_differential",
+   "title": "Pilihan Differential GW15",
+   "facebook": "102254338861969_1187804226972166",
+   "instagram": "18639835777035400",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261205_1200_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-05T12:00:58+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:00 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-05T12:00:58+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW14: 335 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-05T12:01:01+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Mauricio Pochettino tells Bruno Fernandes to cha\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-12-05T12:01:45+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-05T12:02:05+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-05T12:02:20+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-05T12:02:20+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-05T12:03:08+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-05T12:03:14+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 14,
-   "title": "Mauricio Pochettino tells Bruno Fernandes to cha",
-   "llm": "gemini-flash-latest",
-   "caption": "Rangkuman cepat seputar Manchester United 🔴⚪\n\nGimana pendapat kalian, Reds? 🔴\n\nSetuju atau ada pilihan lain? Komen di bawah! 💬\n\n📰 Sumber: independent.co.uk, manchestereveningnews.co.uk, skysports.com\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #MUFCNews #OldTrafford",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261205_1200.jpg",
-   "facebook": "102254338861969_1184057207346868",
-   "instagram": "18136382080824420",
-   "dry_run": false,
-   "finished": "2026-12-05T12:03:14+07:00"
-  },
   {
    "id": "20261205_1531_fixture_preview",
    "task": "post",
@@ -3474,6 +3413,63 @@
    "instagram": "18118870613173954",
    "dry_run": false,
    "finished": "2026-12-08T19:04:12+07:00"
+  },
+  {
+   "id": "20261208_2031_fpl_differential",
+   "task": "post",
+   "kind": "fpl_differential",
+   "label": "Differential FPL",
+   "started": "2026-12-08T20:31:11+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Differential FPL",
+     "ok": true,
+     "t": "2026-12-08T20:31:11+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 336 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-08T20:31:11+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Pilihan Differential GW15\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-08T20:31:51+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-08T20:32:11+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-08T20:32:11+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-08T20:33:23+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Pilihan Differential GW15",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Buat kalian yang mau ngebut di klasemen FPL GW15, saatnya melirik pemain-pemain differential dengan kepemilikan di bawah 10 persen nih! Dari McBurnie sampai Alysson, semuanya punya catatan form yang lumayan oke buat bantu mendongkrak poin kalian pekan ini. Harganya juga ramah di kantong jadi gampang buat di-angkut ke skuad utama. Siapa nih yang bakal langsung kalian amankan jadi senjata rahasia di tim FPL kalian?\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unite",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261208_2031.jpg",
+   "facebook": "102254338861969_1187804226972166",
+   "instagram": "18639835777035400",
+   "dry_run": false,
+   "finished": "2026-12-08T20:33:25+07:00"
   }
  ],
  "news_used": [
@@ -3542,5 +3538,5 @@
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
