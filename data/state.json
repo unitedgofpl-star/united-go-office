@@ -1,6 +1,6 @@
 {
- "post_count": 296,
- "cta_idx": 280,
+ "post_count": 297,
+ "cta_idx": 281,
  "log": [
   {
    "date": "20261007_2106",
@@ -2209,79 +2209,18 @@
    "facebook": "102254338861969_1187186190367303",
    "instagram": "18030093764923968",
    "dry_run": false
+  },
+  {
+   "date": "20261208_1201",
+   "kind": "mu_news",
+   "title": "Mental Baja Cunha",
+   "facebook": "102254338861969_1187414093677846",
+   "instagram": "18006882594034413",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261204_1901_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-04T19:01:05+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-04T19:01:05+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW14: 338 pemain, 10 laga, 8 berita (independent.co.uk)",
-     "ok": true,
-     "t": "2026-12-04T19:01:08+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Fans MU Tolak Pindah\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-04T19:02:34+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-04T19:04:25+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-04T19:04:34+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-04T19:04:34+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-04T19:05:42+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-04T19:05:49+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 14,
-   "title": "Fans MU Tolak Pindah",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Wah, suporter Setali Pulo alias Match-Going United lagi kompak banget nih nolak wacana pindah dari Old Trafford! Berdasarkan survei mereka, sebagian besar fans ternyata kangen sejarah dan ogah klub pindah kandang. Rencananya bakal ada aksi kumpul bareng sebelum laga akhir pekan ini, Reds. Kalau kalian sendiri tim tetap di Old Trafford atau setuju bikin stadion baru yang megah? Coba komen di bawah ya!\n\n📰 Sumber: football365.com, independent.co.uk, skysports.com\n\n💎 Mau tips FPL eksklusif + chip st",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261204_1901.jpg",
-   "facebook": "102254338861969_1183286737423915",
-   "instagram": "18233069281327545",
-   "dry_run": false,
-   "finished": "2026-12-04T19:05:49+07:00"
-  },
   {
    "id": "20261204_2031_fpl_captain",
    "task": "post",
@@ -3438,10 +3377,78 @@
    "instagram": "18030093764923968",
    "dry_run": false,
    "finished": "2026-12-08T06:34:33+07:00"
+  },
+  {
+   "id": "20261208_1201_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-08T12:01:07+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-08T12:01:07+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 336 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-08T12:01:10+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Mental Baja Cunha\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-08T12:01:20+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-08T12:02:07+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-08T12:02:19+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-08T12:02:19+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-08T12:03:14+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-08T12:03:22+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Mental Baja Cunha",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Mentalitas kayak gini nih yang kita butuhin di skuad MU! Di saat yang lain ngerasa tertekan, Matheus Cunha malah enjoy banget main pake jersey Merah. Dua golnya kemarin bener-bener jadi suntikan tenaga buat era baru Mauricio Pochettino. Menurut kalian, bakal konsisten gak nih performanya di laga-laga selanjutnya? Coba komen di bawah, Lur!\n\n📰 Sumber: football365.com, independent.co.uk, manchestereveningnews.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261208_1201.jpg",
+   "facebook": "102254338861969_1187414093677846",
+   "instagram": "18006882594034413",
+   "dry_run": false,
+   "finished": "2026-12-08T12:03:22+07:00"
   }
  ],
  "news_used": [
-  "Cost of Man Utd hiring and firing managers nears £100m",
   "Rio Ferdinand: Anfield is a cauldron for United",
   "'That's not just about Arteta, Klopp or Pep' - Ferdinand on Man Utd public outbu",
   "'He will see what Man Utd are made of' - Pulis on Pochettino's first game",
@@ -3500,11 +3507,12 @@
   "Kai Rooney's first car worth £46k shows up dad Wayne after I'm A Celebrity tears",
   "Man United protests could happen again this week after fans made demand clear",
   "Bruno Fernandes: Man Utd captain makes next destination decision as ‘one element",
-  "Chelsea to face Man United as six all-Premier League ties made in FA Cup third r"
+  "Chelsea to face Man United as six all-Premier League ties made in FA Cup third r",
+  "What Matheus Cunha said about Manchester United will be music to Mauricio Pochet"
  ],
  "weights": {
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "biru"
+ "last_theme": "merah"
 }
