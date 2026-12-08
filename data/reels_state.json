@@ -31,7 +31,8 @@
   "Yoro red card unanimously backed by panel",
   "Manchester United teen sensation JJ Gabriel moves step closer to Real Madrid tra",
   "Man Utd: Third Red Devils chief ‘on chopping block’ as Ratcliffe considers co-sp",
-  "Wilcox sack to hand Man Utd duo ‘bigger role’ in January as two INEOS ‘concerns’"
+  "Wilcox sack to hand Man Utd duo ‘bigger role’ in January as two INEOS ‘concerns’",
+  "Eric Cantona's return to Manchester was a lesson on why he was a cultural phenom"
  ],
  "log": [
   {
@@ -255,14 +256,24 @@
    "instagram": "https://www.instagram.com/reel/DgkF4o3yjtl/",
    "facebook": "https://www.facebook.com/reel/1940598880447248",
    "dry_run": false
+  },
+  {
+   "date": "20261208_1731",
+   "judul": "Raja Manchester Yang Abadi",
+   "detik": 37,
+   "instagram": "https://www.instagram.com/reel/Dgr0U-Ah25c/",
+   "facebook": "https://www.facebook.com/reel/2366173637482433",
+   "dry_run": false
   }
  ],
  "gaya_terakhir": [
-  "transfer",
   "breaking",
   "transfer",
   "breaking",
-  "breaking"
+  "breaking",
+  "debat"
  ],
- "kartu_terakhir": []
+ "kartu_terakhir": [
+  "kutipan"
+ ]
 }
