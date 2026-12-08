@@ -1,6 +1,6 @@
 {
- "post_count": 298,
- "cta_idx": 282,
+ "post_count": 299,
+ "cta_idx": 283,
  "log": [
   {
    "date": "20261007_2106",
@@ -2225,79 +2225,18 @@
    "facebook": "102254338861969_1187562913662964",
    "instagram": "17915354466310893",
    "dry_run": false
+  },
+  {
+   "date": "20261208_1901",
+   "kind": "mu_news",
+   "title": "Wayne Rooney Ogah Bahas MU",
+   "facebook": "102254338861969_1187722546980334",
+   "instagram": "18118870613173954",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261205_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-05T06:31:05+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-05T06:31:05+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW14: 335 pemain, 10 laga, 8 berita (football365.com)",
-     "ok": true,
-     "t": "2026-12-05T06:31:07+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Banderol Zirkzee Bikin Kaget Fans\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-12-05T06:31:27+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 4 slide isi: 3 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-05T06:32:37+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-05T06:32:48+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-05T06:32:48+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-05T06:34:02+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-05T06:34:08+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 14,
-   "title": "Banderol Zirkzee Bikin Kaget Fans",
-   "llm": "gemini-flash-latest",
-   "caption": "Baru juga sebentar di Old Trafford, masa depan Joshua Zirkzee udah mulai digoyang isu panas, nih! Laporan media Italia menyebut manajemen MU memasang banderol 25 juta Euro buat sang striker di bursa transfer Januari nanti.\n\nPadahal sekarang Zirkzee lagi rajin jadi starter racikan Mauricio Pochettino menyusul cederanya Benjamin Sesko. Meski kabarnya Zirkzee masih ingin bertahan dan berjuang, godaan pulang ke Serie A dari klub macam Juventus dan Napoli bisa saja mengubah keadaan.\n\nKira-kira Zirkze",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 6,
-   "cover": "covers/20261205_0631.jpg",
-   "facebook": "102254338861969_1183820447370544",
-   "instagram": "18656207479001885",
-   "dry_run": false,
-   "finished": "2026-12-05T06:34:08+07:00"
-  },
   {
    "id": "20261205_1200_mu_news",
    "task": "post",
@@ -3466,10 +3405,78 @@
    "instagram": "17915354466310893",
    "dry_run": false,
    "finished": "2026-12-08T15:40:01+07:00"
+  },
+  {
+   "id": "20261208_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-08T19:01:10+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-08T19:01:10+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 336 pemain, 10 laga, 8 berita (independent.co.uk)",
+     "ok": true,
+     "t": "2026-12-08T19:01:11+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Wayne Rooney Ogah Bahas MU\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-08T19:01:17+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-08T19:02:26+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-08T19:02:44+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-08T19:02:44+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-08T19:04:04+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-08T19:04:12+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Wayne Rooney Ogah Bahas MU",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh,, si legenda Wayne Rooney malah ketahuan menghindar pas ditanya soal kondisi MU terkini setelah keluar dari acara TV! Kira-kira separah apa ya sampai Wazza aja milih buat no komen? Bikin penasaran banget emang situasi klub kesayangan kita belakangan ini. Kalau kalian di posisi Rooney, mau komen apa nih buat skuad kita sekarang? Coba tulis pendapat kalian di kolom komentar ya, Reds! 👇🔴\n\n📰 Sumber: football365.com, independent.co.uk, skysports.com\n\n👕 Jersey & merch bola original harga miring ",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261208_1901.jpg",
+   "facebook": "102254338861969_1187722546980334",
+   "instagram": "18118870613173954",
+   "dry_run": false,
+   "finished": "2026-12-08T19:04:12+07:00"
   }
  ],
  "news_used": [
-  "'That's not just about Arteta, Klopp or Pep' - Ferdinand on Man Utd public outbu",
   "'He will see what Man Utd are made of' - Pulis on Pochettino's first game",
   "Which three players will thrive the most under Pochettino?",
   "Yoro sees red as Ngumoha shines - Liverpool v Man Utd player ratings",
@@ -3528,11 +3535,12 @@
   "Bruno Fernandes: Man Utd captain makes next destination decision as ‘one element",
   "Chelsea to face Man United as six all-Premier League ties made in FA Cup third r",
   "What Matheus Cunha said about Manchester United will be music to Mauricio Pochet",
-  "Big Midweek: Barcelona v Man City, Jose Mourinho, Man Utd, Zion Suzuki"
+  "Big Midweek: Barcelona v Man City, Jose Mourinho, Man Utd, Zion Suzuki",
+  "Wayne Rooney discovers Man United’s woes after I’m a Celeb stint: ‘I’m not gonna"
  ],
  "weights": {
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "hitam_emas"
+ "last_theme": "merah"
 }
