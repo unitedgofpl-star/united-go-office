@@ -1,6 +1,6 @@
 {
- "post_count": 297,
- "cta_idx": 281,
+ "post_count": 298,
+ "cta_idx": 282,
  "log": [
   {
    "date": "20261007_2106",
@@ -2217,67 +2217,18 @@
    "facebook": "102254338861969_1187414093677846",
    "instagram": "18006882594034413",
    "dry_run": false
+  },
+  {
+   "date": "20261208_1531",
+   "kind": "mu_news",
+   "title": "Jadwal Padat Liga Champions",
+   "facebook": "102254338861969_1187562913662964",
+   "instagram": "17915354466310893",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261204_2031_fpl_captain",
-   "task": "post",
-   "kind": "fpl_captain",
-   "label": "Kapten FPL",
-   "started": "2026-12-04T20:31:03+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:31 WIB: Kapten FPL",
-     "ok": true,
-     "t": "2026-12-04T20:31:03+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW14: 338 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-04T20:31:03+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Kandidat Kapten Terkuat\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-04T20:31:12+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hijau, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-04T20:31:29+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-04T20:31:29+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-04T20:32:37+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 14,
-   "title": "Kandidat Kapten Terkuat",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Salah pilih kapten = poin melayang. Ini kandidat terkuat GW14 versi data 📊\n\n1. Wirtz — vs CHE (A) · laga sulit\n2. Barnes — vs SUN (H) · laga mudah\n3. Barry — vs FUL (H) · laga mudah\n\nSimpan postingan ini buat referensi sebelum deadline 📌\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #FPL #FantasyPremierLeague #GW14",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261204_2031.jpg",
-   "facebook": "102254338861969_1183365120749410",
-   "instagram": "18091172657335037",
-   "dry_run": false,
-   "finished": "2026-12-04T20:32:39+07:00"
-  },
   {
    "id": "20261205_0631_mu_news",
    "task": "post",
@@ -3446,10 +3397,78 @@
    "instagram": "18006882594034413",
    "dry_run": false,
    "finished": "2026-12-08T12:03:22+07:00"
+  },
+  {
+   "id": "20261208_1531_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-08T15:31:10+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-08T15:31:10+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 336 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-08T15:31:12+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Jadwal Padat Liga Champions\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-08T15:32:09+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-08T15:38:32+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-08T15:38:42+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-08T15:38:42+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-08T15:39:54+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-08T15:40:01+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Jadwal Padat Liga Champions",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo Red Devils! Matchday keenam Liga Champions udah di depan mata nih. Kali ini Setan Merah bakal main di Old Trafford buat menjamu RB Leipzig. Sayangnya, jadwal pertandingan kita barengan sama big match seru lainnya kayak Barcelona lawan Man City dan Aston Villa kontra PSG. Tapi fokus utama kita jelas tetep buat dukung total perjuangan tim di kandang sendiri biar bisa raih hasil maksimal sebelum libur Natal tiba. Kira-kira skor aman buat MU nanti berapa nih, Lur?\n\n📰 Sumber: football365.com, ma",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261208_1531.jpg",
+   "facebook": "102254338861969_1187562913662964",
+   "instagram": "17915354466310893",
+   "dry_run": false,
+   "finished": "2026-12-08T15:40:01+07:00"
   }
  ],
  "news_used": [
-  "Rio Ferdinand: Anfield is a cauldron for United",
   "'That's not just about Arteta, Klopp or Pep' - Ferdinand on Man Utd public outbu",
   "'He will see what Man Utd are made of' - Pulis on Pochettino's first game",
   "Which three players will thrive the most under Pochettino?",
@@ -3508,11 +3527,12 @@
   "Man United protests could happen again this week after fans made demand clear",
   "Bruno Fernandes: Man Utd captain makes next destination decision as ‘one element",
   "Chelsea to face Man United as six all-Premier League ties made in FA Cup third r",
-  "What Matheus Cunha said about Manchester United will be music to Mauricio Pochet"
+  "What Matheus Cunha said about Manchester United will be music to Mauricio Pochet",
+  "Big Midweek: Barcelona v Man City, Jose Mourinho, Man Utd, Zion Suzuki"
  ],
  "weights": {
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
