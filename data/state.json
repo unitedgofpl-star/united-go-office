@@ -1,6 +1,6 @@
 {
- "post_count": 303,
- "cta_idx": 287,
+ "post_count": 304,
+ "cta_idx": 288,
  "log": [
   {
    "date": "20261007_2106",
@@ -2265,74 +2265,18 @@
    "facebook": "102254338861969_1188515386901050",
    "instagram": "17968068897236871",
    "dry_run": false
+  },
+  {
+   "date": "20261209_1531",
+   "kind": "fixture_preview",
+   "title": "Preview FPL GW15",
+   "facebook": "102254338861969_1188660116886577",
+   "instagram": "18378033862210160",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261206_0532_mu_news",
-   "task": "draft",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-06T05:32:03+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 05:32 WIB: Kabar MU — topik: kemenangan  Manchester United 3 : 1 Coventry City",
-     "ok": true,
-     "t": "2026-12-06T05:32:03+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 338 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-06T05:32:05+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Manchester United vs Coventry RECAP after first \" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-12-06T05:32:22+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-06T05:32:42+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-06T05:32:50+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-06T05:32:50+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Draft disimpan, menunggu persetujuan admin",
-     "ok": true,
-     "t": "2026-12-06T05:32:50+07:00"
-    }
-   ],
-   "error": null,
-   "topic": "kemenangan  Manchester United 3 : 1 Coventry City",
-   "gw": 15,
-   "title": "Manchester United vs Coventry RECAP after first ",
-   "llm": "gemini-flash-latest",
-   "caption": "Kabar terbaru Setan Merah minggu ini 👹\n\nGimana pendapat kalian, Reds? 🔴\n\nTag teman satu mini-league kamu biar nggak ketinggalan 👀\n\n📰 Sumber: manchestereveningnews.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #MUFCNews #OldTrafford",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261206_0532.jpg",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true,
-   "finished": "2026-12-06T05:32:54+07:00"
-  },
   {
    "id": "20261206_0631_mu_news",
    "task": "post",
@@ -3518,6 +3462,63 @@
    "instagram": "17968068897236871",
    "dry_run": false,
    "finished": "2026-12-09T12:03:18+07:00"
+  },
+  {
+   "id": "20261209_1531_fixture_preview",
+   "task": "post",
+   "kind": "fixture_preview",
+   "label": "Preview Fixture",
+   "started": "2026-12-09T15:31:06+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Preview Fixture",
+     "ok": true,
+     "t": "2026-12-09T15:31:06+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 339 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-09T15:31:06+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Preview FPL GW15\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-09T15:32:03+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hijau, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-09T15:32:19+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-09T15:32:19+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-09T15:33:33+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Preview FPL GW15",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo manajer FPL! Pekan ke-15 bakal seru banget karena banyak laga big match yang siap menguji strategi transfer kita. Mulai dari duel seru City vs Chelsea sampai ujian berat Arsenal lawan Bournemouth. Udah nentuin siapa yang bakal jadi kapten utama kalian akhir pekan ini? Coba tulis pilihan kalian di kolom komentar ya!\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #FantasyPremierLeague #GW15 #Premier",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261209_1531.jpg",
+   "facebook": "102254338861969_1188660116886577",
+   "instagram": "18378033862210160",
+   "dry_run": false,
+   "finished": "2026-12-09T15:33:35+07:00"
   }
  ],
  "news_used": [
@@ -3586,5 +3587,5 @@
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "merah"
+ "last_theme": "hijau"
 }
