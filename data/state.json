@@ -1,6 +1,6 @@
 {
- "post_count": 306,
- "cta_idx": 290,
+ "post_count": 307,
+ "cta_idx": 291,
  "log": [
   {
    "date": "20261007_2106",
@@ -2289,67 +2289,18 @@
    "facebook": "102254338861969_1188905030195419",
    "instagram": "18232800061329475",
    "dry_run": false
+  },
+  {
+   "date": "20261210_0631",
+   "kind": "mu_news",
+   "title": "Manuver Kontrak Dan Direktur Baru",
+   "facebook": "102254338861969_1189368736815715",
+   "instagram": "18163093861512244",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261206_1531_engagement_poll",
-   "task": "post",
-   "kind": "engagement_poll",
-   "label": "Polling Debat",
-   "started": "2026-12-06T15:31:04+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Polling Debat",
-     "ok": true,
-     "t": "2026-12-06T15:31:04+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 338 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-06T15:31:05+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Dilema Panas Lini Serang FPL\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-12-06T15:31:56+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-06T15:32:13+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-06T15:32:13+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-06T15:33:00+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Dilema Panas Lini Serang FPL",
-   "llm": "gemini-flash-latest",
-   "caption": "Pusing tujuh keliling nentuin lini depan pekan ini! Di satu sisi ada Dominic Calvert-Lewin yang harganya cuma £6.2m tapi formnya lagi gacor di angka 6.6, meski harus sowan ke markas Liverpool. Di sisi lain, si robot Erling Haaland (£15.7m) punya kepemilikan raksasa 76.9% jelang bentrok berat kontra Chelsea. Mau hemat dana buat upgrade sektor lain, atau tetap cari aman pasang Haaland biar gak boncos rank? Kalau tim lo, condong pilih siapa nih, Bro? Tulis di komentar!\n\n📩 Kerja sama / endorse? DM a",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261206_1531.jpg",
-   "facebook": "102254338861969_1185323417220247",
-   "instagram": "17962919115270208",
-   "dry_run": false,
-   "finished": "2026-12-06T15:33:02+07:00"
-  },
   {
    "id": "20261206_1901_mu_news",
    "task": "post",
@@ -3523,10 +3474,78 @@
    "instagram": "18232800061329475",
    "dry_run": false,
    "finished": "2026-12-09T20:33:02+07:00"
+  },
+  {
+   "id": "20261210_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-10T06:31:08+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-10T06:31:08+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 341 pemain, 10 laga, 8 berita (skysports.com)",
+     "ok": true,
+     "t": "2026-12-10T06:31:10+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Manuver Kontrak Dan Direktur Baru\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-12-10T06:31:48+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 4 slide isi: 3 berfoto, 1 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-10T06:32:32+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "6 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-10T06:32:50+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-10T06:32:50+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-10T06:34:00+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-10T06:34:08+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Manuver Kontrak Dan Direktur Baru",
+   "llm": "gemini-flash-latest",
+   "caption": "Bursa transfer Januari makin dekat, tapi pergerakan manajemen MU tampaknya punya dinamika tersendiri nih! Selain kabar posisi Direktur Sepak Bola baru yang diprediksi belum terisi saat jendela transfer musim dingin buka, ada rumor penting soal masa depan pilar tim. Setelah amankan Bruno Fernandes setahun lebih lama, klub kabarnya terbuka memperpanjang kontrak trio lini belakang: Harry Maguire, Lisandro Martinez, dan Luke Shaw. Menurut kalian, apakah perpanjangan kontrak buat ketiga bek ini keput",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 6,
+   "cover": "covers/20261210_0631.jpg",
+   "facebook": "102254338861969_1189368736815715",
+   "instagram": "18163093861512244",
+   "dry_run": false,
+   "finished": "2026-12-10T06:34:08+07:00"
   }
  ],
  "news_used": [
-  "Comm Cam - Liverpool thrash Manchester United",
   "'No-one's coming to save us' - but how can Man Utd save themselves?",
   "'Not the right time' - Fernandes pauses Man Utd contract talks",
   "What is the root cause of Man Utd’s poor defence?",
@@ -3585,11 +3604,12 @@
   "Man United have an unlikely hero as they avoid defeat against RB Leipzig",
   "Mourinho jokes Silva 'can give me his medal' if Man City are stripped of 2018 PL",
   "Mauricio Pochettino praises Manchester United player who has been 'amazing' for ",
-  "How Matthijs de Ligt’s surprising redemption arc reveals signs of hope under Mau"
+  "How Matthijs de Ligt’s surprising redemption arc reveals signs of hope under Mau",
+  "Papers: Man Utd not expecting director of football to be in place for January"
  ],
  "weights": {
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "merah"
+ "last_theme": "biru"
 }
