@@ -1,15 +1,7 @@
 {
- "post_count": 311,
- "cta_idx": 295,
+ "post_count": 312,
+ "cta_idx": 296,
  "log": [
-  {
-   "date": "20261007_2257",
-   "kind": "fixture_preview",
-   "title": "Preview FPL GW6 Nih Boss",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true
-  },
   {
    "date": "20261008_1207",
    "kind": "fpl_captain",
@@ -2321,79 +2313,18 @@
    "facebook": "102254338861969_1189953810090541",
    "instagram": "17924871840244209",
    "dry_run": false
+  },
+  {
+   "date": "20261211_0630",
+   "kind": "mu_news",
+   "title": "Buruan Direktur Baru",
+   "facebook": "102254338861969_1190431663376089",
+   "instagram": "18136022173763299",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261207_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-07T12:01:09+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-07T12:01:09+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 337 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-07T12:01:12+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Aksi Suporter Berlanjut\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-07T12:01:22+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-07T12:01:59+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-07T12:02:08+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-07T12:02:08+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-07T12:03:14+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-07T12:03:21+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Aksi Suporter Berlanjut",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Wah, suporter Setali Merah lagi pada panas nih, Reds! 😤 Aksi protes kemarin rupanya belum selesai dan diancam bakal berlanjut lagi pas laga kandang hari Selasa. Mereka dengan tegas melayangkan protes ke arah manajemen dan para petinggi klub gara-gara situasi yang bikin geregetan. Wah, bakal separah apa ya suasananya nanti? Coba tulis komentar kalian di bawah ya! 👇\n\n📰 Sumber: manchestereveningnews.co.uk, skysports.com\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/u",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261207_1201.jpg",
-   "facebook": "102254338861969_1186305417122047",
-   "instagram": "18132317671875607",
-   "dry_run": false,
-   "finished": "2026-12-07T12:03:21+07:00"
-  },
   {
    "id": "20261207_1531_engagement_poll",
    "task": "post",
@@ -3608,10 +3539,78 @@
    "instagram": "17924871840244209",
    "dry_run": false,
    "finished": "2026-12-10T20:32:40+07:00"
+  },
+  {
+   "id": "20261211_0630_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-11T06:30:59+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:30 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-11T06:30:59+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 340 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-11T06:31:01+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Buruan Direktur Baru\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-11T06:31:03+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 4 slide isi: 1 berfoto, 3 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-11T06:32:32+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "6 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-11T06:32:47+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-11T06:32:47+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-11T06:33:51+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-11T06:33:58+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Buruan Direktur Baru",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo, Reds! Manajemen MU tampaknya lagi gercep nih buat nyari pengganti Jason Wilcox di posisi direktur sepak bola. Dari beberapa nama yang beredar, Paul Mitchell dan Dougie Freedman sekarang jadi dua kandidat teratas yang paling dipertimbangkan. Menariknya, pelatih Mauricio Pochettino kabarnya ngejagoin Mitchell karena faktor kedekatan masa lalu mereka. Tapi, peluang Freedman buat nyingkirin saingannya juga masih terbuka lebar, lho! Kalau kalian sendiri, lebih setuju siapa yang nangkring di pos",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 6,
+   "cover": "covers/20261211_0630.jpg",
+   "facebook": "102254338861969_1190431663376089",
+   "instagram": "18136022173763299",
+   "dry_run": false,
+   "finished": "2026-12-11T06:33:58+07:00"
   }
  ],
  "news_used": [
-  "What is the root cause of Man Utd’s poor defence?",
   "Was Isak denied a goalscoring opportunity?",
   "Why was Yoro's red card overturned?",
   "Pochettino leads Man Utd fury at Yoro red card ruling",
@@ -3670,11 +3669,12 @@
   "How Matthijs de Ligt’s surprising redemption arc reveals signs of hope under Mau",
   "Papers: Man Utd not expecting director of football to be in place for January",
   "Man Utd hang on for stuttering draw against Leipzig",
-  "Man Utd sale: Wright says Avram Glazer ‘needs testing’ in a lab as protestors ur"
+  "Man Utd sale: Wright says Avram Glazer ‘needs testing’ in a lab as protestors ur",
+  "Man Utd choose two top targets to replace Wilcox amid ‘strong chance’ of Pochett"
  ],
  "weights": {
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "hitam_emas"
+ "last_theme": "merah"
 }
