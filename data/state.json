@@ -1,6 +1,6 @@
 {
- "post_count": 309,
- "cta_idx": 293,
+ "post_count": 310,
+ "cta_idx": 294,
  "log": [
   {
    "date": "20261007_2106",
@@ -2313,79 +2313,18 @@
    "facebook": "102254338861969_1189718260114096",
    "instagram": "18038124962854771",
    "dry_run": false
+  },
+  {
+   "date": "20261210_1901",
+   "kind": "mu_news",
+   "title": "Ian Wright Kritik Avram Glazer",
+   "facebook": "102254338861969_1189877786764810",
+   "instagram": "18138330971507328",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261207_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-07T06:31:06+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-07T06:31:06+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 337 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-07T06:31:08+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Mobil Baru Kai Rooney\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-07T06:32:12+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-07T06:33:44+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-07T06:34:02+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-07T06:34:02+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-07T06:35:05+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-07T06:35:11+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Mobil Baru Kai Rooney",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, anaknya legenda MU udah gede aja nih Red Devils! 🥹 Kai Rooney baru aja lulus ujian SIM dan langsung tancap gas pakai mobil Audi barunya senilai £46k. Momen bahagianya ini sempat bikin sang ayah, Wayne Rooney, nangis haru waktu dapet kabar pas lagi ikut acara televisi di hutan. Padahal dulu Wayne mulai nyetir mobil yang beda banget pas masih remaja di Everton. Keren juga ya, langkah awal yang bagus buat wonderkid akademi kita! Gimana menurut kalian, Reds? Coba komen di bawah ya!\n\n📰 Sumber:",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261207_0631.jpg",
-   "facebook": "102254338861969_1186064523812803",
-   "instagram": "18151840381568222",
-   "dry_run": false,
-   "finished": "2026-12-07T06:35:11+07:00"
-  },
   {
    "id": "20261207_1016_analyze",
    "task": "analyze",
@@ -3559,10 +3498,78 @@
    "instagram": "18038124962854771",
    "dry_run": false,
    "finished": "2026-12-10T15:33:22+07:00"
+  },
+  {
+   "id": "20261210_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-10T19:01:08+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-10T19:01:08+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 340 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-10T19:01:10+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Ian Wright Kritik Avram Glazer\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-10T19:01:47+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-10T19:03:49+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-10T19:04:06+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-10T19:04:06+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-10T19:04:55+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-10T19:05:01+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Ian Wright Kritik Avram Glazer",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Mentalitas suporter MU emang gak ada obat! 🇾🇪 Legenda sepak bola Ian Wright dengan tegas mendukung aksi protes fans buat melengserkan keluarga Glazer yang udah bikin klub nanggung utang lebih dari £1 miliar sejak 2005. Menurutnya, protes butuh aksi nyata biar para petinggi melek, bukan cuma nyanyi-nyanyi doang di stadion. Apalagi, rumor makin kenceng kalau ada konsorsium Saudi yang siap ngeboyong MU kalau harganya cocok. Gimana nih Pendekar FPL & Reds, setuju gak kalau aksi protes terus digaskeu",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261210_1901.jpg",
+   "facebook": "102254338861969_1189877786764810",
+   "instagram": "18138330971507328",
+   "dry_run": false,
+   "finished": "2026-12-10T19:05:01+07:00"
   }
  ],
  "news_used": [
-  "'Not the right time' - Fernandes pauses Man Utd contract talks",
   "What is the root cause of Man Utd’s poor defence?",
   "Was Isak denied a goalscoring opportunity?",
   "Why was Yoro's red card overturned?",
@@ -3621,11 +3628,12 @@
   "Mauricio Pochettino praises Manchester United player who has been 'amazing' for ",
   "How Matthijs de Ligt’s surprising redemption arc reveals signs of hope under Mau",
   "Papers: Man Utd not expecting director of football to be in place for January",
-  "Man Utd hang on for stuttering draw against Leipzig"
+  "Man Utd hang on for stuttering draw against Leipzig",
+  "Man Utd sale: Wright says Avram Glazer ‘needs testing’ in a lab as protestors ur"
  ],
  "weights": {
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "hitam_emas"
+ "last_theme": "merah"
 }
