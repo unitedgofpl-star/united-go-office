@@ -1,6 +1,6 @@
 {
- "post_count": 307,
- "cta_idx": 291,
+ "post_count": 308,
+ "cta_idx": 292,
  "log": [
   {
    "date": "20261007_2106",
@@ -2297,79 +2297,18 @@
    "facebook": "102254338861969_1189368736815715",
    "instagram": "18163093861512244",
    "dry_run": false
+  },
+  {
+   "date": "20261210_1201",
+   "kind": "mu_news",
+   "title": "Setan Merah Amankan Satu Poin",
+   "facebook": "102254338861969_1189581670127755",
+   "instagram": "17994413393871817",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261206_1901_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-06T19:01:13+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-06T19:01:13+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 337 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-12-06T19:01:14+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Komentar Avram Glazer\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-06T19:02:11+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-06T19:10:45+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-06T19:11:06+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-06T19:11:06+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-06T19:12:10+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-06T19:12:18+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Komentar Avram Glazer",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo Red Devils! Ada cerita baru nih dari petinggi klub kita. Avram Glazer akhirnya buka suara soal aksi protes suporter yang bikin jadwal tanding lawan Coventry kemarin jadi ngaret parah. Katanya sih paham sama kekecewaan fans, tapi tetep aja bikin geleng-geleng kepala. Gimana nih tanggapan kalian soal komentar petinggi klub kita yang satu ini? Coba tulis pendapat kalian di kolom komentar ya!\n\n📰 Sumber: feeds.bbci.co.uk, football365.com, independent.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai F",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261206_1901.jpg",
-   "facebook": "102254338861969_1185506647201924",
-   "instagram": "17956515435294691",
-   "dry_run": false,
-   "finished": "2026-12-06T19:12:18+07:00"
-  },
   {
    "id": "20261206_2031_price_watch",
    "task": "post",
@@ -3543,10 +3482,78 @@
    "instagram": "18163093861512244",
    "dry_run": false,
    "finished": "2026-12-10T06:34:08+07:00"
+  },
+  {
+   "id": "20261210_1201_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-10T12:01:06+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-10T12:01:06+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 341 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-12-10T12:01:08+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Setan Merah Amankan Satu Poin\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-10T12:01:10+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 2 slide isi: 0 berfoto, 2 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-10T12:02:32+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "4 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-10T12:02:56+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-10T12:02:56+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-10T12:03:42+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-10T12:03:47+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Setan Merah Amankan Satu Poin",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Wah, semalam deg-degan banget nggak sih Reds? Manchester United harus puas main imbang 1-1 lawan RB Leipzig di Old Trafford dalam lanjutan Liga Champions. Untung aja tim tamu banyak buang peluang, jadi kita nggak sampai kalah di kandang sendiri. Hasil yang lumayan bikin ketar-ketir ya. Menurut kalian, apa yang kurang dari permainan United semalam? Coba komen di bawah ya!\n\n📰 Sumber: feeds.bbci.co.uk, manchestereveningnews.co.uk\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https:/",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 4,
+   "cover": "covers/20261210_1201.jpg",
+   "facebook": "102254338861969_1189581670127755",
+   "instagram": "17994413393871817",
+   "dry_run": false,
+   "finished": "2026-12-10T12:03:47+07:00"
   }
  ],
  "news_used": [
-  "'No-one's coming to save us' - but how can Man Utd save themselves?",
   "'Not the right time' - Fernandes pauses Man Utd contract talks",
   "What is the root cause of Man Utd’s poor defence?",
   "Was Isak denied a goalscoring opportunity?",
@@ -3605,11 +3612,12 @@
   "Mourinho jokes Silva 'can give me his medal' if Man City are stripped of 2018 PL",
   "Mauricio Pochettino praises Manchester United player who has been 'amazing' for ",
   "How Matthijs de Ligt’s surprising redemption arc reveals signs of hope under Mau",
-  "Papers: Man Utd not expecting director of football to be in place for January"
+  "Papers: Man Utd not expecting director of football to be in place for January",
+  "Man Utd hang on for stuttering draw against Leipzig"
  ],
  "weights": {
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "biru"
+ "last_theme": "merah"
 }
