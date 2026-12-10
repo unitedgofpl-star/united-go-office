@@ -1,15 +1,7 @@
 {
- "post_count": 310,
- "cta_idx": 294,
+ "post_count": 311,
+ "cta_idx": 295,
  "log": [
-  {
-   "date": "20261007_2106",
-   "kind": "fixture_preview",
-   "title": "Jadwal & Tingkat Kesulitan",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true
-  },
   {
    "date": "20261007_2257",
    "kind": "fixture_preview",
@@ -2321,26 +2313,18 @@
    "facebook": "102254338861969_1189877786764810",
    "instagram": "18138330971507328",
    "dry_run": false
+  },
+  {
+   "date": "20261210_2031",
+   "kind": "fpl_differential",
+   "title": "Pemain Differential GW15",
+   "facebook": "102254338861969_1189953810090541",
+   "instagram": "17924871840244209",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261207_1016_analyze",
-   "task": "analyze",
-   "label": "Laporan mingguan",
-   "started": "2026-12-07T10:16:01+07:00",
-   "steps": [
-    {
-     "agent": "analyst",
-     "msg": "# Laporan Analyst United Go — 07 Dec 2026",
-     "ok": true,
-     "t": "2026-12-07T10:16:22+07:00"
-    }
-   ],
-   "error": null,
-   "finished": "2026-12-07T10:16:22+07:00"
-  },
   {
    "id": "20261207_1201_mu_news",
    "task": "post",
@@ -3567,6 +3551,63 @@
    "instagram": "18138330971507328",
    "dry_run": false,
    "finished": "2026-12-10T19:05:01+07:00"
+  },
+  {
+   "id": "20261210_2031_fpl_differential",
+   "task": "post",
+   "kind": "fpl_differential",
+   "label": "Differential FPL",
+   "started": "2026-12-10T20:31:00+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Differential FPL",
+     "ok": true,
+     "t": "2026-12-10T20:31:00+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 340 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-10T20:31:00+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Pemain Differential GW15\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-10T20:31:29+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-10T20:31:45+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-10T20:31:45+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-10T20:32:38+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Pemain Differential GW15",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Mau naik rank FPL tapi bosan pakai pemain mainstream? Deretan differential di bawah 10% kepemilikan ini bisa jadi senjata rahasia buat ngibrit di GW15! Dari McBurnie sampai Rudoni, semuanya punya potensi poin meski harganya bersahabat di kantong. Siapa nih yang bakal langsung diangkut ke skuad utama kalian pekan ini?\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #FantasyPremierLeague #FPLC",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261210_2031.jpg",
+   "facebook": "102254338861969_1189953810090541",
+   "instagram": "17924871840244209",
+   "dry_run": false,
+   "finished": "2026-12-10T20:32:40+07:00"
   }
  ],
  "news_used": [
@@ -3635,5 +3676,5 @@
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
