@@ -1,15 +1,7 @@
 {
- "post_count": 314,
+ "post_count": 315,
  "cta_idx": 298,
  "log": [
-  {
-   "date": "20261008_1920",
-   "kind": "fpl_captain",
-   "title": "Pilihan Kapten FPL GW6",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true
-  },
   {
    "date": "20261008_1924",
    "kind": "fpl_captain",
@@ -2321,67 +2313,18 @@
    "facebook": null,
    "instagram": null,
    "dry_run": true
+  },
+  {
+   "date": "20261211_1443",
+   "kind": "mu_news",
+   "title": "MU Berduka Kehilangan Eamonn Holmes",
+   "facebook": "102254338861969_1190749120011010",
+   "instagram": "18134955253842464",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261207_2031_price_watch",
-   "task": "post",
-   "kind": "price_watch",
-   "label": "Price Watch",
-   "started": "2026-12-07T20:31:07+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:31 WIB: Price Watch",
-     "ok": true,
-     "t": "2026-12-07T20:31:07+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 337 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-07T20:31:07+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Update Harga Pemain FPL Pekan Ini\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-07T20:31:27+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-07T20:31:38+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-07T20:31:38+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-07T20:32:37+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Update Harga Pemain FPL Pekan Ini",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo para manajer FPL! Mau tahu siapa saja pemain yang paling laris dibeli dan yang wajib segera dijual minggu ini? Harvey Barnes sama Florian Wirtz lagi panas-panasnya nih, sementara Nicolas Jackson harus rela dilepas banyak orang karena performanya lagi agak seret. Pastikan skuad kalian udah siap buat gempur poin pekan depan ya! Coba tumpahin di kolom komentar, siapa pemain yang bakal kalian angkut masuk skuad utama minggu ini?\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di ",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261207_2031.jpg",
-   "facebook": "102254338861969_1186698870416035",
-   "instagram": "18579528532074965",
-   "dry_run": false,
-   "finished": "2026-12-07T20:32:39+07:00"
-  },
   {
    "id": "20261208_0631_mu_news",
    "task": "post",
@@ -3627,6 +3570,50 @@
    "instagram": null,
    "dry_run": true,
    "finished": "2026-12-11T14:41:47+07:00"
+  },
+  {
+   "id": "20261211_1443_mu_news",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "title": "MU Berduka Kehilangan Eamonn Holmes",
+   "gw": 15,
+   "topic": "Manchester United Mendapat Lampu Hijau untuk Peningkatan Fasilitas Lapangan Latihan Carrington",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "headings": [
+    "Fans Sejati Telah Tiada",
+    "Sahabat Dekat Sir Alex",
+    "Jasa Besar Untuk Yayasan"
+   ],
+   "task": "post",
+   "started": "2026-12-11T14:43:04+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Draft disetujui: MU Berduka Kehilangan Eamonn Holmes",
+     "ok": true,
+     "t": "2026-12-11T14:43:04+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Draft terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-11T14:44:28+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-11T14:44:32+07:00"
+    }
+   ],
+   "error": null,
+   "caption": "Kabar duka dateng dari keluarga besar Setan Merah, Reds! 😢 Eamonn Holmes, presenter senior sekaligus fans sejati MU yang juga sobat karib Sir Alex Ferguson, harus berpulang di usia 67 tahun. Beliau punya banyak banget jasa buat yayasan klub kita tercinta. Mari kita kirimkan doa terbaik buat mendiang dan keluarganya. Rest in peace, Eamonn! 🕯️❤️\n\nKalian punya kenangan sama almarhum atau baru tahu beritanya nih, Reds? Coba cerita di kolom komentar ya!\n\n📰 Sumber: manchestereveningnews.co.uk\n\n💎 Mau t",
+   "facebook": "102254338861969_1190749120011010",
+   "instagram": "18134955253842464",
+   "dry_run": false,
+   "cover": "covers/20261211_1443.jpg",
+   "finished": "2026-12-11T14:44:32+07:00"
   }
  ],
  "news_used": [
