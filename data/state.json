@@ -1,20 +1,7 @@
 {
- "post_count": 318,
- "cta_idx": 300,
+ "post_count": 319,
+ "cta_idx": 301,
  "log": [
-  {
-   "date": "20261008_2341",
-   "kind": "fpl_captain",
-   "title": "Jagoan Kapten GW6!",
-   "facebook": "102254338861969_1127136026372320",
-   "instagram": "18109629110593535",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261008_2346",
    "kind": "fpl_captain",
@@ -2311,79 +2298,18 @@
    "facebook": "102254338861969_1191013816651207",
    "instagram": "17920663320516812",
    "dry_run": false
+  },
+  {
+   "date": "20261212_0440",
+   "kind": "mu_news",
+   "title": "Kabar Takeover MU",
+   "facebook": "102254338861969_1191421349943787",
+   "instagram": "18107844737368696",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261208_1901_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-08T19:01:10+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-08T19:01:10+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 336 pemain, 10 laga, 8 berita (independent.co.uk)",
-     "ok": true,
-     "t": "2026-12-08T19:01:11+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Wayne Rooney Ogah Bahas MU\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-08T19:01:17+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-08T19:02:26+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-08T19:02:44+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-08T19:02:44+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-08T19:04:04+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-08T19:04:12+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Wayne Rooney Ogah Bahas MU",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh,, si legenda Wayne Rooney malah ketahuan menghindar pas ditanya soal kondisi MU terkini setelah keluar dari acara TV! Kira-kira separah apa ya sampai Wazza aja milih buat no komen? Bikin penasaran banget emang situasi klub kesayangan kita belakangan ini. Kalau kalian di posisi Rooney, mau komen apa nih buat skuad kita sekarang? Coba tulis pendapat kalian di kolom komentar ya, Reds! 👇🔴\n\n📰 Sumber: football365.com, independent.co.uk, skysports.com\n\n👕 Jersey & merch bola original harga miring ",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261208_1901.jpg",
-   "facebook": "102254338861969_1187722546980334",
-   "instagram": "18118870613173954",
-   "dry_run": false,
-   "finished": "2026-12-08T19:04:12+07:00"
-  },
   {
    "id": "20261208_2031_fpl_differential",
    "task": "post",
@@ -3580,10 +3506,78 @@
    "instagram": "17920663320516812",
    "dry_run": false,
    "finished": "2026-12-11T20:33:30+07:00"
+  },
+  {
+   "id": "20261212_0440_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-12T04:40:08+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 04:40 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-12T04:40:08+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 337 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-12T04:40:09+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Kabar Takeover MU\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-12T04:41:06+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-12T04:41:58+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-12T04:42:16+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-12T04:42:16+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-12T04:43:38+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-12T04:43:44+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Kabar Takeover MU",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Wah, rumor takeover MU makin panas nih Reds! Di tengah situasi tim yang lagi di papan bawah dan ganti pelatih dari Michael Carrick ke Mauricio Pochettino, muncul kabar kalau konsorsium privat asal Saudi lagi ngincer buat ambil alih klub. Mereka bahkan punya ambisi gede biar Setan Merah balik lagi disegani pemain bintang dunia. Gimana nih menurut kalian, apakah ini jalan keluar buat MU? Coba komen di bawah ya!\n\n📰 Sumber: football365.com, independent.co.uk, manchestereveningnews.co.uk\n\n🔧 Optimasi ",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261212_0440.jpg",
+   "facebook": "102254338861969_1191421349943787",
+   "instagram": "18107844737368696",
+   "dry_run": false,
+   "finished": "2026-12-12T04:43:44+07:00"
   }
  ],
  "news_used": [
-  "Are Manchester United this season's Tottenham?",
   "'We need to start winning games' before any new contract talks",
   "What Manchester United players said to Senne Lammens in dressing room after mist",
   "Reaction to dreadful refereeing display vs Sporting tells Manchester United ever",
@@ -3642,11 +3636,12 @@
   "Man Utd choose two top targets to replace Wilcox amid ‘strong chance’ of Pochett",
   "Carrington school issues new statement after shutting over Manchester United fan",
   "Manchester United issues emotional tribute after Eamonn Holmes death at 67",
-  "Man Utd star wants shock move to Liverpool as INEOS refuse to block transfer – ‘"
+  "Man Utd star wants shock move to Liverpool as INEOS refuse to block transfer – ‘",
+  "Man Utd takeover: Saudi insiders outline plan as consortium look to ‘rapidly reb"
  ],
  "weights": {
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "hijau"
+ "last_theme": "biru"
 }
