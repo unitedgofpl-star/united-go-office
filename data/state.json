@@ -1,20 +1,7 @@
 {
- "post_count": 319,
- "cta_idx": 301,
+ "post_count": 320,
+ "cta_idx": 302,
  "log": [
-  {
-   "date": "20261008_2346",
-   "kind": "fpl_captain",
-   "title": "Kandidat Kapten Terkuat",
-   "facebook": "102254338861969_1127141449705111",
-   "instagram": "17957742141016093",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261009_0900",
    "kind": "fpl_differential",
@@ -2306,67 +2293,18 @@
    "facebook": "102254338861969_1191421349943787",
    "instagram": "18107844737368696",
    "dry_run": false
+  },
+  {
+   "date": "20261212_0631",
+   "kind": "mu_news",
+   "title": "Pochettino Incar Pemain Teruji EPL",
+   "facebook": "102254338861969_1191499063269349",
+   "instagram": "18137413066774115",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261208_2031_fpl_differential",
-   "task": "post",
-   "kind": "fpl_differential",
-   "label": "Differential FPL",
-   "started": "2026-12-08T20:31:11+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:31 WIB: Differential FPL",
-     "ok": true,
-     "t": "2026-12-08T20:31:11+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 336 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-08T20:31:11+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Pilihan Differential GW15\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-08T20:31:51+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-08T20:32:11+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-08T20:32:11+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-08T20:33:23+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Pilihan Differential GW15",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Buat kalian yang mau ngebut di klasemen FPL GW15, saatnya melirik pemain-pemain differential dengan kepemilikan di bawah 10 persen nih! Dari McBurnie sampai Alysson, semuanya punya catatan form yang lumayan oke buat bantu mendongkrak poin kalian pekan ini. Harganya juga ramah di kantong jadi gampang buat di-angkut ke skuad utama. Siapa nih yang bakal langsung kalian amankan jadi senjata rahasia di tim FPL kalian?\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unite",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261208_2031.jpg",
-   "facebook": "102254338861969_1187804226972166",
-   "instagram": "18639835777035400",
-   "dry_run": false,
-   "finished": "2026-12-08T20:33:25+07:00"
-  },
   {
    "id": "20261209_0543_mu_news",
    "task": "post",
@@ -3575,10 +3513,78 @@
    "instagram": "18107844737368696",
    "dry_run": false,
    "finished": "2026-12-12T04:43:44+07:00"
+  },
+  {
+   "id": "20261212_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-12T06:31:04+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-12T06:31:04+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 337 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-12T06:31:06+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Pochettino Incar Pemain Teruji EPL\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-12-12T06:31:53+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-12T06:32:10+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-12T06:32:39+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-12T06:32:39+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-12T06:33:27+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-12T06:33:32+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Pochettino Incar Pemain Teruji EPL",
+   "llm": "gemini-flash-latest",
+   "caption": "Gak ada waktu lagi buat adaptasi, bos Poch mau belanja yang pasti-pasti aja! 🥶🔴\n\nKondisi Setan Merah yang masih nyangkut di zona degradasi bikin Mauricio Pochettino gak mau ambil pusing di bursa transfer Januari nanti. Lewat obrolannya bareng TNT Sports, juru taktik anyar ini ngasih kode keras ke jajaran manajemen: datangkan pemain yang udah hafal mati sama kerasnya Premier League dan siap tempur sejak hari pertama. Mengingat bek tengah, bek kiri, dan striker jadi incaran utama, kira-kira siapa ",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261212_0631.jpg",
+   "facebook": "102254338861969_1191499063269349",
+   "instagram": "18137413066774115",
+   "dry_run": false,
+   "finished": "2026-12-12T06:33:32+07:00"
   }
  ],
  "news_used": [
-  "'We need to start winning games' before any new contract talks",
   "What Manchester United players said to Senne Lammens in dressing room after mist",
   "Reaction to dreadful refereeing display vs Sporting tells Manchester United ever",
   "Man Utd striker hunt gets ‘desperate’ boost after Victor Osimhen deal is REJECTE",
@@ -3637,11 +3643,12 @@
   "Carrington school issues new statement after shutting over Manchester United fan",
   "Manchester United issues emotional tribute after Eamonn Holmes death at 67",
   "Man Utd star wants shock move to Liverpool as INEOS refuse to block transfer – ‘",
-  "Man Utd takeover: Saudi insiders outline plan as consortium look to ‘rapidly reb"
+  "Man Utd takeover: Saudi insiders outline plan as consortium look to ‘rapidly reb",
+  "Man Utd: Mauricio Pochettino reveals his January transfer plan"
  ],
  "weights": {
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "biru"
+ "last_theme": "hitam_emas"
 }
