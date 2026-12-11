@@ -1,15 +1,7 @@
 {
- "post_count": 312,
- "cta_idx": 296,
+ "post_count": 313,
+ "cta_idx": 297,
  "log": [
-  {
-   "date": "20261008_1207",
-   "kind": "fpl_captain",
-   "title": "Jagoan FPL GW6",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true
-  },
   {
    "date": "20261008_1907",
    "kind": "fpl_captain",
@@ -2321,67 +2313,18 @@
    "facebook": "102254338861969_1190431663376089",
    "instagram": "18136022173763299",
    "dry_run": false
+  },
+  {
+   "date": "20261211_1201",
+   "kind": "mu_news",
+   "title": "Sekolah Dekat Carrington Buka Suara",
+   "facebook": "102254338861969_1190644766688112",
+   "instagram": "18153099235586972",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261207_1531_engagement_poll",
-   "task": "post",
-   "kind": "engagement_poll",
-   "label": "Polling Debat",
-   "started": "2026-12-07T15:31:08+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Polling Debat",
-     "ok": true,
-     "t": "2026-12-07T15:31:08+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 337 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-07T15:31:08+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"DEBAT PANAS FPL\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-07T15:32:12+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-07T15:32:32+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-07T15:32:32+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-07T15:33:38+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "DEBAT PANAS FPL",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, bikin bimbang banget nih buat anak FPL! Florian Wirtz lagi on fire bersama Liverpool dan main di kandang lawan Leeds. Tapi di sisi lain, Bruno Fernandes si kapten MU bakal sowan ke markas Crystal Palace yang secara diatas kertas jadi lumbung poin. Harganya emang beda jauh, tapi potensi poinnya sama-sama menggoda iman buat dijadiin kapten atau tumpuan lini tengah. Kalau kalian jadi pelatih, lebih mantap ngangkut maestro Liverpool atau ngelepas budget buat sang kapten Setan Merah? Coba tuli",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261207_1531.jpg",
-   "facebook": "102254338861969_1186453470440575",
-   "instagram": "18037676351854484",
-   "dry_run": false,
-   "finished": "2026-12-07T15:33:40+07:00"
-  },
   {
    "id": "20261207_1900_mu_news",
    "task": "post",
@@ -3608,10 +3551,78 @@
    "instagram": "18136022173763299",
    "dry_run": false,
    "finished": "2026-12-11T06:33:58+07:00"
+  },
+  {
+   "id": "20261211_1201_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-11T12:01:03+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-11T12:01:03+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 340 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-11T12:01:06+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Sekolah Dekat Carrington Buka Suara\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-11T12:02:03+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-11T12:06:31+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-11T12:06:41+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-11T12:06:41+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-11T12:07:45+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-11T12:07:58+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Sekolah Dekat Carrington Buka Suara",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo, Red Devils! Ada update nih dari sekitar tempat latihan Carrington. Sekolah yang sempat tutup akibat rumor demo akhirnya udah ngobrol langsung sama suporter dan pihak kepolisian biar kejadian kemarin nggak bikin panik lagi. Pihak sekolah pastinya tetap utamakan keselamatan murid, sementara suporter juga mastiin kalau aksi mereka nggak ada maksud buat ganggu pendidikan anak-anak. Gimana nih tanggapan kalian soal dinamika suporter kita belakangan ini, Reds? Coba tulis di kolom komentar ya!\n\n📰",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261211_1201.jpg",
+   "facebook": "102254338861969_1190644766688112",
+   "instagram": "18153099235586972",
+   "dry_run": false,
+   "finished": "2026-12-11T12:07:58+07:00"
   }
  ],
  "news_used": [
-  "Was Isak denied a goalscoring opportunity?",
   "Why was Yoro's red card overturned?",
   "Pochettino leads Man Utd fury at Yoro red card ruling",
   "Are Manchester United this season's Tottenham?",
@@ -3670,11 +3681,12 @@
   "Papers: Man Utd not expecting director of football to be in place for January",
   "Man Utd hang on for stuttering draw against Leipzig",
   "Man Utd sale: Wright says Avram Glazer ‘needs testing’ in a lab as protestors ur",
-  "Man Utd choose two top targets to replace Wilcox amid ‘strong chance’ of Pochett"
+  "Man Utd choose two top targets to replace Wilcox amid ‘strong chance’ of Pochett",
+  "Carrington school issues new statement after shutting over Manchester United fan"
  ],
  "weights": {
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "merah"
+ "last_theme": "biru"
 }
