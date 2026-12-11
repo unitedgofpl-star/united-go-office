@@ -1,15 +1,7 @@
 {
- "post_count": 315,
+ "post_count": 316,
  "cta_idx": 298,
  "log": [
-  {
-   "date": "20261008_1924",
-   "kind": "fpl_captain",
-   "title": "Opsi Kapten FPL GW6 Terpaten",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true
-  },
   {
    "date": "20261008_2147",
    "kind": "fpl_captain",
@@ -2321,79 +2313,18 @@
    "facebook": "102254338861969_1190749120011010",
    "instagram": "18134955253842464",
    "dry_run": false
+  },
+  {
+   "date": "20261211_1531",
+   "kind": "promo_tool",
+   "title": "Cek Skuad FPL Gratis",
+   "facebook": "102254338861969_1190784503340805",
+   "instagram": "17912243184599698",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261208_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-08T06:31:06+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-08T06:31:06+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 336 pemain, 10 laga, 8 berita (independent.co.uk)",
-     "ok": true,
-     "t": "2026-12-08T06:31:08+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Ujian Berat Di FA Cup!\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-08T06:31:13+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-08T06:33:04+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-08T06:33:15+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-08T06:33:15+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-08T06:34:28+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-08T06:34:33+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Ujian Berat Di FA Cup!",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Wah, bakal seru banget nih Red Devils! Manchester United langsung dapat ujian berat di babak ketiga FA Cup karena harus tandang ke markas Chelsea awal Januari nanti. Duel sesama tim Premier League ini pasti bakal menguras tenaga, tapi kita tentu berharap anak asuh Ruben Amorim bisa melaju jauh di ajang piala musim ini. Gimana nih prediksi kalian buat laga tandang ke Stamford Bridge nanti, bakal menang gampang atau deg-degan sampai akhir?\n\n📰 Sumber: football365.com, independent.co.uk, manchestere",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261208_0631.jpg",
-   "facebook": "102254338861969_1187186190367303",
-   "instagram": "18030093764923968",
-   "dry_run": false,
-   "finished": "2026-12-08T06:34:33+07:00"
-  },
   {
    "id": "20261208_1201_mu_news",
    "task": "post",
@@ -3614,6 +3545,63 @@
    "dry_run": false,
    "cover": "covers/20261211_1443.jpg",
    "finished": "2026-12-11T14:44:32+07:00"
+  },
+  {
+   "id": "20261211_1531_promo_tool",
+   "task": "post",
+   "kind": "promo_tool",
+   "label": "Promo FPL Squad Hack",
+   "started": "2026-12-11T15:31:10+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Promo FPL Squad Hack",
+     "ok": true,
+     "t": "2026-12-11T15:31:10+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 339 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-11T15:31:10+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Cek Skuad FPL Gratis\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-11T15:32:07+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-11T15:32:27+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-11T15:32:27+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-11T15:33:28+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Cek Skuad FPL Gratis",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Pusing tiap deadline FPL karena salah pilih kapten atau transfer? 😩 Santai, Reds! Kita punya rahasia baru buat bikin tim kalian makin gacor tanpa ribet. Lewat tool FPL Squad Hack, kalian bisa dapet rating skuad, rekomendasi transfer jitu, sampe panduan chip yang pas banget buat ngejar poin maksimal. Udah gitu fiturnya bilingual lagi, jadi makin gampang dipake! Langsung aja cek link di bio kita buat cobain gratis sekarang juga. Menurut kalian, siapa nih pemain MU yang wajib jadi kapten minggu ini",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261211_1531.jpg",
+   "facebook": "102254338861969_1190784503340805",
+   "instagram": "17912243184599698",
+   "dry_run": false,
+   "finished": "2026-12-11T15:33:31+07:00"
   }
  ],
  "news_used": [
@@ -3682,5 +3670,5 @@
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
