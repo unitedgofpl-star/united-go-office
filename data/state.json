@@ -1,20 +1,7 @@
 {
- "post_count": 317,
- "cta_idx": 299,
+ "post_count": 318,
+ "cta_idx": 300,
  "log": [
-  {
-   "date": "20261008_2325",
-   "kind": "fpl_captain",
-   "title": "Pilihan Kapten FPL GW6",
-   "facebook": "102254338861969_1127124643040125",
-   "instagram": "17972285928149337",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261008_2341",
    "kind": "fpl_captain",
@@ -2316,79 +2303,18 @@
    "facebook": "102254338861969_1190939536658635",
    "instagram": "18128689558945959",
    "dry_run": false
+  },
+  {
+   "date": "20261211_2031",
+   "kind": "fpl_captain",
+   "title": "Opsi Ban Kapten Gameweek 15",
+   "facebook": "102254338861969_1191013816651207",
+   "instagram": "17920663320516812",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261208_1531_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-08T15:31:10+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-08T15:31:10+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 336 pemain, 10 laga, 8 berita (football365.com)",
-     "ok": true,
-     "t": "2026-12-08T15:31:12+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Jadwal Padat Liga Champions\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-08T15:32:09+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-08T15:38:32+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-08T15:38:42+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-08T15:38:42+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-08T15:39:54+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-08T15:40:01+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Jadwal Padat Liga Champions",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo Red Devils! Matchday keenam Liga Champions udah di depan mata nih. Kali ini Setan Merah bakal main di Old Trafford buat menjamu RB Leipzig. Sayangnya, jadwal pertandingan kita barengan sama big match seru lainnya kayak Barcelona lawan Man City dan Aston Villa kontra PSG. Tapi fokus utama kita jelas tetep buat dukung total perjuangan tim di kandang sendiri biar bisa raih hasil maksimal sebelum libur Natal tiba. Kira-kira skor aman buat MU nanti berapa nih, Lur?\n\n📰 Sumber: football365.com, ma",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261208_1531.jpg",
-   "facebook": "102254338861969_1187562913662964",
-   "instagram": "17915354466310893",
-   "dry_run": false,
-   "finished": "2026-12-08T15:40:01+07:00"
-  },
   {
    "id": "20261208_1901_mu_news",
    "task": "post",
@@ -3597,6 +3523,63 @@
    "instagram": "18128689558945959",
    "dry_run": false,
    "finished": "2026-12-11T19:03:44+07:00"
+  },
+  {
+   "id": "20261211_2031_fpl_captain",
+   "task": "post",
+   "kind": "fpl_captain",
+   "label": "Kapten FPL",
+   "started": "2026-12-11T20:31:09+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Kapten FPL",
+     "ok": true,
+     "t": "2026-12-11T20:31:09+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 337 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-11T20:31:09+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Opsi Ban Kapten Gameweek 15\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-12-11T20:32:01+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hijau, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-11T20:32:26+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-11T20:32:26+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-11T20:33:28+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Opsi Ban Kapten Gameweek 15",
+   "llm": "gemini-flash-latest",
+   "caption": "Gameweek 15 udah di depan mata, tapi masih pada galau nentuin siapa yang pantes dikasih ban kapten? Harvey Barnes (£6.4m) lagi seksi banget berkat form 8.2 plus jadwal empuk lawan Ipswich. Di sisi lain, Calvert-Lewin (£6.3m) dan Erling Haaland (£15.8m) sama-sama hadapi lawan berat, masing-masing kontra Liverpool dan Chelsea. Mau main aman bareng jutaan manajer atau nekat pasang diferensial demi dongkrak rank mini-league? Jadi, siapa nih yang resmi kamu lingkarin ban kapten buat GW15, sob?\n\n📩 Ker",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261211_2031.jpg",
+   "facebook": "102254338861969_1191013816651207",
+   "instagram": "17920663320516812",
+   "dry_run": false,
+   "finished": "2026-12-11T20:33:30+07:00"
   }
  ],
  "news_used": [
@@ -3665,5 +3648,5 @@
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "biru"
+ "last_theme": "hijau"
 }
