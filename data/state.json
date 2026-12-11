@@ -1,20 +1,7 @@
 {
- "post_count": 316,
- "cta_idx": 298,
+ "post_count": 317,
+ "cta_idx": 299,
  "log": [
-  {
-   "date": "20261008_2147",
-   "kind": "fpl_captain",
-   "title": "Jagoan Kapten GW6!",
-   "facebook": "102254338861969_1127052199714036",
-   "instagram": "17956216596252003",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261008_2325",
    "kind": "fpl_captain",
@@ -2321,79 +2308,18 @@
    "facebook": "102254338861969_1190784503340805",
    "instagram": "17912243184599698",
    "dry_run": false
+  },
+  {
+   "date": "20261211_1901",
+   "kind": "mu_news",
+   "title": "Kabar Mengejutkan Martinez",
+   "facebook": "102254338861969_1190939536658635",
+   "instagram": "18128689558945959",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261208_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-08T12:01:07+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-08T12:01:07+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 336 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-08T12:01:10+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Mental Baja Cunha\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-08T12:01:20+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-08T12:02:07+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-08T12:02:19+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-08T12:02:19+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-08T12:03:14+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-08T12:03:22+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Mental Baja Cunha",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Mentalitas kayak gini nih yang kita butuhin di skuad MU! Di saat yang lain ngerasa tertekan, Matheus Cunha malah enjoy banget main pake jersey Merah. Dua golnya kemarin bener-bener jadi suntikan tenaga buat era baru Mauricio Pochettino. Menurut kalian, bakal konsisten gak nih performanya di laga-laga selanjutnya? Coba komen di bawah, Lur!\n\n📰 Sumber: football365.com, independent.co.uk, manchestereveningnews.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261208_1201.jpg",
-   "facebook": "102254338861969_1187414093677846",
-   "instagram": "18006882594034413",
-   "dry_run": false,
-   "finished": "2026-12-08T12:03:22+07:00"
-  },
   {
    "id": "20261208_1531_mu_news",
    "task": "post",
@@ -3602,10 +3528,78 @@
    "instagram": "17912243184599698",
    "dry_run": false,
    "finished": "2026-12-11T15:33:31+07:00"
+  },
+  {
+   "id": "20261211_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-11T19:01:05+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-11T19:01:05+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 340 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-11T19:01:06+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Kabar Mengejutkan Martinez\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-11T19:01:41+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-11T19:02:31+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-11T19:02:42+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-11T19:02:42+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-11T19:03:36+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-11T19:03:44+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Kabar Mengejutkan Martinez",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, gimana nih Reds? Beredar kabar kalau Lisandro Martinez disebut-sebut masuk radar Liverpool dan diminati klub luar negeri. Kontraknya sebenarnya mau diperpanjang klub biar gak lepas gratis, tapi rumor kepindahannya makin kencang aja. Kalau beneran cabut, kira-kira siapa nih pengganti yang pas buat lini belakang MU? Coba tulis pendapat kalian di kolom komentar ya!\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261211_1901.jpg",
+   "facebook": "102254338861969_1190939536658635",
+   "instagram": "18128689558945959",
+   "dry_run": false,
+   "finished": "2026-12-11T19:03:44+07:00"
   }
  ],
  "news_used": [
-  "Pochettino leads Man Utd fury at Yoro red card ruling",
   "Are Manchester United this season's Tottenham?",
   "'We need to start winning games' before any new contract talks",
   "What Manchester United players said to Senne Lammens in dressing room after mist",
@@ -3664,11 +3658,12 @@
   "Man Utd sale: Wright says Avram Glazer ‘needs testing’ in a lab as protestors ur",
   "Man Utd choose two top targets to replace Wilcox amid ‘strong chance’ of Pochett",
   "Carrington school issues new statement after shutting over Manchester United fan",
-  "Manchester United issues emotional tribute after Eamonn Holmes death at 67"
+  "Manchester United issues emotional tribute after Eamonn Holmes death at 67",
+  "Man Utd star wants shock move to Liverpool as INEOS refuse to block transfer – ‘"
  ],
  "weights": {
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "hitam_emas"
+ "last_theme": "biru"
 }
