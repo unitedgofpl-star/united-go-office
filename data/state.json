@@ -1,20 +1,7 @@
 {
- "post_count": 323,
- "cta_idx": 305,
+ "post_count": 324,
+ "cta_idx": 306,
  "log": [
-  {
-   "date": "20261009_1135",
-   "kind": "fpl_differential",
-   "title": "Differential GW6 Wajib Coba!",
-   "facebook": "102254338861969_1127543712998218",
-   "instagram": "18038005370846245",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261009_1207",
    "kind": "fpl_differential",
@@ -2286,67 +2273,18 @@
    "facebook": "102254338861969_1192037516548837",
    "instagram": "18059556077644834",
    "dry_run": false
+  },
+  {
+   "date": "20261212_1954",
+   "kind": "mu_news",
+   "title": "Poch Siap Bantu Cari Direktur Baru",
+   "facebook": "102254338861969_1192084066544182",
+   "instagram": "18125327062985809",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261209_1531_fixture_preview",
-   "task": "post",
-   "kind": "fixture_preview",
-   "label": "Preview Fixture",
-   "started": "2026-12-09T15:31:06+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Preview Fixture",
-     "ok": true,
-     "t": "2026-12-09T15:31:06+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 339 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-09T15:31:06+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Preview FPL GW15\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-09T15:32:03+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hijau, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-09T15:32:19+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-09T15:32:19+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-09T15:33:33+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Preview FPL GW15",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo manajer FPL! Pekan ke-15 bakal seru banget karena banyak laga big match yang siap menguji strategi transfer kita. Mulai dari duel seru City vs Chelsea sampai ujian berat Arsenal lawan Bournemouth. Udah nentuin siapa yang bakal jadi kapten utama kalian akhir pekan ini? Coba tulis pilihan kalian di kolom komentar ya!\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #FantasyPremierLeague #GW15 #Premier",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261209_1531.jpg",
-   "facebook": "102254338861969_1188660116886577",
-   "instagram": "18378033862210160",
-   "dry_run": false,
-   "finished": "2026-12-09T15:33:35+07:00"
-  },
   {
    "id": "20261209_1901_mu_news",
    "task": "post",
@@ -3555,10 +3493,78 @@
    "instagram": "18059556077644834",
    "dry_run": false,
    "finished": "2026-12-12T19:05:05+07:00"
+  },
+  {
+   "id": "20261212_1954_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-12T19:54:31+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:54 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-12T19:54:31+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 337 pemain, 10 laga, 8 berita (skysports.com)",
+     "ok": true,
+     "t": "2026-12-12T19:54:33+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Poch Siap Bantu Cari Direktur Baru\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-12T19:55:39+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-12T19:59:40+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-12T19:59:55+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-12T19:59:55+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-12T20:00:50+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-12T20:00:59+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Poch Siap Bantu Cari Direktur Baru",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Wah, totalitas banget nih 👨‍💼 Mauricio Pochettino ternyata nggak cuma fokus ngeracik strategi tim utama doang di Manchester United, Red Devils! Sang pelatih juga buka suara dan siap banget diajak rembukan buat nyari direktur olahraga baru pengganti Jason Wilcox. Dikabarkan, ada beberapa nama kuat kayak Paul Mitchell yang pernah kerja bareng dia sebelumnya sampai Dougie Freedman yang masuk radar incaran. Kalau menurut kalian, siapa nih sosok paling pas buat ngisi posisi penting di manajemen MU na",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261212_1954.jpg",
+   "facebook": "102254338861969_1192084066544182",
+   "instagram": "18125327062985809",
+   "dry_run": false,
+   "finished": "2026-12-12T20:00:59+07:00"
   }
  ],
  "news_used": [
-  "Man Utd striker hunt gets ‘desperate’ boost after Victor Osimhen deal is REJECTE",
   "Every Premier League club’s highest-paid player as Leeds reward Calvert-Lewin",
   "Man United team up with Liverpool to prepare lucrative legal claim against Man C",
   "Pochettino sack timeline revealed after Manchester United inexorable ‘dressing r",
@@ -3617,11 +3623,12 @@
   "Man Utd takeover: Saudi insiders outline plan as consortium look to ‘rapidly reb",
   "Man Utd: Mauricio Pochettino reveals his January transfer plan",
   "How Bruno Fernandes has impressed Mauricio Pochettino at Manchester United as on",
-  "Mauricio Pochettino reveals stance on Man United’s sporting director search"
+  "Mauricio Pochettino reveals stance on Man United’s sporting director search",
+  "Pochettino 'open to helping' with Man Utd director of football search"
  ],
  "weights": {
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "hitam_emas"
+ "last_theme": "merah"
 }
