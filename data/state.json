@@ -1,20 +1,7 @@
 {
- "post_count": 322,
- "cta_idx": 304,
+ "post_count": 323,
+ "cta_idx": 305,
  "log": [
-  {
-   "date": "20261009_1119",
-   "kind": "fpl_differential",
-   "title": "Differential GW6 Wajib Coba!",
-   "facebook": "102254338861969_1127534272999162",
-   "instagram": "18115715449821533",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261009_1135",
    "kind": "fpl_differential",
@@ -2291,79 +2278,18 @@
    "facebook": "102254338861969_1191873313231924",
    "instagram": "18144540292622164",
    "dry_run": false
+  },
+  {
+   "date": "20261212_1901",
+   "kind": "mu_news",
+   "title": "Mauricio Pochettino reveals stance on Man United",
+   "facebook": "102254338861969_1192037516548837",
+   "instagram": "18059556077644834",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261209_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-09T12:01:00+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-09T12:01:00+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 339 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-09T12:01:03+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Mason Mount Bikin Kagum\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-09T12:01:05+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-09T12:02:08+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-09T12:02:16+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-09T12:02:16+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-09T12:03:12+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-09T12:03:18+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Mason Mount Bikin Kagum",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo Reds! Ada kabar adem nih dari ruang ganti United. Performa Mason Mount belakangan ini sukses bikin Mauricio Pochettino kagum berat setelah tampil ciamik dalam dua laga terakhir. Gelandang seharga 55 juta poundsterling ini dinilai sangat profesional dan punya kemampuan versatile yang ngebantu banget pas tim lagi ngadepi situasi sulit. Gol kerennya ke gawang RB Leipzig kemarin jadi bukti kalau Mount mulai nyetel sama taktik tim. Gimana nih menurut kalian, apakah ini saatnya Mount jadi pilihan",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261209_1201.jpg",
-   "facebook": "102254338861969_1188515386901050",
-   "instagram": "17968068897236871",
-   "dry_run": false,
-   "finished": "2026-12-09T12:03:18+07:00"
-  },
   {
    "id": "20261209_1531_fixture_preview",
    "task": "post",
@@ -3560,10 +3486,78 @@
    "instagram": "18144540292622164",
    "dry_run": false,
    "finished": "2026-12-12T15:33:24+07:00"
+  },
+  {
+   "id": "20261212_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-12T19:01:14+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-12T19:01:14+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 337 pemain, 10 laga, 8 berita (independent.co.uk)",
+     "ok": true,
+     "t": "2026-12-12T19:01:15+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Mauricio Pochettino reveals stance on Man United\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-12-12T19:01:47+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-12T19:03:44+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-12T19:04:01+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-12T19:04:01+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-12T19:04:56+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-12T19:05:05+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Mauricio Pochettino reveals stance on Man United",
+   "llm": "gemini-flash-latest",
+   "caption": "Update dari Old Trafford, Reds! 🔴\n\nGimana pendapat kalian, Reds? 🔴\n\nKamu pilih siapa? Tulis di komentar 👇\n\n📰 Sumber: football365.com, independent.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #MUFCNews #OldTrafford",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261212_1901.jpg",
+   "facebook": "102254338861969_1192037516548837",
+   "instagram": "18059556077644834",
+   "dry_run": false,
+   "finished": "2026-12-12T19:05:05+07:00"
   }
  ],
  "news_used": [
-  "Reaction to dreadful refereeing display vs Sporting tells Manchester United ever",
   "Man Utd striker hunt gets ‘desperate’ boost after Victor Osimhen deal is REJECTE",
   "Every Premier League club’s highest-paid player as Leeds reward Calvert-Lewin",
   "Man United team up with Liverpool to prepare lucrative legal claim against Man C",
@@ -3622,11 +3616,12 @@
   "Man Utd star wants shock move to Liverpool as INEOS refuse to block transfer – ‘",
   "Man Utd takeover: Saudi insiders outline plan as consortium look to ‘rapidly reb",
   "Man Utd: Mauricio Pochettino reveals his January transfer plan",
-  "How Bruno Fernandes has impressed Mauricio Pochettino at Manchester United as on"
+  "How Bruno Fernandes has impressed Mauricio Pochettino at Manchester United as on",
+  "Mauricio Pochettino reveals stance on Man United’s sporting director search"
  ],
  "weights": {
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "biru"
+ "last_theme": "hitam_emas"
 }
