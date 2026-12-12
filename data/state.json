@@ -2275,12 +2275,12 @@
    "dry_run": false
   },
   {
-   "date": "20261212_1954",
-   "kind": "mu_news",
-   "title": "Poch Siap Bantu Cari Direktur Baru",
-   "facebook": "102254338861969_1192084066544182",
-   "instagram": "18125327062985809",
-   "dry_run": false
+   "date": "20261212_2001",
+   "kind": "fpl_differential",
+   "title": "Pemain Anti-Mainstream",
+   "facebook": null,
+   "instagram": null,
+   "dry_run": true
   }
  ],
  "replied": [],
@@ -3495,73 +3495,61 @@
    "finished": "2026-12-12T19:05:05+07:00"
   },
   {
-   "id": "20261212_1954_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-12T19:54:31+07:00",
+   "id": "20261212_2001_fpl_differential",
+   "task": "draft",
+   "kind": "fpl_differential",
+   "label": "Differential FPL",
+   "started": "2026-12-12T20:01:28+07:00",
    "steps": [
     {
      "agent": "manager",
-     "msg": "Shift 19:54 WIB: Kabar MU",
+     "msg": "Shift 20:01 WIB: Differential FPL",
      "ok": true,
-     "t": "2026-12-12T19:54:31+07:00"
+     "t": "2026-12-12T20:01:28+07:00"
     },
     {
      "agent": "scout",
-     "msg": "Data GW15: 337 pemain, 10 laga, 8 berita (skysports.com)",
+     "msg": "Data GW15: 337 pemain, 10 laga",
      "ok": true,
-     "t": "2026-12-12T19:54:33+07:00"
+     "t": "2026-12-12T20:01:29+07:00"
     },
     {
      "agent": "writer",
-     "msg": "Naskah \"Poch Siap Bantu Cari Direktur Baru\" (gemini-flash-lite-latest)",
+     "msg": "Naskah \"Pemain Anti-Mainstream\" (gemini-flash-latest)",
      "ok": true,
-     "t": "2026-12-12T19:55:39+07:00"
+     "t": "2026-12-12T20:01:59+07:00"
     },
     {
      "agent": "designer",
-     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
+     "msg": "6 slide dirender (tema biru, foto dari pemain)",
      "ok": true,
-     "t": "2026-12-12T19:59:40+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-12T19:59:55+07:00"
+     "t": "2026-12-12T20:02:08+07:00"
     },
     {
      "agent": "monetizer",
      "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
      "ok": true,
-     "t": "2026-12-12T19:59:55+07:00"
+     "t": "2026-12-12T20:02:08+07:00"
     },
     {
      "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
+     "msg": "Draft disimpan, menunggu persetujuan admin",
      "ok": true,
-     "t": "2026-12-12T20:00:50+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-12T20:00:59+07:00"
+     "t": "2026-12-12T20:02:08+07:00"
     }
    ],
    "error": null,
    "gw": 15,
-   "title": "Poch Siap Bantu Cari Direktur Baru",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Wah, totalitas banget nih 👨‍💼 Mauricio Pochettino ternyata nggak cuma fokus ngeracik strategi tim utama doang di Manchester United, Red Devils! Sang pelatih juga buka suara dan siap banget diajak rembukan buat nyari direktur olahraga baru pengganti Jason Wilcox. Dikabarkan, ada beberapa nama kuat kayak Paul Mitchell yang pernah kerja bareng dia sebelumnya sampai Dougie Freedman yang masuk radar incaran. Kalau menurut kalian, siapa nih sosok paling pas buat ngisi posisi penting di manajemen MU na",
+   "title": "Pemain Anti-Mainstream",
+   "llm": "gemini-flash-latest",
+   "caption": "Rank stagnan? Saatnya cari differential. Ini pilihan GW15 💎\n\n💎 McBurnie (HUL) — 3.6% owned, form 7.8\n💎 Rudoni (COV) — 4.9% owned, form 7.5\n💎 O.Dango (BRE) — 2.0% owned, form 7.2\n💎 Hill (BOU) — 9.1% owned, form 6.8\n\nSimpan postingan ini buat referensi sebelum deadline 📌\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #FPL #FantasyPremierLeague #GW15",
    "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261212_1954.jpg",
-   "facebook": "102254338861969_1192084066544182",
-   "instagram": "18125327062985809",
-   "dry_run": false,
-   "finished": "2026-12-12T20:00:59+07:00"
+   "slides": 6,
+   "cover": "covers/20261212_2001.jpg",
+   "facebook": null,
+   "instagram": null,
+   "dry_run": true,
+   "finished": "2026-12-12T20:02:11+07:00"
   }
  ],
  "news_used": [
@@ -3630,5 +3618,5 @@
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "merah"
+ "last_theme": "biru"
 }
