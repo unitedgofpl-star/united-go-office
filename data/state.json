@@ -1,20 +1,7 @@
 {
- "post_count": 321,
- "cta_idx": 303,
+ "post_count": 322,
+ "cta_idx": 304,
  "log": [
-  {
-   "date": "20261009_1110",
-   "kind": "fpl_differential",
-   "title": "4 Opsi Differential Mantap GW6",
-   "facebook": "102254338861969_1127529112999678",
-   "instagram": "18572140489074987",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261009_1119",
    "kind": "fpl_differential",
@@ -2296,79 +2283,18 @@
    "facebook": "102254338861969_1191721959913726",
    "instagram": "18110049164148120",
    "dry_run": false
+  },
+  {
+   "date": "20261212_1530",
+   "kind": "fixture_preview",
+   "title": "Preview FPL GW15",
+   "facebook": "102254338861969_1191873313231924",
+   "instagram": "18144540292622164",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261209_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-09T06:31:00+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-09T06:31:00+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 339 pemain, 10 laga, 8 berita (skysports.com)",
-     "ok": true,
-     "t": "2026-12-09T06:31:03+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Mourinho Tagih Medali City\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-09T06:31:07+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 2 slide isi: 2 berfoto, 0 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-09T06:33:20+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "4 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-09T06:33:27+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-09T06:33:27+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-09T06:34:22+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-09T06:34:28+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Mourinho Tagih Medali City",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Ada-ada aja nih, Reds! Jose Mourinho nemu bahan lelucon menarik soal situasi Manchester City dan gelar Premier League 2018. Katanya sih, Bernardo Silva tinggal kasih aja medalinya langsung ke dia kalau gelarnya beneran dicopot. Ada yang kangen gaya nge-troll Mourinho gak nih? Coba komen di bawah, setuju gak kalau situasinya beneran kejadian?\n\n📰 Sumber: independent.co.uk, skysports.com\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 4,
-   "cover": "covers/20261209_0631.jpg",
-   "facebook": "102254338861969_1188279923591263",
-   "instagram": "18509829022098376",
-   "dry_run": false,
-   "finished": "2026-12-09T06:34:28+07:00"
-  },
   {
    "id": "20261209_1201_mu_news",
    "task": "post",
@@ -3577,6 +3503,63 @@
    "instagram": "18110049164148120",
    "dry_run": false,
    "finished": "2026-12-12T12:03:37+07:00"
+  },
+  {
+   "id": "20261212_1530_fixture_preview",
+   "task": "post",
+   "kind": "fixture_preview",
+   "label": "Preview Fixture",
+   "started": "2026-12-12T15:30:58+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:30 WIB: Preview Fixture",
+     "ok": true,
+     "t": "2026-12-12T15:30:58+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW15: 337 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-12T15:30:58+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Preview FPL GW15\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-12T15:31:55+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-12T15:32:08+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-12T15:32:08+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-12T15:33:22+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 15,
+   "title": "Preview FPL GW15",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo manajer FPL! Pekan ke-15 bakal seru banget nih buat meracik skuad andalan kalian. Dari big match City vs Chelsea sampai ujian Arsenal, pastikan kapten tim udah dipilih dengan benar ya biar poin melesat hijau! Siapa nih pemain yang bakal kalian pasang sebagai kapten minggu ini?\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #FPL #FantasyPremierLeague #PremierLeague #GW15",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261212_1530.jpg",
+   "facebook": "102254338861969_1191873313231924",
+   "instagram": "18144540292622164",
+   "dry_run": false,
+   "finished": "2026-12-12T15:33:24+07:00"
   }
  ],
  "news_used": [
@@ -3645,5 +3628,5 @@
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "merah"
+ "last_theme": "biru"
 }
