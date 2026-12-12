@@ -1,20 +1,7 @@
 {
- "post_count": 325,
- "cta_idx": 307,
+ "post_count": 326,
+ "cta_idx": 308,
  "log": [
-  {
-   "date": "20261009_1613",
-   "kind": "mu_news",
-   "title": "Ujian Perdana Baleba di Old Trafford",
-   "facebook": "102254338861969_1127699782982611",
-   "instagram": "17973868878144926",
-   "dry_run": false,
-   "metrics": {
-    "likes": 20,
-    "comments": 0,
-    "score": 20
-   }
-  },
   {
    "date": "20261009_1905",
    "kind": "promo_tool",
@@ -2276,67 +2263,18 @@
    "facebook": "102254338861969_1192114743207781",
    "instagram": "18429682162159071",
    "dry_run": false
+  },
+  {
+   "date": "20261213_0631",
+   "kind": "mu_news",
+   "title": "Chelsea’s Emiliano Martinez a ‘charmless coward’",
+   "facebook": "102254338861969_1192570226495566",
+   "instagram": "18173553391488477",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261209_2031_price_watch",
-   "task": "post",
-   "kind": "price_watch",
-   "label": "Price Watch",
-   "started": "2026-12-09T20:31:13+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:31 WIB: Price Watch",
-     "ok": true,
-     "t": "2026-12-09T20:31:13+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 339 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-09T20:31:13+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Update Harga FPL\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-09T20:31:16+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-09T20:31:31+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-09T20:31:31+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-09T20:32:59+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Update Harga FPL",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, tim FPL kalian udah aman belum nih, Reds? Pergerakan harga pemain lagi gila banget seiring performa mereka di lapangan. Harvey Barnes sama Wirtz lagi laris manis diserbu para manajer karena formnya yang lagi on fire. Di sisi lain, Rogers sama Nicolas Jackson malah banyak yang lepas gara-gara penurunannya yang lumayan bikin nyesek. Coba absen dulu di kolom komentar, pemain incaran kalian udah pada dibungkus atau malah terpaksa dijual?\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabu",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261209_2031.jpg",
-   "facebook": "102254338861969_1188905030195419",
-   "instagram": "18232800061329475",
-   "dry_run": false,
-   "finished": "2026-12-09T20:33:02+07:00"
-  },
   {
    "id": "20261210_0631_mu_news",
    "task": "post",
@@ -3533,10 +3471,78 @@
    "instagram": "18429682162159071",
    "dry_run": false,
    "finished": "2026-12-12T20:33:31+07:00"
+  },
+  {
+   "id": "20261213_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-13T06:31:05+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-13T06:31:05+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 342 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-13T06:31:08+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Chelsea’s Emiliano Martinez a ‘charmless coward’\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-12-13T06:31:33+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-13T06:32:09+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-13T06:32:26+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-13T06:32:26+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-13T06:33:49+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-13T06:33:56+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 16,
+   "title": "Chelsea’s Emiliano Martinez a ‘charmless coward’",
+   "llm": "gemini-flash-latest",
+   "caption": "Kabar terbaru Setan Merah minggu ini 👹\n\nGimana pendapat kalian, Reds? 🔴\n\nKamu pilih siapa? Tulis di komentar 👇\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #MUFCNews #OldTrafford",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261213_0631.jpg",
+   "facebook": "102254338861969_1192570226495566",
+   "instagram": "18173553391488477",
+   "dry_run": false,
+   "finished": "2026-12-13T06:33:56+07:00"
   }
  ],
  "news_used": [
-  "Every Premier League club’s highest-paid player as Leeds reward Calvert-Lewin",
   "Man United team up with Liverpool to prepare lucrative legal claim against Man C",
   "Pochettino sack timeline revealed after Manchester United inexorable ‘dressing r",
   "Forgotten Man United star called up to first-team training by Mauricio Pochettin",
@@ -3595,11 +3601,12 @@
   "Man Utd: Mauricio Pochettino reveals his January transfer plan",
   "How Bruno Fernandes has impressed Mauricio Pochettino at Manchester United as on",
   "Mauricio Pochettino reveals stance on Man United’s sporting director search",
-  "Pochettino 'open to helping' with Man Utd director of football search"
+  "Pochettino 'open to helping' with Man Utd director of football search",
+  "Chelsea’s Emiliano Martinez a ‘charmless coward’ as Man Utd get lucky escape"
  ],
  "weights": {
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
