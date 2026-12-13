@@ -1,20 +1,7 @@
 {
- "post_count": 326,
- "cta_idx": 308,
+ "post_count": 327,
+ "cta_idx": 309,
  "log": [
-  {
-   "date": "20261009_1905",
-   "kind": "promo_tool",
-   "title": "Cek Skuad FPL Gratisan!",
-   "facebook": "102254338861969_1127816799637576",
-   "instagram": "17876626248572635",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261009_1933",
    "kind": "mu_news",
@@ -2271,79 +2258,18 @@
    "facebook": "102254338861969_1192570226495566",
    "instagram": "18173553391488477",
    "dry_run": false
+  },
+  {
+   "date": "20261213_1201",
+   "kind": "mu_news",
+   "title": "PR Besar Pochettino",
+   "facebook": "102254338861969_1192810599804862",
+   "instagram": "18117758234140380",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261210_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-10T06:31:08+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-10T06:31:08+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 341 pemain, 10 laga, 8 berita (skysports.com)",
-     "ok": true,
-     "t": "2026-12-10T06:31:10+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Manuver Kontrak Dan Direktur Baru\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-12-10T06:31:48+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 4 slide isi: 3 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-10T06:32:32+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-10T06:32:50+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-10T06:32:50+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-10T06:34:00+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-10T06:34:08+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Manuver Kontrak Dan Direktur Baru",
-   "llm": "gemini-flash-latest",
-   "caption": "Bursa transfer Januari makin dekat, tapi pergerakan manajemen MU tampaknya punya dinamika tersendiri nih! Selain kabar posisi Direktur Sepak Bola baru yang diprediksi belum terisi saat jendela transfer musim dingin buka, ada rumor penting soal masa depan pilar tim. Setelah amankan Bruno Fernandes setahun lebih lama, klub kabarnya terbuka memperpanjang kontrak trio lini belakang: Harry Maguire, Lisandro Martinez, dan Luke Shaw. Menurut kalian, apakah perpanjangan kontrak buat ketiga bek ini keput",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 6,
-   "cover": "covers/20261210_0631.jpg",
-   "facebook": "102254338861969_1189368736815715",
-   "instagram": "18163093861512244",
-   "dry_run": false,
-   "finished": "2026-12-10T06:34:08+07:00"
-  },
   {
    "id": "20261210_1201_mu_news",
    "task": "post",
@@ -3540,10 +3466,78 @@
    "instagram": "18173553391488477",
    "dry_run": false,
    "finished": "2026-12-13T06:33:56+07:00"
+  },
+  {
+   "id": "20261213_1201_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-13T12:01:01+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-13T12:01:01+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 342 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-13T12:01:03+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"PR Besar Pochettino\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-13T12:01:06+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-13T12:02:15+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-13T12:02:24+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-13T12:02:24+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-13T12:03:21+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-13T12:03:28+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 16,
+   "title": "PR Besar Pochettino",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo Red Devils! Akhir pekan ini Manchester United bakal tandang ke markas Crystal Palace buat nyari kemenangan lagi di Liga Inggris. Situasi tim lagi lumayan diuji karena masalah cedera pemain yang belum beres, termasuk absennya Lisandro Martinez. Tapi, pelatih Mauricio Pochettino tetap mutar otak buat meracik skuad terbaik demi curi poin penuh di kandang lawan. Menurut kalian, siapa nih pemain yang bakal jadi penentu kemenangan kita nanti? Coba tulis prediksi skor kalian di kolom komentar ya!\n",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261213_1201.jpg",
+   "facebook": "102254338861969_1192810599804862",
+   "instagram": "18117758234140380",
+   "dry_run": false,
+   "finished": "2026-12-13T12:03:28+07:00"
   }
  ],
  "news_used": [
-  "Man United team up with Liverpool to prepare lucrative legal claim against Man C",
   "Pochettino sack timeline revealed after Manchester United inexorable ‘dressing r",
   "Forgotten Man United star called up to first-team training by Mauricio Pochettin",
   "Manchester United line-up vs Brentford predicted as Bruno Fernandes call made an",
@@ -3602,11 +3596,12 @@
   "How Bruno Fernandes has impressed Mauricio Pochettino at Manchester United as on",
   "Mauricio Pochettino reveals stance on Man United’s sporting director search",
   "Pochettino 'open to helping' with Man Utd director of football search",
-  "Chelsea’s Emiliano Martinez a ‘charmless coward’ as Man Utd get lucky escape"
+  "Chelsea’s Emiliano Martinez a ‘charmless coward’ as Man Utd get lucky escape",
+  "How Manchester United should line up vs Crystal Palace in Premier League fixture"
  ],
  "weights": {
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "hitam_emas"
+ "last_theme": "biru"
 }
