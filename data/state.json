@@ -1,15 +1,7 @@
 {
- "post_count": 328,
- "cta_idx": 310,
+ "post_count": 329,
+ "cta_idx": 311,
  "log": [
-  {
-   "date": "20261009_2059",
-   "kind": "mu_news",
-   "title": "JJ Gabriel Terancam Cabut Murah!",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true
-  },
   {
    "date": "20261009_2132",
    "kind": "mu_news",
@@ -2261,67 +2253,18 @@
    "facebook": "102254338861969_1192961523123103",
    "instagram": "18121454155816337",
    "dry_run": false
+  },
+  {
+   "date": "20261213_1900",
+   "kind": "mu_news",
+   "title": "Man Utd told chances of signing Victor Osimhen a",
+   "facebook": "102254338861969_1193126196439969",
+   "instagram": "18135951268770072",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261210_1531_engagement_poll",
-   "task": "post",
-   "kind": "engagement_poll",
-   "label": "Polling Debat",
-   "started": "2026-12-10T15:31:09+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Polling Debat",
-     "ok": true,
-     "t": "2026-12-10T15:31:09+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 340 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-10T15:31:09+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Debat Kapten FPL GW Ini\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-10T15:31:45+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "4 slide dirender (tema hitam_emas, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-10T15:32:02+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-10T15:32:02+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-10T15:33:20+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Debat Kapten FPL GW Ini",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, bikin pusing kepala nih mau ditaruh ban kapten di lengan siapa! Di satu sisi ada Harvey Barnes yang lagi gacor-gacornya, harganya murah, dan lawan Ipswich Town yang relatif enteng. Di sisi lain, megang Erling Haaland itu wajib walau harganya selangit dan lawannya Chelsea yang alot. Kalau kalian tim ngejar differentials pakai Barnes atau tetap setia pasang ban kapten ke Haaland nih? Coba tulis alasan jagoan kalian di kolom komentar ya bro!\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Ha",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 4,
-   "cover": "covers/20261210_1531.jpg",
-   "facebook": "102254338861969_1189718260114096",
-   "instagram": "18038124962854771",
-   "dry_run": false,
-   "finished": "2026-12-10T15:33:22+07:00"
-  },
   {
    "id": "20261210_1901_mu_news",
    "task": "post",
@@ -3518,10 +3461,78 @@
    "instagram": "18121454155816337",
    "dry_run": false,
    "finished": "2026-12-13T15:33:10+07:00"
+  },
+  {
+   "id": "20261213_1900_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-13T19:00:55+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:00 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-13T19:00:55+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 342 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-13T19:00:56+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Man Utd told chances of signing Victor Osimhen a\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-12-13T19:01:37+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-13T19:03:46+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-13T19:04:00+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-13T19:04:00+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-13T19:05:11+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-13T19:05:18+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 16,
+   "title": "Man Utd told chances of signing Victor Osimhen a",
+   "llm": "gemini-flash-latest",
+   "caption": "Update dari Old Trafford, Reds! 🔴\n\nGimana pendapat kalian, Reds? 🔴\n\nSetuju atau ada pilihan lain? Komen di bawah! 💬\n\n📰 Sumber: football365.com, independent.co.uk, skysports.com\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #MUFCNews #OldTrafford",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261213_1900.jpg",
+   "facebook": "102254338861969_1193126196439969",
+   "instagram": "18135951268770072",
+   "dry_run": false,
+   "finished": "2026-12-13T19:05:18+07:00"
   }
  ],
  "news_used": [
-  "Pochettino sack timeline revealed after Manchester United inexorable ‘dressing r",
   "Forgotten Man United star called up to first-team training by Mauricio Pochettin",
   "Manchester United line-up vs Brentford predicted as Bruno Fernandes call made an",
   "Man United latest: Last-minute Bruno Fernandes decision ahead of Brentford clash",
@@ -3580,11 +3591,12 @@
   "Mauricio Pochettino reveals stance on Man United’s sporting director search",
   "Pochettino 'open to helping' with Man Utd director of football search",
   "Chelsea’s Emiliano Martinez a ‘charmless coward’ as Man Utd get lucky escape",
-  "How Manchester United should line up vs Crystal Palace in Premier League fixture"
+  "How Manchester United should line up vs Crystal Palace in Premier League fixture",
+  "Man Utd told chances of signing Victor Osimhen amid claims he ‘wants’ transfer –"
  ],
  "weights": {
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "hitam_emas"
+ "last_theme": "biru"
 }
