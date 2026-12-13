@@ -1,20 +1,7 @@
 {
- "post_count": 327,
- "cta_idx": 309,
+ "post_count": 328,
+ "cta_idx": 310,
  "log": [
-  {
-   "date": "20261009_1933",
-   "kind": "mu_news",
-   "title": "Baleba Penyelamat Lini Tengah MU?",
-   "facebook": "102254338861969_1127837369635519",
-   "instagram": "18151052059558525",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261009_2059",
    "kind": "mu_news",
@@ -2266,79 +2253,18 @@
    "facebook": "102254338861969_1192810599804862",
    "instagram": "18117758234140380",
    "dry_run": false
+  },
+  {
+   "date": "20261213_1531",
+   "kind": "engagement_poll",
+   "title": "WIRTZ VS HAALAND",
+   "facebook": "102254338861969_1192961523123103",
+   "instagram": "18121454155816337",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261210_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-10T12:01:06+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-10T12:01:06+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 341 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-12-10T12:01:08+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Setan Merah Amankan Satu Poin\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-10T12:01:10+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 2 slide isi: 0 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-10T12:02:32+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "4 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-10T12:02:56+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-10T12:02:56+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-10T12:03:42+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-10T12:03:47+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Setan Merah Amankan Satu Poin",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Wah, semalam deg-degan banget nggak sih Reds? Manchester United harus puas main imbang 1-1 lawan RB Leipzig di Old Trafford dalam lanjutan Liga Champions. Untung aja tim tamu banyak buang peluang, jadi kita nggak sampai kalah di kandang sendiri. Hasil yang lumayan bikin ketar-ketir ya. Menurut kalian, apa yang kurang dari permainan United semalam? Coba komen di bawah ya!\n\n📰 Sumber: feeds.bbci.co.uk, manchestereveningnews.co.uk\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https:/",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 4,
-   "cover": "covers/20261210_1201.jpg",
-   "facebook": "102254338861969_1189581670127755",
-   "instagram": "17994413393871817",
-   "dry_run": false,
-   "finished": "2026-12-10T12:03:47+07:00"
-  },
   {
    "id": "20261210_1531_engagement_poll",
    "task": "post",
@@ -3535,6 +3461,63 @@
    "instagram": "18117758234140380",
    "dry_run": false,
    "finished": "2026-12-13T12:03:28+07:00"
+  },
+  {
+   "id": "20261213_1531_engagement_poll",
+   "task": "post",
+   "kind": "engagement_poll",
+   "label": "Polling Debat",
+   "started": "2026-12-13T15:31:01+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Polling Debat",
+     "ok": true,
+     "t": "2026-12-13T15:31:01+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 342 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-13T15:31:01+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"WIRTZ VS HAALAND\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-13T15:31:59+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-13T15:32:14+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-13T15:32:14+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-13T15:33:08+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 16,
+   "title": "WIRTZ VS HAALAND",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Pusing ya mikirin ban kapten FPL pekan ini? 🤯 Di satu sisi ada Erling Haaland yang harganya bikin kantong jebol tapi ownership-nya udah 77.6% dan ketemu lawan enteng, Hull City di kandang. Tapi di sisi lain, ada Florian Wirtz dengan form 7.2 yang harganya lebih ramah di angka £8.0m, meski harus ngegas lawan Tottenham Hotspur.\n\nKalau kamu di posisi inang, mending aman pilih robot gol atau ambil resiko beda sendiri pakai gelandang Liverpool nih? Coba tumpahin pilihan kalian di kolom komentar ya, L",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261213_1531.jpg",
+   "facebook": "102254338861969_1192961523123103",
+   "instagram": "18121454155816337",
+   "dry_run": false,
+   "finished": "2026-12-13T15:33:10+07:00"
   }
  ],
  "news_used": [
@@ -3603,5 +3586,5 @@
   "mu_news": 2.92,
   "price_watch": 0.0
  },
- "last_theme": "biru"
+ "last_theme": "hitam_emas"
 }
