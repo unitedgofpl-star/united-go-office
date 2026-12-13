@@ -80,6 +80,26 @@ def _fixture_map(snap: dict) -> dict:
     return m
 
 
+# ---------- pemeriksaan bahasa: naskah WAJIB bahasa Indonesia ----------
+_ID_WORDS = set("yang dan di ke dari untuk ini itu dengan akan sudah tidak pada ada bisa oleh juga saat karena tapi "
+                "namun atau bahwa mereka kami kita dia para lebih sangat masih lagi kembali baru gaya jadi".split())
+_EN_WORDS = set("the and of to is was were are with for on has have had after will would could from as at by its their "
+                "his her who says said told reveals this that what how why not be been about over into new".split())
+
+
+def indonesian(*texts: str) -> bool:
+    """Heuristik: teks dianggap bahasa Indonesia kecuali kata Inggris jelas lebih banyak."""
+    words = re.findall(r"[a-zA-Z]+", " ".join(t for t in texts if t).lower())
+    en = sum(w in _EN_WORDS for w in words)
+    idn = sum(w in _ID_WORDS for w in words)
+    return not (en >= 2 and en > idn)
+
+
+def _naskah_texts(out: dict) -> list[str]:
+    return [out.get("title", ""), out.get("headline", ""), out.get("subline", ""), out.get("caption", "")] + [
+        f"{sl.get('heading', '')} {sl.get('body', '')}" for sl in out.get("slides", []) if isinstance(sl, dict)]
+
+
 class Writer:
     def __init__(self, cfg: dict):
         self.cfg = cfg
@@ -101,6 +121,16 @@ class Writer:
             ' "hashtags": ["#..."]}\nSlides 3 sampai 5 buah.'
         )
         out = llm.ask_json(prompt, self.system, fallback)
+        if out is fallback or not indonesian(*_naskah_texts(out)):
+            print("[writer] naskah bukan bahasa Indonesia → minta ulang dalam bahasa Indonesia")
+            retry = llm.ask_json(prompt + "\nPENTING: SELURUH teks (judul, subline, headline, slide, caption) WAJIB dalam "
+                                 "BAHASA INDONESIA. Nama orang dan klub boleh ejaan Inggris, tapi kalimatnya harus Indonesia. "
+                                 "Jangan menyalin judul berbahasa Inggris dari bahan.", self.system, fallback)
+            if retry is not fallback and indonesian(*_naskah_texts(retry)):
+                out = retry
+            else:
+                print("[writer] naskah tetap tidak berbahasa Indonesia → ditandai gagal bahasa")
+                return {**fallback, "_gagal_bahasa": True}
         for k in ("title", "kicker", "caption", "slides"):
             if not out.get(k):
                 out[k] = fallback[k]
@@ -223,6 +253,10 @@ class Writer:
         if topic and kind != "mu_news":
             brief += f"\nArahan khusus dari admin: {topic}"
         post = self._llm_post(brief, fb)
+        if kind == "mu_news" and post.get("_gagal_bahasa"):
+            # berita MU yang tidak bisa ditulis dalam bahasa Indonesia tidak boleh tayang → ganti konten polling
+            print("[writer] berita MU gagal bahasa Indonesia → diganti 'engagement_poll'")
+            return self.write("engagement_poll", snap, picks, [], None)
         if kind == "mu_news" and llm.LAST == "cadangan":
             # berita asing tanpa AI tidak layak tayang (bahasa & hak cipta) → ganti konten polling
             print("[writer] AI tidak tersedia untuk berita MU → diganti 'engagement_poll'")
