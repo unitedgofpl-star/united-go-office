@@ -34,7 +34,8 @@
   "Wilcox sack to hand Man Utd duo ‘bigger role’ in January as two INEOS ‘concerns’",
   "Eric Cantona's return to Manchester was a lesson on why he was a cultural phenom",
   "Man United news LIVE: Mauricio Pochettino singles out one player as Bruno Fernan",
-  "Nico Paz reveals his delight as he's given Man United transfer advice"
+  "Nico Paz reveals his delight as he's given Man United transfer advice",
+  "'Need new faces!' - How crucial will January window be for Man Utd?"
  ],
  "log": [
   {
@@ -282,16 +283,22 @@
    "instagram": null,
    "facebook": "https://www.facebook.com/reel/3040351539653249",
    "dry_run": false
+  },
+  {
+   "date": "20261213_1731",
+   "judul": "Bursa Transfer Januari Penyelamat MU?",
+   "detik": 34,
+   "instagram": "https://www.instagram.com/reel/Dg4rwzJT-GH/",
+   "facebook": "https://www.facebook.com/reel/2415337422375832",
+   "dry_run": false
   }
  ],
  "gaya_terakhir": [
   "breaking",
-  "breaking",
   "debat",
   "laga",
-  "transfer"
+  "transfer",
+  "debat"
  ],
- "kartu_terakhir": [
-  "pemain"
- ]
+ "kartu_terakhir": []
 }
