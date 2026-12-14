@@ -1948,7 +1948,12 @@
    "title": "DEBAT PANAS FPL",
    "facebook": "102254338861969_1186453470440575",
    "instagram": "18037676351854484",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261207_1900",
@@ -1956,7 +1961,12 @@
    "title": "Debat Panas FPL",
    "facebook": "102254338861969_1186618890424033",
    "instagram": "18099062027666469",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261207_2031",
@@ -1964,7 +1974,12 @@
    "title": "Update Harga Pemain FPL Pekan Ini",
    "facebook": "102254338861969_1186698870416035",
    "instagram": "18579528532074965",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261208_0631",
@@ -1972,7 +1987,12 @@
    "title": "Ujian Berat Di FA Cup!",
    "facebook": "102254338861969_1187186190367303",
    "instagram": "18030093764923968",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261208_1201",
@@ -1980,7 +2000,12 @@
    "title": "Mental Baja Cunha",
    "facebook": "102254338861969_1187414093677846",
    "instagram": "18006882594034413",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 5,
+    "comments": 0,
+    "score": 5
+   }
   },
   {
    "date": "20261208_1531",
@@ -1988,7 +2013,12 @@
    "title": "Jadwal Padat Liga Champions",
    "facebook": "102254338861969_1187562913662964",
    "instagram": "17915354466310893",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261208_1901",
@@ -1996,7 +2026,12 @@
    "title": "Wayne Rooney Ogah Bahas MU",
    "facebook": "102254338861969_1187722546980334",
    "instagram": "18118870613173954",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261208_2031",
@@ -2004,7 +2039,12 @@
    "title": "Pilihan Differential GW15",
    "facebook": "102254338861969_1187804226972166",
    "instagram": "18639835777035400",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261209_0543",
@@ -2012,7 +2052,12 @@
    "title": "Imbang Kontra Leipzig",
    "facebook": "102254338861969_1188246143594641",
    "instagram": "17909751768354198",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261209_0631",
@@ -2020,7 +2065,12 @@
    "title": "Mourinho Tagih Medali City",
    "facebook": "102254338861969_1188279923591263",
    "instagram": "18509829022098376",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261209_1201",
@@ -2028,7 +2078,12 @@
    "title": "Mason Mount Bikin Kagum",
    "facebook": "102254338861969_1188515386901050",
    "instagram": "17968068897236871",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 2,
+    "comments": 0,
+    "score": 2
+   }
   },
   {
    "date": "20261209_1531",
@@ -2036,7 +2091,12 @@
    "title": "Preview FPL GW15",
    "facebook": "102254338861969_1188660116886577",
    "instagram": "18378033862210160",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261209_1901",
@@ -2044,7 +2104,12 @@
    "title": "Perlahan Mulai Nyetel",
    "facebook": "102254338861969_1188824306870158",
    "instagram": "18020838455979592",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 5,
+    "comments": 0,
+    "score": 5
+   }
   },
   {
    "date": "20261209_2031",
@@ -2052,7 +2117,12 @@
    "title": "Update Harga FPL",
    "facebook": "102254338861969_1188905030195419",
    "instagram": "18232800061329475",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261210_0631",
@@ -2060,7 +2130,12 @@
    "title": "Manuver Kontrak Dan Direktur Baru",
    "facebook": "102254338861969_1189368736815715",
    "instagram": "18163093861512244",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261210_1201",
@@ -2068,7 +2143,12 @@
    "title": "Setan Merah Amankan Satu Poin",
    "facebook": "102254338861969_1189581670127755",
    "instagram": "17994413393871817",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261210_1531",
@@ -2076,7 +2156,12 @@
    "title": "Debat Kapten FPL GW Ini",
    "facebook": "102254338861969_1189718260114096",
    "instagram": "18038124962854771",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261210_1901",
@@ -2084,7 +2169,12 @@
    "title": "Ian Wright Kritik Avram Glazer",
    "facebook": "102254338861969_1189877786764810",
    "instagram": "18138330971507328",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261210_2031",
@@ -2092,7 +2182,12 @@
    "title": "Pemain Differential GW15",
    "facebook": "102254338861969_1189953810090541",
    "instagram": "17924871840244209",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261211_0630",
@@ -2100,7 +2195,12 @@
    "title": "Buruan Direktur Baru",
    "facebook": "102254338861969_1190431663376089",
    "instagram": "18136022173763299",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 9,
+    "comments": 2,
+    "score": 15
+   }
   },
   {
    "date": "20261211_1201",
@@ -2108,7 +2208,12 @@
    "title": "Sekolah Dekat Carrington Buka Suara",
    "facebook": "102254338861969_1190644766688112",
    "instagram": "18153099235586972",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 3,
+    "comments": 0,
+    "score": 3
+   }
   },
   {
    "date": "20261211_1440",
@@ -2124,7 +2229,12 @@
    "title": "MU Berduka Kehilangan Eamonn Holmes",
    "facebook": "102254338861969_1190749120011010",
    "instagram": "18134955253842464",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 3,
+    "comments": 0,
+    "score": 3
+   }
   },
   {
    "date": "20261211_1531",
@@ -2132,7 +2242,12 @@
    "title": "Cek Skuad FPL Gratis",
    "facebook": "102254338861969_1190784503340805",
    "instagram": "17912243184599698",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261211_1901",
@@ -2140,7 +2255,12 @@
    "title": "Kabar Mengejutkan Martinez",
    "facebook": "102254338861969_1190939536658635",
    "instagram": "18128689558945959",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261211_2031",
@@ -2148,7 +2268,12 @@
    "title": "Opsi Ban Kapten Gameweek 15",
    "facebook": "102254338861969_1191013816651207",
    "instagram": "17920663320516812",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261212_0440",
@@ -2156,7 +2281,12 @@
    "title": "Kabar Takeover MU",
    "facebook": "102254338861969_1191421349943787",
    "instagram": "18107844737368696",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261212_0631",
@@ -2164,7 +2294,12 @@
    "title": "Pochettino Incar Pemain Teruji EPL",
    "facebook": "102254338861969_1191499063269349",
    "instagram": "18137413066774115",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 8,
+    "comments": 0,
+    "score": 8
+   }
   },
   {
    "date": "20261212_1201",
@@ -2172,7 +2307,12 @@
    "title": "Pochettino Puji Bruno",
    "facebook": "102254338861969_1191721959913726",
    "instagram": "18110049164148120",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261212_1530",
@@ -2180,7 +2320,12 @@
    "title": "Preview FPL GW15",
    "facebook": "102254338861969_1191873313231924",
    "instagram": "18144540292622164",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261212_1901",
@@ -2188,7 +2333,12 @@
    "title": "Mauricio Pochettino reveals stance on Man United",
    "facebook": "102254338861969_1192037516548837",
    "instagram": "18059556077644834",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261212_2001",
@@ -2204,7 +2354,12 @@
    "title": "Rekomendasi Kapten GW15",
    "facebook": "102254338861969_1192114743207781",
    "instagram": "18429682162159071",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261213_0631",
@@ -2212,7 +2367,12 @@
    "title": "Chelsea’s Emiliano Martinez a ‘charmless coward’",
    "facebook": "102254338861969_1192570226495566",
    "instagram": "18173553391488477",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261213_1201",
@@ -2220,7 +2380,12 @@
    "title": "PR Besar Pochettino",
    "facebook": "102254338861969_1192810599804862",
    "instagram": "18117758234140380",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261213_1531",
@@ -2228,7 +2393,12 @@
    "title": "WIRTZ VS HAALAND",
    "facebook": "102254338861969_1192961523123103",
    "instagram": "18121454155816337",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261213_1900",
@@ -2236,7 +2406,12 @@
    "title": "Man Utd told chances of signing Victor Osimhen a",
    "facebook": "102254338861969_1193126196439969",
    "instagram": "18135951268770072",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261213_1949",
@@ -2244,7 +2419,12 @@
    "title": "Rencana Transfer Pochettino",
    "facebook": "102254338861969_1193169039769018",
    "instagram": "17923558599541946",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 5,
+    "comments": 0,
+    "score": 5
+   }
   },
   {
    "date": "20261213_2031",
@@ -2252,7 +2432,12 @@
    "title": "Waktunya Rombak Skuad FPL!",
    "facebook": "102254338861969_1193204106432178",
    "instagram": "17921470260549427",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261214_0631",
@@ -2260,80 +2445,16 @@
    "title": "Setan Merah Terpuruk Lagi",
    "facebook": "102254338861969_1193693993049856",
    "instagram": "18147898540720006",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261211_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-11T12:01:03+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-11T12:01:03+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 340 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-11T12:01:06+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Sekolah Dekat Carrington Buka Suara\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-11T12:02:03+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-11T12:06:31+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-11T12:06:41+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-11T12:06:41+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-11T12:07:45+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-11T12:07:58+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Sekolah Dekat Carrington Buka Suara",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo, Red Devils! Ada update nih dari sekitar tempat latihan Carrington. Sekolah yang sempat tutup akibat rumor demo akhirnya udah ngobrol langsung sama suporter dan pihak kepolisian biar kejadian kemarin nggak bikin panik lagi. Pihak sekolah pastinya tetap utamakan keselamatan murid, sementara suporter juga mastiin kalau aksi mereka nggak ada maksud buat ganggu pendidikan anak-anak. Gimana nih tanggapan kalian soal dinamika suporter kita belakangan ini, Reds? Coba tulis di kolom komentar ya!\n\n📰",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261211_1201.jpg",
-   "facebook": "102254338861969_1190644766688112",
-   "instagram": "18153099235586972",
-   "dry_run": false,
-   "finished": "2026-12-11T12:07:58+07:00"
-  },
   {
    "id": "20261211_1440_mu_news",
    "task": "draft",
@@ -3531,6 +3652,22 @@
    "instagram": "18147898540720006",
    "dry_run": false,
    "finished": "2026-12-14T06:33:41+07:00"
+  },
+  {
+   "id": "20261214_1016_analyze",
+   "task": "analyze",
+   "label": "Laporan mingguan",
+   "started": "2026-12-14T10:16:04+07:00",
+   "steps": [
+    {
+     "agent": "analyst",
+     "msg": "# Laporan Analyst United Go — 14 Dec 2026",
+     "ok": true,
+     "t": "2026-12-14T10:16:32+07:00"
+    }
+   ],
+   "error": null,
+   "finished": "2026-12-14T10:16:37+07:00"
   }
  ],
  "news_used": [
@@ -3596,8 +3733,9 @@
   "Defensive shambles and missed chances - Man Utd survival in serious doubt"
  ],
  "weights": {
-  "mu_news": 2.92,
-  "price_watch": 0.0
+  "engagement_poll": 0.84,
+  "price_watch": 0.0,
+  "mu_news": 3.64
  },
  "last_theme": "hitam_emas"
 }
