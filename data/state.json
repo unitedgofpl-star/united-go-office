@@ -1,20 +1,7 @@
 {
- "post_count": 334,
- "cta_idx": 316,
+ "post_count": 335,
+ "cta_idx": 317,
  "log": [
-  {
-   "date": "20261101_1233",
-   "kind": "price_watch",
-   "title": "Update Harga FPL Pekan Ini!",
-   "facebook": "102254338861969_1149214100831179",
-   "instagram": "18114717758151260",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261101_1330",
    "kind": "mu_news",
@@ -2446,67 +2433,18 @@
    "facebook": "102254338861969_1194000683019187",
    "instagram": "17995365393109531",
    "dry_run": false
+  },
+  {
+   "date": "20261214_1901",
+   "kind": "mu_news",
+   "title": "Suara Fans MU Soal Stadion Baru",
+   "facebook": "102254338861969_1194176169668305",
+   "instagram": "17998349766064357",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261211_1531_promo_tool",
-   "task": "post",
-   "kind": "promo_tool",
-   "label": "Promo FPL Squad Hack",
-   "started": "2026-12-11T15:31:10+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Promo FPL Squad Hack",
-     "ok": true,
-     "t": "2026-12-11T15:31:10+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 339 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-11T15:31:10+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Cek Skuad FPL Gratis\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-11T15:32:07+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-11T15:32:27+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-11T15:32:27+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-11T15:33:28+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Cek Skuad FPL Gratis",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Pusing tiap deadline FPL karena salah pilih kapten atau transfer? 😩 Santai, Reds! Kita punya rahasia baru buat bikin tim kalian makin gacor tanpa ribet. Lewat tool FPL Squad Hack, kalian bisa dapet rating skuad, rekomendasi transfer jitu, sampe panduan chip yang pas banget buat ngejar poin maksimal. Udah gitu fiturnya bilingual lagi, jadi makin gampang dipake! Langsung aja cek link di bio kita buat cobain gratis sekarang juga. Menurut kalian, siapa nih pemain MU yang wajib jadi kapten minggu ini",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261211_1531.jpg",
-   "facebook": "102254338861969_1190784503340805",
-   "instagram": "17912243184599698",
-   "dry_run": false,
-   "finished": "2026-12-11T15:33:31+07:00"
-  },
   {
    "id": "20261211_1901_mu_news",
    "task": "post",
@@ -3672,10 +3610,78 @@
    "instagram": "17995365393109531",
    "dry_run": false,
    "finished": "2026-12-14T15:33:40+07:00"
+  },
+  {
+   "id": "20261214_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-14T19:01:06+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-14T19:01:06+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 342 pemain, 10 laga, 8 berita (skysports.com)",
+     "ok": true,
+     "t": "2026-12-14T19:01:08+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Suara Fans MU Soal Stadion Baru\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-14T19:02:04+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Isi berita hanya 1 poin → dibuat 1 gambar",
+     "ok": true,
+     "t": "2026-12-14T19:03:37+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "1 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-14T19:03:41+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-14T19:03:41+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-14T19:04:02+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-14T19:04:06+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 16,
+   "title": "Suara Fans MU Soal Stadion Baru",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo, Reds! Bikin penasaran nggak sih sama rencana kandang baru MU? Berdasarkan survei terbaru yang beredar, makin banyak pendukung kita yang justru kurang setuju kalau stadion baru beneran dibangun. Padahal wacana fasilitas megah ini sempat jadi omongan hangat di kalangan fans. Kalau kalian sendiri gimana nih, lebih baik renovasi Old Trafford yang penuh sejarah atau pindah ke stadion baru yang lebih modern? Coba tulis pendapat kalian di komentar ya!\n\n📰 Sumber: football365.com, manchesterevening",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 1,
+   "cover": "covers/20261214_1901.jpg",
+   "facebook": "102254338861969_1194176169668305",
+   "instagram": "17998349766064357",
+   "dry_run": false,
+   "finished": "2026-12-14T19:04:06+07:00"
   }
  ],
  "news_used": [
-  "Manchester United vs Brentford LIVE Bruno Fernandes latest plus early team news ",
   "How much worse can it possibly get for Man Utd?",
   "Mauricio Pochettino makes Manchester United job admission after disastrous start",
   "Mauricio Pochettino admits job ‘tougher than expected’ after Man United slump to",
@@ -3734,12 +3740,13 @@
   "Man Utd told chances of signing Victor Osimhen amid claims he ‘wants’ transfer –",
   "Man United news: Mauricio Pochettino makes request as January transfer plan emer",
   "Defensive shambles and missed chances - Man Utd survival in serious doubt",
-  "Thomas Frank gives transfer update on Jean-Philippe Mateta amid Manchester Unite"
+  "Thomas Frank gives transfer update on Jean-Philippe Mateta amid Manchester Unite",
+  "Man Utd latest: Survey shows fans increasingly against new stadium"
  ],
  "weights": {
   "engagement_poll": 0.84,
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "hitam_emas"
+ "last_theme": "biru"
 }
