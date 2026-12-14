@@ -35,7 +35,8 @@
   "Eric Cantona's return to Manchester was a lesson on why he was a cultural phenom",
   "Man United news LIVE: Mauricio Pochettino singles out one player as Bruno Fernan",
   "Nico Paz reveals his delight as he's given Man United transfer advice",
-  "'Need new faces!' - How crucial will January window be for Man Utd?"
+  "'Need new faces!' - How crucial will January window be for Man Utd?",
+  "The embarrassing Premier League table since Man Utd appointed Mauricio Pochettin"
  ],
  "log": [
   {
@@ -291,14 +292,24 @@
    "instagram": "https://www.instagram.com/reel/Dg4rwzJT-GH/",
    "facebook": "https://www.facebook.com/reel/2415337422375832",
    "dry_run": false
+  },
+  {
+   "date": "20261214_1731",
+   "judul": "MU Nyaris Degradasi Bersama Mauricio Pochettino",
+   "detik": 41,
+   "instagram": "https://www.instagram.com/reel/Dg7RXxlJNVT/",
+   "facebook": "https://www.facebook.com/reel/1165198869229885",
+   "dry_run": false
   }
  ],
  "gaya_terakhir": [
-  "breaking",
   "debat",
   "laga",
   "transfer",
-  "debat"
+  "debat",
+  "berita"
  ],
- "kartu_terakhir": []
+ "kartu_terakhir": [
+  "kutipan"
+ ]
 }
