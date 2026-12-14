@@ -1,20 +1,7 @@
 {
- "post_count": 333,
- "cta_idx": 315,
+ "post_count": 334,
+ "cta_idx": 316,
  "log": [
-  {
-   "date": "20261101_1200",
-   "kind": "mu_news",
-   "title": "Lagi-lagi MU Kalah, Mau Dibawa ke Mana?",
-   "facebook": "102254338861969_1149193264166596",
-   "instagram": "18361475368247091",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261101_1233",
    "kind": "price_watch",
@@ -2451,54 +2438,18 @@
     "comments": 0,
     "score": 0
    }
+  },
+  {
+   "date": "20261214_1531",
+   "kind": "engagement_poll",
+   "title": "Dilema Panas Transfer Pekan Ini",
+   "facebook": "102254338861969_1194000683019187",
+   "instagram": "17995365393109531",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261211_1443_mu_news",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "title": "MU Berduka Kehilangan Eamonn Holmes",
-   "gw": 15,
-   "topic": "Manchester United Mendapat Lampu Hijau untuk Peningkatan Fasilitas Lapangan Latihan Carrington",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "headings": [
-    "Fans Sejati Telah Tiada",
-    "Sahabat Dekat Sir Alex",
-    "Jasa Besar Untuk Yayasan"
-   ],
-   "task": "post",
-   "started": "2026-12-11T14:43:04+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Draft disetujui: MU Berduka Kehilangan Eamonn Holmes",
-     "ok": true,
-     "t": "2026-12-11T14:43:04+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Draft terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-11T14:44:28+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-11T14:44:32+07:00"
-    }
-   ],
-   "error": null,
-   "caption": "Kabar duka dateng dari keluarga besar Setan Merah, Reds! 😢 Eamonn Holmes, presenter senior sekaligus fans sejati MU yang juga sobat karib Sir Alex Ferguson, harus berpulang di usia 67 tahun. Beliau punya banyak banget jasa buat yayasan klub kita tercinta. Mari kita kirimkan doa terbaik buat mendiang dan keluarganya. Rest in peace, Eamonn! 🕯️❤️\n\nKalian punya kenangan sama almarhum atau baru tahu beritanya nih, Reds? Coba cerita di kolom komentar ya!\n\n📰 Sumber: manchestereveningnews.co.uk\n\n💎 Mau t",
-   "facebook": "102254338861969_1190749120011010",
-   "instagram": "18134955253842464",
-   "dry_run": false,
-   "cover": "covers/20261211_1443.jpg",
-   "finished": "2026-12-11T14:44:32+07:00"
-  },
   {
    "id": "20261211_1531_promo_tool",
    "task": "post",
@@ -3664,6 +3615,63 @@
    "slides": 5,
    "cover": "covers/20261214_1201.jpg",
    "finished": "2026-12-14T12:01:59+07:00"
+  },
+  {
+   "id": "20261214_1531_engagement_poll",
+   "task": "post",
+   "kind": "engagement_poll",
+   "label": "Polling Debat",
+   "started": "2026-12-14T15:31:08+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Polling Debat",
+     "ok": true,
+     "t": "2026-12-14T15:31:08+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 342 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-14T15:31:09+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Dilema Panas Transfer Pekan Ini\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-12-14T15:32:03+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "6 slide dirender (tema hitam_emas, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-14T15:32:14+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-14T15:32:14+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-14T15:33:37+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 16,
+   "title": "Dilema Panas Transfer Pekan Ini",
+   "llm": "gemini-flash-latest",
+   "caption": "Pusing mikirin transfer gameweek ini, Sobat FPL? Dilema klasik nih antara pasang Florian Wirtz yang lagi gacor bareng Liverpool atau Dominic Calvert-Lewin yang punya jadwal empuk bareng Leeds! Wirtz seharga £8.0m bawa modal form 7.2 dan owned 36.3% buat ladeni Spurs di Anfield. Sementara itu, DCL (£6.4m) lebih ramah bujet dengan form 6.6, owned 26.4%, dan siap tempur lawan Fulham di kandang. Buat skuad lu sekarang, mending invest ke Wirtz atau bungkus DCL pekan ini?\n\n📩 Kerja sama / endorse? DM a",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 6,
+   "cover": "covers/20261214_1531.jpg",
+   "facebook": "102254338861969_1194000683019187",
+   "instagram": "17995365393109531",
+   "dry_run": false,
+   "finished": "2026-12-14T15:33:40+07:00"
   }
  ],
  "news_used": [
@@ -3733,5 +3741,5 @@
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "biru"
+ "last_theme": "hitam_emas"
 }
