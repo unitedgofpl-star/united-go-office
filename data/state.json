@@ -1,15 +1,7 @@
 {
- "post_count": 336,
- "cta_idx": 318,
+ "post_count": 337,
+ "cta_idx": 319,
  "log": [
-  {
-   "date": "20261101_1358",
-   "kind": "mu_news",
-   "title": "Kekalahan Bikin Tim Makin Suram",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true
-  },
   {
    "date": "20261101_1408",
    "kind": "mu_news",
@@ -2436,67 +2428,18 @@
    "facebook": "102254338861969_1194260649659857",
    "instagram": "18026397227947261",
    "dry_run": false
+  },
+  {
+   "date": "20261215_0456",
+   "kind": "mu_news",
+   "title": "Maguire Dikecam Legenda",
+   "facebook": "102254338861969_1194662129619709",
+   "instagram": "17908042701655855",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261211_2031_fpl_captain",
-   "task": "post",
-   "kind": "fpl_captain",
-   "label": "Kapten FPL",
-   "started": "2026-12-11T20:31:09+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:31 WIB: Kapten FPL",
-     "ok": true,
-     "t": "2026-12-11T20:31:09+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 337 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-11T20:31:09+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Opsi Ban Kapten Gameweek 15\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-12-11T20:32:01+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hijau, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-11T20:32:26+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-11T20:32:26+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-11T20:33:28+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Opsi Ban Kapten Gameweek 15",
-   "llm": "gemini-flash-latest",
-   "caption": "Gameweek 15 udah di depan mata, tapi masih pada galau nentuin siapa yang pantes dikasih ban kapten? Harvey Barnes (£6.4m) lagi seksi banget berkat form 8.2 plus jadwal empuk lawan Ipswich. Di sisi lain, Calvert-Lewin (£6.3m) dan Erling Haaland (£15.8m) sama-sama hadapi lawan berat, masing-masing kontra Liverpool dan Chelsea. Mau main aman bareng jutaan manajer atau nekat pasang diferensial demi dongkrak rank mini-league? Jadi, siapa nih yang resmi kamu lingkarin ban kapten buat GW15, sob?\n\n📩 Ker",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261211_2031.jpg",
-   "facebook": "102254338861969_1191013816651207",
-   "instagram": "17920663320516812",
-   "dry_run": false,
-   "finished": "2026-12-11T20:33:30+07:00"
-  },
   {
    "id": "20261212_0440_mu_news",
    "task": "post",
@@ -3662,10 +3605,78 @@
    "instagram": "18026397227947261",
    "dry_run": false,
    "finished": "2026-12-14T20:33:09+07:00"
+  },
+  {
+   "id": "20261215_0456_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-15T04:56:16+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 04:56 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-15T04:56:16+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 340 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-15T04:56:17+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Maguire Dikecam Legenda\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-15T04:56:58+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-15T04:59:20+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-15T04:59:37+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-15T04:59:37+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-15T05:00:45+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-15T05:00:51+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 16,
+   "title": "Maguire Dikecam Legenda",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Parah sih Red Devils, semalem kita harus nelen pil pahit kalah 2-1 dari Crystal Palace! 😩 Bukan cuma soal hasil akhirnya aja, tapi keputusan Harry Maguire yang hobi nembak dari jauh bikin Jamie Carragher meradang dan nyebut itu salah satu hal terburuk di lapangan. Padahal MU udah ngegas bikin banyak tembakan, tapi kualitasnya masih zonk. Menurut kalian, Maguire beneran harus dikritik kayak gini nggak Reds? Coba komen di bawah ya!\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk, skysports",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261215_0456.jpg",
+   "facebook": "102254338861969_1194662129619709",
+   "instagram": "17908042701655855",
+   "dry_run": false,
+   "finished": "2026-12-15T05:00:51+07:00"
   }
  ],
  "news_used": [
-  "How much worse can it possibly get for Man Utd?",
   "Mauricio Pochettino makes Manchester United job admission after disastrous start",
   "Mauricio Pochettino admits job ‘tougher than expected’ after Man United slump to",
   "Man Utd latest: Club needs better defenders, says Nev",
@@ -3724,12 +3735,13 @@
   "Man United news: Mauricio Pochettino makes request as January transfer plan emer",
   "Defensive shambles and missed chances - Man Utd survival in serious doubt",
   "Thomas Frank gives transfer update on Jean-Philippe Mateta amid Manchester Unite",
-  "Man Utd latest: Survey shows fans increasingly against new stadium"
+  "Man Utd latest: Survey shows fans increasingly against new stadium",
+  "Carragher slams Maguire for doing ‘one of the worst things in football’ – Man Ut"
  ],
  "weights": {
   "engagement_poll": 0.84,
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "hijau"
+ "last_theme": "merah"
 }
