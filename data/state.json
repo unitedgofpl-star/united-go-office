@@ -1,20 +1,7 @@
 {
- "post_count": 335,
- "cta_idx": 317,
+ "post_count": 336,
+ "cta_idx": 318,
  "log": [
-  {
-   "date": "20261101_1330",
-   "kind": "mu_news",
-   "title": "Aksi Ceroboh Martinez Runtuhkan MU",
-   "facebook": "102254338861969_1149253004160622",
-   "instagram": "18145528261620736",
-   "dry_run": false,
-   "metrics": {
-    "likes": 6,
-    "comments": 0,
-    "score": 6
-   }
-  },
   {
    "date": "20261101_1358",
    "kind": "mu_news",
@@ -2441,79 +2428,18 @@
    "facebook": "102254338861969_1194176169668305",
    "instagram": "17998349766064357",
    "dry_run": false
+  },
+  {
+   "date": "20261214_2031",
+   "kind": "price_watch",
+   "title": "Update Harga FPL Pekan Ini",
+   "facebook": "102254338861969_1194260649659857",
+   "instagram": "18026397227947261",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261211_1901_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-11T19:01:05+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-11T19:01:05+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 340 pemain, 10 laga, 8 berita (football365.com)",
-     "ok": true,
-     "t": "2026-12-11T19:01:06+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Kabar Mengejutkan Martinez\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-11T19:01:41+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-11T19:02:31+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-11T19:02:42+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-11T19:02:42+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-11T19:03:36+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-11T19:03:44+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Kabar Mengejutkan Martinez",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, gimana nih Reds? Beredar kabar kalau Lisandro Martinez disebut-sebut masuk radar Liverpool dan diminati klub luar negeri. Kontraknya sebenarnya mau diperpanjang klub biar gak lepas gratis, tapi rumor kepindahannya makin kencang aja. Kalau beneran cabut, kira-kira siapa nih pengganti yang pas buat lini belakang MU? Coba tulis pendapat kalian di kolom komentar ya!\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261211_1901.jpg",
-   "facebook": "102254338861969_1190939536658635",
-   "instagram": "18128689558945959",
-   "dry_run": false,
-   "finished": "2026-12-11T19:03:44+07:00"
-  },
   {
    "id": "20261211_2031_fpl_captain",
    "task": "post",
@@ -3679,6 +3605,63 @@
    "instagram": "17998349766064357",
    "dry_run": false,
    "finished": "2026-12-14T19:04:06+07:00"
+  },
+  {
+   "id": "20261214_2031_price_watch",
+   "task": "post",
+   "kind": "price_watch",
+   "label": "Price Watch",
+   "started": "2026-12-14T20:31:03+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Price Watch",
+     "ok": true,
+     "t": "2026-12-14T20:31:03+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 342 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-14T20:31:04+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Update Harga FPL Pekan Ini\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-14T20:32:02+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hijau, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-14T20:32:21+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-14T20:32:21+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-14T20:33:07+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 16,
+   "title": "Update Harga FPL Pekan Ini",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, skuad FPL kalian udah aman belum nih? Menjelang deadline, pergerakan harga pemain makin liar banget! Calvert-Lewin lagi gacor-gacornya jadi primadona, sementara Isak malah banyak dilepas karena mandek. Jangan sampai salah ambil keputusan transfer yang bikin poin minus ya, Reds! Coba ngaku, siapa nih pemain yang paling bikin kalian pusing tujuh keliling minggu ini?\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261214_2031.jpg",
+   "facebook": "102254338861969_1194260649659857",
+   "instagram": "18026397227947261",
+   "dry_run": false,
+   "finished": "2026-12-14T20:33:09+07:00"
   }
  ],
  "news_used": [
@@ -3748,5 +3731,5 @@
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "biru"
+ "last_theme": "hijau"
 }
