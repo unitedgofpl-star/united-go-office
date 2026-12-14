@@ -1,6 +1,6 @@
 {
- "post_count": 332,
- "cta_idx": 314,
+ "post_count": 333,
+ "cta_idx": 315,
  "log": [
   {
    "date": "20261101_1200",
@@ -2456,70 +2456,6 @@
  "replied": [],
  "runs": [
   {
-   "id": "20261211_1440_mu_news",
-   "task": "draft",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-11T14:40:57+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 14:40 WIB: Kabar MU — topik: Manchester United Mendapat Lampu Hijau untuk Peningkatan Fasilitas Lapangan Latihan Carrington",
-     "ok": true,
-     "t": "2026-12-11T14:40:57+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 339 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-11T14:40:59+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"MU Berduka Kehilangan Eamonn Holmes\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-11T14:41:07+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-11T14:41:23+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-11T14:41:43+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-11T14:41:43+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Draft disimpan, menunggu persetujuan admin",
-     "ok": true,
-     "t": "2026-12-11T14:41:43+07:00"
-    }
-   ],
-   "error": null,
-   "topic": "Manchester United Mendapat Lampu Hijau untuk Peningkatan Fasilitas Lapangan Latihan Carrington",
-   "gw": 15,
-   "title": "MU Berduka Kehilangan Eamonn Holmes",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Kabar duka dateng dari keluarga besar Setan Merah, Reds! 😢 Eamonn Holmes, presenter senior sekaligus fans sejati MU yang juga sobat karib Sir Alex Ferguson, harus berpulang di usia 67 tahun. Beliau punya banyak banget jasa buat yayasan klub kita tercinta. Mari kita kirimkan doa terbaik buat mendiang dan keluarganya. Rest in peace, Eamonn! 🕯️❤️\n\nKalian punya kenangan sama almarhum atau baru tahu beritanya nih, Reds? Coba cerita di kolom komentar ya!\n\n📰 Sumber: manchestereveningnews.co.uk\n\n💎 Mau t",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261211_1440.jpg",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true,
-   "finished": "2026-12-11T14:41:47+07:00"
-  },
-  {
    "id": "20261211_1443_mu_news",
    "kind": "mu_news",
    "label": "Kabar MU",
@@ -3668,10 +3604,69 @@
    ],
    "error": null,
    "finished": "2026-12-14T10:16:37+07:00"
+  },
+  {
+   "id": "20261214_1201_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-14T12:01:06+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-14T12:01:06+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 342 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-14T12:01:08+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"MU Pantau Penyerang Palace\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-14T12:01:10+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-14T12:01:27+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-14T12:01:43+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-14T12:01:43+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Gagal: Graph API 102254338861969/photos: 500 {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AtdC1zbD1ZcI3mxGbcFgF1t\"}}",
+     "ok": false,
+     "t": "2026-12-14T12:01:59+07:00"
+    }
+   ],
+   "error": "Graph API 102254338861969/photos: 500 {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AtdC1zbD1ZcI3mxGbcFgF1t\"}}",
+   "gw": 16,
+   "title": "MU Pantau Penyerang Palace",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Ada rumor transfer baru nih, Reds! Penyerang Crystal Palace, Jean-Philippe Mateta, dikaitkan dengan Manchester United setelah tampil gemilang. Walau pelatih bilang dia tidak ke mana-mana Januari ini, situasi kontraknya bikin spekulasi makin panas. Kira-kira Setali Merah butuh tambahan penyerang gak nih di bursa transfer nanti? Coba komen di bawah ya!\n\n📰 Sumber: feeds.bbci.co.uk, manchestereveningnews.co.uk\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261214_1201.jpg",
+   "finished": "2026-12-14T12:01:59+07:00"
   }
  ],
  "news_used": [
-  "Man United latest: Last-minute Bruno Fernandes decision ahead of Brentford clash",
   "Manchester United vs Brentford LIVE Bruno Fernandes latest plus early team news ",
   "How much worse can it possibly get for Man Utd?",
   "Mauricio Pochettino makes Manchester United job admission after disastrous start",
@@ -3730,12 +3725,13 @@
   "How Manchester United should line up vs Crystal Palace in Premier League fixture",
   "Man Utd told chances of signing Victor Osimhen amid claims he ‘wants’ transfer –",
   "Man United news: Mauricio Pochettino makes request as January transfer plan emer",
-  "Defensive shambles and missed chances - Man Utd survival in serious doubt"
+  "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+  "Thomas Frank gives transfer update on Jean-Philippe Mateta amid Manchester Unite"
  ],
  "weights": {
   "engagement_poll": 0.84,
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "hitam_emas"
+ "last_theme": "biru"
 }
