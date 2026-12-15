@@ -36,7 +36,8 @@
   "Man United news LIVE: Mauricio Pochettino singles out one player as Bruno Fernan",
   "Nico Paz reveals his delight as he's given Man United transfer advice",
   "'Need new faces!' - How crucial will January window be for Man Utd?",
-  "The embarrassing Premier League table since Man Utd appointed Mauricio Pochettin"
+  "The embarrassing Premier League table since Man Utd appointed Mauricio Pochettin",
+  "Man United news LIVE: Rashford and Fernandes told to get out as Glazers 'close' "
  ],
  "log": [
   {
@@ -300,16 +301,24 @@
    "instagram": "https://www.instagram.com/reel/Dg7RXxlJNVT/",
    "facebook": "https://www.facebook.com/reel/1165198869229885",
    "dry_run": false
+  },
+  {
+   "date": "20261215_1732",
+   "judul": "MU TERANCAM DEGRADASI PARAH!",
+   "detik": 28,
+   "instagram": "https://www.instagram.com/reel/Dg91zG2vYb8/",
+   "facebook": "https://www.facebook.com/reel/2501207020409149",
+   "dry_run": false
   }
  ],
  "gaya_terakhir": [
-  "debat",
   "laga",
   "transfer",
   "debat",
-  "berita"
+  "berita",
+  "debat"
  ],
  "kartu_terakhir": [
-  "kutipan"
+  "pemain"
  ]
 }
