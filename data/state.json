@@ -1,15 +1,7 @@
 {
- "post_count": 342,
- "cta_idx": 324,
+ "post_count": 343,
+ "cta_idx": 325,
  "log": [
-  {
-   "date": "20261101_2104",
-   "kind": "mu_news",
-   "title": "MU Jadi Sinetron?",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true
-  },
   {
    "date": "20261101_2111",
    "kind": "mu_news",
@@ -2421,67 +2413,18 @@
    "facebook": "102254338861969_1195306016221987",
    "instagram": "17928815025450240",
    "dry_run": false
+  },
+  {
+   "date": "20261216_0631",
+   "kind": "mu_news",
+   "title": "Ashley Young Sebut MU Bisa Degradasi",
+   "facebook": "102254338861969_1195789252840330",
+   "instagram": "17974540533200185",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261212_2001_fpl_differential",
-   "task": "draft",
-   "kind": "fpl_differential",
-   "label": "Differential FPL",
-   "started": "2026-12-12T20:01:28+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:01 WIB: Differential FPL",
-     "ok": true,
-     "t": "2026-12-12T20:01:28+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 337 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-12T20:01:29+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Pemain Anti-Mainstream\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-12-12T20:01:59+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide dirender (tema biru, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-12T20:02:08+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-12T20:02:08+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Draft disimpan, menunggu persetujuan admin",
-     "ok": true,
-     "t": "2026-12-12T20:02:08+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Pemain Anti-Mainstream",
-   "llm": "gemini-flash-latest",
-   "caption": "Rank stagnan? Saatnya cari differential. Ini pilihan GW15 💎\n\n💎 McBurnie (HUL) — 3.6% owned, form 7.8\n💎 Rudoni (COV) — 4.9% owned, form 7.5\n💎 O.Dango (BRE) — 2.0% owned, form 7.2\n💎 Hill (BOU) — 9.1% owned, form 6.8\n\nSimpan postingan ini buat referensi sebelum deadline 📌\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #FPL #FantasyPremierLeague #GW15",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 6,
-   "cover": "covers/20261212_2001.jpg",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true,
-   "finished": "2026-12-12T20:02:11+07:00"
-  },
   {
    "id": "20261212_2031_fpl_captain",
    "task": "post",
@@ -3659,10 +3602,78 @@
    "instagram": "17928815025450240",
    "dry_run": false,
    "finished": "2026-12-15T20:32:26+07:00"
+  },
+  {
+   "id": "20261216_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-16T06:31:08+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-16T06:31:08+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 340 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-16T06:31:10+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Ashley Young Sebut MU Bisa Degradasi\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-16T06:32:07+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-16T06:33:11+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-16T06:33:28+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-16T06:33:28+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-16T06:34:23+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-16T06:34:29+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 16,
+   "title": "Ashley Young Sebut MU Bisa Degradasi",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Ada-ada saja nih pendapat dari mantan pemain kita, abang Ashley Young! 😮 Menurutnya, MU wajib banget belanja pemain besar di bursa transfer Januari kalau mau selamat dari ancaman degradasi musim ini. Bahkan, dia juga nyeletuk supaya kapten kita, Bruno Fernandes, dilepas aja dan digantiin sama Morgan Gibbs-White. Wah,, kalau kalian sendiri setuju nggak sama ide ekstrem dari Young ini, Reds? Coba komen di bawah ya!\n\n📰 Sumber: football365.com, skysports.com\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261216_0631.jpg",
+   "facebook": "102254338861969_1195789252840330",
+   "instagram": "17974540533200185",
+   "dry_run": false,
+   "finished": "2026-12-16T06:34:29+07:00"
   }
  ],
  "news_used": [
-  "Man Utd legend makes takeover claim after Beckham tipped to buy Glazers out – ‘h",
   "Axed Man United coach lands exciting new job after Mauricio Pochettino appointme",
   "Carrington protest is only the start for angry Manchester United fans",
   "Man Utd, Man Utd signings, Xabi Alonso, Jacquet, Maddison and other things we we",
@@ -3721,12 +3732,13 @@
   "Mauricio Pochettino urged to name new Man United captain with clear Bruno Fernan",
   "5 Man United transfers that can happen in January as Jorge Mendes makes offer to",
   "The Glazers 'closer than ever' to selling Man United as huge family split emerge",
-  "Surprise transfer response uncovers Manchester United dilemma"
+  "Surprise transfer response uncovers Manchester United dilemma",
+  "Ex-Man Utd star makes huge relegation prediction as five January transfers deman"
  ],
  "weights": {
   "engagement_poll": 0.84,
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "biru"
+ "last_theme": "hitam_emas"
 }
