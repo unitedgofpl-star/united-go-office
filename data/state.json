@@ -1,15 +1,7 @@
 {
- "post_count": 341,
- "cta_idx": 323,
+ "post_count": 342,
+ "cta_idx": 324,
  "log": [
-  {
-   "date": "20261101_2053",
-   "kind": "mu_news",
-   "title": "Kalah Lagi di Stamford Bridge",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true
-  },
   {
    "date": "20261101_2104",
    "kind": "mu_news",
@@ -2421,79 +2413,18 @@
    "facebook": "102254338861969_1195225266230062",
    "instagram": "18111983864202306",
    "dry_run": false
+  },
+  {
+   "date": "20261215_2031",
+   "kind": "fpl_differential",
+   "title": "Differential Picks GW16",
+   "facebook": "102254338861969_1195306016221987",
+   "instagram": "17928815025450240",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261212_1901_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-12T19:01:14+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-12T19:01:14+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 337 pemain, 10 laga, 8 berita (independent.co.uk)",
-     "ok": true,
-     "t": "2026-12-12T19:01:15+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Mauricio Pochettino reveals stance on Man United\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-12-12T19:01:47+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-12T19:03:44+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-12T19:04:01+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-12T19:04:01+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-12T19:04:56+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-12T19:05:05+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Mauricio Pochettino reveals stance on Man United",
-   "llm": "gemini-flash-latest",
-   "caption": "Update dari Old Trafford, Reds! 🔴\n\nGimana pendapat kalian, Reds? 🔴\n\nKamu pilih siapa? Tulis di komentar 👇\n\n📰 Sumber: football365.com, independent.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #MUFCNews #OldTrafford",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261212_1901.jpg",
-   "facebook": "102254338861969_1192037516548837",
-   "instagram": "18059556077644834",
-   "dry_run": false,
-   "finished": "2026-12-12T19:05:05+07:00"
-  },
   {
    "id": "20261212_2001_fpl_differential",
    "task": "draft",
@@ -3671,6 +3602,63 @@
    "instagram": "18111983864202306",
    "dry_run": false,
    "finished": "2026-12-15T19:04:10+07:00"
+  },
+  {
+   "id": "20261215_2031_fpl_differential",
+   "task": "post",
+   "kind": "fpl_differential",
+   "label": "Differential FPL",
+   "started": "2026-12-15T20:31:03+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Differential FPL",
+     "ok": true,
+     "t": "2026-12-15T20:31:03+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 340 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-15T20:31:03+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Differential Picks GW16\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-15T20:31:14+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-15T20:31:30+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-15T20:31:30+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-15T20:32:23+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 16,
+   "title": "Differential Picks GW16",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Mau naik rank FPL tapi bosan pakai pemain yang itu-itu aja? Deretan differential GW16 dengan kepemilikan di bawah 10 persen ini bisa jadi senjata rahasia buat mendongkrak poin kamu pekan ini, Red Army! Dari Dango yang lagi on fire sampai Lewis-Potter yang siap bikin kejutan lawan Newcastle. Siapa nih yang bakal langsung kamu angkut ke skuad utama buat GW16?\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGM",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261215_2031.jpg",
+   "facebook": "102254338861969_1195306016221987",
+   "instagram": "17928815025450240",
+   "dry_run": false,
+   "finished": "2026-12-15T20:32:26+07:00"
   }
  ],
  "news_used": [
@@ -3740,5 +3728,5 @@
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "hitam_emas"
+ "last_theme": "biru"
 }
