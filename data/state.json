@@ -1,20 +1,7 @@
 {
- "post_count": 344,
- "cta_idx": 326,
+ "post_count": 345,
+ "cta_idx": 327,
  "log": [
-  {
-   "date": "20261102_0857",
-   "kind": "mu_news",
-   "title": "Bruno Fernandes Tetap Jadi Kapten",
-   "facebook": "102254338861969_1150073177411938",
-   "instagram": "18133702501758574",
-   "dry_run": false,
-   "metrics": {
-    "likes": 6,
-    "comments": 0,
-    "score": 6
-   }
-  },
   {
    "date": "20261102_1248",
    "kind": "mu_news",
@@ -2416,79 +2403,18 @@
    "facebook": "102254338861969_1196007636151825",
    "instagram": "17909870073671774",
    "dry_run": false
+  },
+  {
+   "date": "20261216_1531",
+   "kind": "fixture_preview",
+   "title": "Rating Kesulitan Jadwal Pekan 16",
+   "facebook": "102254338861969_1196135746139014",
+   "instagram": "18136805620700402",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261213_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-13T06:31:05+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-13T06:31:05+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW16: 342 pemain, 10 laga, 8 berita (football365.com)",
-     "ok": true,
-     "t": "2026-12-13T06:31:08+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Chelsea’s Emiliano Martinez a ‘charmless coward’\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-12-13T06:31:33+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-13T06:32:09+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-13T06:32:26+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-13T06:32:26+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-13T06:33:49+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-13T06:33:56+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 16,
-   "title": "Chelsea’s Emiliano Martinez a ‘charmless coward’",
-   "llm": "gemini-flash-latest",
-   "caption": "Kabar terbaru Setan Merah minggu ini 👹\n\nGimana pendapat kalian, Reds? 🔴\n\nKamu pilih siapa? Tulis di komentar 👇\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #MUFCNews #OldTrafford",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261213_0631.jpg",
-   "facebook": "102254338861969_1192570226495566",
-   "instagram": "18173553391488477",
-   "dry_run": false,
-   "finished": "2026-12-13T06:33:56+07:00"
-  },
   {
    "id": "20261213_1201_mu_news",
    "task": "post",
@@ -3678,6 +3604,63 @@
    "instagram": "17909870073671774",
    "dry_run": false,
    "finished": "2026-12-16T12:06:02+07:00"
+  },
+  {
+   "id": "20261216_1531_fixture_preview",
+   "task": "post",
+   "kind": "fixture_preview",
+   "label": "Preview Fixture",
+   "started": "2026-12-16T15:31:03+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Preview Fixture",
+     "ok": true,
+     "t": "2026-12-16T15:31:03+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 340 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-16T15:31:03+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Rating Kesulitan Jadwal Pekan 16\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-12-16T15:31:43+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-16T15:31:52+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-16T15:31:52+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-16T15:32:58+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 16,
+   "title": "Rating Kesulitan Jadwal Pekan 16",
+   "llm": "gemini-flash-latest",
+   "caption": "Pekan ke-16 FPL udah di depan mata, saatnya cek jadwal sebelum kunci transfer! Ada big match sengit antara Liverpool kontra Spurs, sampai laga empuk Man City lawan Hull yang bisa jadi ladang poin kapten idaman. Jangan lupa waspadai partai-partai seimbang kayak Forest vs Everton yang rawan bikin aset lu zonk parah. Susun strategi terbaik, pantau rating kesulitannya, dan amankan rank kalian pekan ini. Siapa yang bakal jadi kapten andalan lu di GW16 nanti?\n\n👕 Jersey & merch bola original harga miri",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261216_1531.jpg",
+   "facebook": "102254338861969_1196135746139014",
+   "instagram": "18136805620700402",
+   "dry_run": false,
+   "finished": "2026-12-16T15:33:00+07:00"
   }
  ],
  "news_used": [
@@ -3747,5 +3730,5 @@
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
