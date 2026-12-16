@@ -1,20 +1,7 @@
 {
- "post_count": 345,
- "cta_idx": 327,
+ "post_count": 346,
+ "cta_idx": 328,
  "log": [
-  {
-   "date": "20261102_1248",
-   "kind": "mu_news",
-   "title": "Masa Depan Carrick di MU",
-   "facebook": "102254338861969_1150224690730120",
-   "instagram": "17925733785433627",
-   "dry_run": false,
-   "metrics": {
-    "likes": 8,
-    "comments": 0,
-    "score": 8
-   }
-  },
   {
    "date": "20261102_1653",
    "kind": "mu_news",
@@ -2411,79 +2398,18 @@
    "facebook": "102254338861969_1196135746139014",
    "instagram": "18136805620700402",
    "dry_run": false
+  },
+  {
+   "date": "20261216_1901",
+   "kind": "mu_news",
+   "title": "Cerita Kocak Rooney",
+   "facebook": "102254338861969_1196286879457234",
+   "instagram": "18170129896493221",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261213_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-13T12:01:01+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-13T12:01:01+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW16: 342 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-13T12:01:03+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"PR Besar Pochettino\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-13T12:01:06+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-13T12:02:15+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-13T12:02:24+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-13T12:02:24+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-13T12:03:21+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-13T12:03:28+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 16,
-   "title": "PR Besar Pochettino",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo Red Devils! Akhir pekan ini Manchester United bakal tandang ke markas Crystal Palace buat nyari kemenangan lagi di Liga Inggris. Situasi tim lagi lumayan diuji karena masalah cedera pemain yang belum beres, termasuk absennya Lisandro Martinez. Tapi, pelatih Mauricio Pochettino tetap mutar otak buat meracik skuad terbaik demi curi poin penuh di kandang lawan. Menurut kalian, siapa nih pemain yang bakal jadi penentu kemenangan kita nanti? Coba tulis prediksi skor kalian di kolom komentar ya!\n",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261213_1201.jpg",
-   "facebook": "102254338861969_1192810599804862",
-   "instagram": "18117758234140380",
-   "dry_run": false,
-   "finished": "2026-12-13T12:03:28+07:00"
-  },
   {
    "id": "20261213_1531_engagement_poll",
    "task": "post",
@@ -3661,10 +3587,78 @@
    "instagram": "18136805620700402",
    "dry_run": false,
    "finished": "2026-12-16T15:33:00+07:00"
+  },
+  {
+   "id": "20261216_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-16T19:01:02+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-16T19:01:02+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 340 pemain, 10 laga, 8 berita (independent.co.uk)",
+     "ok": true,
+     "t": "2026-12-16T19:01:05+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Cerita Kocak Rooney\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-16T19:02:05+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-16T19:03:39+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-16T19:03:46+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-16T19:03:46+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-16T19:04:43+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-16T19:04:50+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 16,
+   "title": "Cerita Kocak Rooney",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Ada-ada aja nih cerita dari legenda kita, Wayne Rooney! Waktu sibuk di acara survival, dia sempat-sempatnya bikin podcast palsu bareng fans Arsenal buat bahas MU. Dia tadinya pede banget ngira MU bakal aman di papan atas, eh pas keluar malah kaget karena tim lagi megap-megap di papan bawah. Bikin senyum pahit aja ya, Reds! Gimana tanggapan kalian soal kondisi MU sekarang ini?\n\n📰 Sumber: football365.com, independent.co.uk, manchestereveningnews.co.uk\n\n📩 Kerja sama / endorse? DM atau email ke admi",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261216_1901.jpg",
+   "facebook": "102254338861969_1196286879457234",
+   "instagram": "18170129896493221",
+   "dry_run": false,
+   "finished": "2026-12-16T19:04:50+07:00"
   }
  ],
  "news_used": [
-  "Carrington protest is only the start for angry Manchester United fans",
   "Man Utd, Man Utd signings, Xabi Alonso, Jacquet, Maddison and other things we we",
   "Liverpool and Manchester United left ‘furious’ as statement given over disgracef",
   "Man United news LIVE: Jason Wilcox ‘points finger of blame’ as Omar Berrada upda",
@@ -3723,12 +3717,13 @@
   "The Glazers 'closer than ever' to selling Man United as huge family split emerge",
   "Surprise transfer response uncovers Manchester United dilemma",
   "Ex-Man Utd star makes huge relegation prediction as five January transfers deman",
-  "Stones? Abraham? Richarlison? Man Utd's January transfer shortlist assessed!"
+  "Stones? Abraham? Richarlison? Man Utd's January transfer shortlist assessed!",
+  "Wayne Rooney started a ‘fake podcast’ with I’m A Celebrity campmate"
  ],
  "weights": {
   "engagement_poll": 0.84,
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "hitam_emas"
+ "last_theme": "merah"
 }
