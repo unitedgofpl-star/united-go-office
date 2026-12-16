@@ -1,20 +1,7 @@
 {
- "post_count": 343,
- "cta_idx": 325,
+ "post_count": 344,
+ "cta_idx": 326,
  "log": [
-  {
-   "date": "20261101_2111",
-   "kind": "mu_news",
-   "title": "MU Jadi Sinetron?",
-   "facebook": "102254338861969_1149599327459323",
-   "instagram": "18191409343408825",
-   "dry_run": false,
-   "metrics": {
-    "likes": 5,
-    "comments": 0,
-    "score": 5
-   }
-  },
   {
    "date": "20261102_0857",
    "kind": "mu_news",
@@ -2421,67 +2408,18 @@
    "facebook": "102254338861969_1195789252840330",
    "instagram": "17974540533200185",
    "dry_run": false
+  },
+  {
+   "date": "20261216_1200",
+   "kind": "mu_news",
+   "title": "Bursa Transfer Januari MU",
+   "facebook": "102254338861969_1196007636151825",
+   "instagram": "17909870073671774",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261212_2031_fpl_captain",
-   "task": "post",
-   "kind": "fpl_captain",
-   "label": "Kapten FPL",
-   "started": "2026-12-12T20:31:05+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:31 WIB: Kapten FPL",
-     "ok": true,
-     "t": "2026-12-12T20:31:05+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW15: 337 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-12T20:31:06+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Rekomendasi Kapten GW15\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-12T20:32:03+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-12T20:32:20+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-12T20:32:20+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-12T20:33:29+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 15,
-   "title": "Rekomendasi Kapten GW15",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo para manajer FPL United! Udah pada pusing belum mikirin ban kapten buat Gameweek 15? Tenang, kita udah siapin beberapa opsi menarik nih buat kalian pertimbangkan. Mulai dari Haaland yang paling aman, Barnes yang lagi gacor buat jadi pembeda, sampai pertimbangan soal Calvert-Lewin. Kalau kalian sendiri tim yang mana nih? Lebih baik aman bareng Haaland atau nekat ngejar poin beda tipis sama Barnes? Coba drop pilihan kapten kalian di kolom komentar ya!\n\n👕 Jersey & merch bola original harga mir",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261212_2031.jpg",
-   "facebook": "102254338861969_1192114743207781",
-   "instagram": "18429682162159071",
-   "dry_run": false,
-   "finished": "2026-12-12T20:33:31+07:00"
-  },
   {
    "id": "20261213_0631_mu_news",
    "task": "post",
@@ -3671,10 +3609,78 @@
    "instagram": "17974540533200185",
    "dry_run": false,
    "finished": "2026-12-16T06:34:29+07:00"
+  },
+  {
+   "id": "20261216_1200_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-16T12:00:59+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:00 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-16T12:00:59+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 340 pemain, 10 laga, 8 berita (skysports.com)",
+     "ok": true,
+     "t": "2026-12-16T12:01:02+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Bursa Transfer Januari MU\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-16T12:02:01+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-16T12:04:25+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-16T12:04:31+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-16T12:04:31+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-16T12:05:55+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-16T12:06:02+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 16,
+   "title": "Bursa Transfer Januari MU",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo, Faithful! Bahasan bursa transfer Januari United emang gak ada matinya buat dibahas. Mulai dari analisa para ahli soal siapa yang masuk radar, ketersediaan dana, sampe rencana klub buat bersih-bersih skuad. Biar gak ketinggalan strategi Ruben Amorim, kita pantau terus perkembangannya bareng UnitedGo! Kalau, nih, kalian disuruh milih satu posisi krusial, siapa yang harus dibeli duluan di Januari? Coba tulis di komen!\n\n📰 Sumber: football365.com, skysports.com\n\n💎 Mau tips FPL eksklusif + chip ",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261216_1200.jpg",
+   "facebook": "102254338861969_1196007636151825",
+   "instagram": "17909870073671774",
+   "dry_run": false,
+   "finished": "2026-12-16T12:06:02+07:00"
   }
  ],
  "news_used": [
-  "Axed Man United coach lands exciting new job after Mauricio Pochettino appointme",
   "Carrington protest is only the start for angry Manchester United fans",
   "Man Utd, Man Utd signings, Xabi Alonso, Jacquet, Maddison and other things we we",
   "Liverpool and Manchester United left ‘furious’ as statement given over disgracef",
@@ -3733,12 +3739,13 @@
   "5 Man United transfers that can happen in January as Jorge Mendes makes offer to",
   "The Glazers 'closer than ever' to selling Man United as huge family split emerge",
   "Surprise transfer response uncovers Manchester United dilemma",
-  "Ex-Man Utd star makes huge relegation prediction as five January transfers deman"
+  "Ex-Man Utd star makes huge relegation prediction as five January transfers deman",
+  "Stones? Abraham? Richarlison? Man Utd's January transfer shortlist assessed!"
  ],
  "weights": {
   "engagement_poll": 0.84,
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "hitam_emas"
+ "last_theme": "merah"
 }
