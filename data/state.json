@@ -1,20 +1,7 @@
 {
- "post_count": 352,
- "cta_idx": 334,
+ "post_count": 353,
+ "cta_idx": 335,
  "log": [
-  {
-   "date": "20261103_1943",
-   "kind": "engagement_poll",
-   "title": "Jackson Atau Sang Robot?",
-   "facebook": "102254338861969_1151480917271164",
-   "instagram": "17920875357462851",
-   "dry_run": false,
-   "metrics": {
-    "likes": 2,
-    "comments": 0,
-    "score": 2
-   }
-  },
   {
    "date": "20261104_0855",
    "kind": "mu_news",
@@ -2381,70 +2368,18 @@
    "facebook": "102254338861969_1197371976015391",
    "instagram": "17908317900363038",
    "dry_run": false
+  },
+  {
+   "date": "20261218_0631",
+   "kind": "mu_news",
+   "title": "incar simakan",
+   "facebook": "102254338861969_1197800032639252",
+   "instagram": "18140797453736359",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261214_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-14T12:01:06+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-14T12:01:06+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW16: 342 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-14T12:01:08+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"MU Pantau Penyerang Palace\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-14T12:01:10+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-14T12:01:27+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-14T12:01:43+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-14T12:01:43+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Gagal: Graph API 102254338861969/photos: 500 {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AtdC1zbD1ZcI3mxGbcFgF1t\"}}",
-     "ok": false,
-     "t": "2026-12-14T12:01:59+07:00"
-    }
-   ],
-   "error": "Graph API 102254338861969/photos: 500 {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AtdC1zbD1ZcI3mxGbcFgF1t\"}}",
-   "gw": 16,
-   "title": "MU Pantau Penyerang Palace",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Ada rumor transfer baru nih, Reds! Penyerang Crystal Palace, Jean-Philippe Mateta, dikaitkan dengan Manchester United setelah tampil gemilang. Walau pelatih bilang dia tidak ke mana-mana Januari ini, situasi kontraknya bikin spekulasi makin panas. Kira-kira Setali Merah butuh tambahan penyerang gak nih di bursa transfer nanti? Coba komen di bawah ya!\n\n📰 Sumber: feeds.bbci.co.uk, manchestereveningnews.co.uk\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261214_1201.jpg",
-   "finished": "2026-12-14T12:01:59+07:00"
-  },
   {
    "id": "20261214_1531_engagement_poll",
    "task": "post",
@@ -3671,10 +3606,78 @@
    "instagram": "17908317900363038",
    "dry_run": false,
    "finished": "2026-12-17T20:34:10+07:00"
+  },
+  {
+   "id": "20261218_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-18T06:31:11+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-18T06:31:11+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 337 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-18T06:31:13+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"incar simakan\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-18T06:32:10+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-18T06:33:55+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-18T06:34:06+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-18T06:34:06+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-18T06:35:33+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-18T06:35:39+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 16,
+   "title": "incar simakan",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo Red Devils! Kabar anyar dateng dari bursa transfer nih. MU dikabarkan kepincut sama bek Al Nassr, Mohamed Simakan, buat nambal lini belakang yang lagi disorot. Katanya sih sang pemain terbuka buat gabung, tapi tawaran dari manajemen harus diubah biardeal. Kira-kira pas nggak nih buat lini belakang kita? Coba komen di bawah ya!\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo ",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261218_0631.jpg",
+   "facebook": "102254338861969_1197800032639252",
+   "instagram": "18140797453736359",
+   "dry_run": false,
+   "finished": "2026-12-18T06:35:39+07:00"
   }
  ],
  "news_used": [
-  "Ratcliffe told Man Utd will get relegated without three Pochettino signings in J",
   "Rashford, Mazraoui, Sesko - Man United injury news as Mauricio Pochettino clarif",
   "2026/27 Premier League player stats: New boys Van Hecke, Anderson and Trafford s",
   "Mauricio Pochettino put on spot for freezing out Man United duo – 'What've they ",
@@ -3733,12 +3736,13 @@
   "Wayne Rooney started a ‘fake podcast’ with I’m A Celebrity campmate",
   "Papers: Man Utd make Dortmund defender prime January target",
   "Second Manchester United transfer target speaks out as Mauricio Pochettino sent ",
-  "'Completely dysfunctional structure' - Why Man Utd's boardroom is in crisis"
+  "'Completely dysfunctional structure' - Why Man Utd's boardroom is in crisis",
+  "Man Utd receive response for ‘favoured’ January signing as £45m star reaches ver"
  ],
  "weights": {
   "engagement_poll": 0.84,
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "hitam_emas"
+ "last_theme": "biru"
 }
