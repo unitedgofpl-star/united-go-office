@@ -1,20 +1,7 @@
 {
- "post_count": 349,
- "cta_idx": 331,
+ "post_count": 350,
+ "cta_idx": 332,
  "log": [
-  {
-   "date": "20261103_0856",
-   "kind": "mu_news",
-   "title": "Carrick Antusias Lawan AS Roma",
-   "facebook": "102254338861969_1151044100648179",
-   "instagram": "17966418945250697",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261103_1242",
    "kind": "price_watch",
@@ -2396,67 +2383,18 @@
    "facebook": "102254338861969_1197009016051687",
    "instagram": "18134506949478637",
    "dry_run": false
+  },
+  {
+   "date": "20261217_1531",
+   "kind": "engagement_poll",
+   "title": "Dilema Kapten FPL",
+   "facebook": "102254338861969_1197141739371748",
+   "instagram": "17998747011066451",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261213_2031_price_watch",
-   "task": "post",
-   "kind": "price_watch",
-   "label": "Price Watch",
-   "started": "2026-12-13T20:31:15+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:31 WIB: Price Watch",
-     "ok": true,
-     "t": "2026-12-13T20:31:15+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW16: 344 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-13T20:31:15+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Waktunya Rombak Skuad FPL!\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-13T20:31:17+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "4 slide dirender (tema merah, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-13T20:31:38+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-13T20:31:38+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-13T20:32:48+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 16,
-   "title": "Waktunya Rombak Skuad FPL!",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo, Pejuang FPL United! 🔴 Jelang deadline GW ini, pasar transfer lagi panas banget. Calvert-Lewin mendadak jadi primadona karena harganya yang murah tapi gacor abis. Di sisi lain, Jackson dan Isak terpaksa harus disingkirkan karena lagi minim kontribusi poin di lapangan. Bagaimana strategi kalian minggu ini? Siapa yang bakal kalian bungkus dan buang dari skuad? Coba komen di bawah ya, Lur! 👇\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#Unite",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 4,
-   "cover": "covers/20261213_2031.jpg",
-   "facebook": "102254338861969_1193204106432178",
-   "instagram": "17921470260549427",
-   "dry_run": false,
-   "finished": "2026-12-13T20:32:50+07:00"
-  },
   {
    "id": "20261214_0631_mu_news",
    "task": "post",
@@ -3645,6 +3583,63 @@
    "instagram": "18134506949478637",
    "dry_run": false,
    "finished": "2026-12-17T12:04:04+07:00"
+  },
+  {
+   "id": "20261217_1531_engagement_poll",
+   "task": "post",
+   "kind": "engagement_poll",
+   "label": "Polling Debat",
+   "started": "2026-12-17T15:31:16+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Polling Debat",
+     "ok": true,
+     "t": "2026-12-17T15:31:16+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 340 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-17T15:31:16+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Dilema Kapten FPL\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-17T15:32:23+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-17T15:32:47+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-17T15:32:47+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-17T15:33:36+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 16,
+   "title": "Dilema Kapten FPL",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Pusing tujuh keliling ya mikirin ban kapten FPL pekan ini? Di satu sisi ada Harvey Barnes yang lagi gacor-gacornya meski harus tandang susah ke Brentford. Di sisi lain, ada Erling Haaland sang monster gol yang harganya bikin kantong jebol tapi main kandang lawan Hull City. Kalau kalian di posisi kita, lebih mantap ngegas Barnes atau tetap setia sama Haaland nih? Coba tulis alasan jagoan kalian di kolom komentar ya, Lur!\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.i",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261217_1531.jpg",
+   "facebook": "102254338861969_1197141739371748",
+   "instagram": "17998747011066451",
+   "dry_run": false,
+   "finished": "2026-12-17T15:33:39+07:00"
   }
  ],
  "news_used": [
@@ -3714,5 +3709,5 @@
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "hitam_emas"
+ "last_theme": "merah"
 }
