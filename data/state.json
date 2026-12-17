@@ -1,15 +1,7 @@
 {
- "post_count": 348,
- "cta_idx": 330,
+ "post_count": 349,
+ "cta_idx": 331,
  "log": [
-  {
-   "date": "20261103_0740",
-   "kind": "mu_news",
-   "title": "Ujian Berat Carrick",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true
-  },
   {
    "date": "20261103_0856",
    "kind": "mu_news",
@@ -2396,80 +2388,18 @@
    "facebook": "102254338861969_1196802082739047",
    "instagram": "18133961875873430",
    "dry_run": false
+  },
+  {
+   "date": "20261217_1201",
+   "kind": "mu_news",
+   "title": "Kabar Terbaru Alejandro Balde",
+   "facebook": "102254338861969_1197009016051687",
+   "instagram": "18134506949478637",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261213_1949_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-13T19:49:16+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:49 WIB: Kabar MU — topik: Pochettino Man United",
-     "ok": true,
-     "t": "2026-12-13T19:49:16+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW16: 342 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-13T19:49:17+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Rencana Transfer Pochettino\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-13T19:49:19+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-13T19:51:40+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-13T19:52:02+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-13T19:52:02+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-13T19:53:14+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-13T19:53:18+07:00"
-    }
-   ],
-   "error": null,
-   "topic": "Pochettino Man United",
-   "gw": 16,
-   "title": "Rencana Transfer Pochettino",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo Red Devils! Ada kabar seru nih dari dapur pacu Manchester United. Pelatih Mauricio Pochettino udah siap gerak cepat buat bursa transfer Januari nanti demi nambal kekuatan tim. Fokus utamanya jelas nyari pemain yang udah hapal mati atmosfer Liga Inggris biar bisa langsung nyetel. Nggak cuma itu, sang gaffer juga kepengen punya suara dalam penentuan direktur sepak bola baru klub ke depannya. Gimana nih, setuju nggak sama rencana belanja sang pelatih di Januari nanti?\n\n📰 Sumber: manchestereven",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261213_1949.jpg",
-   "facebook": "102254338861969_1193169039769018",
-   "instagram": "17923558599541946",
-   "dry_run": false,
-   "finished": "2026-12-13T19:53:18+07:00"
-  },
   {
    "id": "20261213_2031_price_watch",
    "task": "post",
@@ -3646,10 +3576,78 @@
    "instagram": "18133961875873430",
    "dry_run": false,
    "finished": "2026-12-17T06:39:09+07:00"
+  },
+  {
+   "id": "20261217_1201_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-17T12:01:07+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-17T12:01:07+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 341 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-17T12:01:08+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Kabar Terbaru Alejandro Balde\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-17T12:02:06+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-17T12:02:39+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-17T12:03:04+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-17T12:03:04+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-17T12:03:58+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-17T12:04:04+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 16,
+   "title": "Kabar Terbaru Alejandro Balde",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, target buruan lini belakang United satu ini ternyata masih adem ayem sama masa depannya di Camp Nou, Reds! Di tengah situasi tim yang lagi butuh banget tambahan amunisi baru, rumor transfer emang makin kencang berseliweran. Kalauurut kalian, manajemen wajib banget gak sih langsung gaspol belanja bek kiri baru bulan Januari nanti? Coba tulis pendapat kalian di kolom komentar ya! 👇⚽\n\n📰 Sumber: independent.co.uk, manchestereveningnews.co.uk, skysports.com\n\n👕 Jersey & merch bola original harg",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261217_1201.jpg",
+   "facebook": "102254338861969_1197009016051687",
+   "instagram": "18134506949478637",
+   "dry_run": false,
+   "finished": "2026-12-17T12:04:04+07:00"
   }
  ],
  "news_used": [
-  "Liverpool and Manchester United left ‘furious’ as statement given over disgracef",
   "Man United news LIVE: Jason Wilcox ‘points finger of blame’ as Omar Berrada upda",
   "Ratcliffe told Man Utd will get relegated without three Pochettino signings in J",
   "Rashford, Mazraoui, Sesko - Man United injury news as Mauricio Pochettino clarif",
@@ -3708,12 +3706,13 @@
   "Ex-Man Utd star makes huge relegation prediction as five January transfers deman",
   "Stones? Abraham? Richarlison? Man Utd's January transfer shortlist assessed!",
   "Wayne Rooney started a ‘fake podcast’ with I’m A Celebrity campmate",
-  "Papers: Man Utd make Dortmund defender prime January target"
+  "Papers: Man Utd make Dortmund defender prime January target",
+  "Second Manchester United transfer target speaks out as Mauricio Pochettino sent "
  ],
  "weights": {
   "engagement_poll": 0.84,
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
