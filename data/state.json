@@ -1,20 +1,7 @@
 {
- "post_count": 350,
- "cta_idx": 332,
+ "post_count": 351,
+ "cta_idx": 333,
  "log": [
-  {
-   "date": "20261103_1242",
-   "kind": "price_watch",
-   "title": "Gerakan Transfer FPL Pekan Ini",
-   "facebook": "102254338861969_1151183657300890",
-   "instagram": "17954659464305643",
-   "dry_run": false,
-   "metrics": {
-    "likes": 6,
-    "comments": 0,
-    "score": 6
-   }
-  },
   {
    "date": "20261103_1649",
    "kind": "mu_news",
@@ -2391,79 +2378,18 @@
    "facebook": "102254338861969_1197141739371748",
    "instagram": "17998747011066451",
    "dry_run": false
+  },
+  {
+   "date": "20261217_1901",
+   "kind": "mu_news",
+   "title": "Ruang Direksi MU Alami Krisis",
+   "facebook": "102254338861969_1197297529356169",
+   "instagram": "18123870056056550",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261214_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-14T06:31:06+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-14T06:31:06+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW16: 342 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-12-14T06:31:08+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Setan Merah Terpuruk Lagi\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-14T06:31:10+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-14T06:32:02+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-14T06:32:12+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-14T06:32:12+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-14T06:33:34+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-14T06:33:41+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 16,
-   "title": "Setan Merah Terpuruk Lagi",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Parah banget Reds! Kondisi MU makin bikin elus dada setelah kalah dari Crystal Palace dan tertahan di zona degradasi selama sebulan lebih. Masalah makin rumit karena badai cedera bikin lini belakang compang-camping, sementara ujian berat lawan Arsenal sudah di depan mata. Apakah skuad asuhan Pochettino bakal mampu keluar dari lubang jarum ini atau malah makin terpuruk? Coba tulis pendapat kalian di komentar ya!\n\n📰 Sumber: feeds.bbci.co.uk, independent.co.uk, skysports.com\n\n💎 Mau tips FPL eksklus",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261214_0631.jpg",
-   "facebook": "102254338861969_1193693993049856",
-   "instagram": "18147898540720006",
-   "dry_run": false,
-   "finished": "2026-12-14T06:33:41+07:00"
-  },
   {
    "id": "20261214_1016_analyze",
    "task": "analyze",
@@ -3640,10 +3566,78 @@
    "instagram": "17998747011066451",
    "dry_run": false,
    "finished": "2026-12-17T15:33:39+07:00"
+  },
+  {
+   "id": "20261217_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-17T19:01:15+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-17T19:01:15+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 340 pemain, 10 laga, 8 berita (skysports.com)",
+     "ok": true,
+     "t": "2026-12-17T19:01:17+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Ruang Direksi MU Alami Krisis\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-12-17T19:01:33+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 4 slide isi: 2 berfoto, 2 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-17T19:07:28+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "6 slide dirender (tema biru, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-17T19:07:48+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-17T19:07:48+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-17T19:09:13+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-17T19:09:20+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 16,
+   "title": "Ruang Direksi MU Alami Krisis",
+   "llm": "gemini-flash-latest",
+   "caption": "Dapur internal Manchester United lagi disorot abis nih, Sob! Christian Purslow buka-bukaan ke Henry Winter soal struktur manajemen Setan Merah yang dinilai disfungsional sampai bikin ruang direksi krisis. Selain masalah internal petinggi, bursa transfer Januari juga lagi ruwet: transfer Mateta terancam batal karena MU ekstra hati-hati, ada rumor kontak ke Al Nassr buat rekrut bek, plus manuver klub yang bisa ngacak-ngacak rencana Pochettino. Menurut lo, masalah di internal manajemen ini bisa kel",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 6,
+   "cover": "covers/20261217_1901.jpg",
+   "facebook": "102254338861969_1197297529356169",
+   "instagram": "18123870056056550",
+   "dry_run": false,
+   "finished": "2026-12-17T19:09:20+07:00"
   }
  ],
  "news_used": [
-  "Man United news LIVE: Jason Wilcox ‘points finger of blame’ as Omar Berrada upda",
   "Ratcliffe told Man Utd will get relegated without three Pochettino signings in J",
   "Rashford, Mazraoui, Sesko - Man United injury news as Mauricio Pochettino clarif",
   "2026/27 Premier League player stats: New boys Van Hecke, Anderson and Trafford s",
@@ -3702,12 +3696,13 @@
   "Stones? Abraham? Richarlison? Man Utd's January transfer shortlist assessed!",
   "Wayne Rooney started a ‘fake podcast’ with I’m A Celebrity campmate",
   "Papers: Man Utd make Dortmund defender prime January target",
-  "Second Manchester United transfer target speaks out as Mauricio Pochettino sent "
+  "Second Manchester United transfer target speaks out as Mauricio Pochettino sent ",
+  "'Completely dysfunctional structure' - Why Man Utd's boardroom is in crisis"
  ],
  "weights": {
   "engagement_poll": 0.84,
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "merah"
+ "last_theme": "biru"
 }
