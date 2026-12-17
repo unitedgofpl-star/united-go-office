@@ -1,20 +1,7 @@
 {
- "post_count": 351,
- "cta_idx": 333,
+ "post_count": 352,
+ "cta_idx": 334,
  "log": [
-  {
-   "date": "20261103_1649",
-   "kind": "mu_news",
-   "title": "Info Terbaru Setan Merah",
-   "facebook": "102254338861969_1151342587284997",
-   "instagram": "18124770221512773",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261103_1943",
    "kind": "engagement_poll",
@@ -2386,26 +2373,18 @@
    "facebook": "102254338861969_1197297529356169",
    "instagram": "18123870056056550",
    "dry_run": false
+  },
+  {
+   "date": "20261217_2031",
+   "kind": "fpl_differential",
+   "title": "Pemain Differential GW16",
+   "facebook": "102254338861969_1197371976015391",
+   "instagram": "17908317900363038",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261214_1016_analyze",
-   "task": "analyze",
-   "label": "Laporan mingguan",
-   "started": "2026-12-14T10:16:04+07:00",
-   "steps": [
-    {
-     "agent": "analyst",
-     "msg": "# Laporan Analyst United Go — 14 Dec 2026",
-     "ok": true,
-     "t": "2026-12-14T10:16:32+07:00"
-    }
-   ],
-   "error": null,
-   "finished": "2026-12-14T10:16:37+07:00"
-  },
   {
    "id": "20261214_1201_mu_news",
    "task": "post",
@@ -3635,6 +3614,63 @@
    "instagram": "18123870056056550",
    "dry_run": false,
    "finished": "2026-12-17T19:09:20+07:00"
+  },
+  {
+   "id": "20261217_2031_fpl_differential",
+   "task": "post",
+   "kind": "fpl_differential",
+   "label": "Differential FPL",
+   "started": "2026-12-17T20:31:06+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Differential FPL",
+     "ok": true,
+     "t": "2026-12-17T20:31:06+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 340 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-17T20:31:06+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Pemain Differential GW16\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-17T20:32:51+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-17T20:33:09+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-17T20:33:09+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-17T20:34:08+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 16,
+   "title": "Pemain Differential GW16",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Mau naik rank FPL tapi bosan pakai pemain yang itu-itu aja? Deretan pemain differential dengan kepemilikan di bawah 10% ini bisa jadi senjata rahasia buat ngejar poin di GW16! Dari Dango, Mateta, sampe Kelleher, semuanya punya potensi bagus buat nge-bluff mini league kalian pekan ini. Siapa nih yang bakal langsung di-angkut ke skuad utama kalian? Coba komen di bawah ya!\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#U",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261217_2031.jpg",
+   "facebook": "102254338861969_1197371976015391",
+   "instagram": "17908317900363038",
+   "dry_run": false,
+   "finished": "2026-12-17T20:34:10+07:00"
   }
  ],
  "news_used": [
@@ -3704,5 +3740,5 @@
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "biru"
+ "last_theme": "hitam_emas"
 }
