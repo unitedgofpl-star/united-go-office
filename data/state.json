@@ -1,20 +1,7 @@
 {
- "post_count": 353,
- "cta_idx": 335,
+ "post_count": 354,
+ "cta_idx": 336,
  "log": [
-  {
-   "date": "20261104_0855",
-   "kind": "mu_news",
-   "title": "Buka Suara",
-   "facebook": "102254338861969_1152026987216557",
-   "instagram": "18595421827067949",
-   "dry_run": false,
-   "metrics": {
-    "likes": 2,
-    "comments": 0,
-    "score": 2
-   }
-  },
   {
    "date": "20261104_1246",
    "kind": "fixture_preview",
@@ -2376,67 +2363,18 @@
    "facebook": "102254338861969_1197800032639252",
    "instagram": "18140797453736359",
    "dry_run": false
+  },
+  {
+   "date": "20261218_1200",
+   "kind": "mu_news",
+   "title": "Setan Merah Terancam Juru Kunci",
+   "facebook": "102254338861969_1197998809286041",
+   "instagram": "18140133037663168",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261214_1531_engagement_poll",
-   "task": "post",
-   "kind": "engagement_poll",
-   "label": "Polling Debat",
-   "started": "2026-12-14T15:31:08+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Polling Debat",
-     "ok": true,
-     "t": "2026-12-14T15:31:08+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW16: 342 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-14T15:31:09+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Dilema Panas Transfer Pekan Ini\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-12-14T15:32:03+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide dirender (tema hitam_emas, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-14T15:32:14+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-14T15:32:14+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-14T15:33:37+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 16,
-   "title": "Dilema Panas Transfer Pekan Ini",
-   "llm": "gemini-flash-latest",
-   "caption": "Pusing mikirin transfer gameweek ini, Sobat FPL? Dilema klasik nih antara pasang Florian Wirtz yang lagi gacor bareng Liverpool atau Dominic Calvert-Lewin yang punya jadwal empuk bareng Leeds! Wirtz seharga £8.0m bawa modal form 7.2 dan owned 36.3% buat ladeni Spurs di Anfield. Sementara itu, DCL (£6.4m) lebih ramah bujet dengan form 6.6, owned 26.4%, dan siap tempur lawan Fulham di kandang. Buat skuad lu sekarang, mending invest ke Wirtz atau bungkus DCL pekan ini?\n\n📩 Kerja sama / endorse? DM a",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 6,
-   "cover": "covers/20261214_1531.jpg",
-   "facebook": "102254338861969_1194000683019187",
-   "instagram": "17995365393109531",
-   "dry_run": false,
-   "finished": "2026-12-14T15:33:40+07:00"
-  },
   {
    "id": "20261214_1901_mu_news",
    "task": "post",
@@ -3675,10 +3613,78 @@
    "instagram": "18140797453736359",
    "dry_run": false,
    "finished": "2026-12-18T06:35:39+07:00"
+  },
+  {
+   "id": "20261218_1200_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-18T12:00:58+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:00 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-18T12:00:58+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 337 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-18T12:00:59+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Setan Merah Terancam Juru Kunci\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-18T12:02:02+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-18T12:04:23+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-18T12:04:58+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-18T12:04:58+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-18T12:05:50+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-18T12:05:56+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 16,
+   "title": "Setan Merah Terancam Juru Kunci",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Parah banget sih ini, Reds! Posisi United di klasemen Liga Inggris lagi di ujung tanduk dan terancam jadi juru kunci pas Natal nanti. Tapi, musim masih panjang buat bangkit dan buktiin kapasitas tim. Menurut kalian, mampukah anak-anak asuh Ruben Amorim keluar dari zona merah secepatnya? Coba tulis pendapat kalian di kolom komentar ya!\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk, skysports.com\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#Uni",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261218_1200.jpg",
+   "facebook": "102254338861969_1197998809286041",
+   "instagram": "18140133037663168",
+   "dry_run": false,
+   "finished": "2026-12-18T12:05:56+07:00"
   }
  ],
  "news_used": [
-  "Rashford, Mazraoui, Sesko - Man United injury news as Mauricio Pochettino clarif",
   "2026/27 Premier League player stats: New boys Van Hecke, Anderson and Trafford s",
   "Mauricio Pochettino put on spot for freezing out Man United duo – 'What've they ",
   "What Manchester United fans sang at Newcastle shows how real relegation threat i",
@@ -3737,12 +3743,13 @@
   "Papers: Man Utd make Dortmund defender prime January target",
   "Second Manchester United transfer target speaks out as Mauricio Pochettino sent ",
   "'Completely dysfunctional structure' - Why Man Utd's boardroom is in crisis",
-  "Man Utd receive response for ‘favoured’ January signing as £45m star reaches ver"
+  "Man Utd receive response for ‘favoured’ January signing as £45m star reaches ver",
+  "Manchester United are two results away from the ultimate embarrassment"
  ],
  "weights": {
   "engagement_poll": 0.84,
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "biru"
+ "last_theme": "merah"
 }
