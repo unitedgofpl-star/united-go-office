@@ -1,20 +1,7 @@
 {
- "post_count": 357,
- "cta_idx": 338,
+ "post_count": 358,
+ "cta_idx": 339,
  "log": [
-  {
-   "date": "20261105_0904",
-   "kind": "mu_news",
-   "title": "Setan Merah Mengamuk di Old Trafford",
-   "facebook": "102254338861969_1153023580450231",
-   "instagram": "18122299063991383",
-   "dry_run": false,
-   "metrics": {
-    "likes": 4,
-    "comments": 1,
-    "score": 7
-   }
-  },
   {
    "date": "20261105_1249",
    "kind": "mu_news",
@@ -2356,79 +2343,18 @@
    "facebook": "102254338861969_1198367569249165",
    "instagram": "17998303584098164",
    "dry_run": false
+  },
+  {
+   "date": "20261219_0631",
+   "kind": "mu_news",
+   "title": "Cuma Satu Pemain MU",
+   "facebook": "102254338861969_1198820522537203",
+   "instagram": "18091597820315038",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261215_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-15T06:31:01+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-15T06:31:01+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW16: 340 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-15T06:31:03+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Evra Minta Maguire Jadi Kapten\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-12-15T06:31:51+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 4 slide isi: 2 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-15T06:34:03+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-15T06:34:18+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-15T06:34:18+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-15T06:35:19+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-15T06:35:25+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 16,
-   "title": "Evra Minta Maguire Jadi Kapten",
-   "llm": "gemini-flash-latest",
-   "caption": "Ban kapten Bruno Fernandes mendadak jadi sorotan panas dari legenda klub sendiri! Patrice Evra blak-blakan menilai kepemimpinan Bruno belum maksimal di tengah jebloknya performa Manchester United saat ini. Setelah rentetan hasil buruk dan cuma mengemas dua kemenangan dari 15 laga liga, Evra bahkan menyarankan ban kapten diserahkan kembali kepada Harry Maguire. Menurut Evra, kapten sejati nggak cuma modal gol atau assist, tapi harus bisa ngontrol tempo dan nggak gampang ngeluh ke rekan setim di l",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 6,
-   "cover": "covers/20261215_0631.jpg",
-   "facebook": "102254338861969_1194717772947478",
-   "instagram": "18021875654998941",
-   "dry_run": false,
-   "finished": "2026-12-15T06:35:25+07:00"
-  },
   {
    "id": "20261215_1201_mu_news",
    "task": "post",
@@ -3655,10 +3581,78 @@
    "instagram": "17998303584098164",
    "dry_run": false,
    "finished": "2026-12-18T20:33:45+07:00"
+  },
+  {
+   "id": "20261219_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-19T06:31:04+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-19T06:31:04+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 336 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-19T06:31:05+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Cuma Satu Pemain MU\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-19T06:32:02+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-19T06:34:23+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-19T06:34:32+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-19T06:34:32+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-19T06:35:57+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-19T06:36:04+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 16,
+   "title": "Cuma Satu Pemain MU",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Parah sih ini, Nabs! Komentar legendanya Arsenal bener-bener bikin ngelus dada buat kita fans MU. Katanya, gak ada satupun pemain kita yang masuk standar skuad mereka sekarang, bahkan Bruno juga lagi gak dilirik. Padahal akhir pekan nanti kita bakal langsung ketemu mereka di Premier League. Kalau nurut kalian, beneran separah itu kah skuad kita musim ini? Coba komen di bawah, ya!\n\n📰 Sumber: football365.com, independent.co.uk\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261219_0631.jpg",
+   "facebook": "102254338861969_1198820522537203",
+   "instagram": "18091597820315038",
+   "dry_run": false,
+   "finished": "2026-12-19T06:36:04+07:00"
   }
  ],
  "news_used": [
-  "Mauricio Pochettino put on spot for freezing out Man United duo – 'What've they ",
   "What Manchester United fans sang at Newcastle shows how real relegation threat i",
   "Pochettino reveals Man Utd stars ignoring tactics after Gary Neville claims his ",
   "Man United narrowly avoid rock bottom in latest calamitous defeat",
@@ -3717,12 +3711,13 @@
   "'Completely dysfunctional structure' - Why Man Utd's boardroom is in crisis",
   "Man Utd receive response for ‘favoured’ January signing as £45m star reaches ver",
   "Manchester United are two results away from the ultimate embarrassment",
-  "Manchester United ‘green lights’ arrive amid ‘exciting’ Richarlison signing and "
+  "Manchester United ‘green lights’ arrive amid ‘exciting’ Richarlison signing and ",
+  "Arsenal legend names shock Man Utd star who’d get in Gunners squad after Arteta "
  ],
  "weights": {
   "engagement_poll": 0.84,
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "hitam_emas"
+ "last_theme": "merah"
 }
