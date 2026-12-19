@@ -37,7 +37,8 @@
   "Nico Paz reveals his delight as he's given Man United transfer advice",
   "'Need new faces!' - How crucial will January window be for Man Utd?",
   "The embarrassing Premier League table since Man Utd appointed Mauricio Pochettin",
-  "Man United news LIVE: Rashford and Fernandes told to get out as Glazers 'close' "
+  "Man United news LIVE: Rashford and Fernandes told to get out as Glazers 'close' ",
+  "Man United news LIVE: Mauricio Pochettino reveals private chat as five transfers"
  ],
  "log": [
   {
@@ -309,16 +310,24 @@
    "instagram": "https://www.instagram.com/reel/Dg91zG2vYb8/",
    "facebook": "https://www.facebook.com/reel/2501207020409149",
    "dry_run": false
+  },
+  {
+   "date": "20261219_1731",
+   "judul": "MU TERANCAM JURU KUNCI PARAH",
+   "detik": 34,
+   "instagram": "https://www.instagram.com/reel/DhIJT1YKv7P/",
+   "facebook": "https://www.facebook.com/reel/1857499108849883",
+   "dry_run": false
   }
  ],
  "gaya_terakhir": [
-  "laga",
   "transfer",
   "debat",
   "berita",
-  "debat"
+  "debat",
+  "breaking"
  ],
  "kartu_terakhir": [
-  "pemain"
+  "angka"
  ]
 }
