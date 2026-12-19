@@ -1,20 +1,7 @@
 {
- "post_count": 358,
- "cta_idx": 339,
+ "post_count": 359,
+ "cta_idx": 340,
  "log": [
-  {
-   "date": "20261105_1249",
-   "kind": "mu_news",
-   "title": "Drama Comeback Kontra Roma",
-   "facebook": "102254338861969_1153167923769130",
-   "instagram": "17903539647604360",
-   "dry_run": false,
-   "metrics": {
-    "likes": 6,
-    "comments": 1,
-    "score": 9
-   }
-  },
   {
    "date": "20261105_1652",
    "kind": "mu_news",
@@ -2351,79 +2338,18 @@
    "facebook": "102254338861969_1198820522537203",
    "instagram": "18091597820315038",
    "dry_run": false
+  },
+  {
+   "date": "20261219_1201",
+   "kind": "mu_news",
+   "title": "Man United Tak Lirik Endrick",
+   "facebook": "102254338861969_1199030159182906",
+   "instagram": "17925141963540658",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261215_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-15T12:01:22+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-15T12:01:22+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW16: 340 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-15T12:01:24+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Bursa Transfer Januari Panas\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-15T12:01:29+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-15T12:02:34+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-15T12:02:50+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-15T12:02:50+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-15T12:03:47+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-15T12:03:54+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 16,
-   "title": "Bursa Transfer Januari Panas",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, bursa transfer Januari besok bakal jadi penentuan nasib Setan Merah nih, Reds! Kabarnya Mauricio Pochettino ngebet banget minta tambahan pemain yang udah pengalaman di Liga Inggris buat angkat performa tim yang lagi seret. Salah satu rumor panas yang beredar, John Stones masuk dalam radar buruan buat nambal lini belakang. Meski ada risiko soal kondisi fisik, langkah berani kayak gini sepertinya emang dibutuhin banget saat ini. Kalau menurut kalian, siapa lagi nih yang cocok diboyong ke Ol",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261215_1201.jpg",
-   "facebook": "102254338861969_1194936172925638",
-   "instagram": "18068475155546340",
-   "dry_run": false,
-   "finished": "2026-12-15T12:03:54+07:00"
-  },
   {
    "id": "20261215_1531_mu_news",
    "task": "post",
@@ -3650,10 +3576,78 @@
    "instagram": "18091597820315038",
    "dry_run": false,
    "finished": "2026-12-19T06:36:04+07:00"
+  },
+  {
+   "id": "20261219_1201_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-19T12:01:21+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-19T12:01:21+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW16: 336 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-19T12:01:23+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Man United Tak Lirik Endrick\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-12-19T12:02:14+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 4 slide isi: 3 berfoto, 1 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-19T12:05:15+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "6 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-19T12:05:38+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-19T12:05:38+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-19T12:06:37+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-19T12:06:44+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 16,
+   "title": "Man United Tak Lirik Endrick",
+   "llm": "gemini-flash-latest",
+   "caption": "Banyak yang ngarep, tapi Fabrizio Romano akhirnya kasih jawaban tegas soal rumor Endrick ke Old Trafford! \n\nMeski Endrick blak-blakan pengen cabut dari Real Madrid demi dapet jam terbang dan MU emang butuh striker, Setan Merah rupanya sama sekali gak pernah nanyain sang pemain. Dari musim panas lalu sampai sekarang, nol obrolan dan gak ada negosiasi apa pun ke kubu Madrid maupun perwakilan pemain.\n\nKira-kira siapa nih nama striker yang beneran wajib didatangkan United di bursa transfer Januari n",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 6,
+   "cover": "covers/20261219_1201.jpg",
+   "facebook": "102254338861969_1199030159182906",
+   "instagram": "17925141963540658",
+   "dry_run": false,
+   "finished": "2026-12-19T12:06:44+07:00"
   }
  ],
  "news_used": [
-  "What Manchester United fans sang at Newcastle shows how real relegation threat i",
   "Pochettino reveals Man Utd stars ignoring tactics after Gary Neville claims his ",
   "Man United narrowly avoid rock bottom in latest calamitous defeat",
   "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
@@ -3712,12 +3706,13 @@
   "Man Utd receive response for ‘favoured’ January signing as £45m star reaches ver",
   "Manchester United are two results away from the ultimate embarrassment",
   "Manchester United ‘green lights’ arrive amid ‘exciting’ Richarlison signing and ",
-  "Arsenal legend names shock Man Utd star who’d get in Gunners squad after Arteta "
+  "Arsenal legend names shock Man Utd star who’d get in Gunners squad after Arteta ",
+  "Romano reveals Man Utd decision on Endrick transfer after Arsenal deal is approv"
  ],
  "weights": {
   "engagement_poll": 0.84,
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "merah"
+ "last_theme": "biru"
 }
