@@ -1,20 +1,7 @@
 {
- "post_count": 360,
- "cta_idx": 341,
+ "post_count": 361,
+ "cta_idx": 342,
  "log": [
-  {
-   "date": "20261105_1946",
-   "kind": "price_watch",
-   "title": "Siapa Naik, Siapa Turun?",
-   "facebook": "102254338861969_1153462470406342",
-   "instagram": "18107276333293726",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261106_0905",
    "kind": "mu_news",
@@ -2341,79 +2328,18 @@
    "facebook": "102254338861969_1199164779169444",
    "instagram": "18293361124292139",
    "dry_run": false
+  },
+  {
+   "date": "20261219_1901",
+   "kind": "mu_news",
+   "title": "Mainoo Diminta Dilepas",
+   "facebook": "102254338861969_1199308472488408",
+   "instagram": "17926175700459417",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261215_1901_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-15T19:01:07+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-15T19:01:07+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW16: 340 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-15T19:01:09+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Setuju Rekrut Mateta?\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-15T19:02:34+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-15T19:02:49+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-15T19:03:03+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-15T19:03:03+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-15T19:04:03+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-15T19:04:10+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 16,
-   "title": "Setuju Rekrut Mateta?",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Parah juga nih, Reds! Masalah lini depan MU makin keliatan nyata pas dibungkam sama dua gol Jean-Philippe Mateta. Kondisi lini serang yang pincang bikin opsi belanja penyerang di bursa transfer Januari jadi omongan hangat. Hasil polling suporter juga unik banget karena suara pendukung terbelah nyaris imbang antara yang setuju dan menolak kedatangan striker Prancis itu. Kalau kalian jadi manajemen, mending ambil risiko rekrut Mateta atau cari opsi lain? Coba komen di bawah ya!\n\n📰 Sumber: football",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261215_1901.jpg",
-   "facebook": "102254338861969_1195225266230062",
-   "instagram": "18111983864202306",
-   "dry_run": false,
-   "finished": "2026-12-15T19:04:10+07:00"
-  },
   {
    "id": "20261215_2031_fpl_differential",
    "task": "post",
@@ -3628,10 +3554,78 @@
    "instagram": "18293361124292139",
    "dry_run": false,
    "finished": "2026-12-19T15:33:56+07:00"
+  },
+  {
+   "id": "20261219_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-19T19:01:07+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-19T19:01:07+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 338 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-19T19:01:08+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Mainoo Diminta Dilepas\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-19T19:01:11+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-19T19:01:16+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-19T19:01:35+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-19T19:01:35+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-19T19:02:38+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-19T19:02:45+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Mainoo Diminta Dilepas",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Ada kabar heboh nih, Reds! Jurnalis ESPN Mark Ogden nyaranin MU buat ngelepas Kobbie Mainoo kalau semisal ada tawaran masuk, termasuk dari rival kayak Chelsea di angka sekitar 50 juta pounds. Katanya sih, faktor kecepatan jadi kendala buat dia di sengitnya Premier League sekarang. Padahal dulu dia sempat bersinar pas juara FA Cup dan masuk skuad Timnas Inggris, ya kan? Gimana nih, menurut kalian, Mainoo beneran harus dijual atau dipertahankan aja di Old Trafford? Coba komen di bawah ya!\n\n📰 Sumbe",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261219_1901.jpg",
+   "facebook": "102254338861969_1199308472488408",
+   "instagram": "17926175700459417",
+   "dry_run": false,
+   "finished": "2026-12-19T19:02:45+07:00"
   }
  ],
  "news_used": [
-  "Pochettino reveals Man Utd stars ignoring tactics after Gary Neville claims his ",
   "Man United narrowly avoid rock bottom in latest calamitous defeat",
   "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
   "Newcastle journalist says Man Utd star is ‘stroppy, egotistical, whiny’",
@@ -3690,12 +3684,13 @@
   "Manchester United are two results away from the ultimate embarrassment",
   "Manchester United ‘green lights’ arrive amid ‘exciting’ Richarlison signing and ",
   "Arsenal legend names shock Man Utd star who’d get in Gunners squad after Arteta ",
-  "Romano reveals Man Utd decision on Endrick transfer after Arsenal deal is approv"
+  "Romano reveals Man Utd decision on Endrick transfer after Arsenal deal is approv",
+  "Man Utd backed to accept £50m offer and dump Kobbie Mainoo on Big Six rival"
  ],
  "weights": {
   "engagement_poll": 0.84,
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "merah"
+ "last_theme": "biru"
 }
