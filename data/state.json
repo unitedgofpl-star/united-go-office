@@ -1,20 +1,7 @@
 {
- "post_count": 361,
- "cta_idx": 342,
+ "post_count": 362,
+ "cta_idx": 343,
  "log": [
-  {
-   "date": "20261106_0905",
-   "kind": "mu_news",
-   "title": "Kisah Kepindahan Legendaris",
-   "facebook": "102254338861969_1154008793685043",
-   "instagram": "18496103641106020",
-   "dry_run": false,
-   "metrics": {
-    "likes": 6,
-    "comments": 0,
-    "score": 6
-   }
-  },
   {
    "date": "20261106_1246",
    "kind": "mu_news",
@@ -2336,67 +2323,18 @@
    "facebook": "102254338861969_1199308472488408",
    "instagram": "17926175700459417",
    "dry_run": false
+  },
+  {
+   "date": "20261219_2031",
+   "kind": "fpl_captain",
+   "title": "Rekomendasi Kapten FPL GW17",
+   "facebook": "102254338861969_1199381432481112",
+   "instagram": "18104830595087500",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261215_2031_fpl_differential",
-   "task": "post",
-   "kind": "fpl_differential",
-   "label": "Differential FPL",
-   "started": "2026-12-15T20:31:03+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:31 WIB: Differential FPL",
-     "ok": true,
-     "t": "2026-12-15T20:31:03+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW16: 340 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-15T20:31:03+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Differential Picks GW16\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-15T20:31:14+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-15T20:31:30+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-15T20:31:30+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-15T20:32:23+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 16,
-   "title": "Differential Picks GW16",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Mau naik rank FPL tapi bosan pakai pemain yang itu-itu aja? Deretan differential GW16 dengan kepemilikan di bawah 10 persen ini bisa jadi senjata rahasia buat mendongkrak poin kamu pekan ini, Red Army! Dari Dango yang lagi on fire sampai Lewis-Potter yang siap bikin kejutan lawan Newcastle. Siapa nih yang bakal langsung kamu angkut ke skuad utama buat GW16?\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGM",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261215_2031.jpg",
-   "facebook": "102254338861969_1195306016221987",
-   "instagram": "17928815025450240",
-   "dry_run": false,
-   "finished": "2026-12-15T20:32:26+07:00"
-  },
   {
    "id": "20261216_0631_mu_news",
    "task": "post",
@@ -3623,6 +3561,63 @@
    "instagram": "17926175700459417",
    "dry_run": false,
    "finished": "2026-12-19T19:02:45+07:00"
+  },
+  {
+   "id": "20261219_2031_fpl_captain",
+   "task": "post",
+   "kind": "fpl_captain",
+   "label": "Kapten FPL",
+   "started": "2026-12-19T20:31:01+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Kapten FPL",
+     "ok": true,
+     "t": "2026-12-19T20:31:01+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 337 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-19T20:31:01+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Rekomendasi Kapten FPL GW17\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-19T20:31:09+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-19T20:31:17+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-19T20:31:17+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-19T20:32:21+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Rekomendasi Kapten FPL GW17",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo manajer FPL UnitedGo! Bingung mau pasang ban kapten di GW17 ini? Tenang, kita punya beberapa opsi menarik buat nemenin tim kamu akhir pekan ini. Mulai dari Haaland yang masih jadi favorit sejuta umat, Barnes buat yang suka tantangan, sampai Ouattara si raja diferensial dengan fixture adem. Pastiin analisa dulu sebelum nge-lock tim ya, biar poin hijau konsisten sampai akhir GW! Siapa nih yang bakal jadi pilihan utama kamu di GW17? Coba komen di bawah ya!\n\n👕 Jersey & merch bola original harga",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261219_2031.jpg",
+   "facebook": "102254338861969_1199381432481112",
+   "instagram": "18104830595087500",
+   "dry_run": false,
+   "finished": "2026-12-19T20:32:24+07:00"
   }
  ],
  "news_used": [
@@ -3692,5 +3687,5 @@
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "biru"
+ "last_theme": "hitam_emas"
 }
