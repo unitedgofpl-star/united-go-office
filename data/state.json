@@ -1,20 +1,7 @@
 {
- "post_count": 366,
- "cta_idx": 347,
+ "post_count": 367,
+ "cta_idx": 348,
  "log": [
-  {
-   "date": "20261107_1238",
-   "kind": "mu_news",
-   "title": "Masa Depan Carrick di MU",
-   "facebook": "102254338861969_1155204726898783",
-   "instagram": "18072350969785228",
-   "dry_run": false,
-   "metrics": {
-    "likes": 1,
-    "comments": 0,
-    "score": 1
-   }
-  },
   {
    "date": "20261107_1638",
    "kind": "mu_news",
@@ -2311,67 +2298,18 @@
    "facebook": "102254338861969_1200146889071233",
    "instagram": "18123917554954892",
    "dry_run": false
+  },
+  {
+   "date": "20261220_1901",
+   "kind": "mu_news",
+   "title": "Skandal Bola Terbongkar",
+   "facebook": "102254338861969_1200297639056158",
+   "instagram": "18017368283976744",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261216_2031_price_watch",
-   "task": "post",
-   "kind": "price_watch",
-   "label": "Price Watch",
-   "started": "2026-12-16T20:31:02+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:31 WIB: Price Watch",
-     "ok": true,
-     "t": "2026-12-16T20:31:02+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW16: 340 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-16T20:31:03+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Update Harga FPL\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-16T20:31:44+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-16T20:31:55+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-16T20:31:55+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-16T20:32:45+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 16,
-   "title": "Update Harga FPL",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo, manajer FPL UnitedGo! Gimana tim kalian minggu ini, udah aman atau malah minus gara-gara pemain pada ngadat? Buat yang mau ngamanin poin, nama-nama seperti Odegaard sama Calvert-Lewin lagi banyak dilirik karena grafiknya lagi naik tajam. Sebaliknya, Isak sama Konsa mungkin saatnya ditendang dari skuad buat ngehindar dari penurunan harga. Coba intip lagi tim kalian, siapa nih yang mau kalian bungkus atau jual buat GW berikutnya? Kasih tau di kolom komentar ya!\n\n🔧 Optimasi skuad FPL-mu grati",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261216_2031.jpg",
-   "facebook": "102254338861969_1196362919449630",
-   "instagram": "18124412788979794",
-   "dry_run": false,
-   "finished": "2026-12-16T20:32:48+07:00"
-  },
   {
    "id": "20261217_0631_mu_news",
    "task": "post",
@@ -3586,10 +3524,78 @@
    "instagram": "18123917554954892",
    "dry_run": false,
    "finished": "2026-12-20T15:33:59+07:00"
+  },
+  {
+   "id": "20261220_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-20T19:01:12+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-20T19:01:12+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 332 pemain, 10 laga, 8 berita (independent.co.uk)",
+     "ok": true,
+     "t": "2026-12-20T19:01:13+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Skandal Bola Terbongkar\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-20T19:02:10+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-20T19:04:48+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-20T19:05:04+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-20T19:05:04+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-20T19:05:55+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-20T19:06:00+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Skandal Bola Terbongkar",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Dunia sepak bola lagi-lagi dihebohkan sama berbagai drama dan skandal besar sepanjang tahun ini, mulai dari intrik petinggi FIFA sampai kasus keuangan klub top Liga Inggris yang akhirnya terbongkar jelas. Emang ya, lapangan hijau gak pernah sepi dari cerita di luar dugaan yang bikin geleng-geleng kepala. Gimana nih tanggapan kalian soal berbagai kontroversi panas yang terjadi belakangan ini?\n\n📰 Sumber: football365.com, independent.co.uk, skysports.com\n\n📩 Kerja sama / endorse? DM atau email ke ad",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261220_1901.jpg",
+   "facebook": "102254338861969_1200297639056158",
+   "instagram": "18017368283976744",
+   "dry_run": false,
+   "finished": "2026-12-20T19:06:00+07:00"
   }
  ],
  "news_used": [
-  "Newcastle journalist says Man Utd star is ‘stroppy, egotistical, whiny’",
   "Man Utd insider claims that star ‘furious’ and ‘livid’ at treatment since Old Tr",
   "Papers: Trio of Man Utd stars heading for Old Trafford exit in January",
   "Manchester United fans organise protest against plans to leave Old Trafford",
@@ -3648,12 +3654,13 @@
   "Romano reveals Man Utd decision on Endrick transfer after Arsenal deal is approv",
   "Man Utd backed to accept £50m offer and dump Kobbie Mainoo on Big Six rival",
   "Papers: Man Utd and Arsenal in race to sign Watkins",
-  "Manchester United line-up vs Arsenal predicted as bold call made and Marcus Rash"
+  "Manchester United line-up vs Arsenal predicted as bold call made and Marcus Rash",
+  "Spies, cheats, affairs and poop: The villains of the sporting year"
  ],
  "weights": {
   "engagement_poll": 0.84,
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "hitam_emas"
+ "last_theme": "merah"
 }
