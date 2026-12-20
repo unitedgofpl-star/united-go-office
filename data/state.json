@@ -1,20 +1,7 @@
 {
- "post_count": 368,
- "cta_idx": 349,
+ "post_count": 369,
+ "cta_idx": 350,
  "log": [
-  {
-   "date": "20261107_1929",
-   "kind": "engagement_poll",
-   "title": "Haaland Mahal vs Evanilson Gacor",
-   "facebook": "102254338861969_1155505286868727",
-   "instagram": "18081062534568046",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261108_1404",
    "kind": "mu_news",
@@ -2301,79 +2288,18 @@
    "facebook": "102254338861969_1200369555715633",
    "instagram": "18188216794439279",
    "dry_run": false
+  },
+  {
+   "date": "20261221_0631",
+   "kind": "mu_news",
+   "title": "Peringatan Keras Wayne Rooney",
+   "facebook": "102254338861969_1200782252341030",
+   "instagram": "18150647242593801",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261217_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-17T12:01:07+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-17T12:01:07+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW16: 341 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-17T12:01:08+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Kabar Terbaru Alejandro Balde\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-17T12:02:06+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-17T12:02:39+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-17T12:03:04+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-17T12:03:04+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-17T12:03:58+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-17T12:04:04+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 16,
-   "title": "Kabar Terbaru Alejandro Balde",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, target buruan lini belakang United satu ini ternyata masih adem ayem sama masa depannya di Camp Nou, Reds! Di tengah situasi tim yang lagi butuh banget tambahan amunisi baru, rumor transfer emang makin kencang berseliweran. Kalauurut kalian, manajemen wajib banget gak sih langsung gaspol belanja bek kiri baru bulan Januari nanti? Coba tulis pendapat kalian di kolom komentar ya! 👇⚽\n\n📰 Sumber: independent.co.uk, manchestereveningnews.co.uk, skysports.com\n\n👕 Jersey & merch bola original harg",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261217_1201.jpg",
-   "facebook": "102254338861969_1197009016051687",
-   "instagram": "18134506949478637",
-   "dry_run": false,
-   "finished": "2026-12-17T12:04:04+07:00"
-  },
   {
    "id": "20261217_1531_engagement_poll",
    "task": "post",
@@ -3576,10 +3502,78 @@
    "instagram": "18188216794439279",
    "dry_run": false,
    "finished": "2026-12-20T20:32:10+07:00"
+  },
+  {
+   "id": "20261221_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-21T06:31:12+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-21T06:31:12+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 334 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-12-21T06:31:13+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Peringatan Keras Wayne Rooney\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-21T06:31:16+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 2 slide isi: 2 berfoto, 0 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-21T06:32:44+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "4 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-21T06:32:59+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-21T06:32:59+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-21T06:34:00+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-21T06:34:05+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Peringatan Keras Wayne Rooney",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Wah, jujur agak nyesek ya dengar komentar legenda kita, Wayne Rooney. Tapi memang benar sih, anak-anak asuh Setan Merah harus sadar diri dan akui kalau situasi sekarang lagi di ujung tanduk sebelum bisa bangkit bareng Pochettino. Menurut kalian, mampukah skuad kita lolos dari ancaman ngeri ini?\n\n📰 Sumber: feeds.bbci.co.uk, manchestereveningnews.co.uk\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterU",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 4,
+   "cover": "covers/20261221_0631.jpg",
+   "facebook": "102254338861969_1200782252341030",
+   "instagram": "18150647242593801",
+   "dry_run": false,
+   "finished": "2026-12-21T06:34:05+07:00"
   }
  ],
  "news_used": [
-  "Man Utd insider claims that star ‘furious’ and ‘livid’ at treatment since Old Tr",
   "Papers: Trio of Man Utd stars heading for Old Trafford exit in January",
   "Manchester United fans organise protest against plans to leave Old Trafford",
   "Man Utd decide how much they want to sell Joshua Zirkzee in January",
@@ -3638,12 +3632,13 @@
   "Man Utd backed to accept £50m offer and dump Kobbie Mainoo on Big Six rival",
   "Papers: Man Utd and Arsenal in race to sign Watkins",
   "Manchester United line-up vs Arsenal predicted as bold call made and Marcus Rash",
-  "Spies, cheats, affairs and poop: The villains of the sporting year"
+  "Spies, cheats, affairs and poop: The villains of the sporting year",
+  "Man Utd players need to acknowledge relegation battle - Rooney"
  ],
  "weights": {
   "engagement_poll": 0.84,
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "hijau"
+ "last_theme": "biru"
 }
