@@ -1,20 +1,7 @@
 {
- "post_count": 367,
- "cta_idx": 348,
+ "post_count": 368,
+ "cta_idx": 349,
  "log": [
-  {
-   "date": "20261107_1638",
-   "kind": "mu_news",
-   "title": "Kenang Malam Kelabu Kontra Southend",
-   "facebook": "102254338861969_1155373330215256",
-   "instagram": "18127723639909519",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261107_1929",
    "kind": "engagement_poll",
@@ -2306,79 +2293,18 @@
    "facebook": "102254338861969_1200297639056158",
    "instagram": "18017368283976744",
    "dry_run": false
+  },
+  {
+   "date": "20261220_2031",
+   "kind": "price_watch",
+   "title": "Waktunya Rombak Skuad",
+   "facebook": "102254338861969_1200369555715633",
+   "instagram": "18188216794439279",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261217_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-17T06:31:16+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-17T06:31:16+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW16: 341 pemain, 10 laga, 8 berita (skysports.com)",
-     "ok": true,
-     "t": "2026-12-17T06:31:18+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Incaran Baru Januari\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-17T06:32:15+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-17T06:37:01+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-17T06:37:27+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-17T06:37:27+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-17T06:39:02+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-17T06:39:09+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 16,
-   "title": "Incaran Baru Januari",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, gimana nih Reds? Rumor transfer mulai panas lagi menjelang Januari, kali ini nama Nico Schlotterbeck dari Dortmund disebut-sebut jadi target utama lini belakang kita. Tapi di sisi lain, mental skuad lagi disorot karena gampang goyah kena kritik, ditambah ada-ada saja ramalan absurd soal degradasi. Menurut kalian, lini pertahanan emang jadi sektor paling mendesak buat dibenerin nggak sih bulan depan? Coba tulis pendapat kalian di komentar ya!\n\n📰 Sumber: manchestereveningnews.co.uk, skyspor",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261217_0631.jpg",
-   "facebook": "102254338861969_1196802082739047",
-   "instagram": "18133961875873430",
-   "dry_run": false,
-   "finished": "2026-12-17T06:39:09+07:00"
-  },
   {
    "id": "20261217_1201_mu_news",
    "task": "post",
@@ -3593,6 +3519,63 @@
    "instagram": "18017368283976744",
    "dry_run": false,
    "finished": "2026-12-20T19:06:00+07:00"
+  },
+  {
+   "id": "20261220_2031_price_watch",
+   "task": "post",
+   "kind": "price_watch",
+   "label": "Price Watch",
+   "started": "2026-12-20T20:31:02+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Price Watch",
+     "ok": true,
+     "t": "2026-12-20T20:31:02+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 334 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-20T20:31:02+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Waktunya Rombak Skuad\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-20T20:31:04+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hijau, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-20T20:31:14+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-20T20:31:14+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-20T20:32:08+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Waktunya Rombak Skuad",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo bosku, gimana nih persiapan FPL-nya minggu ini? Market lagi rame banget cuy! Si Barnes sama Calvert-Lewin lagi jadi rebutan banyak manager karena harganya ramah kantong tapi poinnya gacor abis. Sebaliknya, Isak sama Evanilson malah ditinggalin karena lagi seret poin.\n\nLu udah sempat melakukan transfer belum atau masih nyimpen FT nih? Coba share di bawah siapa yang lu angkut minggu ini!\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261220_2031.jpg",
+   "facebook": "102254338861969_1200369555715633",
+   "instagram": "18188216794439279",
+   "dry_run": false,
+   "finished": "2026-12-20T20:32:10+07:00"
   }
  ],
  "news_used": [
@@ -3662,5 +3645,5 @@
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "merah"
+ "last_theme": "hijau"
 }
