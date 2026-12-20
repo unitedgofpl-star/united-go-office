@@ -1,20 +1,7 @@
 {
- "post_count": 364,
- "cta_idx": 345,
+ "post_count": 365,
+ "cta_idx": 346,
  "log": [
-  {
-   "date": "20261106_1944",
-   "kind": "promo_tool",
-   "title": "Cek Rangkuman Skuad FPL Kamu",
-   "facebook": "102254338861969_1154465930305996",
-   "instagram": "18013772804989047",
-   "dry_run": false,
-   "metrics": {
-    "likes": 1,
-    "comments": 0,
-    "score": 1
-   }
-  },
   {
    "date": "20261107_0854",
    "kind": "mu_news",
@@ -2321,67 +2308,18 @@
    "facebook": "102254338861969_1200014295751159",
    "instagram": "18121804969826775",
    "dry_run": false
+  },
+  {
+   "date": "20261220_1425",
+   "kind": "fixture_preview",
+   "title": "Jadwal Seru GW17",
+   "facebook": null,
+   "instagram": null,
+   "dry_run": true
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261216_1531_fixture_preview",
-   "task": "post",
-   "kind": "fixture_preview",
-   "label": "Preview Fixture",
-   "started": "2026-12-16T15:31:03+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Preview Fixture",
-     "ok": true,
-     "t": "2026-12-16T15:31:03+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW16: 340 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-16T15:31:03+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Rating Kesulitan Jadwal Pekan 16\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-12-16T15:31:43+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-16T15:31:52+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-16T15:31:52+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-16T15:32:58+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 16,
-   "title": "Rating Kesulitan Jadwal Pekan 16",
-   "llm": "gemini-flash-latest",
-   "caption": "Pekan ke-16 FPL udah di depan mata, saatnya cek jadwal sebelum kunci transfer! Ada big match sengit antara Liverpool kontra Spurs, sampai laga empuk Man City lawan Hull yang bisa jadi ladang poin kapten idaman. Jangan lupa waspadai partai-partai seimbang kayak Forest vs Everton yang rawan bikin aset lu zonk parah. Susun strategi terbaik, pantau rating kesulitannya, dan amankan rank kalian pekan ini. Siapa yang bakal jadi kapten andalan lu di GW16 nanti?\n\n👕 Jersey & merch bola original harga miri",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261216_1531.jpg",
-   "facebook": "102254338861969_1196135746139014",
-   "instagram": "18136805620700402",
-   "dry_run": false,
-   "finished": "2026-12-16T15:33:00+07:00"
-  },
   {
    "id": "20261216_1901_mu_news",
    "task": "post",
@@ -3608,6 +3546,63 @@
    "instagram": "18121804969826775",
    "dry_run": false,
    "finished": "2026-12-20T12:04:24+07:00"
+  },
+  {
+   "id": "20261220_1425_fixture_preview",
+   "task": "draft",
+   "kind": "fixture_preview",
+   "label": "Preview Fixture",
+   "started": "2026-12-20T14:25:33+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 14:25 WIB: Preview Fixture",
+     "ok": true,
+     "t": "2026-12-20T14:25:33+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 332 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-20T14:25:33+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Jadwal Seru GW17\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-20T14:25:35+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-20T14:25:44+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-20T14:25:44+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Draft disimpan, menunggu persetujuan admin",
+     "ok": true,
+     "t": "2026-12-20T14:25:44+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Jadwal Seru GW17",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo, Manajer FPL! Gameweek 17 udah di depan mata nih. Deretan jadwal seru bakal tersaji, mulai dari ujian tandang Liverpool dan City sampai peluang mendulang poin dari Chelsea dan Everton. Jangan sampai salah pilih kapten ya biar poin kalian melesat naik di mini league! Siapa nih pemain yang bakal jadi kapten pilihan kalian pekan ini?\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FP",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261220_1425.jpg",
+   "facebook": null,
+   "instagram": null,
+   "dry_run": true,
+   "finished": "2026-12-20T14:25:49+07:00"
   }
  ],
  "news_used": [
@@ -3677,5 +3672,5 @@
   "price_watch": 0.0,
   "mu_news": 3.64
  },
- "last_theme": "merah"
+ "last_theme": "biru"
 }
