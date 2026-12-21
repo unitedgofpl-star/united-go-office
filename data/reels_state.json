@@ -38,7 +38,8 @@
   "'Need new faces!' - How crucial will January window be for Man Utd?",
   "The embarrassing Premier League table since Man Utd appointed Mauricio Pochettin",
   "Man United news LIVE: Rashford and Fernandes told to get out as Glazers 'close' ",
-  "Man United news LIVE: Mauricio Pochettino reveals private chat as five transfers"
+  "Man United news LIVE: Mauricio Pochettino reveals private chat as five transfers",
+  "Man United news LIVE: Three players transfer listed immediately after Arsenal lo"
  ],
  "log": [
   {
@@ -318,16 +319,22 @@
    "instagram": "https://www.instagram.com/reel/DhIJT1YKv7P/",
    "facebook": "https://www.facebook.com/reel/1857499108849883",
    "dry_run": false
+  },
+  {
+   "date": "20261221_1731",
+   "judul": "Pochettino Di Ujung Tanduk!",
+   "detik": 32,
+   "instagram": "https://www.instagram.com/reel/DhNSazlqIM4/",
+   "facebook": "https://www.facebook.com/reel/990398960596108",
+   "dry_run": false
   }
  ],
  "gaya_terakhir": [
-  "transfer",
   "debat",
   "berita",
   "debat",
+  "breaking",
   "breaking"
  ],
- "kartu_terakhir": [
-  "angka"
- ]
+ "kartu_terakhir": []
 }
