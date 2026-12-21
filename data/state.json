@@ -1,20 +1,7 @@
 {
- "post_count": 373,
- "cta_idx": 354,
+ "post_count": 374,
+ "cta_idx": 355,
  "log": [
-  {
-   "date": "20261109_1448",
-   "kind": "mu_news",
-   "title": "Four 'huge mistakes' that show Man Utd's defensi",
-   "facebook": "102254338861969_1157415873344335",
-   "instagram": "18150166540577426",
-   "dry_run": false,
-   "metrics": {
-    "likes": 1,
-    "comments": 0,
-    "score": 1
-   }
-  },
   {
    "date": "20261109_2030",
    "kind": "fpl_differential",
@@ -2451,67 +2438,18 @@
    "facebook": "102254338861969_1201336375618951",
    "instagram": "18424405804087197",
    "dry_run": false
+  },
+  {
+   "date": "20261222_0631",
+   "kind": "mu_news",
+   "title": "Jamie Carragher Pasang Badan Buat Bruno",
+   "facebook": "102254338861969_1201766755575913",
+   "instagram": "18112233389360318",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261218_1531_promo_tool",
-   "task": "post",
-   "kind": "promo_tool",
-   "label": "Promo FPL Squad Hack",
-   "started": "2026-12-18T15:31:28+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Promo FPL Squad Hack",
-     "ok": true,
-     "t": "2026-12-18T15:31:28+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW16: 337 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-18T15:31:28+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Rahasia Bikin Skuad FPL Gacor\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-12-18T15:31:41+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide dirender (tema hitam_emas, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-18T15:31:58+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-18T15:31:58+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-18T15:33:06+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 16,
-   "title": "Rahasia Bikin Skuad FPL Gacor",
-   "llm": "gemini-flash-latest",
-   "caption": "Masih sering boncos tiap Gameweek gara-gara salah pilih kapten atau minus transfer melulu? Tenang lur, sekarang ada FPL Squad Hack yang siap bantu kamu bedah skuad dari A sampai Z secara gratis! Mulai dari cek rating tim, dapet rekomendasi transfer cerdas, sampai kalkulasi timing chip kayak Wildcard atau Bench Boost yang tepat. Tampilannya simpel dan udah bilingual, jadi makin gampang dipake siapa aja. Langsung kepoin lewat link di bio kita ya! Menurutmu, posisi mana di skuad FPL kamu sekarang y",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 6,
-   "cover": "covers/20261218_1531.jpg",
-   "facebook": "102254338861969_1198132449272677",
-   "instagram": "18003452943060167",
-   "dry_run": false,
-   "finished": "2026-12-18T15:33:08+07:00"
-  },
   {
    "id": "20261218_1901_mu_news",
    "task": "post",
@@ -3673,10 +3611,78 @@
    "instagram": "18424405804087197",
    "dry_run": false,
    "finished": "2026-12-21T20:32:28+07:00"
+  },
+  {
+   "id": "20261222_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-22T06:31:25+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-22T06:31:25+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 332 pemain, 10 laga, 8 berita (skysports.com)",
+     "ok": true,
+     "t": "2026-12-22T06:31:28+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Jamie Carragher Pasang Badan Buat Bruno\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-22T06:32:26+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-22T06:34:59+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-22T06:35:22+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-22T06:35:22+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-22T06:36:15+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-22T06:36:23+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Jamie Carragher Pasang Badan Buat Bruno",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Wah, tumben nih Jamie Carragher sependapat sama kita soal performa kapten! 🔴 Emang gak dipungkiri, Bruno Fernandes sering banget jadi kambing hitam padahal kerjanya paling capek di lapangan. Kalau menurut kalian sendiri, kritik ke Bruno selama ini beneran objektif atau cuma cari panggung aja, sih? Coba tulis pendapat kalian di kolom komentar ya!\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk, skysports.com\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https:/",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261222_0631.jpg",
+   "facebook": "102254338861969_1201766755575913",
+   "instagram": "18112233389360318",
+   "dry_run": false,
+   "finished": "2026-12-22T06:36:23+07:00"
   }
  ],
  "news_used": [
-  "Man Utd decide how much they want to sell Joshua Zirkzee in January",
   "Mauricio Pochettino tells Bruno Fernandes to change approach at Manchester Unite",
   "Man United protests LIVE: Carrington targeted again as Coventry clash could be d",
   "Manchester United vs Coventry RECAP after first Premier League win since August",
@@ -3735,12 +3741,13 @@
   "Spies, cheats, affairs and poop: The villains of the sporting year",
   "Man Utd players need to acknowledge relegation battle - Rooney",
   "Mauricio Pochettino names Manchester United weakness he is trying to fix",
-  "Kai Havertz insists Man Utd are a ‘top team’ despite new Christmas low"
+  "Kai Havertz insists Man Utd are a ‘top team’ despite new Christmas low",
+  "Man Utd latest: Carra hits out at 'ridiculous' Fernandes criticism"
  ],
  "weights": {
   "mu_news": 4.72,
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "hitam_emas"
+ "last_theme": "biru"
 }
