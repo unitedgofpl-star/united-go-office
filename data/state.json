@@ -1978,9 +1978,9 @@
    "instagram": "17923558599541946",
    "dry_run": false,
    "metrics": {
-    "likes": 5,
+    "likes": 7,
     "comments": 0,
-    "score": 5
+    "score": 7
    }
   },
   {
@@ -2015,7 +2015,12 @@
    "title": "Dilema Panas Transfer Pekan Ini",
    "facebook": "102254338861969_1194000683019187",
    "instagram": "17995365393109531",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261214_1901",
@@ -2023,7 +2028,12 @@
    "title": "Suara Fans MU Soal Stadion Baru",
    "facebook": "102254338861969_1194176169668305",
    "instagram": "17998349766064357",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261214_2031",
@@ -2031,7 +2041,12 @@
    "title": "Update Harga FPL Pekan Ini",
    "facebook": "102254338861969_1194260649659857",
    "instagram": "18026397227947261",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261215_0456",
@@ -2039,7 +2054,12 @@
    "title": "Maguire Dikecam Legenda",
    "facebook": "102254338861969_1194662129619709",
    "instagram": "17908042701655855",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261215_0631",
@@ -2047,7 +2067,12 @@
    "title": "Evra Minta Maguire Jadi Kapten",
    "facebook": "102254338861969_1194717772947478",
    "instagram": "18021875654998941",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261215_1201",
@@ -2055,7 +2080,12 @@
    "title": "Bursa Transfer Januari Panas",
    "facebook": "102254338861969_1194936172925638",
    "instagram": "18068475155546340",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 3,
+    "comments": 0,
+    "score": 3
+   }
   },
   {
    "date": "20261215_1531",
@@ -2063,7 +2093,12 @@
    "title": "Glazers Makin Dekat Lepas MU",
    "facebook": "102254338861969_1195071492912106",
    "instagram": "18126888553946091",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 2,
+    "score": 7
+   }
   },
   {
    "date": "20261215_1901",
@@ -2071,7 +2106,12 @@
    "title": "Setuju Rekrut Mateta?",
    "facebook": "102254338861969_1195225266230062",
    "instagram": "18111983864202306",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 2,
+    "comments": 0,
+    "score": 2
+   }
   },
   {
    "date": "20261215_2031",
@@ -2079,7 +2119,12 @@
    "title": "Differential Picks GW16",
    "facebook": "102254338861969_1195306016221987",
    "instagram": "17928815025450240",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261216_0631",
@@ -2087,7 +2132,12 @@
    "title": "Ashley Young Sebut MU Bisa Degradasi",
    "facebook": "102254338861969_1195789252840330",
    "instagram": "17974540533200185",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261216_1200",
@@ -2095,7 +2145,12 @@
    "title": "Bursa Transfer Januari MU",
    "facebook": "102254338861969_1196007636151825",
    "instagram": "17909870073671774",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 2,
+    "comments": 0,
+    "score": 2
+   }
   },
   {
    "date": "20261216_1531",
@@ -2103,7 +2158,12 @@
    "title": "Rating Kesulitan Jadwal Pekan 16",
    "facebook": "102254338861969_1196135746139014",
    "instagram": "18136805620700402",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261216_1901",
@@ -2111,7 +2171,12 @@
    "title": "Cerita Kocak Rooney",
    "facebook": "102254338861969_1196286879457234",
    "instagram": "18170129896493221",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261216_2031",
@@ -2119,7 +2184,12 @@
    "title": "Update Harga FPL",
    "facebook": "102254338861969_1196362919449630",
    "instagram": "18124412788979794",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261217_0631",
@@ -2127,7 +2197,12 @@
    "title": "Incaran Baru Januari",
    "facebook": "102254338861969_1196802082739047",
    "instagram": "18133961875873430",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261217_1201",
@@ -2135,7 +2210,12 @@
    "title": "Kabar Terbaru Alejandro Balde",
    "facebook": "102254338861969_1197009016051687",
    "instagram": "18134506949478637",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261217_1531",
@@ -2143,7 +2223,12 @@
    "title": "Dilema Kapten FPL",
    "facebook": "102254338861969_1197141739371748",
    "instagram": "17998747011066451",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261217_1901",
@@ -2151,7 +2236,12 @@
    "title": "Ruang Direksi MU Alami Krisis",
    "facebook": "102254338861969_1197297529356169",
    "instagram": "18123870056056550",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261217_2031",
@@ -2159,7 +2249,12 @@
    "title": "Pemain Differential GW16",
    "facebook": "102254338861969_1197371976015391",
    "instagram": "17908317900363038",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261218_0631",
@@ -2167,7 +2262,12 @@
    "title": "incar simakan",
    "facebook": "102254338861969_1197800032639252",
    "instagram": "18140797453736359",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 2,
+    "comments": 0,
+    "score": 2
+   }
   },
   {
    "date": "20261218_1200",
@@ -2175,7 +2275,12 @@
    "title": "Setan Merah Terancam Juru Kunci",
    "facebook": "102254338861969_1197998809286041",
    "instagram": "18140133037663168",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261218_1531",
@@ -2183,7 +2288,12 @@
    "title": "Rahasia Bikin Skuad FPL Gacor",
    "facebook": "102254338861969_1198132449272677",
    "instagram": "18003452943060167",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261218_1901",
@@ -2191,7 +2301,12 @@
    "title": "Pochettino Bahas Rashford",
    "facebook": "102254338861969_1198289509256971",
    "instagram": "18105410471431947",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 2,
+    "comments": 0,
+    "score": 2
+   }
   },
   {
    "date": "20261218_2031",
@@ -2199,7 +2314,12 @@
    "title": "Rekomendasi Kapten GW16 FPL",
    "facebook": "102254338861969_1198367569249165",
    "instagram": "17998303584098164",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261219_0631",
@@ -2207,7 +2327,12 @@
    "title": "Cuma Satu Pemain MU",
    "facebook": "102254338861969_1198820522537203",
    "instagram": "18091597820315038",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261219_1201",
@@ -2215,7 +2340,12 @@
    "title": "Man United Tak Lirik Endrick",
    "facebook": "102254338861969_1199030159182906",
    "instagram": "17925141963540658",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261219_1531",
@@ -2223,7 +2353,12 @@
    "title": "Preview Jadwal GW16 FPL",
    "facebook": "102254338861969_1199164779169444",
    "instagram": "18293361124292139",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261219_1901",
@@ -2231,7 +2366,12 @@
    "title": "Mainoo Diminta Dilepas",
    "facebook": "102254338861969_1199308472488408",
    "instagram": "17926175700459417",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 5,
+    "comments": 0,
+    "score": 5
+   }
   },
   {
    "date": "20261219_2031",
@@ -2239,7 +2379,12 @@
    "title": "Rekomendasi Kapten FPL GW17",
    "facebook": "102254338861969_1199381432481112",
    "instagram": "18104830595087500",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261220_0631",
@@ -2247,7 +2392,12 @@
    "title": "MU Pantau Ollie Watkins",
    "facebook": "102254338861969_1199806729105249",
    "instagram": "18191187136421821",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 4,
+    "comments": 0,
+    "score": 4
+   }
   },
   {
    "date": "20261220_1201",
@@ -2255,7 +2405,12 @@
    "title": "Ujian Berat di Kandang Arsenal",
    "facebook": "102254338861969_1200014295751159",
    "instagram": "18121804969826775",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261220_1425",
@@ -2271,7 +2426,12 @@
    "title": "Debat Panas FPL",
    "facebook": "102254338861969_1200146889071233",
    "instagram": "18123917554954892",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261220_1901",
@@ -2279,7 +2439,12 @@
    "title": "Skandal Bola Terbongkar",
    "facebook": "102254338861969_1200297639056158",
    "instagram": "18017368283976744",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 3,
+    "comments": 0,
+    "score": 3
+   }
   },
   {
    "date": "20261220_2031",
@@ -2287,7 +2452,12 @@
    "title": "Waktunya Rombak Skuad",
    "facebook": "102254338861969_1200369555715633",
    "instagram": "18188216794439279",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261221_0631",
@@ -2295,68 +2465,16 @@
    "title": "Peringatan Keras Wayne Rooney",
    "facebook": "102254338861969_1200782252341030",
    "instagram": "18150647242593801",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261217_1531_engagement_poll",
-   "task": "post",
-   "kind": "engagement_poll",
-   "label": "Polling Debat",
-   "started": "2026-12-17T15:31:16+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Polling Debat",
-     "ok": true,
-     "t": "2026-12-17T15:31:16+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW16: 340 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-17T15:31:16+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Dilema Kapten FPL\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-17T15:32:23+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-17T15:32:47+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-17T15:32:47+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-17T15:33:36+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 16,
-   "title": "Dilema Kapten FPL",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Pusing tujuh keliling ya mikirin ban kapten FPL pekan ini? Di satu sisi ada Harvey Barnes yang lagi gacor-gacornya meski harus tandang susah ke Brentford. Di sisi lain, ada Erling Haaland sang monster gol yang harganya bikin kantong jebol tapi main kandang lawan Hull City. Kalau kalian di posisi kita, lebih mantap ngegas Barnes atau tetap setia sama Haaland nih? Coba tulis alasan jagoan kalian di kolom komentar ya, Lur!\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.i",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261217_1531.jpg",
-   "facebook": "102254338861969_1197141739371748",
-   "instagram": "17998747011066451",
-   "dry_run": false,
-   "finished": "2026-12-17T15:33:39+07:00"
-  },
   {
    "id": "20261217_1901_mu_news",
    "task": "post",
@@ -3571,6 +3689,22 @@
    "instagram": "18150647242593801",
    "dry_run": false,
    "finished": "2026-12-21T06:34:05+07:00"
+  },
+  {
+   "id": "20261221_1016_analyze",
+   "task": "analyze",
+   "label": "Laporan mingguan",
+   "started": "2026-12-21T10:16:08+07:00",
+   "steps": [
+    {
+     "agent": "analyst",
+     "msg": "# Laporan Analyst United Go — 21 Dec 2026",
+     "ok": true,
+     "t": "2026-12-21T10:16:42+07:00"
+    }
+   ],
+   "error": null,
+   "finished": "2026-12-21T10:16:43+07:00"
   }
  ],
  "news_used": [
@@ -3636,9 +3770,9 @@
   "Man Utd players need to acknowledge relegation battle - Rooney"
  ],
  "weights": {
-  "engagement_poll": 0.84,
+  "mu_news": 4.72,
   "price_watch": 0.0,
-  "mu_news": 3.64
+  "engagement_poll": 0.91
  },
  "last_theme": "biru"
 }
