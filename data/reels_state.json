@@ -39,15 +39,10 @@
   "The embarrassing Premier League table since Man Utd appointed Mauricio Pochettin",
   "Man United news LIVE: Rashford and Fernandes told to get out as Glazers 'close' ",
   "Man United news LIVE: Mauricio Pochettino reveals private chat as five transfers",
-  "Man United news LIVE: Three players transfer listed immediately after Arsenal lo"
+  "Man United news LIVE: Three players transfer listed immediately after Arsenal lo",
+  "Man Utd reach final decision on signing Victor Osimhen in January as he declares"
  ],
  "log": [
-  {
-   "date": "20261114_0853",
-   "judul": "Pochettino Latih Manchester United",
-   "detik": 37,
-   "draft": true
-  },
   {
    "date": "20261114_0941",
    "judul": "Pochettino Bela Keputusan Tinggalkan Timnas AS",
@@ -327,14 +322,24 @@
    "instagram": "https://www.instagram.com/reel/DhNSazlqIM4/",
    "facebook": "https://www.facebook.com/reel/990398960596108",
    "dry_run": false
+  },
+  {
+   "date": "20261222_1731",
+   "judul": "MU Tolak Victor Osimhen Januari Ini!",
+   "detik": 31,
+   "instagram": "https://www.instagram.com/reel/DhP3N49xcY2/",
+   "facebook": "https://www.facebook.com/reel/2393902414779889",
+   "dry_run": false
   }
  ],
  "gaya_terakhir": [
-  "debat",
   "berita",
   "debat",
   "breaking",
-  "breaking"
+  "breaking",
+  "transfer"
  ],
- "kartu_terakhir": []
+ "kartu_terakhir": [
+  "kutipan"
+ ]
 }
