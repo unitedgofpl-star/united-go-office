@@ -1,20 +1,7 @@
 {
- "post_count": 376,
- "cta_idx": 357,
+ "post_count": 377,
+ "cta_idx": 358,
  "log": [
-  {
-   "date": "20261110_0443",
-   "kind": "engagement_poll",
-   "title": "Evanilson atau Gabriel Nih Boss?",
-   "facebook": "102254338861969_1158032693282653",
-   "instagram": "17960569704256604",
-   "dry_run": false,
-   "metrics": {
-    "likes": 2,
-    "comments": 0,
-    "score": 2
-   }
-  },
   {
    "date": "20261110_1509",
    "kind": "mu_news",
@@ -2436,79 +2423,18 @@
    "facebook": "102254338861969_1202124215540167",
    "instagram": "18013922223006841",
    "dry_run": false
+  },
+  {
+   "date": "20261222_1901",
+   "kind": "mu_news",
+   "title": "Pesan Natal Untuk Fans United",
+   "facebook": "102254338861969_1202273018858620",
+   "instagram": "18112735133576640",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261219_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-19T06:31:04+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-19T06:31:04+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW16: 336 pemain, 10 laga, 8 berita (football365.com)",
-     "ok": true,
-     "t": "2026-12-19T06:31:05+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Cuma Satu Pemain MU\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-19T06:32:02+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-19T06:34:23+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-19T06:34:32+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-19T06:34:32+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-19T06:35:57+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-19T06:36:04+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 16,
-   "title": "Cuma Satu Pemain MU",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Parah sih ini, Nabs! Komentar legendanya Arsenal bener-bener bikin ngelus dada buat kita fans MU. Katanya, gak ada satupun pemain kita yang masuk standar skuad mereka sekarang, bahkan Bruno juga lagi gak dilirik. Padahal akhir pekan nanti kita bakal langsung ketemu mereka di Premier League. Kalau nurut kalian, beneran separah itu kah skuad kita musim ini? Coba komen di bawah, ya!\n\n📰 Sumber: football365.com, independent.co.uk\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261219_0631.jpg",
-   "facebook": "102254338861969_1198820522537203",
-   "instagram": "18091597820315038",
-   "dry_run": false,
-   "finished": "2026-12-19T06:36:04+07:00"
-  },
   {
    "id": "20261219_1201_mu_news",
    "task": "post",
@@ -3682,10 +3608,78 @@
    "instagram": "18013922223006841",
    "dry_run": false,
    "finished": "2026-12-22T15:34:31+07:00"
+  },
+  {
+   "id": "20261222_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-22T19:01:05+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-22T19:01:05+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 332 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
+     "ok": true,
+     "t": "2026-12-22T19:01:07+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Pesan Natal Untuk Fans United\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-22T19:02:10+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-22T19:04:48+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-22T19:04:56+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-22T19:04:56+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-22T19:05:59+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-22T19:06:09+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Pesan Natal Untuk Fans United",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo Red Devils! Ada pesan khusus nih buat kita semua di momen Natal ini. Joe McGrath mengingatkan kalau kita sebagai suporter harus selalu total 'get behind' para pemain di setiap keadaan. Dukungan langsung dari tribun maupun luar lapangan pastinya bakal bikin mental skuad makin kuat buat melewati musim ini. Gimana nih, Reds? Setuju kan kalau kita harus terus kawal tim kebanggaan tanpa henti?\n\n📰 Sumber: feeds.bbci.co.uk, independent.co.uk, skysports.com\n\n💎 Mau tips FPL eksklusif + chip strategy",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261222_1901.jpg",
+   "facebook": "102254338861969_1202273018858620",
+   "instagram": "18112735133576640",
+   "dry_run": false,
+   "finished": "2026-12-22T19:06:09+07:00"
   }
  ],
  "news_used": [
-  "Manchester United vs Coventry RECAP after first Premier League win since August",
   "Chaos, confusion and a game that nearly didn't happen",
   "Did protest delay help Man Utd 'play angry' against Coventry?",
   "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
@@ -3744,12 +3738,13 @@
   "Kai Havertz insists Man Utd are a ‘top team’ despite new Christmas low",
   "Man Utd latest: Carra hits out at 'ridiculous' Fernandes criticism",
   "'Biggest story in PL history' - Carra on if Manchester United get relegated",
-  "How Man Utd turned tables against Arsenal with tactic that should give Pochettin"
+  "How Man Utd turned tables against Arsenal with tactic that should give Pochettin",
+  "Manchester United fans need to 'get behind' the players"
  ],
  "weights": {
   "mu_news": 4.72,
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "biru"
+ "last_theme": "hitam_emas"
 }
