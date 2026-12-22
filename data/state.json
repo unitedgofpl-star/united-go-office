@@ -1,20 +1,7 @@
 {
- "post_count": 378,
- "cta_idx": 359,
+ "post_count": 379,
+ "cta_idx": 360,
  "log": [
-  {
-   "date": "20261110_2010",
-   "kind": "price_watch",
-   "title": "Siapa Naik, Siapa Turun?",
-   "facebook": "102254338861969_1158666479885941",
-   "instagram": "18415272028089177",
-   "dry_run": false,
-   "metrics": {
-    "likes": 1,
-    "comments": 0,
-    "score": 1
-   }
-  },
   {
    "date": "20261110_2348",
    "kind": "mu_news",
@@ -2426,67 +2413,18 @@
    "facebook": "102254338861969_1202375858848336",
    "instagram": "18006287057816809",
    "dry_run": false
+  },
+  {
+   "date": "20261223_0631",
+   "kind": "mu_news",
+   "title": "Bursa Transfer MU",
+   "facebook": "102254338861969_1202948945457694",
+   "instagram": "18423655516092200",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261219_1531_fixture_preview",
-   "task": "post",
-   "kind": "fixture_preview",
-   "label": "Preview Fixture",
-   "started": "2026-12-19T15:31:06+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Preview Fixture",
-     "ok": true,
-     "t": "2026-12-19T15:31:06+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW16: 336 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-19T15:31:06+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Preview Jadwal GW16 FPL\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-19T15:32:42+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide dirender (tema merah, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-19T15:32:53+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-19T15:32:53+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-19T15:33:53+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 16,
-   "title": "Preview Jadwal GW16 FPL",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo manajer FPL! Pekan GW16 udah di depan mata nih, saatnya cek lagi skuad andalan kalian biar gak salah pilih kapten. Man City kedatangan lawan yang lumayan 'ramah', sementara Liverpool harus kerja keras ladeni Spurs. Siapa nih pemain yang bakal kalian pasangin ban kapten pekan ini? Coba tulis pilihan kalian di kolom komentar ya!\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #FantasyPremier",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 6,
-   "cover": "covers/20261219_1531.jpg",
-   "facebook": "102254338861969_1199164779169444",
-   "instagram": "18293361124292139",
-   "dry_run": false,
-   "finished": "2026-12-19T15:33:56+07:00"
-  },
   {
    "id": "20261219_1901_mu_news",
    "task": "post",
@@ -3660,10 +3598,78 @@
    "instagram": "18006287057816809",
    "dry_run": false,
    "finished": "2026-12-22T20:32:54+07:00"
+  },
+  {
+   "id": "20261223_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-23T06:31:01+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-23T06:31:01+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 332 pemain, 10 laga, 8 berita (skysports.com)",
+     "ok": true,
+     "t": "2026-12-23T06:31:03+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Bursa Transfer MU\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-23T06:31:09+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-23T06:31:46+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-23T06:31:53+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-23T06:31:53+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-23T06:33:11+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-23T06:33:17+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Bursa Transfer MU",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, bursa transfer Januari sepertinya bakal seru nih, Red Devils! Nama Roberto Fernandez mendadak jadi sorotan utama buat nambah daya gedor lini depan MU. Belum lagi ada kabar soal situasi Amad Diallo sama Noussair Mazraoui yang kabarnya bakal dipantau tawarannya. Kalau kalian jadi manajemen, kira-kira mereka pada harus dilepas atau dipertahanin aja nih buat musim ini?\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk, skysports.com\n\n📩 Kerja sama / endorse? DM atau email ke admin United",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261223_0631.jpg",
+   "facebook": "102254338861969_1202948945457694",
+   "instagram": "18423655516092200",
+   "dry_run": false,
+   "finished": "2026-12-23T06:33:17+07:00"
   }
  ],
  "news_used": [
-  "Chaos, confusion and a game that nearly didn't happen",
   "Did protest delay help Man Utd 'play angry' against Coventry?",
   "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
   "Kai Rooney's first car worth £46k shows up dad Wayne after I'm A Celebrity tears",
@@ -3722,12 +3728,13 @@
   "Man Utd latest: Carra hits out at 'ridiculous' Fernandes criticism",
   "'Biggest story in PL history' - Carra on if Manchester United get relegated",
   "How Man Utd turned tables against Arsenal with tactic that should give Pochettin",
-  "Manchester United fans need to 'get behind' the players"
+  "Manchester United fans need to 'get behind' the players",
+  "Papers: Espanyol striker Fernandez a leading target for Man Utd in January"
  ],
  "weights": {
   "mu_news": 4.72,
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "merah"
+ "last_theme": "biru"
 }
