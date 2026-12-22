@@ -1,20 +1,7 @@
 {
- "post_count": 377,
- "cta_idx": 358,
+ "post_count": 378,
+ "cta_idx": 359,
  "log": [
-  {
-   "date": "20261110_1509",
-   "kind": "mu_news",
-   "title": "Masa Depan Carrick di Ujung Tanduk",
-   "facebook": "102254338861969_1158436723242250",
-   "instagram": "18129828440291251",
-   "dry_run": false,
-   "metrics": {
-    "likes": 1,
-    "comments": 0,
-    "score": 1
-   }
-  },
   {
    "date": "20261110_2010",
    "kind": "price_watch",
@@ -2431,79 +2418,18 @@
    "facebook": "102254338861969_1202273018858620",
    "instagram": "18112735133576640",
    "dry_run": false
+  },
+  {
+   "date": "20261222_2031",
+   "kind": "fpl_differential",
+   "title": "Pemain Differensial FPL GW17",
+   "facebook": "102254338861969_1202375858848336",
+   "instagram": "18006287057816809",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261219_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-19T12:01:21+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-19T12:01:21+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW16: 336 pemain, 10 laga, 8 berita (football365.com)",
-     "ok": true,
-     "t": "2026-12-19T12:01:23+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Man United Tak Lirik Endrick\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-12-19T12:02:14+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 4 slide isi: 3 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-19T12:05:15+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-19T12:05:38+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-19T12:05:38+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-19T12:06:37+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-19T12:06:44+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 16,
-   "title": "Man United Tak Lirik Endrick",
-   "llm": "gemini-flash-latest",
-   "caption": "Banyak yang ngarep, tapi Fabrizio Romano akhirnya kasih jawaban tegas soal rumor Endrick ke Old Trafford! \n\nMeski Endrick blak-blakan pengen cabut dari Real Madrid demi dapet jam terbang dan MU emang butuh striker, Setan Merah rupanya sama sekali gak pernah nanyain sang pemain. Dari musim panas lalu sampai sekarang, nol obrolan dan gak ada negosiasi apa pun ke kubu Madrid maupun perwakilan pemain.\n\nKira-kira siapa nih nama striker yang beneran wajib didatangkan United di bursa transfer Januari n",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 6,
-   "cover": "covers/20261219_1201.jpg",
-   "facebook": "102254338861969_1199030159182906",
-   "instagram": "17925141963540658",
-   "dry_run": false,
-   "finished": "2026-12-19T12:06:44+07:00"
-  },
   {
    "id": "20261219_1531_fixture_preview",
    "task": "post",
@@ -3677,6 +3603,63 @@
    "instagram": "18112735133576640",
    "dry_run": false,
    "finished": "2026-12-22T19:06:09+07:00"
+  },
+  {
+   "id": "20261222_2031_fpl_differential",
+   "task": "post",
+   "kind": "fpl_differential",
+   "label": "Differential FPL",
+   "started": "2026-12-22T20:31:06+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Differential FPL",
+     "ok": true,
+     "t": "2026-12-22T20:31:06+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 332 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-22T20:31:06+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Pemain Differensial FPL GW17\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-22T20:31:13+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-22T20:31:26+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-22T20:31:26+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-22T20:32:51+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Pemain Differensial FPL GW17",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Mau ngebut naik rank FPL GW17? Saatnya lirik pemain differential dengan kepemilikan di bawah 10 persen! Ada Alysson dan Manzambi yang siap unjuk gigi di kandang lawan Leeds, plus Ouattara yang bakal away ke Ipswich. Harganya ramah kantong dan pastinya bikin tim kamu beda dari yang lain. Siapa nih yang bakal langsung diangkut ke skuad utama kamu pekan ini?\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndo",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261222_2031.jpg",
+   "facebook": "102254338861969_1202375858848336",
+   "instagram": "18006287057816809",
+   "dry_run": false,
+   "finished": "2026-12-22T20:32:54+07:00"
   }
  ],
  "news_used": [
@@ -3746,5 +3729,5 @@
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "hitam_emas"
+ "last_theme": "merah"
 }
