@@ -1,20 +1,7 @@
 {
- "post_count": 382,
- "cta_idx": 363,
+ "post_count": 383,
+ "cta_idx": 364,
  "log": [
-  {
-   "date": "20261111_1919",
-   "kind": "fixture_preview",
-   "title": "Jadwal Seru FPL Gameweek 11",
-   "facebook": "102254338861969_1159659529786636",
-   "instagram": "18000679166825159",
-   "dry_run": false,
-   "metrics": {
-    "likes": 1,
-    "comments": 0,
-    "score": 1
-   }
-  },
   {
    "date": "20261112_0158",
    "kind": "price_watch",
@@ -2406,79 +2393,18 @@
    "facebook": "102254338861969_1203454832073772",
    "instagram": "17905645563681501",
    "dry_run": false
+  },
+  {
+   "date": "20261223_2031",
+   "kind": "price_watch",
+   "title": "Bursa Transfer FPL",
+   "facebook": "102254338861969_1203526368733285",
+   "instagram": "18124473262973296",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261220_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-20T12:01:09+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-20T12:01:09+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 332 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-20T12:01:10+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Ujian Berat di Kandang Arsenal\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-20T12:02:07+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-20T12:03:07+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-20T12:03:27+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-20T12:03:27+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-20T12:04:18+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-20T12:04:24+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Ujian Berat di Kandang Arsenal",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Parah banget Reds, hari ini MU harus hadapi Arsenal dengan ancaman ngeri turun ke dasar klasemen Liga Inggris kalau hasil laga lain gak berpihak! 📉 Pasukan Mauricio Pochettino lagi diuji mentalnya setelah awal musim yang kurang mulus ditambah badai cedera pemain belakang. Apakah anak-anak asuh kita bakal bikin kejutan di kandang Arsenal atau malah makin terpuruk? Coba tulis prediksi skor kalian di kolom komentar ya! 👇\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk\n\n🔧 Optimasi skuad FPL-",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261220_1201.jpg",
-   "facebook": "102254338861969_1200014295751159",
-   "instagram": "18121804969826775",
-   "dry_run": false,
-   "finished": "2026-12-20T12:04:24+07:00"
-  },
   {
    "id": "20261220_1425_fixture_preview",
    "task": "draft",
@@ -3652,6 +3578,63 @@
    "instagram": "17905645563681501",
    "dry_run": false,
    "finished": "2026-12-23T19:04:40+07:00"
+  },
+  {
+   "id": "20261223_2031_price_watch",
+   "task": "post",
+   "kind": "price_watch",
+   "label": "Price Watch",
+   "started": "2026-12-23T20:31:01+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Price Watch",
+     "ok": true,
+     "t": "2026-12-23T20:31:01+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 332 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-23T20:31:01+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Bursa Transfer FPL\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-23T20:32:03+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-23T20:32:12+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-23T20:32:12+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-23T20:33:08+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Bursa Transfer FPL",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waktunya atur strategi FPL biar nggak ketinggalan poin dari rival satu mini league! Harga pemain bakal terus bergerak naik turun ngikutin pasar. Siapa nih yang jadi jagoan kalian buat ditarik minggu ini, Barnes atau Calvert-Lewin? Coba drop skuad kalian di kolom komentar!\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #FPL #FantasyPremierLeague #UnitedGoID #TipsFPL #PremierLeague",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261223_2031.jpg",
+   "facebook": "102254338861969_1203526368733285",
+   "instagram": "18124473262973296",
+   "dry_run": false,
+   "finished": "2026-12-23T20:33:10+07:00"
   }
  ],
  "news_used": [
@@ -3721,5 +3704,5 @@
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "hitam_emas"
+ "last_theme": "merah"
 }
