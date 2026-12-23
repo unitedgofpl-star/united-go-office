@@ -1,20 +1,7 @@
 {
- "post_count": 380,
- "cta_idx": 361,
+ "post_count": 381,
+ "cta_idx": 362,
  "log": [
-  {
-   "date": "20261111_0200",
-   "kind": "engagement_poll",
-   "title": "Jackson atau Gabriel untuk GW ini?",
-   "facebook": "102254338861969_1158953776523878",
-   "instagram": "17912779299303765",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261111_1438",
    "kind": "mu_news",
@@ -2416,67 +2403,18 @@
    "facebook": "102254338861969_1203172785435310",
    "instagram": "17951172363383646",
    "dry_run": false
+  },
+  {
+   "date": "20261223_1531",
+   "kind": "fixture_preview",
+   "title": "Jadwal Seru GW 17 FPL",
+   "facebook": "102254338861969_1203303952088860",
+   "instagram": "18118686668328538",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261219_2031_fpl_captain",
-   "task": "post",
-   "kind": "fpl_captain",
-   "label": "Kapten FPL",
-   "started": "2026-12-19T20:31:01+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:31 WIB: Kapten FPL",
-     "ok": true,
-     "t": "2026-12-19T20:31:01+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 337 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-19T20:31:01+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Rekomendasi Kapten FPL GW17\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-19T20:31:09+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-19T20:31:17+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-19T20:31:17+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-19T20:32:21+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Rekomendasi Kapten FPL GW17",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo manajer FPL UnitedGo! Bingung mau pasang ban kapten di GW17 ini? Tenang, kita punya beberapa opsi menarik buat nemenin tim kamu akhir pekan ini. Mulai dari Haaland yang masih jadi favorit sejuta umat, Barnes buat yang suka tantangan, sampai Ouattara si raja diferensial dengan fixture adem. Pastiin analisa dulu sebelum nge-lock tim ya, biar poin hijau konsisten sampai akhir GW! Siapa nih yang bakal jadi pilihan utama kamu di GW17? Coba komen di bawah ya!\n\n👕 Jersey & merch bola original harga",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261219_2031.jpg",
-   "facebook": "102254338861969_1199381432481112",
-   "instagram": "18104830595087500",
-   "dry_run": false,
-   "finished": "2026-12-19T20:32:24+07:00"
-  },
   {
    "id": "20261220_0631_mu_news",
    "task": "post",
@@ -3662,6 +3600,63 @@
    "instagram": "17951172363383646",
    "dry_run": false,
    "finished": "2026-12-23T12:04:25+07:00"
+  },
+  {
+   "id": "20261223_1531_fixture_preview",
+   "task": "post",
+   "kind": "fixture_preview",
+   "label": "Preview Fixture",
+   "started": "2026-12-23T15:31:12+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Preview Fixture",
+     "ok": true,
+     "t": "2026-12-23T15:31:12+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 332 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-23T15:31:12+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Jadwal Seru GW 17 FPL\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-23T15:32:09+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-23T15:32:29+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-23T15:32:29+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-23T15:33:48+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Jadwal Seru GW 17 FPL",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo, Reds! Minggu ini GW 17 FPL bakal seru banget buat diramein. Dari laga kandang Villa sampai ujian tandang City ke markas Newcastle, semua butuh strategi transfer yang pas biar poin kalian nggak jeblok. Siapa nih pemain yang bakal kalian jadikan kapten pekan ini? Coba tulis di kolom komentar, ya!\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #unitedgoid #fplind",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261223_1531.jpg",
+   "facebook": "102254338861969_1203303952088860",
+   "instagram": "18118686668328538",
+   "dry_run": false,
+   "finished": "2026-12-23T15:33:52+07:00"
   }
  ],
  "news_used": [
@@ -3731,5 +3726,5 @@
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "hitam_emas"
+ "last_theme": "merah"
 }
