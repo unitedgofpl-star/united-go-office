@@ -1,20 +1,7 @@
 {
- "post_count": 381,
- "cta_idx": 362,
+ "post_count": 382,
+ "cta_idx": 363,
  "log": [
-  {
-   "date": "20261111_1438",
-   "kind": "mu_news",
-   "title": "Masa Depan Carrick Ditentukan Hari Ini",
-   "facebook": "102254338861969_1159440586475197",
-   "instagram": "18160715563511511",
-   "dry_run": false,
-   "metrics": {
-    "likes": 3,
-    "comments": 0,
-    "score": 3
-   }
-  },
   {
    "date": "20261111_1919",
    "kind": "fixture_preview",
@@ -2411,79 +2398,18 @@
    "facebook": "102254338861969_1203303952088860",
    "instagram": "18118686668328538",
    "dry_run": false
+  },
+  {
+   "date": "20261223_1901",
+   "kind": "mu_news",
+   "title": "Ancaman Degradasi MU",
+   "facebook": "102254338861969_1203454832073772",
+   "instagram": "17905645563681501",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261220_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-20T06:31:15+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-20T06:31:15+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 332 pemain, 10 laga, 8 berita (skysports.com)",
-     "ok": true,
-     "t": "2026-12-20T06:31:17+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"MU Pantau Ollie Watkins\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-20T06:31:19+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-20T06:31:59+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-20T06:32:13+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-20T06:32:13+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-20T06:33:30+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-20T06:33:37+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "MU Pantau Ollie Watkins",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Wah, bursa transfer paruh musim bakal seru nih, Reds! Manajemen MU keliatan aktif banget buat nyari tambahan amunisi baru demi memperkuat skuad di paruh kedua musim ini. Mulai dari lini serang sampai sektor bek kiri lagi dipantau serius sama tim pemandu bakat kita. Kira-kira siapa nih dari deretan nama tadi yang paling pas buat mendarat ke Old Trafford? Coba tulis pendapat kalian di kolom komentar ya!\n\n📰 Sumber: independent.co.uk, manchestereveningnews.co.uk, skysports.com\n\n📩 Kerja sama / endors",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261220_0631.jpg",
-   "facebook": "102254338861969_1199806729105249",
-   "instagram": "18191187136421821",
-   "dry_run": false,
-   "finished": "2026-12-20T06:33:37+07:00"
-  },
   {
    "id": "20261220_1201_mu_news",
    "task": "post",
@@ -3657,10 +3583,78 @@
    "instagram": "18118686668328538",
    "dry_run": false,
    "finished": "2026-12-23T15:33:52+07:00"
+  },
+  {
+   "id": "20261223_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-23T19:01:08+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-23T19:01:08+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 332 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-23T19:01:10+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Ancaman Degradasi MU\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-23T19:02:24+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-23T19:03:36+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-23T19:03:46+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-23T19:03:46+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-23T19:04:34+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-23T19:04:40+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Ancaman Degradasi MU",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Parah banget sih ini, Man United lagi di situasi sulit dan legenda sekelas Alan Shearer blak-blakan bilang tim kita bisa terancam degradasi kalau lini belakangnya gak dibenerin! Padahal di bursa transfer Januari nanti kabarnya mau belanja pemain baru buat perbaikin skuad. Menurut kalian, siapa nih pemain belakang yang paling pas dibeli buat nylametin musim ini?\n\n📰 Sumber: football365.com, independent.co.uk, skysports.com\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 h",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261223_1901.jpg",
+   "facebook": "102254338861969_1203454832073772",
+   "instagram": "17905645563681501",
+   "dry_run": false,
+   "finished": "2026-12-23T19:04:40+07:00"
   }
  ],
  "news_used": [
-  "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
   "Kai Rooney's first car worth £46k shows up dad Wayne after I'm A Celebrity tears",
   "Man United protests could happen again this week after fans made demand clear",
   "Bruno Fernandes: Man Utd captain makes next destination decision as ‘one element",
@@ -3719,12 +3713,13 @@
   "How Man Utd turned tables against Arsenal with tactic that should give Pochettin",
   "Manchester United fans need to 'get behind' the players",
   "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
-  "Paul Scholes urges Man United to finally sign striker, 38, who agreed to join be"
+  "Paul Scholes urges Man United to finally sign striker, 38, who agreed to join be",
+  "Alan Shearer claims Man Utd ‘going down’ on one condition as he makes ‘hugely em"
  ],
  "weights": {
   "mu_news": 4.72,
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
