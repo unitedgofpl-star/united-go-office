@@ -1,20 +1,7 @@
 {
- "post_count": 379,
- "cta_idx": 360,
+ "post_count": 380,
+ "cta_idx": 361,
  "log": [
-  {
-   "date": "20261110_2348",
-   "kind": "mu_news",
-   "title": "Nasib Michael Carrick di MU",
-   "facebook": "102254338861969_1158850649867524",
-   "instagram": "17922588141515920",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261111_0200",
    "kind": "engagement_poll",
@@ -2421,79 +2408,18 @@
    "facebook": "102254338861969_1202948945457694",
    "instagram": "18423655516092200",
    "dry_run": false
+  },
+  {
+   "date": "20261223_1201",
+   "kind": "mu_news",
+   "title": "Legenda MU Usul Gaet Lewandowski",
+   "facebook": "102254338861969_1203172785435310",
+   "instagram": "17951172363383646",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261219_1901_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-19T19:01:07+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-19T19:01:07+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 338 pemain, 10 laga, 8 berita (football365.com)",
-     "ok": true,
-     "t": "2026-12-19T19:01:08+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Mainoo Diminta Dilepas\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-19T19:01:11+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-19T19:01:16+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-19T19:01:35+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-19T19:01:35+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-19T19:02:38+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-19T19:02:45+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Mainoo Diminta Dilepas",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Ada kabar heboh nih, Reds! Jurnalis ESPN Mark Ogden nyaranin MU buat ngelepas Kobbie Mainoo kalau semisal ada tawaran masuk, termasuk dari rival kayak Chelsea di angka sekitar 50 juta pounds. Katanya sih, faktor kecepatan jadi kendala buat dia di sengitnya Premier League sekarang. Padahal dulu dia sempat bersinar pas juara FA Cup dan masuk skuad Timnas Inggris, ya kan? Gimana nih, menurut kalian, Mainoo beneran harus dijual atau dipertahankan aja di Old Trafford? Coba komen di bawah ya!\n\n📰 Sumbe",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261219_1901.jpg",
-   "facebook": "102254338861969_1199308472488408",
-   "instagram": "17926175700459417",
-   "dry_run": false,
-   "finished": "2026-12-19T19:02:45+07:00"
-  },
   {
    "id": "20261219_2031_fpl_captain",
    "task": "post",
@@ -3667,10 +3593,78 @@
    "instagram": "18423655516092200",
    "dry_run": false,
    "finished": "2026-12-23T06:33:17+07:00"
+  },
+  {
+   "id": "20261223_1201_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-23T12:01:00+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-23T12:01:00+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 332 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-23T12:01:03+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Legenda MU Usul Gaet Lewandowski\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-23T12:01:05+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-23T12:02:47+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-23T12:03:02+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-23T12:03:02+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-23T12:04:20+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-23T12:04:25+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Legenda MU Usul Gaet Lewandowski",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Lini depan MU lagi butuh banget tambahan tenaga buat ngejar gol, Reds! Paul Scholes punya ide menarik nih, nyaranin klub buat minjem Robert Lewandowski sebagai solusi jangka pendek di bursa transfer Januari nanti. Cocok nggak nih kalau dia merapat ke Old Trafford? Coba tulis pendapat kalian di kolom komentar ya!\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261223_1201.jpg",
+   "facebook": "102254338861969_1203172785435310",
+   "instagram": "17951172363383646",
+   "dry_run": false,
+   "finished": "2026-12-23T12:04:25+07:00"
   }
  ],
  "news_used": [
-  "Did protest delay help Man Utd 'play angry' against Coventry?",
   "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
   "Kai Rooney's first car worth £46k shows up dad Wayne after I'm A Celebrity tears",
   "Man United protests could happen again this week after fans made demand clear",
@@ -3729,12 +3723,13 @@
   "'Biggest story in PL history' - Carra on if Manchester United get relegated",
   "How Man Utd turned tables against Arsenal with tactic that should give Pochettin",
   "Manchester United fans need to 'get behind' the players",
-  "Papers: Espanyol striker Fernandez a leading target for Man Utd in January"
+  "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
+  "Paul Scholes urges Man United to finally sign striker, 38, who agreed to join be"
  ],
  "weights": {
   "mu_news": 4.72,
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "biru"
+ "last_theme": "hitam_emas"
 }
