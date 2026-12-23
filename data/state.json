@@ -1,20 +1,7 @@
 {
- "post_count": 383,
- "cta_idx": 364,
+ "post_count": 384,
+ "cta_idx": 365,
  "log": [
-  {
-   "date": "20261112_0158",
-   "kind": "price_watch",
-   "title": "Siapa Naik, Siapa Turun?",
-   "facebook": "102254338861969_1159983713087551",
-   "instagram": "17978147775154773",
-   "dry_run": false,
-   "metrics": {
-    "likes": 1,
-    "comments": 0,
-    "score": 1
-   }
-  },
   {
    "date": "20261112_1507",
    "kind": "mu_news",
@@ -2401,67 +2388,18 @@
    "facebook": "102254338861969_1203526368733285",
    "instagram": "18124473262973296",
    "dry_run": false
+  },
+  {
+   "date": "20261224_0631",
+   "kind": "mu_news",
+   "title": "MU Pantau Wonderkid Argentina",
+   "facebook": "102254338861969_1203951162024139",
+   "instagram": "18004495839104434",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261220_1425_fixture_preview",
-   "task": "draft",
-   "kind": "fixture_preview",
-   "label": "Preview Fixture",
-   "started": "2026-12-20T14:25:33+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 14:25 WIB: Preview Fixture",
-     "ok": true,
-     "t": "2026-12-20T14:25:33+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 332 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-20T14:25:33+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Jadwal Seru GW17\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-20T14:25:35+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-20T14:25:44+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-20T14:25:44+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Draft disimpan, menunggu persetujuan admin",
-     "ok": true,
-     "t": "2026-12-20T14:25:44+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Jadwal Seru GW17",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo, Manajer FPL! Gameweek 17 udah di depan mata nih. Deretan jadwal seru bakal tersaji, mulai dari ujian tandang Liverpool dan City sampai peluang mendulang poin dari Chelsea dan Everton. Jangan sampai salah pilih kapten ya biar poin kalian melesat naik di mini league! Siapa nih pemain yang bakal jadi kapten pilihan kalian pekan ini?\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FP",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261220_1425.jpg",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true,
-   "finished": "2026-12-20T14:25:49+07:00"
-  },
   {
    "id": "20261220_1531_engagement_poll",
    "task": "post",
@@ -3635,10 +3573,78 @@
    "instagram": "18124473262973296",
    "dry_run": false,
    "finished": "2026-12-23T20:33:10+07:00"
+  },
+  {
+   "id": "20261224_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-24T06:31:06+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-24T06:31:06+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 331 pemain, 10 laga, 8 berita (skysports.com)",
+     "ok": true,
+     "t": "2026-12-24T06:31:08+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"MU Pantau Wonderkid Argentina\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-24T06:31:10+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-24T06:32:28+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-24T06:32:35+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-24T06:32:35+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-24T06:33:25+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-24T06:33:31+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "MU Pantau Wonderkid Argentina",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh,, rumor transfer MU makin rame aja nih, Reds! Mulai dari mantau wonderkid yang dijuluki mirip Mick Jagger sampai mulai ngobrolin Gleison Bremer buat lini belakang. Tapi di sisi lain, ada kabar juga kalau Alejandro Balde lebih milih Liverpool. Kalau kalian, paling setuju MU gerakin transfer yang mana nih di Januari nanti? Coba komen di bawah ya!\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk, skysports.com\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261224_0631.jpg",
+   "facebook": "102254338861969_1203951162024139",
+   "instagram": "18004495839104434",
+   "dry_run": false,
+   "finished": "2026-12-24T06:33:31+07:00"
   }
  ],
  "news_used": [
-  "Kai Rooney's first car worth £46k shows up dad Wayne after I'm A Celebrity tears",
   "Man United protests could happen again this week after fans made demand clear",
   "Bruno Fernandes: Man Utd captain makes next destination decision as ‘one element",
   "Chelsea to face Man United as six all-Premier League ties made in FA Cup third r",
@@ -3697,12 +3703,13 @@
   "Manchester United fans need to 'get behind' the players",
   "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
   "Paul Scholes urges Man United to finally sign striker, 38, who agreed to join be",
-  "Alan Shearer claims Man Utd ‘going down’ on one condition as he makes ‘hugely em"
+  "Alan Shearer claims Man Utd ‘going down’ on one condition as he makes ‘hugely em",
+  "Papers: Man Utd linked with 'Mick Jagger lookalike'"
  ],
  "weights": {
   "mu_news": 4.72,
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
