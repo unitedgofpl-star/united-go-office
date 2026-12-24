@@ -41,15 +41,10 @@
   "Man United news LIVE: Mauricio Pochettino reveals private chat as five transfers",
   "Man United news LIVE: Three players transfer listed immediately after Arsenal lo",
   "Man Utd reach final decision on signing Victor Osimhen in January as he declares",
-  "Man Utd latest: 'It was a shock' - Lammens reveals Poch's big changes"
+  "Man Utd latest: 'It was a shock' - Lammens reveals Poch's big changes",
+  "Mauricio Pochettino reveals what he's looking for in transfer window at Manchest"
  ],
  "log": [
-  {
-   "date": "20261115_0741",
-   "judul": "Pochettino Resmi Latih Manchester United",
-   "detik": 32,
-   "draft": true
-  },
   {
    "date": "20261116_0038",
    "judul": "Pochettino Menangis Demi United",
@@ -333,14 +328,24 @@
    "instagram": "https://www.instagram.com/reel/DhScnELNSEF/",
    "facebook": "https://www.facebook.com/reel/1205687308815765",
    "dry_run": false
+  },
+  {
+   "date": "20261224_1731",
+   "judul": "Pochettino Minta Warriors di Bursa Januari!",
+   "detik": 34,
+   "instagram": "https://www.instagram.com/reel/DhVA5Rxqw5T/",
+   "facebook": "https://www.facebook.com/reel/1851213309326219",
+   "dry_run": false
   }
  ],
  "gaya_terakhir": [
-  "debat",
   "breaking",
   "breaking",
   "transfer",
-  "breaking"
+  "breaking",
+  "transfer"
  ],
- "kartu_terakhir": []
+ "kartu_terakhir": [
+  "transfer"
+ ]
 }
