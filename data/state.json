@@ -1,20 +1,7 @@
 {
- "post_count": 384,
- "cta_idx": 365,
+ "post_count": 385,
+ "cta_idx": 366,
  "log": [
-  {
-   "date": "20261112_1507",
-   "kind": "mu_news",
-   "title": "Kursi Panas MU",
-   "facebook": "102254338861969_1160488479703741",
-   "instagram": "18082244408567497",
-   "dry_run": false,
-   "metrics": {
-    "likes": 2,
-    "comments": 0,
-    "score": 2
-   }
-  },
   {
    "date": "20261112_2029",
    "kind": "fpl_captain",
@@ -2396,67 +2383,18 @@
    "facebook": "102254338861969_1203951162024139",
    "instagram": "18004495839104434",
    "dry_run": false
+  },
+  {
+   "date": "20261224_1201",
+   "kind": "mu_news",
+   "title": "Tiga Tahun Sir Jim",
+   "facebook": "102254338861969_1204150638670858",
+   "instagram": "18223064365356982",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261220_1531_engagement_poll",
-   "task": "post",
-   "kind": "engagement_poll",
-   "label": "Polling Debat",
-   "started": "2026-12-20T15:31:29+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Polling Debat",
-     "ok": true,
-     "t": "2026-12-20T15:31:29+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 332 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-20T15:31:29+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Debat Panas FPL\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-20T15:32:35+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-20T15:33:00+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-20T15:33:00+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-20T15:33:56+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Debat Panas FPL",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Pusing ya, Reds? Milih gelandang buat FPL emang gak pernah gampang. Di satu sisi ada Wirtz yang aman buat jangka panjang dengan ownership tebel, tapi di sisi lain ada Barnes yang lagi gacor-gacornya meski ketemu lawan berat kayak City.\n\nKalau kalian disuruh milih, bakal amankan Wirtz atau nekat nge-lock Barnes di skuad utama? Coba tulis alasan kalian di kolom komentar ya! 👇🔥\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterU",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261220_1531.jpg",
-   "facebook": "102254338861969_1200146889071233",
-   "instagram": "18123917554954892",
-   "dry_run": false,
-   "finished": "2026-12-20T15:33:59+07:00"
-  },
   {
    "id": "20261220_1901_mu_news",
    "task": "post",
@@ -3642,10 +3580,78 @@
    "instagram": "18004495839104434",
    "dry_run": false,
    "finished": "2026-12-24T06:33:31+07:00"
+  },
+  {
+   "id": "20261224_1201_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-24T12:01:15+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-24T12:01:15+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 331 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-24T12:01:18+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Tiga Tahun Sir Jim\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-24T12:01:19+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-24T12:01:30+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-24T12:01:50+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-24T12:01:50+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-24T12:02:40+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-24T12:02:47+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Tiga Tahun Sir Jim",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Wah, gak terasa udah tiga tahun sejak Sir Jim Ratcliffe masuk ke manajemen Manchester United, Red Devils! Sayangnya, ekspektasi tinggi buat bawa klub terbang tinggi malah berujung situasi pelik di papan bawah klasemen. Padahal dulu janjinya bakal bawa keahlian Ineos buat dongkrak performa Setan Merah. Gimana nih pendapat kalian soal perjalanan manajemen baru kita sejauh ini?\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Pre",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261224_1201.jpg",
+   "facebook": "102254338861969_1204150638670858",
+   "instagram": "18223064365356982",
+   "dry_run": false,
+   "finished": "2026-12-24T12:02:47+07:00"
   }
  ],
  "news_used": [
-  "Man United protests could happen again this week after fans made demand clear",
   "Bruno Fernandes: Man Utd captain makes next destination decision as ‘one element",
   "Chelsea to face Man United as six all-Premier League ties made in FA Cup third r",
   "What Matheus Cunha said about Manchester United will be music to Mauricio Pochet",
@@ -3704,12 +3710,13 @@
   "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
   "Paul Scholes urges Man United to finally sign striker, 38, who agreed to join be",
   "Alan Shearer claims Man Utd ‘going down’ on one condition as he makes ‘hugely em",
-  "Papers: Man Utd linked with 'Mick Jagger lookalike'"
+  "Papers: Man Utd linked with 'Mick Jagger lookalike'",
+  "Sir Jim Ratcliffe has FAILED with the Manchester United promise he made three ye"
  ],
  "weights": {
   "mu_news": 4.72,
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "hitam_emas"
+ "last_theme": "merah"
 }
