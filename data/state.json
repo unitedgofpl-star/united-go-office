@@ -1,20 +1,7 @@
 {
- "post_count": 386,
- "cta_idx": 367,
+ "post_count": 387,
+ "cta_idx": 368,
  "log": [
-  {
-   "date": "20261113_0022",
-   "kind": "engagement_poll",
-   "title": "Gabriel atau N.Jackson?",
-   "facebook": "102254338861969_1160952136324042",
-   "instagram": "18081982370717665",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261113_0217",
    "kind": "promo_tool",
@@ -2386,67 +2373,18 @@
    "facebook": "102254338861969_1204285851990670",
    "instagram": "18097645619201776",
    "dry_run": false
+  },
+  {
+   "date": "20261224_1901",
+   "kind": "mu_news",
+   "title": "Situasi Amad Bikin Bingung",
+   "facebook": "102254338861969_1204442225308366",
+   "instagram": "17964291750334874",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261220_2031_price_watch",
-   "task": "post",
-   "kind": "price_watch",
-   "label": "Price Watch",
-   "started": "2026-12-20T20:31:02+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:31 WIB: Price Watch",
-     "ok": true,
-     "t": "2026-12-20T20:31:02+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 334 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-20T20:31:02+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Waktunya Rombak Skuad\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-20T20:31:04+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hijau, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-20T20:31:14+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-20T20:31:14+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-20T20:32:08+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Waktunya Rombak Skuad",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo bosku, gimana nih persiapan FPL-nya minggu ini? Market lagi rame banget cuy! Si Barnes sama Calvert-Lewin lagi jadi rebutan banyak manager karena harganya ramah kantong tapi poinnya gacor abis. Sebaliknya, Isak sama Evanilson malah ditinggalin karena lagi seret poin.\n\nLu udah sempat melakukan transfer belum atau masih nyimpen FT nih? Coba share di bawah siapa yang lu angkut minggu ini!\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261220_2031.jpg",
-   "facebook": "102254338861969_1200369555715633",
-   "instagram": "18188216794439279",
-   "dry_run": false,
-   "finished": "2026-12-20T20:32:10+07:00"
-  },
   {
    "id": "20261221_0631_mu_news",
    "task": "post",
@@ -3632,10 +3570,78 @@
    "instagram": "18097645619201776",
    "dry_run": false,
    "finished": "2026-12-24T15:33:27+07:00"
+  },
+  {
+   "id": "20261224_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-24T19:01:15+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-24T19:01:15+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 331 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-24T19:01:16+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Situasi Amad Bikin Bingung\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-24T19:02:21+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-24T19:03:04+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-24T19:03:14+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-24T19:03:14+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-24T19:04:05+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-24T19:04:12+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Situasi Amad Bikin Bingung",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Parah banget sih ini, performa di lapangan sama aktivitas di medsos malah lebih heboh balesin kritik! Padahal fans udah nungguin tajinya Amad, tapi malah mandul setahun lebih dan bikin suporter makin gregetan aja. Di tengah situasi tim yang lagi di dasar klasemen, wajar nggak sih kalau mulai banyak yang teriak buat dilepas aja? Coba tulis pendapat kalian di bawah, Reds! 👇\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk, skysports.com\n\n📩 Kerja sama / endorse? DM atau email ke admin United",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261224_1901.jpg",
+   "facebook": "102254338861969_1204442225308366",
+   "instagram": "17964291750334874",
+   "dry_run": false,
+   "finished": "2026-12-24T19:04:12+07:00"
   }
  ],
  "news_used": [
-  "Bruno Fernandes: Man Utd captain makes next destination decision as ‘one element",
   "Chelsea to face Man United as six all-Premier League ties made in FA Cup third r",
   "What Matheus Cunha said about Manchester United will be music to Mauricio Pochet",
   "Big Midweek: Barcelona v Man City, Jose Mourinho, Man Utd, Zion Suzuki",
@@ -3694,12 +3700,13 @@
   "Paul Scholes urges Man United to finally sign striker, 38, who agreed to join be",
   "Alan Shearer claims Man Utd ‘going down’ on one condition as he makes ‘hugely em",
   "Papers: Man Utd linked with 'Mick Jagger lookalike'",
-  "Sir Jim Ratcliffe has FAILED with the Manchester United promise he made three ye"
+  "Sir Jim Ratcliffe has FAILED with the Manchester United promise he made three ye",
+  "It might be time for Manchester United to do something that was unthinkable not "
  ],
  "weights": {
   "mu_news": 4.72,
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "biru"
+ "last_theme": "merah"
 }
