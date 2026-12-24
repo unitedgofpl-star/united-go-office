@@ -1,20 +1,7 @@
 {
- "post_count": 385,
- "cta_idx": 366,
+ "post_count": 386,
+ "cta_idx": 367,
  "log": [
-  {
-   "date": "20261112_2029",
-   "kind": "fpl_captain",
-   "title": "Rekomendasi Kapten FPL Pekan Ini",
-   "facebook": "102254338861969_1160750666344189",
-   "instagram": "18146688895606159",
-   "dry_run": false,
-   "metrics": {
-    "likes": 1,
-    "comments": 0,
-    "score": 1
-   }
-  },
   {
    "date": "20261113_0022",
    "kind": "engagement_poll",
@@ -2391,79 +2378,18 @@
    "facebook": "102254338861969_1204150638670858",
    "instagram": "18223064365356982",
    "dry_run": false
+  },
+  {
+   "date": "20261224_1531",
+   "kind": "engagement_poll",
+   "title": "Debat Panas FPL",
+   "facebook": "102254338861969_1204285851990670",
+   "instagram": "18097645619201776",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261220_1901_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-20T19:01:12+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-20T19:01:12+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 332 pemain, 10 laga, 8 berita (independent.co.uk)",
-     "ok": true,
-     "t": "2026-12-20T19:01:13+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Skandal Bola Terbongkar\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-20T19:02:10+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-20T19:04:48+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-20T19:05:04+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-20T19:05:04+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-20T19:05:55+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-20T19:06:00+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Skandal Bola Terbongkar",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Dunia sepak bola lagi-lagi dihebohkan sama berbagai drama dan skandal besar sepanjang tahun ini, mulai dari intrik petinggi FIFA sampai kasus keuangan klub top Liga Inggris yang akhirnya terbongkar jelas. Emang ya, lapangan hijau gak pernah sepi dari cerita di luar dugaan yang bikin geleng-geleng kepala. Gimana nih tanggapan kalian soal berbagai kontroversi panas yang terjadi belakangan ini?\n\n📰 Sumber: football365.com, independent.co.uk, skysports.com\n\n📩 Kerja sama / endorse? DM atau email ke ad",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261220_1901.jpg",
-   "facebook": "102254338861969_1200297639056158",
-   "instagram": "18017368283976744",
-   "dry_run": false,
-   "finished": "2026-12-20T19:06:00+07:00"
-  },
   {
    "id": "20261220_2031_price_watch",
    "task": "post",
@@ -3649,6 +3575,63 @@
    "instagram": "18223064365356982",
    "dry_run": false,
    "finished": "2026-12-24T12:02:47+07:00"
+  },
+  {
+   "id": "20261224_1531_engagement_poll",
+   "task": "post",
+   "kind": "engagement_poll",
+   "label": "Polling Debat",
+   "started": "2026-12-24T15:31:05+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Polling Debat",
+     "ok": true,
+     "t": "2026-12-24T15:31:05+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 331 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-24T15:31:05+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Debat Panas FPL\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-24T15:32:08+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-24T15:32:27+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-24T15:32:27+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-24T15:33:26+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Debat Panas FPL",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, bikin pusing kepala nggak sih kalau harus mikirin ban kapten FPL pekan ini? Di satu sisi ada Harvey Barnes yang lagi panas-panasnya bareng Newcastle, tapi lawannya City bro! Di sisi lain, Erling Haaland si tukang cetak gol Man City bakal away ke kandang lawan dengan kepemilikan nyaris 80 persen.\n\nKalau kalian jadi manajer FPL, bakal nekat nge-captain-in Barnes demi beda sendiri, atau tetap ikutan arus pasang ke Haaland biar nggak deg-degan? Coba tulis alasan dan skuad kalian di kolom kome",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261224_1531.jpg",
+   "facebook": "102254338861969_1204285851990670",
+   "instagram": "18097645619201776",
+   "dry_run": false,
+   "finished": "2026-12-24T15:33:27+07:00"
   }
  ],
  "news_used": [
@@ -3718,5 +3701,5 @@
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "merah"
+ "last_theme": "biru"
 }
