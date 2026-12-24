@@ -1,20 +1,7 @@
 {
- "post_count": 387,
- "cta_idx": 368,
+ "post_count": 388,
+ "cta_idx": 369,
  "log": [
-  {
-   "date": "20261113_0217",
-   "kind": "promo_tool",
-   "title": "Skuad FPL-mu Dinilai AI",
-   "facebook": "102254338861969_1161033846315871",
-   "instagram": "17910223191597878",
-   "dry_run": false,
-   "metrics": {
-    "likes": 2,
-    "comments": 0,
-    "score": 2
-   }
-  },
   {
    "date": "20261113_1443",
    "kind": "mu_news",
@@ -2381,79 +2368,18 @@
    "facebook": "102254338861969_1204442225308366",
    "instagram": "17964291750334874",
    "dry_run": false
+  },
+  {
+   "date": "20261224_2031",
+   "kind": "fpl_differential",
+   "title": "Jagoan FPL Tersembunyi",
+   "facebook": "102254338861969_1204520955300493",
+   "instagram": "18097732199301094",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261221_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-21T06:31:12+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-21T06:31:12+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 334 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-12-21T06:31:13+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Peringatan Keras Wayne Rooney\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-21T06:31:16+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 2 slide isi: 2 berfoto, 0 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-21T06:32:44+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "4 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-21T06:32:59+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-21T06:32:59+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-21T06:34:00+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-21T06:34:05+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Peringatan Keras Wayne Rooney",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Wah, jujur agak nyesek ya dengar komentar legenda kita, Wayne Rooney. Tapi memang benar sih, anak-anak asuh Setan Merah harus sadar diri dan akui kalau situasi sekarang lagi di ujung tanduk sebelum bisa bangkit bareng Pochettino. Menurut kalian, mampukah skuad kita lolos dari ancaman ngeri ini?\n\n📰 Sumber: feeds.bbci.co.uk, manchestereveningnews.co.uk\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterU",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 4,
-   "cover": "covers/20261221_0631.jpg",
-   "facebook": "102254338861969_1200782252341030",
-   "instagram": "18150647242593801",
-   "dry_run": false,
-   "finished": "2026-12-21T06:34:05+07:00"
-  },
   {
    "id": "20261221_1016_analyze",
    "task": "analyze",
@@ -3639,6 +3565,63 @@
    "instagram": "17964291750334874",
    "dry_run": false,
    "finished": "2026-12-24T19:04:12+07:00"
+  },
+  {
+   "id": "20261224_2031_fpl_differential",
+   "task": "post",
+   "kind": "fpl_differential",
+   "label": "Differential FPL",
+   "started": "2026-12-24T20:31:25+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Differential FPL",
+     "ok": true,
+     "t": "2026-12-24T20:31:25+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 331 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-24T20:31:25+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Jagoan FPL Tersembunyi\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-24T20:31:27+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hijau, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-24T20:31:45+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-24T20:31:45+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-24T20:33:07+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Jagoan FPL Tersembunyi",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Mau melejit di FPL GW17 tanpa ikut-ikutan arus? Deretan gelandang differential dengan kepemilikan di bawah 10% ini bisa jadi senjata rahasia buat ngibrit di mini league kalian, Reds! Dari kuartet Villa, Brentford, sampai Brighton, mana nih yang bakal langsung dibungkus buat jadi starter akhir pekan ini?\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #FantasyPremierLeague #TipsFPL #GW17 #United",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261224_2031.jpg",
+   "facebook": "102254338861969_1204520955300493",
+   "instagram": "18097732199301094",
+   "dry_run": false,
+   "finished": "2026-12-24T20:33:10+07:00"
   }
  ],
  "news_used": [
@@ -3708,5 +3691,5 @@
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "merah"
+ "last_theme": "hijau"
 }
