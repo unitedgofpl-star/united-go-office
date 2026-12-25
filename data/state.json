@@ -1,20 +1,7 @@
 {
- "post_count": 391,
+ "post_count": 392,
  "cta_idx": 372,
  "log": [
-  {
-   "date": "20261113_1945",
-   "kind": "fpl_differential",
-   "title": "Pemain Differensial GW11 Under 10%",
-   "facebook": "102254338861969_1161770259575563",
-   "instagram": "17920634268469361",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261113_2357",
    "kind": "mu_news",
@@ -2366,79 +2353,18 @@
    "facebook": "102254338861969_1205210181898237",
    "instagram": "17918978703579897",
    "dry_run": false
+  },
+  {
+   "date": "20261225_1530",
+   "kind": "promo_tool",
+   "title": "Bikin Tim FPL Makin Gacor",
+   "facebook": "102254338861969_1205366905215898",
+   "instagram": "18089202338374160",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261221_1901_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-21T19:01:09+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-21T19:01:09+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 333 pemain, 10 laga, 8 berita (independent.co.uk)",
-     "ok": true,
-     "t": "2026-12-21T19:01:12+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Havertz Akui MU Bikin Susah\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-12-21T19:01:47+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-21T19:01:53+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-21T19:02:07+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-21T19:02:07+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-21T19:03:32+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-21T19:03:40+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Havertz Akui MU Bikin Susah",
-   "llm": "gemini-flash-latest",
-   "caption": "Bikin Arsenal ketar-ketir tapi hasil akhir tetap bikin nyesek! 😤 Walaupun United harus tumbang 2-3 di Emirates dan masih terjebak di posisi buncit klasemen, Kai Havertz justru kasih respek tinggi. Bintang asal Jerman itu mengakui racikan taktik Mauricio Pochettino di babak kedua sukses bikin The Gunners menderita dan susah menguasai bola. Sayang seribu sayang, perjuangan spartan ini belum membuahkan poin. Menurut kalian, apa evaluasi paling krusial buat skuad Poch biar segera bangkit? Tulis di b",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261221_1901.jpg",
-   "facebook": "102254338861969_1201262448959677",
-   "instagram": "17927040525451368",
-   "dry_run": false,
-   "finished": "2026-12-21T19:03:40+07:00"
-  },
   {
    "id": "20261221_2031_price_watch",
    "task": "post",
@@ -3665,6 +3591,63 @@
    "instagram": "17918978703579897",
    "dry_run": false,
    "finished": "2026-12-25T12:04:49+07:00"
+  },
+  {
+   "id": "20261225_1530_promo_tool",
+   "task": "post",
+   "kind": "promo_tool",
+   "label": "Promo FPL Squad Hack",
+   "started": "2026-12-25T15:30:59+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:30 WIB: Promo FPL Squad Hack",
+     "ok": true,
+     "t": "2026-12-25T15:30:59+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 334 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-25T15:30:59+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Bikin Tim FPL Makin Gacor\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-25T15:31:59+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hijau, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-25T15:32:14+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-25T15:32:14+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-25T15:33:30+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Bikin Tim FPL Makin Gacor",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Mager ngecek statistik pemain sendiri buat FPL? Tenang, bos! Sekarang ada tool FPL Squad Hack gratis yang siap bantuin urusin tim kamu dari rating skuad, rekomendasi transfer bilingual, sampai strategi chip biar makin gacor tiap pekan. Gak pake ribet, tinggal pakai dan rasain bedanya di mini league kamu! Biar makin mantap, coba komen di bawah, siapa kapten pilihan utamamu untuk GW minggu ini?\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#United",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261225_1530.jpg",
+   "facebook": "102254338861969_1205366905215898",
+   "instagram": "18089202338374160",
+   "dry_run": false,
+   "finished": "2026-12-25T15:33:32+07:00"
   }
  ],
  "news_used": [
@@ -3734,5 +3717,5 @@
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "hitam_emas"
+ "last_theme": "hijau"
 }
