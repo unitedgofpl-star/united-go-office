@@ -1,20 +1,7 @@
 {
- "post_count": 392,
- "cta_idx": 372,
+ "post_count": 393,
+ "cta_idx": 373,
  "log": [
-  {
-   "date": "20261113_2357",
-   "kind": "mu_news",
-   "title": "Alasan Pindah ke United",
-   "facebook": "102254338861969_1161988616220394",
-   "instagram": "18120744388778405",
-   "dry_run": false,
-   "metrics": {
-    "likes": 8,
-    "comments": 0,
-    "score": 8
-   }
-  },
   {
    "date": "20261114_0154",
    "kind": "engagement_poll",
@@ -2361,67 +2348,18 @@
    "facebook": "102254338861969_1205366905215898",
    "instagram": "18089202338374160",
    "dry_run": false
+  },
+  {
+   "date": "20261225_1901",
+   "kind": "mu_news",
+   "title": "Modal Tambahan Pochettino di Januari",
+   "facebook": "102254338861969_1205524905200098",
+   "instagram": "18123153653051621",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261221_2031_price_watch",
-   "task": "post",
-   "kind": "price_watch",
-   "label": "Price Watch",
-   "started": "2026-12-21T20:31:06+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:31 WIB: Price Watch",
-     "ok": true,
-     "t": "2026-12-21T20:31:06+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 333 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-21T20:31:06+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Update Harga FPL\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-21T20:31:09+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-21T20:31:31+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-21T20:31:31+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-21T20:32:26+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Update Harga FPL",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, tim FPL kalian udah aman belum nih jelang deadline? Deretan pemain seperti Calvert-Lewin sama Barnes lagi diserbu banyak manajer karena formnya lagi ngeri banget. Sebaliknya, Evanilson sama Isak malah banyak yang nge-sell gara-gara underperform. Kalau kalian, ada di tim yang nge-buy atau malah terpaksa nge-sell nih? Coba komen di bawah!\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261221_2031.jpg",
-   "facebook": "102254338861969_1201336375618951",
-   "instagram": "18424405804087197",
-   "dry_run": false,
-   "finished": "2026-12-21T20:32:28+07:00"
-  },
   {
    "id": "20261222_0631_mu_news",
    "task": "post",
@@ -3648,10 +3586,78 @@
    "instagram": "18089202338374160",
    "dry_run": false,
    "finished": "2026-12-25T15:33:32+07:00"
+  },
+  {
+   "id": "20261225_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-25T19:01:08+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-25T19:01:08+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 334 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-25T19:01:10+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Modal Tambahan Pochettino di Januari\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-12-25T19:01:31+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-25T19:02:30+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-25T19:02:47+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-25T19:02:47+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-25T19:04:11+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-25T19:04:17+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Modal Tambahan Pochettino di Januari",
+   "llm": "gemini-flash-latest",
+   "caption": "Siap-siap cuci gudang besar-besaran di Old Trafford awal tahun nanti, Sob! 🔥 Rumornya, Manchester United berpotensi mengantongi modal belanja hingga £145 juta pada bursa transfer Januari. Kondisi genting usai 16 pertandingan memaksa Mauricio Pochettino belanja demi menjauhkan tim dari zona degradasi. Kabarnya ada lima nama yang berpeluang dilepas demi menambah modal, salah satunya Joshua Zirkzee yang punya valuasi sekitar £30 juta. Tapi santai, penjualan hanya akan direstui kalau penggantinya su",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261225_1901.jpg",
+   "facebook": "102254338861969_1205524905200098",
+   "instagram": "18123153653051621",
+   "dry_run": false,
+   "finished": "2026-12-25T19:04:17+07:00"
   }
  ],
  "news_used": [
-  "Big Midweek: Barcelona v Man City, Jose Mourinho, Man Utd, Zion Suzuki",
   "Wayne Rooney discovers Man United’s woes after I’m a Celeb stint: ‘I’m not gonna",
   "Man United have an unlikely hero as they avoid defeat against RB Leipzig",
   "Mourinho jokes Silva 'can give me his medal' if Man City are stripped of 2018 PL",
@@ -3710,12 +3716,13 @@
   "Sir Jim Ratcliffe has FAILED with the Manchester United promise he made three ye",
   "It might be time for Manchester United to do something that was unthinkable not ",
   "Man United transfer news: Ivan Toney latest as David Beckham and Sir Alex in agr",
-  "'Your first f****** day and you're an hour late' - Roy Keane's furious rant at f"
+  "'Your first f****** day and you're an hour late' - Roy Keane's furious rant at f",
+  "Man United could have £145m added to January transfer warchest in boost for Maur"
  ],
  "weights": {
   "mu_news": 4.72,
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "hijau"
+ "last_theme": "merah"
 }
