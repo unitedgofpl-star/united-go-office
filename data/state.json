@@ -1,20 +1,7 @@
 {
- "post_count": 394,
- "cta_idx": 374,
+ "post_count": 395,
+ "cta_idx": 375,
  "log": [
-  {
-   "date": "20261114_1429",
-   "kind": "mu_news",
-   "title": "Pochettino Datang Bawa Standar Keras",
-   "facebook": "102254338861969_1162542932831629",
-   "instagram": "18108872930458503",
-   "dry_run": false,
-   "metrics": {
-    "likes": 10,
-    "comments": 0,
-    "score": 10
-   }
-  },
   {
    "date": "20261114_1753",
    "kind": "mu_news",
@@ -2351,79 +2338,18 @@
    "facebook": "102254338861969_1205599168526005",
    "instagram": "18385807420214255",
    "dry_run": false
+  },
+  {
+   "date": "20261226_0631",
+   "kind": "mu_news",
+   "title": "Kisah Nyesek Eks Akademi MU",
+   "facebook": "102254338861969_1206037441815511",
+   "instagram": "18003975216021680",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261222_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-22T12:01:07+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-22T12:01:07+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 332 pemain, 10 laga, 8 berita (skysports.com)",
-     "ok": true,
-     "t": "2026-12-22T12:01:12+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Komentar Menohok Jamie Carragher\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-22T12:01:34+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-22T12:02:57+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-22T12:03:13+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-22T12:03:13+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-22T12:04:37+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-22T12:04:44+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Komentar Menohok Jamie Carragher",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Wah, ada-ada aja nih opini soal Manchester United! Kali ini Jamie Carragher nimbrung bahas andai kata Setan Merah kena degradasi yang katanya bakal jadi sejarah terbesar Liga Inggris. Belum lagi urusan transfer bek sampe soal Rashford yang lagi disorot. Gimana nih tanggapan kalian sebagai fans setianya? Coba tulis di kolom komentar ya!\n\n📰 Sumber: football365.com, skysports.com\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUF",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261222_1201.jpg",
-   "facebook": "102254338861969_1201978075554781",
-   "instagram": "18199733608392855",
-   "dry_run": false,
-   "finished": "2026-12-22T12:04:44+07:00"
-  },
   {
    "id": "20261222_1531_mu_news",
    "task": "post",
@@ -3638,10 +3564,78 @@
    "instagram": "18385807420214255",
    "dry_run": false,
    "finished": "2026-12-25T20:33:45+07:00"
+  },
+  {
+   "id": "20261226_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-26T06:31:03+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-26T06:31:03+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 334 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-26T06:31:06+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Kisah Nyesek Eks Akademi MU\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-26T06:31:15+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-26T06:31:29+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-26T06:31:44+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-26T06:31:44+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-26T06:33:06+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-26T06:33:12+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Kisah Nyesek Eks Akademi MU",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Gila sih, ngeri banget bayangin kisah eks akademi MU, Phil Marsh ini! Baru aja merasakan senangnya main di Old Trafford dan dipantau langsung sama Sir Alex Ferguson, eh sehari kemudian malah ngalamin kecelakaan hebat yang bikin nyawanya terancam. Bola emang bundar, tapi hidup bisa jungkir balik dalam hitungan jam ya Red Devils. Gimana tanggapan kalian soal kisah perjuangan hidupnya ini?\n\n📰 Sumber: manchestereveningnews.co.uk\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261226_0631.jpg",
+   "facebook": "102254338861969_1206037441815511",
+   "instagram": "18003975216021680",
+   "dry_run": false,
+   "finished": "2026-12-26T06:33:12+07:00"
   }
  ],
  "news_used": [
-  "Wayne Rooney discovers Man United’s woes after I’m a Celeb stint: ‘I’m not gonna",
   "Man United have an unlikely hero as they avoid defeat against RB Leipzig",
   "Mourinho jokes Silva 'can give me his medal' if Man City are stripped of 2018 PL",
   "Mauricio Pochettino praises Manchester United player who has been 'amazing' for ",
@@ -3700,12 +3694,13 @@
   "It might be time for Manchester United to do something that was unthinkable not ",
   "Man United transfer news: Ivan Toney latest as David Beckham and Sir Alex in agr",
   "'Your first f****** day and you're an hour late' - Roy Keane's furious rant at f",
-  "Man United could have £145m added to January transfer warchest in boost for Maur"
+  "Man United could have £145m added to January transfer warchest in boost for Maur",
+  "'From playing at Old Trafford to fighting for my life in 24 hours' - the Man Uni"
  ],
  "weights": {
   "mu_news": 4.72,
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "hijau"
+ "last_theme": "hitam_emas"
 }
