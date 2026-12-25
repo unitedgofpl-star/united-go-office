@@ -42,17 +42,10 @@
   "Man United news LIVE: Three players transfer listed immediately after Arsenal lo",
   "Man Utd reach final decision on signing Victor Osimhen in January as he declares",
   "Man Utd latest: 'It was a shock' - Lammens reveals Poch's big changes",
-  "Mauricio Pochettino reveals what he's looking for in transfer window at Manchest"
+  "Mauricio Pochettino reveals what he's looking for in transfer window at Manchest",
+  "Talent spotter, Chelsea mistake and Sesko deal - Manchester United transfer guru"
  ],
  "log": [
-  {
-   "date": "20261116_0038",
-   "judul": "Pochettino Menangis Demi United",
-   "detik": 25,
-   "instagram": null,
-   "facebook": "https://www.facebook.com/reel/1071757092539373",
-   "dry_run": false
-  },
   {
    "date": "20261116_2028",
    "judul": "Bruno Fernandes Tolak Kontrak Baru MU!",
@@ -336,13 +329,21 @@
    "instagram": "https://www.instagram.com/reel/DhVA5Rxqw5T/",
    "facebook": "https://www.facebook.com/reel/1851213309326219",
    "dry_run": false
+  },
+  {
+   "date": "20261225_1731",
+   "judul": "Transfer Guru MU Ambil Alih Januari!",
+   "detik": 32,
+   "instagram": "https://www.instagram.com/reel/DhXlPUduFXI/",
+   "facebook": "https://www.facebook.com/reel/4724553387864379",
+   "dry_run": false
   }
  ],
  "gaya_terakhir": [
   "breaking",
-  "breaking",
   "transfer",
   "breaking",
+  "transfer",
   "transfer"
  ],
  "kartu_terakhir": [
