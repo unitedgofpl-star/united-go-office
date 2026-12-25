@@ -1,20 +1,7 @@
 {
- "post_count": 393,
- "cta_idx": 373,
+ "post_count": 394,
+ "cta_idx": 374,
  "log": [
-  {
-   "date": "20261114_0154",
-   "kind": "engagement_poll",
-   "title": "Evanilson atau Gabriel",
-   "facebook": "102254338861969_1162074496211806",
-   "instagram": "17992547499077545",
-   "dry_run": false,
-   "metrics": {
-    "likes": 1,
-    "comments": 0,
-    "score": 1
-   }
-  },
   {
    "date": "20261114_1429",
    "kind": "mu_news",
@@ -2356,79 +2343,18 @@
    "facebook": "102254338861969_1205524905200098",
    "instagram": "18123153653051621",
    "dry_run": false
+  },
+  {
+   "date": "20261225_2031",
+   "kind": "fpl_captain",
+   "title": "Rekomendasi Kapten FPL GW17",
+   "facebook": "102254338861969_1205599168526005",
+   "instagram": "18385807420214255",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261222_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-22T06:31:25+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-22T06:31:25+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 332 pemain, 10 laga, 8 berita (skysports.com)",
-     "ok": true,
-     "t": "2026-12-22T06:31:28+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Jamie Carragher Pasang Badan Buat Bruno\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-22T06:32:26+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-22T06:34:59+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-22T06:35:22+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-22T06:35:22+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-22T06:36:15+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-22T06:36:23+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Jamie Carragher Pasang Badan Buat Bruno",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Wah, tumben nih Jamie Carragher sependapat sama kita soal performa kapten! 🔴 Emang gak dipungkiri, Bruno Fernandes sering banget jadi kambing hitam padahal kerjanya paling capek di lapangan. Kalau menurut kalian sendiri, kritik ke Bruno selama ini beneran objektif atau cuma cari panggung aja, sih? Coba tulis pendapat kalian di kolom komentar ya!\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk, skysports.com\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https:/",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261222_0631.jpg",
-   "facebook": "102254338861969_1201766755575913",
-   "instagram": "18112233389360318",
-   "dry_run": false,
-   "finished": "2026-12-22T06:36:23+07:00"
-  },
   {
    "id": "20261222_1201_mu_news",
    "task": "post",
@@ -3655,6 +3581,63 @@
    "instagram": "18123153653051621",
    "dry_run": false,
    "finished": "2026-12-25T19:04:17+07:00"
+  },
+  {
+   "id": "20261225_2031_fpl_captain",
+   "task": "post",
+   "kind": "fpl_captain",
+   "label": "Kapten FPL",
+   "started": "2026-12-25T20:31:05+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Kapten FPL",
+     "ok": true,
+     "t": "2026-12-25T20:31:05+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 334 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-25T20:31:06+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Rekomendasi Kapten FPL GW17\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-25T20:32:10+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hijau, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-25T20:32:33+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-25T20:32:33+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-25T20:33:43+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Rekomendasi Kapten FPL GW17",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Pusing nentuin ban kapten buat FPL Gameweek 17 ini Red Devils? Tenang, kita punya beberapa opsi menarik dari robot gol City, jagoan Setan Merah, sampe winger Newcastle yang lagi gacor-gacornya. Kalau kalian tim yang mana nih, tetep aman megang Haaland, atau mau beda sendiri pasang Bruno di Old Trafford? Coba drop pilihan kapten kalian di kolom komentar ya!\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #Manch",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261225_2031.jpg",
+   "facebook": "102254338861969_1205599168526005",
+   "instagram": "18385807420214255",
+   "dry_run": false,
+   "finished": "2026-12-25T20:33:45+07:00"
   }
  ],
  "news_used": [
@@ -3724,5 +3707,5 @@
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "merah"
+ "last_theme": "hijau"
 }
