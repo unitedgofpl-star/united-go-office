@@ -1,20 +1,7 @@
 {
- "post_count": 390,
- "cta_idx": 371,
+ "post_count": 391,
+ "cta_idx": 372,
  "log": [
-  {
-   "date": "20261113_1616",
-   "kind": "mu_news",
-   "title": "Michael Carrick Dipecat MU",
-   "facebook": "102254338861969_1161610169591572",
-   "instagram": "18100586318442507",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261113_1945",
    "kind": "fpl_differential",
@@ -2371,67 +2358,18 @@
    "facebook": "102254338861969_1204967721922483",
    "instagram": "18186950296434516",
    "dry_run": false
+  },
+  {
+   "date": "20261225_1201",
+   "kind": "mu_news",
+   "title": "Warisan Sulit Di MU",
+   "facebook": "102254338861969_1205210181898237",
+   "instagram": "17918978703579897",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261221_1531_engagement_poll",
-   "task": "post",
-   "kind": "engagement_poll",
-   "label": "Polling Debat",
-   "started": "2026-12-21T15:31:08+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Polling Debat",
-     "ok": true,
-     "t": "2026-12-21T15:31:08+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 334 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-21T15:31:09+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Debat FPL GW Ini\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-21T15:32:46+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide dirender (tema merah, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-21T15:33:03+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-21T15:33:03+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-21T15:33:59+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Debat FPL GW Ini",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Pusing ya mikirin FPL minggu ini, Reds? Di satu sisi ada Bruno Fernandes yang harganya premium tapi ketemunya Nottingham Forest di kandang. Di sisi lain, ada Harvey Barnes yang lagi on fire dan murah meriah, tapi ujiannya berat banget karena harus lawan Manchester City! Kalau kalian jadi manajer FPL, bakal nge-gandol si kapten United atau nekat Comot Barnes nih? Coba coret-coret di kolom komentar ya, jangan pada pelit info! 👇🔥\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https:/",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 6,
-   "cover": "covers/20261221_1531.jpg",
-   "facebook": "102254338861969_1201111815641407",
-   "instagram": "18136076929833786",
-   "dry_run": false,
-   "finished": "2026-12-21T15:34:01+07:00"
-  },
   {
    "id": "20261221_1901_mu_news",
    "task": "post",
@@ -3658,10 +3596,78 @@
    "instagram": "18186950296434516",
    "dry_run": false,
    "finished": "2026-12-25T06:34:22+07:00"
+  },
+  {
+   "id": "20261225_1201_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-25T12:01:08+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-25T12:01:08+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 334 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-25T12:01:10+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Warisan Sulit Di MU\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-25T12:01:34+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-25T12:03:16+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-25T12:03:34+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-25T12:03:34+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-25T12:04:44+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-25T12:04:49+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Warisan Sulit Di MU",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Mencari pengganti legenda sebesar Peter Schmeichel emang bukan tugas gampang buat Manchester United, Red Devils! Mark Bosnich yang dateng pas akhir 90-an harus nanggung beban berat buat nutupin lubang di bawah mistar. Belum lagi cerita lawas soal drama Schmeichel sama Sir Alex Ferguson yang hampir bikin dia dipecat sebelum akhirnya jadi legenda. Gokil emang era itu! Menurut kalian, siapa kiper penerus Schmeichel yang penampilannya paling berkesan? Tulis di komentar ya!\n\n📰 Sumber: football365.com",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261225_1201.jpg",
+   "facebook": "102254338861969_1205210181898237",
+   "instagram": "17918978703579897",
+   "dry_run": false,
+   "finished": "2026-12-25T12:04:49+07:00"
   }
  ],
  "news_used": [
-  "What Matheus Cunha said about Manchester United will be music to Mauricio Pochet",
   "Big Midweek: Barcelona v Man City, Jose Mourinho, Man Utd, Zion Suzuki",
   "Wayne Rooney discovers Man United’s woes after I’m a Celeb stint: ‘I’m not gonna",
   "Man United have an unlikely hero as they avoid defeat against RB Leipzig",
@@ -3720,12 +3726,13 @@
   "Papers: Man Utd linked with 'Mick Jagger lookalike'",
   "Sir Jim Ratcliffe has FAILED with the Manchester United promise he made three ye",
   "It might be time for Manchester United to do something that was unthinkable not ",
-  "Man United transfer news: Ivan Toney latest as David Beckham and Sir Alex in agr"
+  "Man United transfer news: Ivan Toney latest as David Beckham and Sir Alex in agr",
+  "'Your first f****** day and you're an hour late' - Roy Keane's furious rant at f"
  ],
  "weights": {
   "mu_news": 4.72,
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
