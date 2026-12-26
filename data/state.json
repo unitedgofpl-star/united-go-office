@@ -1,15 +1,7 @@
 {
- "post_count": 395,
- "cta_idx": 375,
+ "post_count": 396,
+ "cta_idx": 376,
  "log": [
-  {
-   "date": "20261114_1753",
-   "kind": "mu_news",
-   "title": "Mauricio Pochettino Resmi Jadi Manajer Baru United",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true
-  },
   {
    "date": "20261114_1912",
    "kind": "mu_news",
@@ -2346,79 +2338,18 @@
    "facebook": "102254338861969_1206037441815511",
    "instagram": "18003975216021680",
    "dry_run": false
+  },
+  {
+   "date": "20261226_1201",
+   "kind": "mu_news",
+   "title": "Tenaga Baru Lawan Forest",
+   "facebook": "102254338861969_1206247228461199",
+   "instagram": "18146351341626581",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261222_1531_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-22T15:31:08+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-22T15:31:08+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 332 pemain, 10 laga, 8 berita (football365.com)",
-     "ok": true,
-     "t": "2026-12-22T15:31:11+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Ubah Taktik Lawan Arsenal\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-22T15:32:33+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-22T15:33:00+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-22T15:33:11+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-22T15:33:11+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-22T15:34:25+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-22T15:34:31+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Ubah Taktik Lawan Arsenal",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo Reds! Meski hasil akhirnya masih bikin nyesek, babak kedua lawan Arsenal kemarin setidaknya ngasih secercah harapan lewat perubahan taktik yang dibuat Pochettino. Pertahanan kita sempat bolong di babak pertama, tapi penyesuaian strategi sukses bikin mereka kerepotan. Semoga ini jadi titik balik buat keluar dari papan bawah ya, Lur! Gimana menurut kalian soal racikan taktik baru ini?\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack ",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261222_1531.jpg",
-   "facebook": "102254338861969_1202124215540167",
-   "instagram": "18013922223006841",
-   "dry_run": false,
-   "finished": "2026-12-22T15:34:31+07:00"
-  },
   {
    "id": "20261222_1901_mu_news",
    "task": "post",
@@ -3633,10 +3564,78 @@
    "instagram": "18003975216021680",
    "dry_run": false,
    "finished": "2026-12-26T06:33:12+07:00"
+  },
+  {
+   "id": "20261226_1201_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-26T12:01:06+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-26T12:01:06+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 334 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-26T12:01:08+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Tenaga Baru Lawan Forest\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-26T12:02:00+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-26T12:02:59+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-26T12:03:15+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-26T12:03:15+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-26T12:04:15+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-26T12:04:21+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Tenaga Baru Lawan Forest",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Derby atau laga kandang kali ini bener-bener jadi penentu buat Setan Merah yang lagi berjuang keluar dari tekanan di klasemen Liga Inggris! Untungnya, ada sinyal positif dari ruang perawatan di mana Matheus Cunha, Lisandro Martinez, dan Matthijs de Ligt berpotensi balik lagi ke skuad utama. Kehadiran mereka jelas bakal jadi dorongan besar buat Mauricio Pochettino meracik strategi terbaik demi mengamankan tiga poin penuh di Old Trafford. Menurut kalian, mampukah lini belakang kita tampil solid la",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261226_1201.jpg",
+   "facebook": "102254338861969_1206247228461199",
+   "instagram": "18146351341626581",
+   "dry_run": false,
+   "finished": "2026-12-26T12:04:21+07:00"
   }
  ],
  "news_used": [
-  "Man United have an unlikely hero as they avoid defeat against RB Leipzig",
   "Mourinho jokes Silva 'can give me his medal' if Man City are stripped of 2018 PL",
   "Mauricio Pochettino praises Manchester United player who has been 'amazing' for ",
   "How Matthijs de Ligt’s surprising redemption arc reveals signs of hope under Mau",
@@ -3695,12 +3694,13 @@
   "Man United transfer news: Ivan Toney latest as David Beckham and Sir Alex in agr",
   "'Your first f****** day and you're an hour late' - Roy Keane's furious rant at f",
   "Man United could have £145m added to January transfer warchest in boost for Maur",
-  "'From playing at Old Trafford to fighting for my life in 24 hours' - the Man Uni"
+  "'From playing at Old Trafford to fighting for my life in 24 hours' - the Man Uni",
+  "Manchester United could add three players to their strongest team vs Nottingham "
  ],
  "weights": {
   "mu_news": 4.72,
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "hitam_emas"
+ "last_theme": "merah"
 }
