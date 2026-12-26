@@ -1,15 +1,7 @@
 {
- "post_count": 397,
- "cta_idx": 377,
+ "post_count": 398,
+ "cta_idx": 378,
  "log": [
-  {
-   "date": "20261115_0749",
-   "kind": "mu_news",
-   "title": "Pochettino Menangis Saat Konferensi Pers",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true
-  },
   {
    "date": "20261115_1442",
    "kind": "mu_news",
@@ -2346,67 +2338,18 @@
    "facebook": "102254338861969_1206379595114629",
    "instagram": "18106014902408345",
    "dry_run": false
+  },
+  {
+   "date": "20261226_1901",
+   "kind": "mu_news",
+   "title": "Beneran Mau Direkrut?",
+   "facebook": "102254338861969_1206527255099863",
+   "instagram": "18034803182866647",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261222_2031_fpl_differential",
-   "task": "post",
-   "kind": "fpl_differential",
-   "label": "Differential FPL",
-   "started": "2026-12-22T20:31:06+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:31 WIB: Differential FPL",
-     "ok": true,
-     "t": "2026-12-22T20:31:06+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 332 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-22T20:31:06+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Pemain Differensial FPL GW17\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-22T20:31:13+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-22T20:31:26+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-22T20:31:26+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-22T20:32:51+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Pemain Differensial FPL GW17",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Mau ngebut naik rank FPL GW17? Saatnya lirik pemain differential dengan kepemilikan di bawah 10 persen! Ada Alysson dan Manzambi yang siap unjuk gigi di kandang lawan Leeds, plus Ouattara yang bakal away ke Ipswich. Harganya ramah kantong dan pastinya bikin tim kamu beda dari yang lain. Siapa nih yang bakal langsung diangkut ke skuad utama kamu pekan ini?\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndo",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261222_2031.jpg",
-   "facebook": "102254338861969_1202375858848336",
-   "instagram": "18006287057816809",
-   "dry_run": false,
-   "finished": "2026-12-22T20:32:54+07:00"
-  },
   {
    "id": "20261223_0631_mu_news",
    "task": "post",
@@ -3621,10 +3564,78 @@
    "instagram": "18106014902408345",
    "dry_run": false,
    "finished": "2026-12-26T15:34:02+07:00"
+  },
+  {
+   "id": "20261226_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-26T19:01:08+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-26T19:01:08+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW18: 334 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-26T19:01:09+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Beneran Mau Direkrut?\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-26T19:02:09+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-26T19:02:59+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-26T19:03:11+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-26T19:03:11+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-26T19:04:03+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-26T19:04:11+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 18,
+   "title": "Beneran Mau Direkrut?",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Anfans United, sempat ramai banget kan rumor soal Darwin Nunez yang dikaitkan bakal merapat ke Old Trafford bulan Januari nanti? Katanya sih profil penyerang asal Uruguay ini dinilai pas karena sudah pengalaman di Liga Inggris. Tapi tenang, pakar transfer Fabrizio Romano sudah negasin kalau si pemain sama sekali nggak punya rencana pindah di Januari ini. Jadi, berita itu cuma rumor belaka ya! Gimana nih, kalian sempat berharap dia gabung lini serang MU nggak?\n\n📰 Sumber: football365.com, manchest",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261226_1901.jpg",
+   "facebook": "102254338861969_1206527255099863",
+   "instagram": "18034803182866647",
+   "dry_run": false,
+   "finished": "2026-12-26T19:04:11+07:00"
   }
  ],
  "news_used": [
-  "Mourinho jokes Silva 'can give me his medal' if Man City are stripped of 2018 PL",
   "Mauricio Pochettino praises Manchester United player who has been 'amazing' for ",
   "How Matthijs de Ligt’s surprising redemption arc reveals signs of hope under Mau",
   "Papers: Man Utd not expecting director of football to be in place for January",
@@ -3683,12 +3694,13 @@
   "'Your first f****** day and you're an hour late' - Roy Keane's furious rant at f",
   "Man United could have £145m added to January transfer warchest in boost for Maur",
   "'From playing at Old Trafford to fighting for my life in 24 hours' - the Man Uni",
-  "Manchester United could add three players to their strongest team vs Nottingham "
+  "Manchester United could add three players to their strongest team vs Nottingham ",
+  "Romano reveals Man Utd decision reached on signing ex-Liverpool striker Darwin N"
  ],
  "weights": {
   "mu_news": 4.72,
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "hijau"
+ "last_theme": "merah"
 }
