@@ -1,20 +1,7 @@
 {
- "post_count": 398,
- "cta_idx": 378,
+ "post_count": 399,
+ "cta_idx": 379,
  "log": [
-  {
-   "date": "20261115_1442",
-   "kind": "mu_news",
-   "title": "Pochettino Pelatih Baru MU",
-   "facebook": "102254338861969_1163512146068041",
-   "instagram": "18019689959978488",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261115_1924",
    "kind": "price_watch",
@@ -2346,79 +2333,18 @@
    "facebook": "102254338861969_1206527255099863",
    "instagram": "18034803182866647",
    "dry_run": false
+  },
+  {
+   "date": "20261226_2031",
+   "kind": "fpl_captain",
+   "title": "Rekomendasi Kapten FPL GW18",
+   "facebook": "102254338861969_1206600038425918",
+   "instagram": "18363041629173685",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261223_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-23T06:31:01+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-23T06:31:01+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 332 pemain, 10 laga, 8 berita (skysports.com)",
-     "ok": true,
-     "t": "2026-12-23T06:31:03+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Bursa Transfer MU\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-23T06:31:09+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-23T06:31:46+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-23T06:31:53+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-23T06:31:53+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-23T06:33:11+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-23T06:33:17+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Bursa Transfer MU",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, bursa transfer Januari sepertinya bakal seru nih, Red Devils! Nama Roberto Fernandez mendadak jadi sorotan utama buat nambah daya gedor lini depan MU. Belum lagi ada kabar soal situasi Amad Diallo sama Noussair Mazraoui yang kabarnya bakal dipantau tawarannya. Kalau kalian jadi manajemen, kira-kira mereka pada harus dilepas atau dipertahanin aja nih buat musim ini?\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk, skysports.com\n\n📩 Kerja sama / endorse? DM atau email ke admin United",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261223_0631.jpg",
-   "facebook": "102254338861969_1202948945457694",
-   "instagram": "18423655516092200",
-   "dry_run": false,
-   "finished": "2026-12-23T06:33:17+07:00"
-  },
   {
    "id": "20261223_1201_mu_news",
    "task": "post",
@@ -3633,6 +3559,63 @@
    "instagram": "18034803182866647",
    "dry_run": false,
    "finished": "2026-12-26T19:04:11+07:00"
+  },
+  {
+   "id": "20261226_2031_fpl_captain",
+   "task": "post",
+   "kind": "fpl_captain",
+   "label": "Kapten FPL",
+   "started": "2026-12-26T20:31:07+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Kapten FPL",
+     "ok": true,
+     "t": "2026-12-26T20:31:07+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW18: 334 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-26T20:31:07+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Rekomendasi Kapten FPL GW18\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-26T20:31:21+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-26T20:31:38+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-26T20:31:38+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-26T20:32:50+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 18,
+   "title": "Rekomendasi Kapten FPL GW18",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Bingung mau pasang ban kapten siapa di Gameweek 18? Tenang, UnitedGo.id punya tiga opsi panas buat ngerusak rank mini league kalian! Mulai dari Haaland yang konsisten, Bruno Fernandes yang siap ngamuk di kandang lawan Sunderland, sampai Harvey Barnes yang lagi gacor-gacornya.\n\nKalian lebih mantap naro ban kapten di lengan siapa nih, Reds? Coba drop pilihan kalian di kolom komentar ya!\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #M",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261226_2031.jpg",
+   "facebook": "102254338861969_1206600038425918",
+   "instagram": "18363041629173685",
+   "dry_run": false,
+   "finished": "2026-12-26T20:32:54+07:00"
   }
  ],
  "news_used": [
@@ -3702,5 +3685,5 @@
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
