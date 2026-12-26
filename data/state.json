@@ -1,20 +1,7 @@
 {
- "post_count": 399,
- "cta_idx": 379,
+ "post_count": 400,
+ "cta_idx": 380,
  "log": [
-  {
-   "date": "20261115_1924",
-   "kind": "price_watch",
-   "title": "Update Harga & Transfer FPL Terbaru",
-   "facebook": "102254338861969_1163704266048829",
-   "instagram": "18092743016261045",
-   "dry_run": false,
-   "metrics": {
-    "likes": 1,
-    "comments": 0,
-    "score": 1
-   }
-  },
   {
    "date": "20261115_2305",
    "kind": "mu_news",
@@ -2341,79 +2328,18 @@
    "facebook": "102254338861969_1206600038425918",
    "instagram": "18363041629173685",
    "dry_run": false
+  },
+  {
+   "date": "20261227_0631",
+   "kind": "mu_news",
+   "title": "Rashford Masuk Radar Bayern",
+   "facebook": "102254338861969_1207019501717305",
+   "instagram": "18037743614881597",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261223_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-23T12:01:00+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-23T12:01:00+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 332 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-23T12:01:03+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Legenda MU Usul Gaet Lewandowski\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-23T12:01:05+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-23T12:02:47+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-23T12:03:02+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-23T12:03:02+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-23T12:04:20+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-23T12:04:25+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Legenda MU Usul Gaet Lewandowski",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Lini depan MU lagi butuh banget tambahan tenaga buat ngejar gol, Reds! Paul Scholes punya ide menarik nih, nyaranin klub buat minjem Robert Lewandowski sebagai solusi jangka pendek di bursa transfer Januari nanti. Cocok nggak nih kalau dia merapat ke Old Trafford? Coba tulis pendapat kalian di kolom komentar ya!\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261223_1201.jpg",
-   "facebook": "102254338861969_1203172785435310",
-   "instagram": "17951172363383646",
-   "dry_run": false,
-   "finished": "2026-12-23T12:04:25+07:00"
-  },
   {
    "id": "20261223_1531_fixture_preview",
    "task": "post",
@@ -3616,10 +3542,78 @@
    "instagram": "18363041629173685",
    "dry_run": false,
    "finished": "2026-12-26T20:32:54+07:00"
+  },
+  {
+   "id": "20261227_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-27T06:31:01+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-27T06:31:01+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW18: 339 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-27T06:31:03+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Rashford Masuk Radar Bayern\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-27T06:31:12+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-27T06:31:41+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-27T06:31:58+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-27T06:31:58+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-27T06:32:58+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-27T06:33:03+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 18,
+   "title": "Rashford Masuk Radar Bayern",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Wah, mendadak ada rumor panas soal Marcus Rashford yang dikaitkan sama Bayern Munich, Red Devils! Klub asal Jerman itu lagi butuh penyerang cepat buat nutupin posisi Harry Kane yang lagi cedera. Meski baru sebatas komunikasi awal dan kelihatannya bakal sulit kejadian di Januari ini, situasinya tetap menarik buat dipantau. Menurut kalian, Rashford sebaiknya dilepas atau tetap di Old Trafford aja buat bantu tim keluar dari zona merah?\n\n📰 Sumber: feeds.bbci.co.uk, football365.com, manchesterevening",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261227_0631.jpg",
+   "facebook": "102254338861969_1207019501717305",
+   "instagram": "18037743614881597",
+   "dry_run": false,
+   "finished": "2026-12-27T06:33:03+07:00"
   }
  ],
  "news_used": [
-  "Mauricio Pochettino praises Manchester United player who has been 'amazing' for ",
   "How Matthijs de Ligt’s surprising redemption arc reveals signs of hope under Mau",
   "Papers: Man Utd not expecting director of football to be in place for January",
   "Man Utd hang on for stuttering draw against Leipzig",
@@ -3678,12 +3672,13 @@
   "Man United could have £145m added to January transfer warchest in boost for Maur",
   "'From playing at Old Trafford to fighting for my life in 24 hours' - the Man Uni",
   "Manchester United could add three players to their strongest team vs Nottingham ",
-  "Romano reveals Man Utd decision reached on signing ex-Liverpool striker Darwin N"
+  "Romano reveals Man Utd decision reached on signing ex-Liverpool striker Darwin N",
+  "Marcus Rashford 'targeted by Bayern Munich' as Man United exit talks initiated"
  ],
  "weights": {
   "mu_news": 4.72,
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "hitam_emas"
+ "last_theme": "biru"
 }
