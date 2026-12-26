@@ -1,15 +1,7 @@
 {
- "post_count": 396,
- "cta_idx": 376,
+ "post_count": 397,
+ "cta_idx": 377,
  "log": [
-  {
-   "date": "20261114_1912",
-   "kind": "mu_news",
-   "title": "Michael Carrick Resmi Didepak MU!",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true
-  },
   {
    "date": "20261115_0749",
    "kind": "mu_news",
@@ -2346,79 +2338,18 @@
    "facebook": "102254338861969_1206247228461199",
    "instagram": "18146351341626581",
    "dry_run": false
+  },
+  {
+   "date": "20261226_1531",
+   "kind": "fixture_preview",
+   "title": "Jadwal GW 17 FPL",
+   "facebook": "102254338861969_1206379595114629",
+   "instagram": "18106014902408345",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261222_1901_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-22T19:01:05+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-22T19:01:05+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 332 pemain, 10 laga, 8 berita (feeds.bbci.co.uk)",
-     "ok": true,
-     "t": "2026-12-22T19:01:07+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Pesan Natal Untuk Fans United\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-22T19:02:10+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-22T19:04:48+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-22T19:04:56+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-22T19:04:56+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-22T19:05:59+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-22T19:06:09+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Pesan Natal Untuk Fans United",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo Red Devils! Ada pesan khusus nih buat kita semua di momen Natal ini. Joe McGrath mengingatkan kalau kita sebagai suporter harus selalu total 'get behind' para pemain di setiap keadaan. Dukungan langsung dari tribun maupun luar lapangan pastinya bakal bikin mental skuad makin kuat buat melewati musim ini. Gimana nih, Reds? Setuju kan kalau kita harus terus kawal tim kebanggaan tanpa henti?\n\n📰 Sumber: feeds.bbci.co.uk, independent.co.uk, skysports.com\n\n💎 Mau tips FPL eksklusif + chip strategy",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261222_1901.jpg",
-   "facebook": "102254338861969_1202273018858620",
-   "instagram": "18112735133576640",
-   "dry_run": false,
-   "finished": "2026-12-22T19:06:09+07:00"
-  },
   {
    "id": "20261222_2031_fpl_differential",
    "task": "post",
@@ -3633,6 +3564,63 @@
    "instagram": "18146351341626581",
    "dry_run": false,
    "finished": "2026-12-26T12:04:21+07:00"
+  },
+  {
+   "id": "20261226_1531_fixture_preview",
+   "task": "post",
+   "kind": "fixture_preview",
+   "label": "Preview Fixture",
+   "started": "2026-12-26T15:31:05+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Preview Fixture",
+     "ok": true,
+     "t": "2026-12-26T15:31:05+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW17: 334 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-26T15:31:05+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Jadwal GW 17 FPL\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-26T15:32:24+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hijau, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-26T15:32:41+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-26T15:32:41+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-26T15:34:00+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 17,
+   "title": "Jadwal GW 17 FPL",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo, manajer FPL United Indonesia! Pekan ke-17 udah di depan mata nih. Deretan laga seru siap menguji racikan skuad kalian, mulai dari ujian berat Liverpool dan City sampai duel ketat papan tengah. Jangan salah pasang kapten biar poin kalian gak anjlok ya! Siapa nih jagoan kalian yang bakal jadi pendulang poin terbanyak minggu ini? Coba tulis di kolom komentar!\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPL",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261226_1531.jpg",
+   "facebook": "102254338861969_1206379595114629",
+   "instagram": "18106014902408345",
+   "dry_run": false,
+   "finished": "2026-12-26T15:34:02+07:00"
   }
  ],
  "news_used": [
@@ -3702,5 +3690,5 @@
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "merah"
+ "last_theme": "hijau"
 }
