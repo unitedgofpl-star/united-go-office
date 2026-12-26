@@ -43,15 +43,10 @@
   "Man Utd reach final decision on signing Victor Osimhen in January as he declares",
   "Man Utd latest: 'It was a shock' - Lammens reveals Poch's big changes",
   "Mauricio Pochettino reveals what he's looking for in transfer window at Manchest",
-  "Talent spotter, Chelsea mistake and Sesko deal - Manchester United transfer guru"
+  "Talent spotter, Chelsea mistake and Sesko deal - Manchester United transfer guru",
+  "Man Utd now turn to ex-Liverpool star as shock January signing as club reaches v"
  ],
  "log": [
-  {
-   "date": "20261116_2028",
-   "judul": "Bruno Fernandes Tolak Kontrak Baru MU!",
-   "detik": 33,
-   "draft": true
-  },
   {
    "date": "20261118_0243",
    "judul": "Wonderkid MU Cabut ke Madrid",
@@ -337,16 +332,24 @@
    "instagram": "https://www.instagram.com/reel/DhXlPUduFXI/",
    "facebook": "https://www.facebook.com/reel/4724553387864379",
    "dry_run": false
+  },
+  {
+   "date": "20261226_1731",
+   "judul": "MU Incar Mantan Bintang Liverpool!",
+   "detik": 39,
+   "instagram": "https://www.instagram.com/reel/DhaKndxtQ6v/",
+   "facebook": "https://www.facebook.com/reel/1248963741004580",
+   "dry_run": false
   }
  ],
  "gaya_terakhir": [
-  "breaking",
   "transfer",
   "breaking",
+  "transfer",
   "transfer",
   "transfer"
  ],
  "kartu_terakhir": [
-  "transfer"
+  "pemain"
  ]
 }
