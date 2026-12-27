@@ -45,17 +45,10 @@
   "Mauricio Pochettino reveals what he's looking for in transfer window at Manchest",
   "Talent spotter, Chelsea mistake and Sesko deal - Manchester United transfer guru",
   "Man Utd now turn to ex-Liverpool star as shock January signing as club reaches v",
-  "How Manchester United should line up vs Nottingham Forest in Premier League fixt"
+  "How Manchester United should line up vs Nottingham Forest in Premier League fixt",
+  "Romano gives huge Schlotterbeck to Man Utd transfer update: ‘It’s true’"
  ],
  "log": [
-  {
-   "date": "20261119_0219",
-   "judul": "Bintang Rugby Gemetar Ketemu Pemain MU",
-   "detik": 25,
-   "instagram": "https://www.instagram.com/reel/Df5QLq_xG3o/",
-   "facebook": "https://www.facebook.com/reel/1817458725962453",
-   "dry_run": false
-  },
   {
    "date": "20261120_0226",
    "judul": "Drone Rekam Latihan Perdana Mauricio Pochettino",
@@ -339,16 +332,24 @@
    "judul": "Formasi Baru MU Lawan Forest",
    "detik": 37,
    "draft": true
+  },
+  {
+   "date": "20261227_1731",
+   "judul": "Incaran Baru Lini Belakang MU!",
+   "detik": 37,
+   "instagram": "https://www.instagram.com/reel/Dhcu7ojJWMs/",
+   "facebook": "https://www.facebook.com/reel/1568610371982140",
+   "dry_run": false
   }
  ],
  "gaya_terakhir": [
-  "breaking",
   "transfer",
   "transfer",
   "transfer",
-  "laga"
+  "laga",
+  "transfer"
  ],
  "kartu_terakhir": [
-  "pemain"
+  "transfer"
  ]
 }
