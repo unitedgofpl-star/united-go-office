@@ -1,15 +1,7 @@
 {
- "post_count": 403,
- "cta_idx": 383,
+ "post_count": 404,
+ "cta_idx": 384,
  "log": [
-  {
-   "date": "20261116_2016",
-   "kind": "fpl_differential",
-   "title": "Pemain Differensial Murah Meriah",
-   "facebook": "102254338861969_1164711025948153",
-   "instagram": "18145283881609894",
-   "dry_run": false
-  },
   {
    "date": "20261117_1230",
    "kind": "mu_news",
@@ -2321,79 +2313,18 @@
    "facebook": "102254338861969_1207516595000929",
    "instagram": "17974286562230004",
    "dry_run": false
+  },
+  {
+   "date": "20261227_2031",
+   "kind": "price_watch",
+   "title": "Update Harga FPL",
+   "facebook": "102254338861969_1207590938326828",
+   "instagram": "18093336134326177",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261224_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-24T06:31:06+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-24T06:31:06+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 331 pemain, 10 laga, 8 berita (skysports.com)",
-     "ok": true,
-     "t": "2026-12-24T06:31:08+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"MU Pantau Wonderkid Argentina\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-24T06:31:10+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-24T06:32:28+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-24T06:32:35+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-24T06:32:35+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-24T06:33:25+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-24T06:33:31+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "MU Pantau Wonderkid Argentina",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh,, rumor transfer MU makin rame aja nih, Reds! Mulai dari mantau wonderkid yang dijuluki mirip Mick Jagger sampai mulai ngobrolin Gleison Bremer buat lini belakang. Tapi di sisi lain, ada kabar juga kalau Alejandro Balde lebih milih Liverpool. Kalau kalian, paling setuju MU gerakin transfer yang mana nih di Januari nanti? Coba komen di bawah ya!\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk, skysports.com\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261224_0631.jpg",
-   "facebook": "102254338861969_1203951162024139",
-   "instagram": "18004495839104434",
-   "dry_run": false,
-   "finished": "2026-12-24T06:33:31+07:00"
-  },
   {
    "id": "20261224_1201_mu_news",
    "task": "post",
@@ -3608,6 +3539,63 @@
    "instagram": "17974286562230004",
    "dry_run": false,
    "finished": "2026-12-27T19:02:57+07:00"
+  },
+  {
+   "id": "20261227_2031_price_watch",
+   "task": "post",
+   "kind": "price_watch",
+   "label": "Price Watch",
+   "started": "2026-12-27T20:31:09+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Price Watch",
+     "ok": true,
+     "t": "2026-12-27T20:31:09+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW18: 339 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-27T20:31:09+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Update Harga FPL\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-27T20:31:17+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hijau, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-27T20:31:35+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-27T20:31:35+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-27T20:32:56+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 18,
+   "title": "Update Harga FPL",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, skuad kalian aman gak nih, Reds? Pergerakan di bursa transfer FPL minggu ini lagi rame banget! Banyak yang langsung bungkus Manzambi sama Jackson, tapi gak sedikit juga yang terpaksa lego Isak gara-gara formnya lagi seret. Coba absen dulu di kolom komentar, siapa nih pemain yang baru kalianangkut ke tim FPL kalian?\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #FPL #FantasyPremierLeague #Premie",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261227_2031.jpg",
+   "facebook": "102254338861969_1207590938326828",
+   "instagram": "18093336134326177",
+   "dry_run": false,
+   "finished": "2026-12-27T20:32:59+07:00"
   }
  ],
  "news_used": [
@@ -3677,5 +3665,5 @@
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "biru"
+ "last_theme": "hijau"
 }
