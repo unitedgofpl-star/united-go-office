@@ -1,20 +1,7 @@
 {
- "post_count": 400,
- "cta_idx": 380,
+ "post_count": 401,
+ "cta_idx": 381,
  "log": [
-  {
-   "date": "20261115_2305",
-   "kind": "mu_news",
-   "title": "Respons Fans soal Rumor Pochettino",
-   "facebook": "102254338861969_1163887552697167",
-   "instagram": "18112420457522950",
-   "dry_run": false,
-   "metrics": {
-    "likes": 1,
-    "comments": 0,
-    "score": 1
-   }
-  },
   {
    "date": "20261116_0108",
    "kind": "mu_news",
@@ -2336,67 +2323,18 @@
    "facebook": "102254338861969_1207019501717305",
    "instagram": "18037743614881597",
    "dry_run": false
+  },
+  {
+   "date": "20261227_1201",
+   "kind": "mu_news",
+   "title": "Prediksi Line-Up MU vs Forest",
+   "facebook": "102254338861969_1207229291696326",
+   "instagram": "17903829951397296",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261223_1531_fixture_preview",
-   "task": "post",
-   "kind": "fixture_preview",
-   "label": "Preview Fixture",
-   "started": "2026-12-23T15:31:12+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Preview Fixture",
-     "ok": true,
-     "t": "2026-12-23T15:31:12+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 332 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-23T15:31:12+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Jadwal Seru GW 17 FPL\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-23T15:32:09+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-23T15:32:29+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-23T15:32:29+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-23T15:33:48+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Jadwal Seru GW 17 FPL",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo, Reds! Minggu ini GW 17 FPL bakal seru banget buat diramein. Dari laga kandang Villa sampai ujian tandang City ke markas Newcastle, semua butuh strategi transfer yang pas biar poin kalian nggak jeblok. Siapa nih pemain yang bakal kalian jadikan kapten pekan ini? Coba tulis di kolom komentar, ya!\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #unitedgoid #fplind",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261223_1531.jpg",
-   "facebook": "102254338861969_1203303952088860",
-   "instagram": "18118686668328538",
-   "dry_run": false,
-   "finished": "2026-12-23T15:33:52+07:00"
-  },
   {
    "id": "20261223_1901_mu_news",
    "task": "post",
@@ -3611,10 +3549,78 @@
    "instagram": "18037743614881597",
    "dry_run": false,
    "finished": "2026-12-27T06:33:03+07:00"
+  },
+  {
+   "id": "20261227_1201_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-27T12:01:12+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-27T12:01:12+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW18: 339 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-27T12:01:14+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Prediksi Line-Up MU vs Forest\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-27T12:01:17+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-27T12:01:32+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-27T12:01:51+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-27T12:01:51+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-27T12:02:44+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-27T12:02:51+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 18,
+   "title": "Prediksi Line-Up MU vs Forest",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Misi bangkit di Old Trafford, Reds! 🔴 Malam ini MU kedatangan tamu Nottingham Forest demi keluar dari zona merah klasemen Premier League. Ada kejutan dari racikan Mauricio Pochettino nih, termasuk soal posisi Marcus Rashford dan Bryan Mbeumo di lini depan. Kira-kira strategi baru ini bakal ampuh amankan tiga poin gak, Lur? Coba tulis prediksimu di kolom komentar ya! 👇\n\n📰 Sumber: feeds.bbci.co.uk, football365.com, manchestereveningnews.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — ",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261227_1201.jpg",
+   "facebook": "102254338861969_1207229291696326",
+   "instagram": "17903829951397296",
+   "dry_run": false,
+   "finished": "2026-12-27T12:02:51+07:00"
   }
  ],
  "news_used": [
-  "How Matthijs de Ligt’s surprising redemption arc reveals signs of hope under Mau",
   "Papers: Man Utd not expecting director of football to be in place for January",
   "Man Utd hang on for stuttering draw against Leipzig",
   "Man Utd sale: Wright says Avram Glazer ‘needs testing’ in a lab as protestors ur",
@@ -3673,12 +3679,13 @@
   "'From playing at Old Trafford to fighting for my life in 24 hours' - the Man Uni",
   "Manchester United could add three players to their strongest team vs Nottingham ",
   "Romano reveals Man Utd decision reached on signing ex-Liverpool striker Darwin N",
-  "Marcus Rashford 'targeted by Bayern Munich' as Man United exit talks initiated"
+  "Marcus Rashford 'targeted by Bayern Munich' as Man United exit talks initiated",
+  "Manchester United predicted line-up vs Nottingham Forest as Maurico Pochettino m"
  ],
  "weights": {
   "mu_news": 4.72,
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "biru"
+ "last_theme": "merah"
 }
