@@ -44,17 +44,10 @@
   "Man Utd latest: 'It was a shock' - Lammens reveals Poch's big changes",
   "Mauricio Pochettino reveals what he's looking for in transfer window at Manchest",
   "Talent spotter, Chelsea mistake and Sesko deal - Manchester United transfer guru",
-  "Man Utd now turn to ex-Liverpool star as shock January signing as club reaches v"
+  "Man Utd now turn to ex-Liverpool star as shock January signing as club reaches v",
+  "How Manchester United should line up vs Nottingham Forest in Premier League fixt"
  ],
  "log": [
-  {
-   "date": "20261118_0243",
-   "judul": "Wonderkid MU Cabut ke Madrid",
-   "detik": 29,
-   "instagram": "https://www.instagram.com/reel/Df2t4eyNtNy/",
-   "facebook": "https://www.facebook.com/reel/1128041463267315",
-   "dry_run": false
-  },
   {
    "date": "20261119_0219",
    "judul": "Bintang Rugby Gemetar Ketemu Pemain MU",
@@ -340,14 +333,20 @@
    "instagram": "https://www.instagram.com/reel/DhaKndxtQ6v/",
    "facebook": "https://www.facebook.com/reel/1248963741004580",
    "dry_run": false
+  },
+  {
+   "date": "20261227_1336",
+   "judul": "Formasi Baru MU Lawan Forest",
+   "detik": 37,
+   "draft": true
   }
  ],
  "gaya_terakhir": [
-  "transfer",
   "breaking",
   "transfer",
   "transfer",
-  "transfer"
+  "transfer",
+  "laga"
  ],
  "kartu_terakhir": [
   "pemain"
