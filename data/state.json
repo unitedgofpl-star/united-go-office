@@ -1,20 +1,7 @@
 {
- "post_count": 402,
- "cta_idx": 382,
+ "post_count": 403,
+ "cta_idx": 383,
  "log": [
-  {
-   "date": "20261116_1448",
-   "kind": "mu_news",
-   "title": "Bruno Tolak Tawaran Baru",
-   "facebook": "102254338861969_1164482762637646",
-   "instagram": "18130984888878480",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261116_2016",
    "kind": "fpl_differential",
@@ -2326,67 +2313,18 @@
    "facebook": "102254338861969_1207367881682467",
    "instagram": "18106265987073768",
    "dry_run": false
+  },
+  {
+   "date": "20261227_1901",
+   "kind": "mu_news",
+   "title": "Rashford Masuk Radar PSG & Bayern",
+   "facebook": "102254338861969_1207516595000929",
+   "instagram": "17974286562230004",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261223_2031_price_watch",
-   "task": "post",
-   "kind": "price_watch",
-   "label": "Price Watch",
-   "started": "2026-12-23T20:31:01+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:31 WIB: Price Watch",
-     "ok": true,
-     "t": "2026-12-23T20:31:01+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 332 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-23T20:31:01+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Bursa Transfer FPL\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-23T20:32:03+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-23T20:32:12+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-23T20:32:12+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-23T20:33:08+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Bursa Transfer FPL",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waktunya atur strategi FPL biar nggak ketinggalan poin dari rival satu mini league! Harga pemain bakal terus bergerak naik turun ngikutin pasar. Siapa nih yang jadi jagoan kalian buat ditarik minggu ini, Barnes atau Calvert-Lewin? Coba drop skuad kalian di kolom komentar!\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #FPL #FantasyPremierLeague #UnitedGoID #TipsFPL #PremierLeague",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261223_2031.jpg",
-   "facebook": "102254338861969_1203526368733285",
-   "instagram": "18124473262973296",
-   "dry_run": false,
-   "finished": "2026-12-23T20:33:10+07:00"
-  },
   {
    "id": "20261224_0631_mu_news",
    "task": "post",
@@ -3601,10 +3539,78 @@
    "instagram": "18106265987073768",
    "dry_run": false,
    "finished": "2026-12-27T15:32:57+07:00"
+  },
+  {
+   "id": "20261227_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-27T19:01:16+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-27T19:01:16+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW18: 338 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-27T19:01:18+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Rashford Masuk Radar PSG & Bayern\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-27T19:01:20+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-27T19:01:48+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-27T19:01:57+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-27T19:01:57+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-27T19:02:51+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-27T19:02:57+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 18,
+   "title": "Rashford Masuk Radar PSG & Bayern",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, ada kabar panas nih Red Devils! 🔥 Masa depan Marcus Rashford di Old Trafford lagi kencang dihubungin sama pintu keluar. Rumornya, PSG dan Bayern Munich sama-sama kepincut buat datengin sang penyerang di Januari nanti karena butuh tambahan tenaga di lini depan. Meski situasinya masih tahap awal, kira-kira Rashford bakal beneran cabut atau tetap bertahan di Manchester ya? Coba tulis pendapat kalian di kolom komentar, Lur! 👇\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk\n\n👕 Jersey &",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261227_1901.jpg",
+   "facebook": "102254338861969_1207516595000929",
+   "instagram": "17974286562230004",
+   "dry_run": false,
+   "finished": "2026-12-27T19:02:57+07:00"
   }
  ],
  "news_used": [
-  "Papers: Man Utd not expecting director of football to be in place for January",
   "Man Utd hang on for stuttering draw against Leipzig",
   "Man Utd sale: Wright says Avram Glazer ‘needs testing’ in a lab as protestors ur",
   "Man Utd choose two top targets to replace Wilcox amid ‘strong chance’ of Pochett",
@@ -3663,12 +3669,13 @@
   "Manchester United could add three players to their strongest team vs Nottingham ",
   "Romano reveals Man Utd decision reached on signing ex-Liverpool striker Darwin N",
   "Marcus Rashford 'targeted by Bayern Munich' as Man United exit talks initiated",
-  "Manchester United predicted line-up vs Nottingham Forest as Maurico Pochettino m"
+  "Manchester United predicted line-up vs Nottingham Forest as Maurico Pochettino m",
+  "Marcus Rashford: PSG join Bayern Munich in race after Man Utd star reaches exit "
  ],
  "weights": {
   "mu_news": 4.72,
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "hitam_emas"
+ "last_theme": "biru"
 }
