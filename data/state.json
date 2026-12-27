@@ -1,20 +1,7 @@
 {
- "post_count": 401,
- "cta_idx": 381,
+ "post_count": 402,
+ "cta_idx": 382,
  "log": [
-  {
-   "date": "20261116_0108",
-   "kind": "mu_news",
-   "title": "Pandangan Toby Alderweireld",
-   "facebook": "102254338861969_1163980589354530",
-   "instagram": "18110524820205894",
-   "dry_run": false,
-   "metrics": {
-    "likes": 2,
-    "comments": 0,
-    "score": 2
-   }
-  },
   {
    "date": "20261116_1448",
    "kind": "mu_news",
@@ -2331,79 +2318,18 @@
    "facebook": "102254338861969_1207229291696326",
    "instagram": "17903829951397296",
    "dry_run": false
+  },
+  {
+   "date": "20261227_1531",
+   "kind": "engagement_poll",
+   "title": "Pilih Hemat atau Robot Monster?",
+   "facebook": "102254338861969_1207367881682467",
+   "instagram": "18106265987073768",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261223_1901_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-23T19:01:08+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-23T19:01:08+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 332 pemain, 10 laga, 8 berita (football365.com)",
-     "ok": true,
-     "t": "2026-12-23T19:01:10+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Ancaman Degradasi MU\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-23T19:02:24+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-23T19:03:36+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-23T19:03:46+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-23T19:03:46+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-23T19:04:34+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-23T19:04:40+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Ancaman Degradasi MU",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Parah banget sih ini, Man United lagi di situasi sulit dan legenda sekelas Alan Shearer blak-blakan bilang tim kita bisa terancam degradasi kalau lini belakangnya gak dibenerin! Padahal di bursa transfer Januari nanti kabarnya mau belanja pemain baru buat perbaikin skuad. Menurut kalian, siapa nih pemain belakang yang paling pas dibeli buat nylametin musim ini?\n\n📰 Sumber: football365.com, independent.co.uk, skysports.com\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 h",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261223_1901.jpg",
-   "facebook": "102254338861969_1203454832073772",
-   "instagram": "17905645563681501",
-   "dry_run": false,
-   "finished": "2026-12-23T19:04:40+07:00"
-  },
   {
    "id": "20261223_2031_price_watch",
    "task": "post",
@@ -3618,6 +3544,63 @@
    "instagram": "17903829951397296",
    "dry_run": false,
    "finished": "2026-12-27T12:02:51+07:00"
+  },
+  {
+   "id": "20261227_1531_engagement_poll",
+   "task": "post",
+   "kind": "engagement_poll",
+   "label": "Polling Debat",
+   "started": "2026-12-27T15:31:02+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Polling Debat",
+     "ok": true,
+     "t": "2026-12-27T15:31:02+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW18: 338 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-27T15:31:02+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Pilih Hemat atau Robot Monster?\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-12-27T15:31:40+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "6 slide dirender (tema hitam_emas, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-27T15:31:54+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-27T15:31:54+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-27T15:32:55+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 18,
+   "title": "Pilih Hemat atau Robot Monster?",
+   "llm": "gemini-flash-latest",
+   "caption": "Dilema klasik manajer FPL: mending setia pasang robot pencetak gol atau hemat budget buat sebar poin ke lini lain? Haaland seharga £15.9m emang ngeri banget dengan form 9.0 dan kepemilikan 78.9%. Sekali dia ngamuk vs Everton, yang nggak punya bakal gigit jari! Tapi Calvert-Lewin (£6.5m, form 6.2) nawarin value gila di laga vs Hull, bikin sisa budget bisa buat beli gelandang bintang. Lo tim pasang Haaland tanpa mikir atau berani ambil resiko bareng DCL pekan ini, bro?\n\n💎 Mau tips FPL eksklusif + ",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 6,
+   "cover": "covers/20261227_1531.jpg",
+   "facebook": "102254338861969_1207367881682467",
+   "instagram": "18106265987073768",
+   "dry_run": false,
+   "finished": "2026-12-27T15:32:57+07:00"
   }
  ],
  "news_used": [
@@ -3687,5 +3670,5 @@
   "price_watch": 0.0,
   "engagement_poll": 0.91
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
