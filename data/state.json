@@ -1,15 +1,7 @@
 {
- "post_count": 407,
- "cta_idx": 387,
+ "post_count": 408,
+ "cta_idx": 388,
  "log": [
-  {
-   "date": "20261117_2129",
-   "kind": "mu_news",
-   "title": "Welcome Coach Poch!",
-   "facebook": "102254338861969_1165727639179825",
-   "instagram": "17913151605581062",
-   "dry_run": false
-  },
   {
    "date": "20261118_0110",
    "kind": "mu_news",
@@ -2496,79 +2488,18 @@
    "facebook": "102254338861969_1208345518251370",
    "instagram": "18103264244460225",
    "dry_run": false
+  },
+  {
+   "date": "20261228_1901",
+   "kind": "mu_news",
+   "title": "MU Mulai Bangkit",
+   "facebook": "102254338861969_1208517954900793",
+   "instagram": "18187494781435204",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261225_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-25T06:31:06+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-25T06:31:06+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 334 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-25T06:31:09+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Jelang Jendela Transfer Krusial\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-25T06:32:09+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-25T06:32:46+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-25T06:32:56+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-25T06:32:56+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-25T06:34:15+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-25T06:34:22+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Jelang Jendela Transfer Krusial",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo Red Devils! Menjelang bursa transfer yang super krusial ini, fokus skuad kita harus terpecah antara memperbaiki posisi di klasemen dan mencari pemain baru di lini depan serta belakang. Situasi yang tidak mudah setelah tiga tahun kepemilikan Sir Jim Ratcliffe di operasional sepak bola klub. Menurut kalian, siapa nih penyerang yang paling pas buat diboyong bulan Januari nanti? Coba tulis di komentar ya!\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk\n\n👕 Jersey & merch bola original ha",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261225_0631.jpg",
-   "facebook": "102254338861969_1204967721922483",
-   "instagram": "18186950296434516",
-   "dry_run": false,
-   "finished": "2026-12-25T06:34:22+07:00"
-  },
   {
    "id": "20261225_1201_mu_news",
    "task": "post",
@@ -3689,10 +3620,78 @@
    "instagram": "18103264244460225",
    "dry_run": false,
    "finished": "2026-12-28T15:33:34+07:00"
+  },
+  {
+   "id": "20261228_1901_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-28T19:01:30+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-28T19:01:30+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW18: 339 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-28T19:01:31+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"MU Mulai Bangkit\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-28T19:01:34+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 2 slide isi: 1 berfoto, 1 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-28T19:03:00+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "4 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-28T19:03:21+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-28T19:03:21+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-28T19:04:29+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-28T19:04:36+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 18,
+   "title": "MU Mulai Bangkit",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo, Faithful! Ada angin segar nih buat kita semua. Di saat beberapa tim lain lagi pusing kepayahan dan kursi pelatih mulai goyang, Manchester United justru nunjukin tanda-tanda kebangkitan yang positif di atas lapangan. Semoga tren baik ini bisa terus konsisten ya buat laga-laga berikutnya. Pantau terus update bola tiap hari bareng @unitedgo.id biar nggak ketinggalan info seru lainnya. Menurut kalian, siapa pemain kunci MU yang paling berpengaruh belakangan ini?\n\n📰 Sumber: football365.com, man",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 4,
+   "cover": "covers/20261228_1901.jpg",
+   "facebook": "102254338861969_1208517954900793",
+   "instagram": "18187494781435204",
+   "dry_run": false,
+   "finished": "2026-12-28T19:04:36+07:00"
   }
  ],
  "news_used": [
-  "Man Utd choose two top targets to replace Wilcox amid ‘strong chance’ of Pochett",
   "Carrington school issues new statement after shutting over Manchester United fan",
   "Manchester United issues emotional tribute after Eamonn Holmes death at 67",
   "Man Utd star wants shock move to Liverpool as INEOS refuse to block transfer – ‘",
@@ -3751,12 +3750,13 @@
   "Manchester United predicted line-up vs Nottingham Forest as Maurico Pochettino m",
   "Marcus Rashford: PSG join Bayern Munich in race after Man Utd star reaches exit ",
   "How Rashford gave Man Utd something different in number nine role",
-  "Mauricio Pochettino explains his full-time reaction in Man United win vs Notting"
+  "Mauricio Pochettino explains his full-time reaction in Man United win vs Notting",
+  "Moyes, Arbeloa sacks coming as Arsenal slammed but Man Utd celebrate with Sunder"
  ],
  "weights": {
   "engagement_poll": 1.07,
   "mu_news": 3.44,
   "price_watch": 0.36
  },
- "last_theme": "hitam_emas"
+ "last_theme": "biru"
 }
