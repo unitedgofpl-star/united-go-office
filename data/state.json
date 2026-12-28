@@ -1,15 +1,7 @@
 {
- "post_count": 406,
- "cta_idx": 386,
+ "post_count": 407,
+ "cta_idx": 387,
  "log": [
-  {
-   "date": "20261117_2105",
-   "kind": "mu_news",
-   "title": "Welcome Coach Poch!",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true
-  },
   {
    "date": "20261117_2129",
    "kind": "mu_news",
@@ -2496,67 +2488,18 @@
    "facebook": "102254338861969_1208203938265528",
    "instagram": "18019906488004387",
    "dry_run": false
+  },
+  {
+   "date": "20261228_1531",
+   "kind": "engagement_poll",
+   "title": "Pilih Mesin Gol atau Pemain Murah",
+   "facebook": "102254338861969_1208345518251370",
+   "instagram": "18103264244460225",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261225_0011_price_watch",
-   "task": "draft",
-   "kind": "price_watch",
-   "label": "Price Watch",
-   "started": "2026-12-25T00:11:49+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 00:11 WIB: Price Watch",
-     "ok": true,
-     "t": "2026-12-25T00:11:49+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 334 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-25T00:11:49+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Prediksi Harga FPL Pekan Ini\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-25T00:12:12+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "4 slide dirender (tema hitam_emas, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-25T00:12:22+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-25T00:12:22+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Draft disimpan, menunggu persetujuan admin",
-     "ok": true,
-     "t": "2026-12-25T00:12:22+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Prediksi Harga FPL Pekan Ini",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo, Pejuang FPL! 🚨 Mau tahu siapa pemain yang lagi laris manis dibeli dan dijual jelang deadline? Calvert-Lewin sama Barnes lagi banyak ditampung nih buat mendulang poin, sementara Isak malah banyak yang lepas karena performanya lagi seret. Kalau kalian sendiri, timnya udah siap buat ngebut atau malah mau minus hit nih? Coba komen di bawah strategi transfer kalian minggu ini, Lur! 👇\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 4,
-   "cover": "covers/20261225_0011.jpg",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true,
-   "finished": "2026-12-25T00:12:26+07:00"
-  },
   {
    "id": "20261225_0631_mu_news",
    "task": "post",
@@ -3689,6 +3632,63 @@
    "instagram": "18019906488004387",
    "dry_run": false,
    "finished": "2026-12-28T12:02:41+07:00"
+  },
+  {
+   "id": "20261228_1531_engagement_poll",
+   "task": "post",
+   "kind": "engagement_poll",
+   "label": "Polling Debat",
+   "started": "2026-12-28T15:31:11+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Polling Debat",
+     "ok": true,
+     "t": "2026-12-28T15:31:11+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW18: 340 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-28T15:31:11+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Pilih Mesin Gol atau Pemain Murah\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-28T15:32:16+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-28T15:32:38+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-28T15:32:38+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-28T15:33:32+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 18,
+   "title": "Pilih Mesin Gol atau Pemain Murah",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Pusing gak tuh mikirin ban kapten FPL pekan ini? 🤯 Di satu sisi ada Erling Haaland yang harganya bikin kantong jebol tapi penyelamat tim, di sisi lain Harvey Barnes siap jadi pahlawan differential dengan harga miring dan jadwal kandang empuk lawan Forest.\n\nKalau kalian diposisikan harus milih, amankan poin wajib Haaland atau nekat nge-diff pakai Barnes buat meroket di klasemen mini league? Coba tulis alasan dan jagoan kalian di kolom komentar ya!\n\n👕 Jersey & merch bola original harga miring — ce",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261228_1531.jpg",
+   "facebook": "102254338861969_1208345518251370",
+   "instagram": "18103264244460225",
+   "dry_run": false,
+   "finished": "2026-12-28T15:33:34+07:00"
   }
  ],
  "news_used": [
@@ -3758,5 +3758,5 @@
   "mu_news": 3.44,
   "price_watch": 0.36
  },
- "last_theme": "biru"
+ "last_theme": "hitam_emas"
 }
