@@ -46,17 +46,10 @@
   "Talent spotter, Chelsea mistake and Sesko deal - Manchester United transfer guru",
   "Man Utd now turn to ex-Liverpool star as shock January signing as club reaches v",
   "How Manchester United should line up vs Nottingham Forest in Premier League fixt",
-  "Romano gives huge Schlotterbeck to Man Utd transfer update: ‘It’s true’"
+  "Romano gives huge Schlotterbeck to Man Utd transfer update: ‘It’s true’",
+  "'I could ruin the dressing room' - Oliver Glasner fumes after Man United win vs "
  ],
  "log": [
-  {
-   "date": "20261120_0226",
-   "judul": "Drone Rekam Latihan Perdana Mauricio Pochettino",
-   "detik": 37,
-   "instagram": "https://www.instagram.com/reel/Df71pRkA_Vk/",
-   "facebook": "https://www.facebook.com/reel/3703659473127918",
-   "dry_run": false
-  },
   {
    "date": "20261121_0201",
    "judul": "Berrada Sebut Kritik Fans Lewat Batas",
@@ -340,16 +333,24 @@
    "instagram": "https://www.instagram.com/reel/Dhcu7ojJWMs/",
    "facebook": "https://www.facebook.com/reel/1568610371982140",
    "dry_run": false
+  },
+  {
+   "date": "20261228_1731",
+   "judul": "Manajer Lawan Ngamuk Hancurkan Ruang Ganti!",
+   "detik": 33,
+   "instagram": null,
+   "facebook": "https://www.facebook.com/reel/1679023490905831",
+   "dry_run": false
   }
  ],
  "gaya_terakhir": [
   "transfer",
   "transfer",
-  "transfer",
   "laga",
-  "transfer"
+  "transfer",
+  "laga"
  ],
  "kartu_terakhir": [
-  "transfer"
+  "pemain"
  ]
 }
