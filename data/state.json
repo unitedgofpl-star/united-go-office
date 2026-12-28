@@ -2490,80 +2490,16 @@
    "title": "Peran Baru Rashford",
    "facebook": "102254338861969_1208002298285692",
    "instagram": "17973968604200963",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 4,
+    "comments": 0,
+    "score": 4
+   }
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261224_1901_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-24T19:01:15+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-24T19:01:15+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 331 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-24T19:01:16+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Situasi Amad Bikin Bingung\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-24T19:02:21+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-24T19:03:04+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-24T19:03:14+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-24T19:03:14+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-24T19:04:05+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-24T19:04:12+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Situasi Amad Bikin Bingung",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Parah banget sih ini, performa di lapangan sama aktivitas di medsos malah lebih heboh balesin kritik! Padahal fans udah nungguin tajinya Amad, tapi malah mandul setahun lebih dan bikin suporter makin gregetan aja. Di tengah situasi tim yang lagi di dasar klasemen, wajar nggak sih kalau mulai banyak yang teriak buat dilepas aja? Coba tulis pendapat kalian di bawah, Reds! 👇\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk, skysports.com\n\n📩 Kerja sama / endorse? DM atau email ke admin United",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261224_1901.jpg",
-   "facebook": "102254338861969_1204442225308366",
-   "instagram": "17964291750334874",
-   "dry_run": false,
-   "finished": "2026-12-24T19:04:12+07:00"
-  },
   {
    "id": "20261224_2031_fpl_differential",
    "task": "post",
@@ -3725,6 +3661,22 @@
    "instagram": "17973968604200963",
    "dry_run": false,
    "finished": "2026-12-28T06:34:42+07:00"
+  },
+  {
+   "id": "20261228_1016_analyze",
+   "task": "analyze",
+   "label": "Laporan mingguan",
+   "started": "2026-12-28T10:16:03+07:00",
+   "steps": [
+    {
+     "agent": "analyst",
+     "msg": "# Laporan Analyst United Go — 28 Dec 2026",
+     "ok": true,
+     "t": "2026-12-28T10:16:24+07:00"
+    }
+   ],
+   "error": null,
+   "finished": "2026-12-28T10:16:24+07:00"
   }
  ],
  "news_used": [
@@ -3790,8 +3742,8 @@
   "How Rashford gave Man Utd something different in number nine role"
  ],
  "weights": {
-  "engagement_poll": 1.08,
-  "mu_news": 3.39,
+  "engagement_poll": 1.07,
+  "mu_news": 3.44,
   "price_watch": 0.36
  },
  "last_theme": "hitam_emas"
