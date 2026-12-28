@@ -1,15 +1,7 @@
 {
- "post_count": 410,
- "cta_idx": 390,
+ "post_count": 411,
+ "cta_idx": 391,
  "log": [
-  {
-   "date": "20261118_1522",
-   "kind": "mu_news",
-   "title": "Bruno Fernandes Cetak Gol Cepat",
-   "facebook": "102254338861969_1166424349110154",
-   "instagram": "18127657720906414",
-   "dry_run": false
-  },
   {
    "date": "20261118_2036",
    "kind": "fixture_preview",
@@ -2496,79 +2488,18 @@
    "facebook": "102254338861969_1208963181522937",
    "instagram": "18138737857832331",
    "dry_run": false
+  },
+  {
+   "date": "20261229_0631",
+   "kind": "engagement_poll",
+   "title": "Dilema Gelandang Panas Pekan Ini",
+   "facebook": "102254338861969_1209018328184089",
+   "instagram": "17967338048999236",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261225_1901_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-25T19:01:08+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-25T19:01:08+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 334 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-25T19:01:10+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Modal Tambahan Pochettino di Januari\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-12-25T19:01:31+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-25T19:02:30+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-25T19:02:47+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-25T19:02:47+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-25T19:04:11+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-25T19:04:17+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Modal Tambahan Pochettino di Januari",
-   "llm": "gemini-flash-latest",
-   "caption": "Siap-siap cuci gudang besar-besaran di Old Trafford awal tahun nanti, Sob! 🔥 Rumornya, Manchester United berpotensi mengantongi modal belanja hingga £145 juta pada bursa transfer Januari. Kondisi genting usai 16 pertandingan memaksa Mauricio Pochettino belanja demi menjauhkan tim dari zona degradasi. Kabarnya ada lima nama yang berpeluang dilepas demi menambah modal, salah satunya Joshua Zirkzee yang punya valuasi sekitar £30 juta. Tapi santai, penjualan hanya akan direstui kalau penggantinya su",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261225_1901.jpg",
-   "facebook": "102254338861969_1205524905200098",
-   "instagram": "18123153653051621",
-   "dry_run": false,
-   "finished": "2026-12-25T19:04:17+07:00"
-  },
   {
    "id": "20261225_2031_fpl_captain",
    "task": "post",
@@ -3689,10 +3620,66 @@
    "instagram": "18138737857832331",
    "dry_run": false,
    "finished": "2026-12-29T04:51:47+07:00"
+  },
+  {
+   "id": "20261229_0631_mu_news",
+   "task": "post",
+   "kind": "engagement_poll",
+   "label": "Polling Debat",
+   "started": "2026-12-29T06:31:16+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-29T06:31:16+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW18: 337 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-29T06:31:17+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Dilema Gelandang Panas Pekan Ini\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2026-12-29T06:32:26+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "6 slide dirender (tema merah, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-29T06:32:37+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-29T06:32:37+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-29T06:34:01+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 18,
+   "title": "Dilema Gelandang Panas Pekan Ini",
+   "llm": "gemini-flash-latest",
+   "caption": "Dilema transfer FPL paling bikin overthinking pekan ini: pasang Bruno Fernandes atau Harvey Barnes nih, Sob? 🤔\n\nKeduanya lagi pegang form identik 8.2 dan sama-sama melakoni laga kandang empuk. Bruno (£11.7m, owned 22.1%) jelas raja penalti dan kreator utama MU lawan Sunderland. Tapi selisih £5.0m buat bungkus Barnes (£6.7m, owned 27.8%) lawan Forest jelas godaan maut buat rombak lini depan!\n\nKalian tim all-in Bruno Fernandes atau lebih pilih hemat bareng Harvey Barnes? Drop racikan kalian di kol",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 6,
+   "cover": "covers/20261229_0631.jpg",
+   "facebook": "102254338861969_1209018328184089",
+   "instagram": "17967338048999236",
+   "dry_run": false,
+   "finished": "2026-12-29T06:34:03+07:00"
   }
  ],
  "news_used": [
-  "Manchester United issues emotional tribute after Eamonn Holmes death at 67",
   "Man Utd star wants shock move to Liverpool as INEOS refuse to block transfer – ‘",
   "Man Utd takeover: Saudi insiders outline plan as consortium look to ‘rapidly reb",
   "Man Utd: Mauricio Pochettino reveals his January transfer plan",
@@ -3751,12 +3738,13 @@
   "How Rashford gave Man Utd something different in number nine role",
   "Mauricio Pochettino explains his full-time reaction in Man United win vs Notting",
   "Moyes, Arbeloa sacks coming as Arsenal slammed but Man Utd celebrate with Sunder",
-  "Man United transfer news LIVE: Pochettino 'wants £200k-a-week star' as Elon Musk"
+  "Man United transfer news LIVE: Pochettino 'wants £200k-a-week star' as Elon Musk",
+  "Arsenal decide how much they want Man Utd to pay for Myles Lewis-Skelly"
  ],
  "weights": {
   "engagement_poll": 1.07,
   "mu_news": 3.44,
   "price_watch": 0.36
  },
- "last_theme": "biru"
+ "last_theme": "merah"
 }
