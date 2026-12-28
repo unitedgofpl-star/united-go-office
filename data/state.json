@@ -1,15 +1,7 @@
 {
- "post_count": 408,
- "cta_idx": 388,
+ "post_count": 409,
+ "cta_idx": 389,
  "log": [
-  {
-   "date": "20261118_0110",
-   "kind": "mu_news",
-   "title": "Sisi Gelap Wayne Rooney",
-   "facebook": "102254338861969_1165911369161452",
-   "instagram": "17879496159576443",
-   "dry_run": false
-  },
   {
    "date": "20261118_0311",
    "kind": "mu_news",
@@ -2496,79 +2488,18 @@
    "facebook": "102254338861969_1208517954900793",
    "instagram": "18187494781435204",
    "dry_run": false
+  },
+  {
+   "date": "20261228_2031",
+   "kind": "price_watch",
+   "title": "Update Harga Pasar FPL",
+   "facebook": "102254338861969_1208589831560272",
+   "instagram": "18121349246116037",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261225_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-25T12:01:08+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-25T12:01:08+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 334 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-25T12:01:10+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Warisan Sulit Di MU\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-25T12:01:34+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-25T12:03:16+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-25T12:03:34+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-25T12:03:34+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-25T12:04:44+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-25T12:04:49+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Warisan Sulit Di MU",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Mencari pengganti legenda sebesar Peter Schmeichel emang bukan tugas gampang buat Manchester United, Red Devils! Mark Bosnich yang dateng pas akhir 90-an harus nanggung beban berat buat nutupin lubang di bawah mistar. Belum lagi cerita lawas soal drama Schmeichel sama Sir Alex Ferguson yang hampir bikin dia dipecat sebelum akhirnya jadi legenda. Gokil emang era itu! Menurut kalian, siapa kiper penerus Schmeichel yang penampilannya paling berkesan? Tulis di komentar ya!\n\n📰 Sumber: football365.com",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261225_1201.jpg",
-   "facebook": "102254338861969_1205210181898237",
-   "instagram": "17918978703579897",
-   "dry_run": false,
-   "finished": "2026-12-25T12:04:49+07:00"
-  },
   {
    "id": "20261225_1530_promo_tool",
    "task": "post",
@@ -3689,6 +3620,63 @@
    "instagram": "18187494781435204",
    "dry_run": false,
    "finished": "2026-12-28T19:04:36+07:00"
+  },
+  {
+   "id": "20261228_2031_price_watch",
+   "task": "post",
+   "kind": "price_watch",
+   "label": "Price Watch",
+   "started": "2026-12-28T20:31:25+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Price Watch",
+     "ok": true,
+     "t": "2026-12-28T20:31:25+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW18: 339 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-28T20:31:25+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Update Harga Pasar FPL\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-28T20:31:42+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-28T20:32:02+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-28T20:32:02+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-28T20:33:23+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 18,
+   "title": "Update Harga Pasar FPL",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh, skuad FPL kalian udah aman belum nih, Reds? Jelang deadline GW, pergerakan harga pemain makin liar banget. Harvey Barnes lagi gacor-gacornya diburu, sementara Isak malah banyak yang nge-sell karena lagi underperform. Biar enggak salah langkah dan budget kalian nggak sia-sia, yuk cek lagi siapa yang harus masuk dan keluar tim kalian. Kalau kalian sendiri, timnya udah nge-lock transfer siapa nih buat pekan ini?\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://l",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261228_2031.jpg",
+   "facebook": "102254338861969_1208589831560272",
+   "instagram": "18121349246116037",
+   "dry_run": false,
+   "finished": "2026-12-28T20:33:25+07:00"
   }
  ],
  "news_used": [
@@ -3758,5 +3746,5 @@
   "mu_news": 3.44,
   "price_watch": 0.36
  },
- "last_theme": "biru"
+ "last_theme": "hitam_emas"
 }
