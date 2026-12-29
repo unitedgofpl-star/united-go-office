@@ -1,20 +1,7 @@
 {
- "post_count": 419,
- "cta_idx": 397,
+ "post_count": 420,
+ "cta_idx": 398,
  "log": [
-  {
-   "date": "20261120_2051",
-   "kind": "fpl_differential",
-   "title": "Pemain Differential GW11",
-   "facebook": "102254338861969_1168661955553060",
-   "instagram": "18360891973171925",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261121_0033",
    "kind": "mu_news",
@@ -2516,79 +2503,18 @@
    "facebook": null,
    "instagram": null,
    "dry_run": true
+  },
+  {
+   "date": "20261230_0631",
+   "kind": "mu_news",
+   "title": "Amad Diallo Dilirik Milan",
+   "facebook": "102254338861969_1210025251416730",
+   "instagram": "18399268219237693",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261227_1901_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-27T19:01:16+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-27T19:01:16+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW18: 338 pemain, 10 laga, 8 berita (football365.com)",
-     "ok": true,
-     "t": "2026-12-27T19:01:18+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Rashford Masuk Radar PSG & Bayern\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-27T19:01:20+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-27T19:01:48+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-27T19:01:57+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-27T19:01:57+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-27T19:02:51+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-27T19:02:57+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 18,
-   "title": "Rashford Masuk Radar PSG & Bayern",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, ada kabar panas nih Red Devils! 🔥 Masa depan Marcus Rashford di Old Trafford lagi kencang dihubungin sama pintu keluar. Rumornya, PSG dan Bayern Munich sama-sama kepincut buat datengin sang penyerang di Januari nanti karena butuh tambahan tenaga di lini depan. Meski situasinya masih tahap awal, kira-kira Rashford bakal beneran cabut atau tetap bertahan di Manchester ya? Coba tulis pendapat kalian di kolom komentar, Lur! 👇\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk\n\n👕 Jersey &",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261227_1901.jpg",
-   "facebook": "102254338861969_1207516595000929",
-   "instagram": "17974286562230004",
-   "dry_run": false,
-   "finished": "2026-12-27T19:02:57+07:00"
-  },
   {
    "id": "20261227_2031_price_watch",
    "task": "post",
@@ -3626,10 +3552,78 @@
    "instagram": null,
    "dry_run": true,
    "finished": "2026-12-30T06:04:45+07:00"
+  },
+  {
+   "id": "20261230_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-30T06:31:08+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-30T06:31:08+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW19: 340 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-30T06:31:10+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Amad Diallo Dilirik Milan\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-30T06:32:04+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-30T06:32:16+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-30T06:32:25+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2026-12-30T06:32:25+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-30T06:33:15+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-30T06:33:23+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 19,
+   "title": "Amad Diallo Dilirik Milan",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Wah, fans United, ada kabar mengejutkan nih dari bursa transfer! Amad Diallo kabarnya bakal dilepas kalau ada tawaran 50 juta poundsterling di Januari nanti. Fabrizio Romano bahkan bilang sang pemain siap buka peluang reuni sama Ruben Amorim di AC Milan, meski PSG dan Atletico Madrid juga lagi memantau situasinya. Kalau kalian jadi manajemen MU, mending dipertahanin atau dilepas aja nih, Reds? Coba komen di bawah ya!\n\n📰 Sumber: football365.com, manchestereveningnews.co.uk\n\n💎 Mau tips FPL eksklus",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20261230_0631.jpg",
+   "facebook": "102254338861969_1210025251416730",
+   "instagram": "18399268219237693",
+   "dry_run": false,
+   "finished": "2026-12-30T06:33:23+07:00"
   }
  ],
  "news_used": [
-  "Mauricio Pochettino reveals stance on Man United’s sporting director search",
   "Pochettino 'open to helping' with Man Utd director of football search",
   "Chelsea’s Emiliano Martinez a ‘charmless coward’ as Man Utd get lucky escape",
   "How Manchester United should line up vs Crystal Palace in Premier League fixture",
@@ -3688,12 +3682,13 @@
   "Sir Jim Ratcliffe must resist £8million Marcus Rashford temptation at Manchester",
   "Romano gives huge Gallagher to Man Utd transfer update after claims Poch ‘wants’",
   "Transfer Centre LIVE! Retire after 1,000 goals? Ronaldo gives update on future",
-  "Pochettino caught off guard by Balogun World Cup question"
+  "Pochettino caught off guard by Balogun World Cup question",
+  "Man Utd to accept £50m offer as Romano reveals Amad Diallo ‘clear’ answer on joi"
  ],
  "weights": {
   "mu_news": 2.9,
   "price_watch": 1.03,
   "engagement_poll": 1.54
  },
- "last_theme": "biru"
+ "last_theme": "hitam_emas"
 }
