@@ -1,12 +1,12 @@
-# Laporan Analyst United Go — 28 Dec 2026
+# Laporan Analyst United Go — 29 Dec 2026
 
 | Jenis konten | Jumlah | Skor rata-rata | Indeks |
 |---|---|---|---|
-| mu_news | 24 | 2 | 3.44x |
-| fpl_captain | 2 | 1 | 1.42x |
-| engagement_poll | 4 | 1 | 1.07x |
-| fixture_preview | 2 | 0 | 0.71x |
-| price_watch | 4 | 0 | 0.36x |
+| mu_news | 23 | 3 | 2.90x |
+| engagement_poll | 4 | 2 | 1.54x |
+| price_watch | 3 | 1 | 1.03x |
+| fpl_captain | 2 | 1 | 1.03x |
+| fixture_preview | 2 | 0 | 0.51x |
 | fpl_differential | 2 | 0 | 0.00x |
 | promo_tool | 1 | 0 | 0.00x |
 

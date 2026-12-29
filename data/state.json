@@ -2103,9 +2103,9 @@
    "instagram": "18223064365356982",
    "dry_run": false,
    "metrics": {
-    "likes": 5,
+    "likes": 6,
     "comments": 0,
-    "score": 5
+    "score": 6
    }
   },
   {
@@ -2332,9 +2332,9 @@
    "instagram": "17974286562230004",
    "dry_run": false,
    "metrics": {
-    "likes": 1,
+    "likes": 2,
     "comments": 0,
-    "score": 1
+    "score": 2
    }
   },
   {
@@ -2358,9 +2358,9 @@
    "instagram": "17973968604200963",
    "dry_run": false,
    "metrics": {
-    "likes": 4,
+    "likes": 10,
     "comments": 0,
-    "score": 4
+    "score": 10
    }
   },
   {
@@ -2369,7 +2369,12 @@
    "title": "Pochettino Ungkap Alasan Selebrasi",
    "facebook": "102254338861969_1208203938265528",
    "instagram": "18019906488004387",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 5,
+    "comments": 0,
+    "score": 5
+   }
   },
   {
    "date": "20261228_1531",
@@ -2377,7 +2382,12 @@
    "title": "Pilih Mesin Gol atau Pemain Murah",
    "facebook": "102254338861969_1208345518251370",
    "instagram": "18103264244460225",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261228_1901",
@@ -2385,7 +2395,12 @@
    "title": "MU Mulai Bangkit",
    "facebook": "102254338861969_1208517954900793",
    "instagram": "18187494781435204",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261228_2031",
@@ -2393,7 +2408,12 @@
    "title": "Update Harga Pasar FPL",
    "facebook": "102254338861969_1208589831560272",
    "instagram": "18121349246116037",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 2,
+    "comments": 0,
+    "score": 2
+   }
   },
   {
    "date": "20261229_0446",
@@ -2401,7 +2421,12 @@
    "title": "Pochettino Siap Belanja Pemain",
    "facebook": "102254338861969_1208963181522937",
    "instagram": "18138737857832331",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 3,
+    "comments": 0,
+    "score": 3
+   }
   },
   {
    "date": "20261229_0631",
@@ -2409,7 +2434,12 @@
    "title": "Dilema Gelandang Panas Pekan Ini",
    "facebook": "102254338861969_1209018328184089",
    "instagram": "17967338048999236",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 4,
+    "comments": 0,
+    "score": 4
+   }
   },
   {
    "date": "20261229_1201",
@@ -2417,7 +2447,12 @@
    "title": "Rashford Dilirik Bayern",
    "facebook": "102254338861969_1209227348163187",
    "instagram": "18219033601367926",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261229_1531",
@@ -2425,7 +2460,12 @@
    "title": "Rumor Transfer Conor Gallagher",
    "facebook": "102254338861969_1209365811482674",
    "instagram": "18133805101855016",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 3,
+    "comments": 0,
+    "score": 3
+   }
   },
   {
    "date": "20261229_1718",
@@ -2441,7 +2481,12 @@
    "title": "Update Terbaru Sang Legenda",
    "facebook": "102254338861969_1209460461473209",
    "instagram": "18130019530713536",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   },
   {
    "date": "20261229_1846",
@@ -2457,7 +2502,12 @@
    "title": "Pochettino Kena Skakmat?",
    "facebook": "102254338861969_1209522374800351",
    "instagram": "18137036645479474",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 1,
+    "comments": 0,
+    "score": 1
+   }
   },
   {
    "date": "20261229_2031",
@@ -2465,80 +2515,16 @@
    "title": "Jagoan FPL Under 10 Persen",
    "facebook": "102254338861969_1209593978126524",
    "instagram": "18137605933747975",
-   "dry_run": false
+   "dry_run": false,
+   "metrics": {
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+   }
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261227_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-27T12:01:12+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-27T12:01:12+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW18: 339 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-27T12:01:14+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Prediksi Line-Up MU vs Forest\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-27T12:01:17+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-27T12:01:32+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema merah, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-27T12:01:51+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-27T12:01:51+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-27T12:02:44+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-27T12:02:51+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 18,
-   "title": "Prediksi Line-Up MU vs Forest",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Misi bangkit di Old Trafford, Reds! 🔴 Malam ini MU kedatangan tamu Nottingham Forest demi keluar dari zona merah klasemen Premier League. Ada kejutan dari racikan Mauricio Pochettino nih, termasuk soal posisi Marcus Rashford dan Bryan Mbeumo di lini depan. Kira-kira strategi baru ini bakal ampuh amankan tiga poin gak, Lur? Coba tulis prediksimu di kolom komentar ya! 👇\n\n📰 Sumber: feeds.bbci.co.uk, football365.com, manchestereveningnews.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — ",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261227_1201.jpg",
-   "facebook": "102254338861969_1207229291696326",
-   "instagram": "17903829951397296",
-   "dry_run": false,
-   "finished": "2026-12-27T12:02:51+07:00"
-  },
   {
    "id": "20261227_1531_engagement_poll",
    "task": "post",
@@ -3628,6 +3614,22 @@
    "instagram": "18137605933747975",
    "dry_run": false,
    "finished": "2026-12-29T20:32:02+07:00"
+  },
+  {
+   "id": "20261230_0602_analyze",
+   "task": "analyze",
+   "label": "Laporan mingguan",
+   "started": "2026-12-30T06:02:25+07:00",
+   "steps": [
+    {
+     "agent": "analyst",
+     "msg": "# Laporan Analyst United Go — 29 Dec 2026",
+     "ok": true,
+     "t": "2026-12-30T06:02:42+07:00"
+    }
+   ],
+   "error": null,
+   "finished": "2026-12-30T06:02:43+07:00"
   }
  ],
  "news_used": [
@@ -3693,9 +3695,9 @@
   "Pochettino caught off guard by Balogun World Cup question"
  ],
  "weights": {
-  "engagement_poll": 1.07,
-  "mu_news": 3.44,
-  "price_watch": 0.36
+  "mu_news": 2.9,
+  "price_watch": 1.03,
+  "engagement_poll": 1.54
  },
  "last_theme": "hijau"
 }
