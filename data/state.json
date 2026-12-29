@@ -1,15 +1,7 @@
 {
- "post_count": 411,
- "cta_idx": 391,
+ "post_count": 412,
+ "cta_idx": 392,
  "log": [
-  {
-   "date": "20261118_2036",
-   "kind": "fixture_preview",
-   "title": "Preview Jadwal GW11 FPL",
-   "facebook": "102254338861969_1166649482420974",
-   "instagram": "18131654071914220",
-   "dry_run": false
-  },
   {
    "date": "20261119_0052",
    "kind": "mu_news",
@@ -2496,67 +2488,18 @@
    "facebook": "102254338861969_1209018328184089",
    "instagram": "17967338048999236",
    "dry_run": false
+  },
+  {
+   "date": "20261229_1201",
+   "kind": "mu_news",
+   "title": "Rashford Dilirik Bayern",
+   "facebook": "102254338861969_1209227348163187",
+   "instagram": "18219033601367926",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261225_2031_fpl_captain",
-   "task": "post",
-   "kind": "fpl_captain",
-   "label": "Kapten FPL",
-   "started": "2026-12-25T20:31:05+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:31 WIB: Kapten FPL",
-     "ok": true,
-     "t": "2026-12-25T20:31:05+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 334 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-25T20:31:06+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Rekomendasi Kapten FPL GW17\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-25T20:32:10+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hijau, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-25T20:32:33+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-25T20:32:33+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-25T20:33:43+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Rekomendasi Kapten FPL GW17",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Pusing nentuin ban kapten buat FPL Gameweek 17 ini Red Devils? Tenang, kita punya beberapa opsi menarik dari robot gol City, jagoan Setan Merah, sampe winger Newcastle yang lagi gacor-gacornya. Kalau kalian tim yang mana nih, tetep aman megang Haaland, atau mau beda sendiri pasang Bruno di Old Trafford? Coba drop pilihan kapten kalian di kolom komentar ya!\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #Manch",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261225_2031.jpg",
-   "facebook": "102254338861969_1205599168526005",
-   "instagram": "18385807420214255",
-   "dry_run": false,
-   "finished": "2026-12-25T20:33:45+07:00"
-  },
   {
    "id": "20261226_0631_mu_news",
    "task": "post",
@@ -3677,10 +3620,78 @@
    "instagram": "17967338048999236",
    "dry_run": false,
    "finished": "2026-12-29T06:34:03+07:00"
+  },
+  {
+   "id": "20261229_1201_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-29T12:01:02+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-29T12:01:02+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW18: 337 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-29T12:01:04+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Rashford Dilirik Bayern\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-29T12:01:11+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-29T12:01:25+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-29T12:01:37+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-29T12:01:37+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-29T12:02:22+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-29T12:02:29+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 18,
+   "title": "Rashford Dilirik Bayern",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Ada angin dari Jerman nih, Reds! 🚨 Bayern Munich kabarnya lagi ngelirik Marcus Rashford buat opsi peminjaman di bursa transfer Januari nanti akibat badai cedera di skuad mereka. Padahal, penyerang andalan kita ini lagi pelan-pelan nemuin sentuhan terbaiknya dan mulai nyetel di bawah arahan Mauricio Pochettino. Kalau kalian jadi manajemen MU, bakal lepas Rashford atau tahan dulu nih di Old Trafford? Coba komen di bawah ya! 👇\n\n📰 Sumber: feeds.bbci.co.uk, football365.com, manchestereveningnews.co.u",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20261229_1201.jpg",
+   "facebook": "102254338861969_1209227348163187",
+   "instagram": "18219033601367926",
+   "dry_run": false,
+   "finished": "2026-12-29T12:02:29+07:00"
   }
  ],
  "news_used": [
-  "Man Utd star wants shock move to Liverpool as INEOS refuse to block transfer – ‘",
   "Man Utd takeover: Saudi insiders outline plan as consortium look to ‘rapidly reb",
   "Man Utd: Mauricio Pochettino reveals his January transfer plan",
   "How Bruno Fernandes has impressed Mauricio Pochettino at Manchester United as on",
@@ -3739,12 +3750,13 @@
   "Mauricio Pochettino explains his full-time reaction in Man United win vs Notting",
   "Moyes, Arbeloa sacks coming as Arsenal slammed but Man Utd celebrate with Sunder",
   "Man United transfer news LIVE: Pochettino 'wants £200k-a-week star' as Elon Musk",
-  "Arsenal decide how much they want Man Utd to pay for Myles Lewis-Skelly"
+  "Arsenal decide how much they want Man Utd to pay for Myles Lewis-Skelly",
+  "Sir Jim Ratcliffe must resist £8million Marcus Rashford temptation at Manchester"
  ],
  "weights": {
   "engagement_poll": 1.07,
   "mu_news": 3.44,
   "price_watch": 0.36
  },
- "last_theme": "merah"
+ "last_theme": "biru"
 }
