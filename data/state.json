@@ -1,20 +1,7 @@
 {
- "post_count": 412,
- "cta_idx": 392,
+ "post_count": 413,
+ "cta_idx": 393,
  "log": [
-  {
-   "date": "20261119_0052",
-   "kind": "mu_news",
-   "title": "Idola Para Atlet",
-   "facebook": "102254338861969_1166845665734689",
-   "instagram": "18172099903470330",
-   "dry_run": false,
-   "metrics": {
-    "likes": 2,
-    "comments": 0,
-    "score": 2
-   }
-  },
   {
    "date": "20261119_0243",
    "kind": "price_watch",
@@ -2496,79 +2483,18 @@
    "facebook": "102254338861969_1209227348163187",
    "instagram": "18219033601367926",
    "dry_run": false
+  },
+  {
+   "date": "20261229_1531",
+   "kind": "mu_news",
+   "title": "Rumor Transfer Conor Gallagher",
+   "facebook": "102254338861969_1209365811482674",
+   "instagram": "18133805101855016",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261226_0631_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-26T06:31:03+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-26T06:31:03+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 334 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-26T06:31:06+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Kisah Nyesek Eks Akademi MU\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-26T06:31:15+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-26T06:31:29+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-26T06:31:44+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-26T06:31:44+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-26T06:33:06+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-26T06:33:12+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Kisah Nyesek Eks Akademi MU",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Gila sih, ngeri banget bayangin kisah eks akademi MU, Phil Marsh ini! Baru aja merasakan senangnya main di Old Trafford dan dipantau langsung sama Sir Alex Ferguson, eh sehari kemudian malah ngalamin kecelakaan hebat yang bikin nyawanya terancam. Bola emang bundar, tapi hidup bisa jungkir balik dalam hitungan jam ya Red Devils. Gimana tanggapan kalian soal kisah perjuangan hidupnya ini?\n\n📰 Sumber: manchestereveningnews.co.uk\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261226_0631.jpg",
-   "facebook": "102254338861969_1206037441815511",
-   "instagram": "18003975216021680",
-   "dry_run": false,
-   "finished": "2026-12-26T06:33:12+07:00"
-  },
   {
    "id": "20261226_1201_mu_news",
    "task": "post",
@@ -3689,10 +3615,78 @@
    "instagram": "18219033601367926",
    "dry_run": false,
    "finished": "2026-12-29T12:02:29+07:00"
+  },
+  {
+   "id": "20261229_1531_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-29T15:31:01+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-29T15:31:01+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW18: 337 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2026-12-29T15:31:03+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Rumor Transfer Conor Gallagher\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-29T15:31:44+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-29T15:32:32+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari pemain)",
+     "ok": true,
+     "t": "2026-12-29T15:32:40+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-29T15:32:40+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-29T15:33:27+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-29T15:33:33+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 18,
+   "title": "Rumor Transfer Conor Gallagher",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Ada rumor baru nih, Red Devils! Nama gelandang Tottenham, Conor Gallagher, mendadak dikaitkan bakal merapat ke Old Trafford bulan Januari ini. Meski prioritas utama klub adalah mencari bek tengah, penyerang, dan bek kiri, opsi nambah pemain tengah tetap bisa dipertimbangkan kalau harganya cocok. Gimana menurut kalian, Setan Merah perlu gas angkut Gallagher nggak nih?\n\n📰 Sumber: football365.com, independent.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20261229_1531.jpg",
+   "facebook": "102254338861969_1209365811482674",
+   "instagram": "18133805101855016",
+   "dry_run": false,
+   "finished": "2026-12-29T15:33:33+07:00"
   }
  ],
  "news_used": [
-  "Man Utd takeover: Saudi insiders outline plan as consortium look to ‘rapidly reb",
   "Man Utd: Mauricio Pochettino reveals his January transfer plan",
   "How Bruno Fernandes has impressed Mauricio Pochettino at Manchester United as on",
   "Mauricio Pochettino reveals stance on Man United’s sporting director search",
@@ -3751,12 +3745,13 @@
   "Moyes, Arbeloa sacks coming as Arsenal slammed but Man Utd celebrate with Sunder",
   "Man United transfer news LIVE: Pochettino 'wants £200k-a-week star' as Elon Musk",
   "Arsenal decide how much they want Man Utd to pay for Myles Lewis-Skelly",
-  "Sir Jim Ratcliffe must resist £8million Marcus Rashford temptation at Manchester"
+  "Sir Jim Ratcliffe must resist £8million Marcus Rashford temptation at Manchester",
+  "Romano gives huge Gallagher to Man Utd transfer update after claims Poch ‘wants’"
  ],
  "weights": {
   "engagement_poll": 1.07,
   "mu_news": 3.44,
   "price_watch": 0.36
  },
- "last_theme": "biru"
+ "last_theme": "hitam_emas"
 }
