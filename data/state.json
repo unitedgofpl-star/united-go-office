@@ -1,20 +1,7 @@
 {
- "post_count": 414,
+ "post_count": 415,
  "cta_idx": 394,
  "log": [
-  {
-   "date": "20261119_1535",
-   "kind": "mu_news",
-   "title": "Big Six Makin Kaya Raya",
-   "facebook": "102254338861969_1167390295680226",
-   "instagram": "17919390954512769",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261119_2102",
    "kind": "fpl_captain",
@@ -2486,67 +2473,18 @@
    "facebook": null,
    "instagram": null,
    "dry_run": true
+  },
+  {
+   "date": "20261229_1742",
+   "kind": "mu_news",
+   "title": "Update Terbaru Sang Legenda",
+   "facebook": "102254338861969_1209460461473209",
+   "instagram": "18130019530713536",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261226_1531_fixture_preview",
-   "task": "post",
-   "kind": "fixture_preview",
-   "label": "Preview Fixture",
-   "started": "2026-12-26T15:31:05+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Preview Fixture",
-     "ok": true,
-     "t": "2026-12-26T15:31:05+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW17: 334 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-26T15:31:05+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Jadwal GW 17 FPL\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-26T15:32:24+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hijau, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-26T15:32:41+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-26T15:32:41+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-26T15:34:00+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 17,
-   "title": "Jadwal GW 17 FPL",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo, manajer FPL United Indonesia! Pekan ke-17 udah di depan mata nih. Deretan laga seru siap menguji racikan skuad kalian, mulai dari ujian berat Liverpool dan City sampai duel ketat papan tengah. Jangan salah pasang kapten biar poin kalian gak anjlok ya! Siapa nih jagoan kalian yang bakal jadi pendulang poin terbanyak minggu ini? Coba tulis di kolom komentar!\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPL",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261226_1531.jpg",
-   "facebook": "102254338861969_1206379595114629",
-   "instagram": "18106014902408345",
-   "dry_run": false,
-   "finished": "2026-12-26T15:34:02+07:00"
-  },
   {
    "id": "20261226_1901_mu_news",
    "task": "post",
@@ -3674,6 +3612,49 @@
    "instagram": null,
    "dry_run": true,
    "finished": "2026-12-29T17:21:59+07:00"
+  },
+  {
+   "id": "20261229_1742_mu_news",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "title": "Update Terbaru Sang Legenda",
+   "gw": 18,
+   "topic": "Cristiano Ronaldo",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 4,
+   "headings": [
+    "Rencana Pensiun CR7",
+    "Pantau Bursa Transfer"
+   ],
+   "task": "post",
+   "started": "2026-12-29T17:42:18+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Draft disetujui: Update Terbaru Sang Legenda",
+     "ok": true,
+     "t": "2026-12-29T17:42:18+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Draft terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-29T17:43:27+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-29T17:43:31+07:00"
+    }
+   ],
+   "error": null,
+   "caption": "Ada yang masih kangen aksi Si CR7 di lapangan hijau enggak nih, Reds? Ngomong-ngomong soal masa depan, Ronaldo belum lama ini ngasih update penting soal kariernya yang bikin penasaran fans. Kira-kira bakal terus main sampai cetak rekor atau gimana ya? Coba tulis pendapat kalian di komentar!\n\n📰 Sumber: football365.com, skysports.com\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLInd",
+   "facebook": "102254338861969_1209460461473209",
+   "instagram": "18130019530713536",
+   "dry_run": false,
+   "cover": "covers/20261229_1742.jpg",
+   "finished": "2026-12-29T17:43:31+07:00"
   }
  ],
  "news_used": [
