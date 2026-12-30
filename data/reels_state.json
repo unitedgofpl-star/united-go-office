@@ -48,17 +48,10 @@
   "How Manchester United should line up vs Nottingham Forest in Premier League fixt",
   "Romano gives huge Schlotterbeck to Man Utd transfer update: ‘It’s true’",
   "'I could ruin the dressing room' - Oliver Glasner fumes after Man United win vs ",
-  "Man Utd reach final decision on selling Marcus Rashford to Bayern Munich in Janu"
+  "Man Utd reach final decision on selling Marcus Rashford to Bayern Munich in Janu",
+  "Arsenal told to hijack Man Utd to sign Viktor Gyokeres upgrade in ‘frightening’ "
  ],
  "log": [
-  {
-   "date": "20261122_0056",
-   "judul": "Anfield Neraka Manchester United",
-   "detik": 25,
-   "instagram": "https://www.instagram.com/reel/DgA0syeherS/",
-   "facebook": "https://www.facebook.com/reel/2743503186099151",
-   "dry_run": false
-  },
   {
    "date": "20261125_2105",
    "judul": "Tolak Kontrak Baru Demi MU!",
@@ -342,16 +335,24 @@
    "instagram": "https://www.instagram.com/reel/Dhh4oE4ioUE/",
    "facebook": "https://www.facebook.com/reel/1113893845006228",
    "dry_run": false
+  },
+  {
+   "date": "20261230_1731",
+   "judul": "Arsenal Disuruh Tikung MU Rebut Striker",
+   "detik": 43,
+   "instagram": null,
+   "facebook": "https://www.facebook.com/reel/1934803377694844",
+   "dry_run": false
   }
  ],
  "gaya_terakhir": [
-  "transfer",
   "laga",
   "transfer",
   "laga",
+  "transfer",
   "transfer"
  ],
  "kartu_terakhir": [
-  "pemain"
+  "transfer"
  ]
 }
