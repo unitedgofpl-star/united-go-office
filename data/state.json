@@ -1,20 +1,7 @@
 {
- "post_count": 424,
- "cta_idx": 402,
+ "post_count": 425,
+ "cta_idx": 403,
  "log": [
-  {
-   "date": "20261121_2337",
-   "kind": "mu_news",
-   "title": "Rio Bahas Anfield",
-   "facebook": "102254338861969_1169848312101091",
-   "instagram": "18386920318232312",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261122_0125",
    "kind": "mu_news",
@@ -2491,79 +2478,18 @@
    "facebook": "102254338861969_1210595681359687",
    "instagram": "18107835818065651",
    "dry_run": false
+  },
+  {
+   "date": "20261231_0631",
+   "kind": "mu_news",
+   "title": "Mainoo Calon Gelandang Terbaik",
+   "facebook": "102254338861969_1211027467983175",
+   "instagram": "18201163825398509",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261228_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-28T12:01:08+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-28T12:01:08+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW18: 340 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-28T12:01:09+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Pochettino Ungkap Alasan Selebrasi\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-28T12:01:15+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-28T12:01:32+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-28T12:01:49+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
-     "ok": true,
-     "t": "2026-12-28T12:01:49+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-28T12:02:36+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-28T12:02:41+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 18,
-   "title": "Pochettino Ungkap Alasan Selebrasi",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Penantian panjang suporter akhirnya terbayar lunas setelah Setan Merah sukses mendulang kemenangan penting atas Nottingham Forest di Old Trafford! Gol dari Youri Tielemans dan Marcus Rashford benar-benar jadi pembeda dan sukses membawa tim keluar dari zona degradasi Premier League. Sang pelatih, Mauricio Pochettino, bahkan terlihat sangat emosional saat merayakan kemenangan karena merasa kerja keras anak asuhnya selama ini akhirnya membuahkan hasil manis. Semoga tren positif ini bisa terus berla",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 5,
-   "cover": "covers/20261228_1201.jpg",
-   "facebook": "102254338861969_1208203938265528",
-   "instagram": "18019906488004387",
-   "dry_run": false,
-   "finished": "2026-12-28T12:02:41+07:00"
-  },
   {
    "id": "20261228_1531_engagement_poll",
    "task": "post",
@@ -3695,10 +3621,78 @@
    "instagram": "18107835818065651",
    "dry_run": false,
    "finished": "2026-12-30T20:33:07+07:00"
+  },
+  {
+   "id": "20261231_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-31T06:31:06+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-31T06:31:06+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW19: 346 pemain, 10 laga, 8 berita (independent.co.uk)",
+     "ok": true,
+     "t": "2026-12-31T06:31:08+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Mainoo Calon Gelandang Terbaik\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-31T06:32:53+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-31T06:33:10+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-31T06:33:19+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-31T06:33:19+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-31T06:34:23+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-31T06:34:28+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 19,
+   "title": "Mainoo Calon Gelandang Terbaik",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Anak muda kita satu ini emang beda kelas, Red Devils! Kobbie Mainoo dapet pujian setinggi langit dari Mauricio Pochettino yang yakin dia bisa jadi gelandang terbaik di dunia. Lewat penampilan ciamiknya saat nundukin Sunderland 2-0, Mainoo buktiin kualitasnya di lini tengah setelah sebelumnya sempat jarang dapet kesempatan main. Untung sekarang era baru udah mulai jalan dan tren positif mulai nempel ke skuad kita. Gimana nih, kalian setuju nggak kalau Mainoo bakal jadi jendral lapangan tengah Uni",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261231_0631.jpg",
+   "facebook": "102254338861969_1211027467983175",
+   "instagram": "18201163825398509",
+   "dry_run": false,
+   "finished": "2026-12-31T06:34:28+07:00"
   }
  ],
  "news_used": [
-  "How Manchester United should line up vs Crystal Palace in Premier League fixture",
   "Man Utd told chances of signing Victor Osimhen amid claims he ‘wants’ transfer –",
   "Man United news: Mauricio Pochettino makes request as January transfer plan emer",
   "Defensive shambles and missed chances - Man Utd survival in serious doubt",
@@ -3757,12 +3751,13 @@
   "Pochettino caught off guard by Balogun World Cup question",
   "Man Utd to accept £50m offer as Romano reveals Amad Diallo ‘clear’ answer on joi",
   "Manchester United transfer will show they have given up on one of their untoucha",
-  "Romano reveals incredible Watkins to Man Utd update as INEOS ignore transfer dec"
+  "Romano reveals incredible Watkins to Man Utd update as INEOS ignore transfer dec",
+  "Man United latest: Pochettino claims midfielder can be ‘best in the world’ after"
  ],
  "weights": {
   "mu_news": 2.9,
   "price_watch": 1.03,
   "engagement_poll": 1.54
  },
- "last_theme": "hijau"
+ "last_theme": "hitam_emas"
 }
