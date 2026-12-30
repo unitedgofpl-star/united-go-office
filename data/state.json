@@ -1,20 +1,7 @@
 {
- "post_count": 420,
- "cta_idx": 398,
+ "post_count": 421,
+ "cta_idx": 399,
  "log": [
-  {
-   "date": "20261121_0033",
-   "kind": "mu_news",
-   "title": "Kritik Petinggi MU Kelewat Batas",
-   "facebook": "102254338861969_1168847705534485",
-   "instagram": "18122390656770381",
-   "dry_run": false,
-   "metrics": {
-    "likes": 1,
-    "comments": 2,
-    "score": 7
-   }
-  },
   {
    "date": "20261121_0228",
    "kind": "mu_news",
@@ -2511,67 +2498,18 @@
    "facebook": "102254338861969_1210025251416730",
    "instagram": "18399268219237693",
    "dry_run": false
+  },
+  {
+   "date": "20261230_1201",
+   "kind": "mu_news",
+   "title": "Masa Depan Amad Di Ujung Tanduk",
+   "facebook": "102254338861969_1210229141396341",
+   "instagram": "18180350797457340",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261227_2031_price_watch",
-   "task": "post",
-   "kind": "price_watch",
-   "label": "Price Watch",
-   "started": "2026-12-27T20:31:09+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:31 WIB: Price Watch",
-     "ok": true,
-     "t": "2026-12-27T20:31:09+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW18: 339 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-27T20:31:09+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Update Harga FPL\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-27T20:31:17+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hijau, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-27T20:31:35+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-27T20:31:35+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-27T20:32:56+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 18,
-   "title": "Update Harga FPL",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Waduh, skuad kalian aman gak nih, Reds? Pergerakan di bursa transfer FPL minggu ini lagi rame banget! Banyak yang langsung bungkus Manzambi sama Jackson, tapi gak sedikit juga yang terpaksa lego Isak gara-gara formnya lagi seret. Coba absen dulu di kolom komentar, siapa nih pemain yang baru kalianangkut ke tim FPL kalian?\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #GGMU #FPL #FantasyPremierLeague #Premie",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261227_2031.jpg",
-   "facebook": "102254338861969_1207590938326828",
-   "instagram": "18093336134326177",
-   "dry_run": false,
-   "finished": "2026-12-27T20:32:59+07:00"
-  },
   {
    "id": "20261228_0601_analyze",
    "task": "analyze",
@@ -3621,10 +3559,78 @@
    "instagram": "18399268219237693",
    "dry_run": false,
    "finished": "2026-12-30T06:33:23+07:00"
+  },
+  {
+   "id": "20261230_1201_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-30T12:01:07+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-30T12:01:07+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW19: 340 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-30T12:01:09+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Masa Depan Amad Di Ujung Tanduk\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-30T12:01:14+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-30T12:01:29+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-30T12:01:38+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2026-12-30T12:01:38+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-30T12:02:25+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-30T12:02:31+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 19,
+   "title": "Masa Depan Amad Di Ujung Tanduk",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Waduh Red Devils, situasi Amad Diallo di Old Trafford makin nggak menentu nih! Di saat lini serang lagi krisis cedera jelang lawan Sunderland, masa depan sang winger malah kencang dirumorkan bakal dilepas demi nambah modal transfer klub. Padahal performanya sempet lumayan gacor pas main buat timnas, tapi malah mandul pas balik ke klub. Gimana nih, mending dipertahankan atau ikhlasin aja dilepas? Coba komen di bawah ya!\n\n📰 Sumber: independent.co.uk, manchestereveningnews.co.uk\n\n👕 Jersey & merch b",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20261230_1201.jpg",
+   "facebook": "102254338861969_1210229141396341",
+   "instagram": "18180350797457340",
+   "dry_run": false,
+   "finished": "2026-12-30T12:02:31+07:00"
   }
  ],
  "news_used": [
-  "Pochettino 'open to helping' with Man Utd director of football search",
   "Chelsea’s Emiliano Martinez a ‘charmless coward’ as Man Utd get lucky escape",
   "How Manchester United should line up vs Crystal Palace in Premier League fixture",
   "Man Utd told chances of signing Victor Osimhen amid claims he ‘wants’ transfer –",
@@ -3683,12 +3689,13 @@
   "Romano gives huge Gallagher to Man Utd transfer update after claims Poch ‘wants’",
   "Transfer Centre LIVE! Retire after 1,000 goals? Ronaldo gives update on future",
   "Pochettino caught off guard by Balogun World Cup question",
-  "Man Utd to accept £50m offer as Romano reveals Amad Diallo ‘clear’ answer on joi"
+  "Man Utd to accept £50m offer as Romano reveals Amad Diallo ‘clear’ answer on joi",
+  "Manchester United transfer will show they have given up on one of their untoucha"
  ],
  "weights": {
   "mu_news": 2.9,
   "price_watch": 1.03,
   "engagement_poll": 1.54
  },
- "last_theme": "hitam_emas"
+ "last_theme": "biru"
 }
