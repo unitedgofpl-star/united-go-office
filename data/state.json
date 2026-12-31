@@ -1,20 +1,7 @@
 {
- "post_count": 425,
- "cta_idx": 403,
+ "post_count": 426,
+ "cta_idx": 404,
  "log": [
-  {
-   "date": "20261122_0125",
-   "kind": "mu_news",
-   "title": "Rio Bahas Emosi Pemain",
-   "facebook": "102254338861969_1169932352092687",
-   "instagram": "18106434230035699",
-   "dry_run": false,
-   "metrics": {
-    "likes": 2,
-    "comments": 0,
-    "score": 2
-   }
-  },
   {
    "date": "20261122_1453",
    "kind": "mu_news",
@@ -2486,67 +2473,18 @@
    "facebook": "102254338861969_1211027467983175",
    "instagram": "18201163825398509",
    "dry_run": false
+  },
+  {
+   "date": "20261231_1201",
+   "kind": "mu_news",
+   "title": "MU Bikin Lawan Tak Berkutik",
+   "facebook": "102254338861969_1211243631294892",
+   "instagram": "18147188791755052",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261228_1531_engagement_poll",
-   "task": "post",
-   "kind": "engagement_poll",
-   "label": "Polling Debat",
-   "started": "2026-12-28T15:31:11+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Polling Debat",
-     "ok": true,
-     "t": "2026-12-28T15:31:11+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW18: 340 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-28T15:31:11+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Pilih Mesin Gol atau Pemain Murah\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-28T15:32:16+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-28T15:32:38+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-28T15:32:38+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-28T15:33:32+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 18,
-   "title": "Pilih Mesin Gol atau Pemain Murah",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Pusing gak tuh mikirin ban kapten FPL pekan ini? 🤯 Di satu sisi ada Erling Haaland yang harganya bikin kantong jebol tapi penyelamat tim, di sisi lain Harvey Barnes siap jadi pahlawan differential dengan harga miring dan jadwal kandang empuk lawan Forest.\n\nKalau kalian diposisikan harus milih, amankan poin wajib Haaland atau nekat nge-diff pakai Barnes buat meroket di klasemen mini league? Coba tulis alasan dan jagoan kalian di kolom komentar ya!\n\n👕 Jersey & merch bola original harga miring — ce",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 5,
-   "cover": "covers/20261228_1531.jpg",
-   "facebook": "102254338861969_1208345518251370",
-   "instagram": "18103264244460225",
-   "dry_run": false,
-   "finished": "2026-12-28T15:33:34+07:00"
-  },
   {
    "id": "20261228_1901_mu_news",
    "task": "post",
@@ -3690,10 +3628,78 @@
    "instagram": "18201163825398509",
    "dry_run": false,
    "finished": "2026-12-31T06:34:28+07:00"
+  },
+  {
+   "id": "20261231_1201_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2026-12-31T12:01:07+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2026-12-31T12:01:07+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW19: 346 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2026-12-31T12:01:08+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"MU Bikin Lawan Tak Berkutik\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-31T12:01:10+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 4 slide isi: 3 berfoto, 1 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2026-12-31T12:02:30+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "6 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2026-12-31T12:02:42+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2026-12-31T12:02:42+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-31T12:03:37+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2026-12-31T12:03:47+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 19,
+   "title": "MU Bikin Lawan Tak Berkutik",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Anak-anak asuh kita mulai nunjukin tajinya nih, Red Devils! Dua kemenangan beruntun di Old Trafford bikin pelatih Sunderland langsung ngakuin kalau kualitas pemain MU bisa langsung 'membunuh' lawan kalau dikasih celah sedikit aja. Perlahan tapi pasti, posisi kita di klasemen mulai merangkak naik ke urutan 15 setelah sebelumnya sempat di dasar waktu Natal kemarin. Gol kilat Rashford ditambah aksi Bruno bener-bener jadi kunci mulus malam itu. Menurut kalian, tren positif ini bakal terus berlanjut ",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 6,
+   "cover": "covers/20261231_1201.jpg",
+   "facebook": "102254338861969_1211243631294892",
+   "instagram": "18147188791755052",
+   "dry_run": false,
+   "finished": "2026-12-31T12:03:47+07:00"
   }
  ],
  "news_used": [
-  "Man Utd told chances of signing Victor Osimhen amid claims he ‘wants’ transfer –",
   "Man United news: Mauricio Pochettino makes request as January transfer plan emer",
   "Defensive shambles and missed chances - Man Utd survival in serious doubt",
   "Thomas Frank gives transfer update on Jean-Philippe Mateta amid Manchester Unite",
@@ -3752,12 +3758,13 @@
   "Man Utd to accept £50m offer as Romano reveals Amad Diallo ‘clear’ answer on joi",
   "Manchester United transfer will show they have given up on one of their untoucha",
   "Romano reveals incredible Watkins to Man Utd update as INEOS ignore transfer dec",
-  "Man United latest: Pochettino claims midfielder can be ‘best in the world’ after"
+  "Man United latest: Pochettino claims midfielder can be ‘best in the world’ after",
+  "Sunderland boss pays huge compliment to Manchester United - 'They kill you'"
  ],
  "weights": {
   "mu_news": 2.9,
   "price_watch": 1.03,
   "engagement_poll": 1.54
  },
- "last_theme": "hitam_emas"
+ "last_theme": "biru"
 }
