@@ -1,20 +1,7 @@
 {
- "post_count": 426,
- "cta_idx": 404,
+ "post_count": 427,
+ "cta_idx": 405,
  "log": [
-  {
-   "date": "20261122_1453",
-   "kind": "mu_news",
-   "title": "Ujian Pertama Pochettino di MU",
-   "facebook": "102254338861969_1170453958707193",
-   "instagram": "18160933006524027",
-   "dry_run": false,
-   "metrics": {
-    "likes": 2,
-    "comments": 0,
-    "score": 2
-   }
-  },
   {
    "date": "20261124_0741",
    "kind": "mu_news",
@@ -2481,79 +2468,18 @@
    "facebook": "102254338861969_1211243631294892",
    "instagram": "18147188791755052",
    "dry_run": false
+  },
+  {
+   "date": "20261231_1531",
+   "kind": "engagement_poll",
+   "title": "Pilih Bruno atau Barnes",
+   "facebook": "102254338861969_1211387184613870",
+   "instagram": "18055825454645619",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261228_1901_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-28T19:01:30+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 19:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-28T19:01:30+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW18: 339 pemain, 10 laga, 8 berita (football365.com)",
-     "ok": true,
-     "t": "2026-12-28T19:01:31+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"MU Mulai Bangkit\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-28T19:01:34+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 2 slide isi: 1 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-28T19:03:00+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "4 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-28T19:03:21+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-28T19:03:21+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-28T19:04:29+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-28T19:04:36+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 18,
-   "title": "MU Mulai Bangkit",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo, Faithful! Ada angin segar nih buat kita semua. Di saat beberapa tim lain lagi pusing kepayahan dan kursi pelatih mulai goyang, Manchester United justru nunjukin tanda-tanda kebangkitan yang positif di atas lapangan. Semoga tren baik ini bisa terus konsisten ya buat laga-laga berikutnya. Pantau terus update bola tiap hari bareng @unitedgo.id biar nggak ketinggalan info seru lainnya. Menurut kalian, siapa pemain kunci MU yang paling berpengaruh belakangan ini?\n\n📰 Sumber: football365.com, man",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 4,
-   "cover": "covers/20261228_1901.jpg",
-   "facebook": "102254338861969_1208517954900793",
-   "instagram": "18187494781435204",
-   "dry_run": false,
-   "finished": "2026-12-28T19:04:36+07:00"
-  },
   {
    "id": "20261228_2031_price_watch",
    "task": "post",
@@ -3697,6 +3623,63 @@
    "instagram": "18147188791755052",
    "dry_run": false,
    "finished": "2026-12-31T12:03:47+07:00"
+  },
+  {
+   "id": "20261231_1531_engagement_poll",
+   "task": "post",
+   "kind": "engagement_poll",
+   "label": "Polling Debat",
+   "started": "2026-12-31T15:31:02+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Polling Debat",
+     "ok": true,
+     "t": "2026-12-31T15:31:02+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW19: 346 pemain, 10 laga",
+     "ok": true,
+     "t": "2026-12-31T15:31:02+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Pilih Bruno atau Barnes\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2026-12-31T15:33:11+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "6 slide dirender (tema merah, poster tipografi)",
+     "ok": true,
+     "t": "2026-12-31T15:33:20+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2026-12-31T15:33:20+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2026-12-31T15:34:13+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 19,
+   "title": "Pilih Bruno atau Barnes",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Pusing ya mikirin lini tengah FPL minggu ini? 🤯 Di satu sisi ada sang kapten MU Bruno Fernandes yang harganya premium tapi lagi diuji lawan Brighton (A). Di sisi lain, ada Harvey Barnes yang harganya ramah kantong tapi harus bertamu ke kandang Chelsea (A). Dua-duanya sama-sama punya potensi bikin poin meledak walau lawannya nggak gampang! Kalau budget dan slot transfer dibebasin, kalian bakal mantap gendong siapa nih di tim FPL kalian? Coba tulis alasan andalan kalian di kolom komentar ya! 👇⚽\n\n🔧",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 6,
+   "cover": "covers/20261231_1531.jpg",
+   "facebook": "102254338861969_1211387184613870",
+   "instagram": "18055825454645619",
+   "dry_run": false,
+   "finished": "2026-12-31T15:34:15+07:00"
   }
  ],
  "news_used": [
@@ -3766,5 +3749,5 @@
   "price_watch": 1.03,
   "engagement_poll": 1.54
  },
- "last_theme": "biru"
+ "last_theme": "merah"
 }
