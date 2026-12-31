@@ -49,15 +49,10 @@
   "Romano gives huge Schlotterbeck to Man Utd transfer update: ‘It’s true’",
   "'I could ruin the dressing room' - Oliver Glasner fumes after Man United win vs ",
   "Man Utd reach final decision on selling Marcus Rashford to Bayern Munich in Janu",
-  "Arsenal told to hijack Man Utd to sign Viktor Gyokeres upgrade in ‘frightening’ "
+  "Arsenal told to hijack Man Utd to sign Viktor Gyokeres upgrade in ‘frightening’ ",
+  "Man Utd tipped to ‘take’ £35m for Rashford in January after final transfer decis"
  ],
  "log": [
-  {
-   "date": "20261125_2105",
-   "judul": "Tolak Kontrak Baru Demi MU!",
-   "detik": 32,
-   "draft": true
-  },
   {
    "date": "20261127_1731",
    "judul": "MU SIKAT JARRAD BRANTHWAITE JANUARI INI?",
@@ -343,16 +338,24 @@
    "instagram": null,
    "facebook": "https://www.facebook.com/reel/1934803377694844",
    "dry_run": false
+  },
+  {
+   "date": "20261231_1731",
+   "judul": "Jual Rashford Di Januari?",
+   "detik": 36,
+   "instagram": "https://www.instagram.com/reel/DhnCmDgRE2_/",
+   "facebook": "https://www.facebook.com/reel/1932476727769662",
+   "dry_run": false
   }
  ],
  "gaya_terakhir": [
-  "laga",
   "transfer",
   "laga",
+  "transfer",
   "transfer",
   "transfer"
  ],
  "kartu_terakhir": [
-  "transfer"
+  "pemain"
  ]
 }
