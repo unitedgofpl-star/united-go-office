@@ -1,20 +1,7 @@
 {
- "post_count": 429,
- "cta_idx": 407,
+ "post_count": 430,
+ "cta_idx": 408,
  "log": [
-  {
-   "date": "20261125_0926",
-   "kind": "mu_news",
-   "title": "What is the root cause of Man Utd’s poor defence",
-   "facebook": "102254338861969_1173375155081740",
-   "instagram": "18174520798482691",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261125_1642",
    "kind": "mu_news",
@@ -2476,67 +2463,18 @@
    "facebook": "102254338861969_1211628177923104",
    "instagram": "18115604084218687",
    "dry_run": false
+  },
+  {
+   "date": "20270101_0631",
+   "kind": "mu_news",
+   "title": "MU Pantau Situasi Lewis-Skelly",
+   "facebook": "102254338861969_1212178031201452",
+   "instagram": "18451064362194851",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261229_0631_mu_news",
-   "task": "post",
-   "kind": "engagement_poll",
-   "label": "Polling Debat",
-   "started": "2026-12-29T06:31:16+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-29T06:31:16+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW18: 337 pemain, 10 laga, 8 berita (football365.com)",
-     "ok": true,
-     "t": "2026-12-29T06:31:17+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Dilema Gelandang Panas Pekan Ini\" (gemini-flash-latest)",
-     "ok": true,
-     "t": "2026-12-29T06:32:26+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "6 slide dirender (tema merah, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-29T06:32:37+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-     "ok": true,
-     "t": "2026-12-29T06:32:37+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-29T06:34:01+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 18,
-   "title": "Dilema Gelandang Panas Pekan Ini",
-   "llm": "gemini-flash-latest",
-   "caption": "Dilema transfer FPL paling bikin overthinking pekan ini: pasang Bruno Fernandes atau Harvey Barnes nih, Sob? 🤔\n\nKeduanya lagi pegang form identik 8.2 dan sama-sama melakoni laga kandang empuk. Bruno (£11.7m, owned 22.1%) jelas raja penalti dan kreator utama MU lawan Sunderland. Tapi selisih £5.0m buat bungkus Barnes (£6.7m, owned 27.8%) lawan Forest jelas godaan maut buat rombak lini depan!\n\nKalian tim all-in Bruno Fernandes atau lebih pilih hemat bareng Harvey Barnes? Drop racikan kalian di kol",
-   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
-   "slides": 6,
-   "cover": "covers/20261229_0631.jpg",
-   "facebook": "102254338861969_1209018328184089",
-   "instagram": "17967338048999236",
-   "dry_run": false,
-   "finished": "2026-12-29T06:34:03+07:00"
-  },
   {
    "id": "20261229_1201_mu_news",
    "task": "post",
@@ -3680,10 +3618,78 @@
    "instagram": "18115604084218687",
    "dry_run": false,
    "finished": "2026-12-31T20:32:42+07:00"
+  },
+  {
+   "id": "20270101_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2027-01-01T06:31:07+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2027-01-01T06:31:07+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW19: 344 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2027-01-01T06:31:09+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"MU Pantau Situasi Lewis-Skelly\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2027-01-01T06:31:22+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 3 berfoto, 0 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2027-01-01T06:31:52+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2027-01-01T06:32:19+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2027-01-01T06:32:19+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2027-01-01T06:33:38+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2027-01-01T06:33:44+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 19,
+   "title": "MU Pantau Situasi Lewis-Skelly",
+   "llm": "gemini-flash-latest",
+   "caption": "Peluang emas bajak wonderkid rival terbuka nih, Red Devils! Myles Lewis-Skelly kabarnya lagi frustrasi berat di Arsenal gara-gara menit bermainnya tersendat belakangan ini. Kendati Mikel Arteta sempat pasang badan dan menolak menjualnya, rumor dari jurnalis menyebut Arsenal bisa saja tergoda melepas jika ada tawaran besar di Januari. Man United bareng Liverpool, City, dan Chelsea dilaporkan mulai pasang ancang-ancang buat pantau sang pemain. Menurut kalian, patut gak MU tebus mahal talenta muda ",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20270101_0631.jpg",
+   "facebook": "102254338861969_1212178031201452",
+   "instagram": "18451064362194851",
+   "dry_run": false,
+   "finished": "2027-01-01T06:33:44+07:00"
   }
  ],
  "news_used": [
-  "Defensive shambles and missed chances - Man Utd survival in serious doubt",
   "Thomas Frank gives transfer update on Jean-Philippe Mateta amid Manchester Unite",
   "Man Utd latest: Survey shows fans increasingly against new stadium",
   "Carragher slams Maguire for doing ‘one of the worst things in football’ – Man Ut",
@@ -3742,12 +3748,13 @@
   "Romano reveals incredible Watkins to Man Utd update as INEOS ignore transfer dec",
   "Man United latest: Pochettino claims midfielder can be ‘best in the world’ after",
   "Sunderland boss pays huge compliment to Manchester United - 'They kill you'",
-  "Inside Kobbie Mainoo’s tumultuous year – and how he became ‘one of the best in t"
+  "Inside Kobbie Mainoo’s tumultuous year – and how he became ‘one of the best in t",
+  "Myles Lewis-Skelly private verdict on leaving Arsenal revealed as Man Utd told h"
  ],
  "weights": {
   "mu_news": 2.9,
   "price_watch": 1.03,
   "engagement_poll": 1.54
  },
- "last_theme": "hitam_emas"
+ "last_theme": "merah"
 }
