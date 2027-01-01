@@ -1,15 +1,7 @@
 {
- "post_count": 431,
+ "post_count": 432,
  "cta_idx": 409,
  "log": [
-  {
-   "date": "20261125_2111",
-   "kind": "engagement_poll",
-   "title": "McBurnie atau Evanilson?",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true
-  },
   {
    "date": "20261126_1618",
    "kind": "mu_news",
@@ -2466,79 +2458,18 @@
    "facebook": "102254338861969_1212462461173009",
    "instagram": "17914410447599667",
    "dry_run": false
+  },
+  {
+   "date": "20270101_1531",
+   "kind": "promo_tool",
+   "title": "Bongkar Skuad FPL Bareng United Go",
+   "facebook": "102254338861969_1212630421156213",
+   "instagram": "18115205429577358",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261229_1531_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-29T15:31:01+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 15:31 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-29T15:31:01+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW18: 337 pemain, 10 laga, 8 berita (football365.com)",
-     "ok": true,
-     "t": "2026-12-29T15:31:03+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Rumor Transfer Conor Gallagher\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-29T15:31:44+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 1 berfoto, 2 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-29T15:32:32+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hitam_emas, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-29T15:32:40+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-29T15:32:40+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-29T15:33:27+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-29T15:33:33+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 18,
-   "title": "Rumor Transfer Conor Gallagher",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Ada rumor baru nih, Red Devils! Nama gelandang Tottenham, Conor Gallagher, mendadak dikaitkan bakal merapat ke Old Trafford bulan Januari ini. Meski prioritas utama klub adalah mencari bek tengah, penyerang, dan bek kiri, opsi nambah pemain tengah tetap bisa dipertimbangkan kalau harganya cocok. Gimana menurut kalian, Setan Merah perlu gas angkut Gallagher nggak nih?\n\n📰 Sumber: football365.com, independent.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261229_1531.jpg",
-   "facebook": "102254338861969_1209365811482674",
-   "instagram": "18133805101855016",
-   "dry_run": false,
-   "finished": "2026-12-29T15:33:33+07:00"
-  },
   {
    "id": "20261229_1718_mu_news",
    "task": "draft",
@@ -3682,6 +3613,63 @@
    "instagram": "17914410447599667",
    "dry_run": false,
    "finished": "2027-01-01T12:03:31+07:00"
+  },
+  {
+   "id": "20270101_1531_promo_tool",
+   "task": "post",
+   "kind": "promo_tool",
+   "label": "Promo FPL Squad Hack",
+   "started": "2027-01-01T15:31:01+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Promo FPL Squad Hack",
+     "ok": true,
+     "t": "2027-01-01T15:31:01+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW19: 344 pemain, 10 laga",
+     "ok": true,
+     "t": "2027-01-01T15:31:01+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Bongkar Skuad FPL Bareng United Go\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2027-01-01T15:31:58+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hijau, foto dari pemain)",
+     "ok": true,
+     "t": "2027-01-01T15:32:09+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2027-01-01T15:32:09+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2027-01-01T15:32:52+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 19,
+   "title": "Bongkar Skuad FPL Bareng United Go",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Masa' kalah mulu sama saingan satu kantor? Saatnya rombak tim FPL kamu pake tool 'FPL Squad Hack' dari @unitedgo.id secara gratis! Mulai dari cek rating pemain, rekomendasi transfer, sampai pas strategi chip, semuanya ada di sini. Biar rank kamu gak nyungsep terus, kan males juga ya kalau kalah poin mulu. Yuk langsung cobain fiturnya sekarang juga! Kalau skuad kalian dapet rating berapa nih sama tool kita?\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/uni",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20270101_1531.jpg",
+   "facebook": "102254338861969_1212630421156213",
+   "instagram": "18115205429577358",
+   "dry_run": false,
+   "finished": "2027-01-01T15:32:54+07:00"
   }
  ],
  "news_used": [
@@ -3751,5 +3739,5 @@
   "price_watch": 1.03,
   "engagement_poll": 1.54
  },
- "last_theme": "hitam_emas"
+ "last_theme": "hijau"
 }
