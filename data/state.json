@@ -1,20 +1,7 @@
 {
- "post_count": 430,
- "cta_idx": 408,
+ "post_count": 431,
+ "cta_idx": 409,
  "log": [
-  {
-   "date": "20261125_1642",
-   "kind": "mu_news",
-   "title": "Are Manchester United this season's Tottenham?",
-   "facebook": "102254338861969_1173679115051344",
-   "instagram": "17966905332246907",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261125_2111",
    "kind": "engagement_poll",
@@ -2471,79 +2458,18 @@
    "facebook": "102254338861969_1212178031201452",
    "instagram": "18451064362194851",
    "dry_run": false
+  },
+  {
+   "date": "20270101_1201",
+   "kind": "mu_news",
+   "title": "Fokus Belanja Januari",
+   "facebook": "102254338861969_1212462461173009",
+   "instagram": "17914410447599667",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261229_1201_mu_news",
-   "task": "post",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "started": "2026-12-29T12:01:02+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 12:01 WIB: Kabar MU",
-     "ok": true,
-     "t": "2026-12-29T12:01:02+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW18: 337 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
-     "ok": true,
-     "t": "2026-12-29T12:01:04+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Rashford Dilirik Bayern\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-29T12:01:11+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
-     "ok": true,
-     "t": "2026-12-29T12:01:25+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, foto dari artikel)",
-     "ok": true,
-     "t": "2026-12-29T12:01:37+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-29T12:01:37+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-29T12:02:22+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-29T12:02:29+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 18,
-   "title": "Rashford Dilirik Bayern",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Ada angin dari Jerman nih, Reds! 🚨 Bayern Munich kabarnya lagi ngelirik Marcus Rashford buat opsi peminjaman di bursa transfer Januari nanti akibat badai cedera di skuad mereka. Padahal, penyerang andalan kita ini lagi pelan-pelan nemuin sentuhan terbaiknya dan mulai nyetel di bawah arahan Mauricio Pochettino. Kalau kalian jadi manajemen MU, bakal lepas Rashford atau tahan dulu nih di Old Trafford? Coba komen di bawah ya! 👇\n\n📰 Sumber: feeds.bbci.co.uk, football365.com, manchestereveningnews.co.u",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 5,
-   "cover": "covers/20261229_1201.jpg",
-   "facebook": "102254338861969_1209227348163187",
-   "instagram": "18219033601367926",
-   "dry_run": false,
-   "finished": "2026-12-29T12:02:29+07:00"
-  },
   {
    "id": "20261229_1531_mu_news",
    "task": "post",
@@ -3687,10 +3613,78 @@
    "instagram": "18451064362194851",
    "dry_run": false,
    "finished": "2027-01-01T06:33:44+07:00"
+  },
+  {
+   "id": "20270101_1201_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2027-01-01T12:01:03+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 12:01 WIB: Kabar MU",
+     "ok": true,
+     "t": "2027-01-01T12:01:03+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW19: 344 pemain, 10 laga, 8 berita (manchestereveningnews.co.uk)",
+     "ok": true,
+     "t": "2027-01-01T12:01:06+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Fokus Belanja Januari\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2027-01-01T12:01:08+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2027-01-01T12:01:46+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hitam_emas, poster tipografi)",
+     "ok": true,
+     "t": "2027-01-01T12:02:03+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+     "ok": true,
+     "t": "2027-01-01T12:02:03+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2027-01-01T12:03:23+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2027-01-01T12:03:31+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 19,
+   "title": "Fokus Belanja Januari",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo Fam! Bursa transfer musim dingin resmi dibuka dan MU dipastikan bakal sibuk banget buat nambah kekuatan skuad Mauricio Pochettino. Mulai dari ngejar target penyerang kayak Mateta sampai nyari bek tengah baru demi memperbaiki posisi di klasemen. Kira-kira siapa nih pemain yang paling pas buat didatangin bulan ini, Reds?\n\n📰 Sumber: independent.co.uk, manchestereveningnews.co.uk\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #Manchest",
+   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
+   "slides": 5,
+   "cover": "covers/20270101_1201.jpg",
+   "facebook": "102254338861969_1212462461173009",
+   "instagram": "17914410447599667",
+   "dry_run": false,
+   "finished": "2027-01-01T12:03:31+07:00"
   }
  ],
  "news_used": [
-  "Thomas Frank gives transfer update on Jean-Philippe Mateta amid Manchester Unite",
   "Man Utd latest: Survey shows fans increasingly against new stadium",
   "Carragher slams Maguire for doing ‘one of the worst things in football’ – Man Ut",
   "Mauricio Pochettino urged to name new Man United captain with clear Bruno Fernan",
@@ -3749,12 +3743,13 @@
   "Man United latest: Pochettino claims midfielder can be ‘best in the world’ after",
   "Sunderland boss pays huge compliment to Manchester United - 'They kill you'",
   "Inside Kobbie Mainoo’s tumultuous year – and how he became ‘one of the best in t",
-  "Myles Lewis-Skelly private verdict on leaving Arsenal revealed as Man Utd told h"
+  "Myles Lewis-Skelly private verdict on leaving Arsenal revealed as Man Utd told h",
+  "Mateta deal, striker plans and Shaw exit - Manchester United transfer questions "
  ],
  "weights": {
   "mu_news": 2.9,
   "price_watch": 1.03,
   "engagement_poll": 1.54
  },
- "last_theme": "merah"
+ "last_theme": "hitam_emas"
 }
