@@ -1,20 +1,7 @@
 {
- "post_count": 433,
- "cta_idx": 410,
+ "post_count": 434,
+ "cta_idx": 411,
  "log": [
-  {
-   "date": "20261126_2137",
-   "kind": "mu_news",
-   "title": "Keputusan Wasit Bikin Elus Dada",
-   "facebook": "102254338861969_1175012204918035",
-   "instagram": "18001203306023817",
-   "dry_run": false,
-   "metrics": {
-    "likes": 9,
-    "comments": 0,
-    "score": 9
-   }
-  },
   {
    "date": "20261127_0340",
    "kind": "mu_news",
@@ -2461,53 +2448,18 @@
    "facebook": "102254338861969_1212786581140597",
    "instagram": "18002082456117564",
    "dry_run": false
+  },
+  {
+   "date": "20270101_2031",
+   "kind": "fpl_captain",
+   "title": "Rekomendasi Kapten FPL GW19",
+   "facebook": "102254338861969_1212862134466375",
+   "instagram": "17931515898201341",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261229_1742_mu_news",
-   "kind": "mu_news",
-   "label": "Kabar MU",
-   "title": "Update Terbaru Sang Legenda",
-   "gw": 18,
-   "topic": "Cristiano Ronaldo",
-   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
-   "slides": 4,
-   "headings": [
-    "Rencana Pensiun CR7",
-    "Pantau Bursa Transfer"
-   ],
-   "task": "post",
-   "started": "2026-12-29T17:42:18+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Draft disetujui: Update Terbaru Sang Legenda",
-     "ok": true,
-     "t": "2026-12-29T17:42:18+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Draft terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-29T17:43:27+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
-     "ok": true,
-     "t": "2026-12-29T17:43:31+07:00"
-    }
-   ],
-   "error": null,
-   "caption": "Ada yang masih kangen aksi Si CR7 di lapangan hijau enggak nih, Reds? Ngomong-ngomong soal masa depan, Ronaldo belum lama ini ngasih update penting soal kariernya yang bikin penasaran fans. Kira-kira bakal terus main sampai cetak rekor atau gimana ya? Coba tulis pendapat kalian di komentar!\n\n📰 Sumber: football365.com, skysports.com\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLInd",
-   "facebook": "102254338861969_1209460461473209",
-   "instagram": "18130019530713536",
-   "dry_run": false,
-   "cover": "covers/20261229_1742.jpg",
-   "finished": "2026-12-29T17:43:31+07:00"
-  },
   {
    "id": "20261229_1846_promo_tool",
    "task": "draft",
@@ -3670,6 +3622,63 @@
    "instagram": "18002082456117564",
    "dry_run": false,
    "finished": "2027-01-01T19:04:31+07:00"
+  },
+  {
+   "id": "20270101_2031_fpl_captain",
+   "task": "post",
+   "kind": "fpl_captain",
+   "label": "Kapten FPL",
+   "started": "2027-01-01T20:31:01+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Kapten FPL",
+     "ok": true,
+     "t": "2027-01-01T20:31:01+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW19: 344 pemain, 10 laga",
+     "ok": true,
+     "t": "2027-01-01T20:31:01+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Rekomendasi Kapten FPL GW19\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2027-01-01T20:31:05+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hijau, foto dari pemain)",
+     "ok": true,
+     "t": "2027-01-01T20:31:23+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2027-01-01T20:31:23+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2027-01-01T20:32:32+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 19,
+   "title": "Rekomendasi Kapten FPL GW19",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Bingung mau pasang ban kapten siapa buat FPL Gameweek 19, Reds? Tenang, admin kasih tiga opsi menarik dari mesin gol City, jenderal lapangan MU, sampe winger gacor Newcastle yang bisa bikin poin kalian melesat akhir pekan ini. Haaland masih jadi pilihan paling aman, tapi Bruno sama Barnes juga nggak kalah menggoda buat differential! Siapa nih yang bakal kalian unjuk jadi kapten utama nanti?\n\n👕 Jersey & merch bola original harga miring — cek link Shopee di bio.\n\n🔗 https://lynk.id/unitedgo\n\n#Unite",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20270101_2031.jpg",
+   "facebook": "102254338861969_1212862134466375",
+   "instagram": "17931515898201341",
+   "dry_run": false,
+   "finished": "2027-01-01T20:32:34+07:00"
   }
  ],
  "news_used": [
@@ -3739,5 +3748,5 @@
   "price_watch": 1.03,
   "engagement_poll": 1.54
  },
- "last_theme": "biru"
+ "last_theme": "hijau"
 }
