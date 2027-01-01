@@ -1,20 +1,7 @@
 {
- "post_count": 434,
- "cta_idx": 411,
+ "post_count": 435,
+ "cta_idx": 412,
  "log": [
-  {
-   "date": "20261127_0340",
-   "kind": "mu_news",
-   "title": "Perburuan Striker Baru MU",
-   "facebook": "102254338861969_1175301001555822",
-   "instagram": "18121275925800931",
-   "dry_run": false,
-   "metrics": {
-    "likes": 1,
-    "comments": 0,
-    "score": 1
-   }
-  },
   {
    "date": "20261127_0631",
    "kind": "mu_news",
@@ -2456,67 +2443,18 @@
    "facebook": "102254338861969_1212862134466375",
    "instagram": "17931515898201341",
    "dry_run": false
+  },
+  {
+   "date": "20270102_0631",
+   "kind": "mu_news",
+   "title": "Rencana Transfer MU Terbongkar",
+   "facebook": "102254338861969_1213300534422535",
+   "instagram": "17971844526215963",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261229_1846_promo_tool",
-   "task": "draft",
-   "kind": "promo_tool",
-   "label": "Promo FPL Squad Hack",
-   "started": "2026-12-29T18:46:18+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 18:46 WIB: Promo FPL Squad Hack",
-     "ok": true,
-     "t": "2026-12-29T18:46:18+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW18: 337 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-29T18:46:18+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Cek Skuad FPL Gratis\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-29T18:47:33+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema hijau, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-29T18:47:51+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-29T18:47:51+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Draft disimpan, menunggu persetujuan admin",
-     "ok": true,
-     "t": "2026-12-29T18:47:51+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 18,
-   "title": "Cek Skuad FPL Gratis",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Mager ngecek statistik pemain FPL sendiri, Reds? Tenang, @unitedgo.id siap bantu kalian ngeracik tim impian tiap pekannya secara cuma-cuma alias gratis! Mulai dari rating skuad, rekomendasi transfer jitu, sampai tips penggunaan chip yang pas, semuanya lengkap di tool FPL Squad Hack kita. Biar gak ketinggalan poin hijau dan bisa nyalip rank mini league temen kalian, yuk langsung jajal sekarang. Cek link di bio kita ya! Kalau kalian, siapa nih kapten jagoan buat gameweek nanti?\n\n🔧 Optimasi skuad F",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261229_1846.jpg",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true,
-   "finished": "2026-12-29T18:47:55+07:00"
-  },
   {
    "id": "20261229_1901_mu_news",
    "task": "post",
@@ -3679,10 +3617,78 @@
    "instagram": "17931515898201341",
    "dry_run": false,
    "finished": "2027-01-01T20:32:34+07:00"
+  },
+  {
+   "id": "20270102_0631_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2027-01-02T06:31:03+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 06:31 WIB: Kabar MU",
+     "ok": true,
+     "t": "2027-01-02T06:31:03+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW20: 339 pemain, 10 laga, 8 berita (independent.co.uk)",
+     "ok": true,
+     "t": "2027-01-02T06:31:05+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Rencana Transfer MU Terbongkar\" (gemini-flash-latest)",
+     "ok": true,
+     "t": "2027-01-02T06:31:40+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 2 berfoto, 1 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2027-01-02T06:33:10+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema biru, foto dari artikel)",
+     "ok": true,
+     "t": "2027-01-02T06:33:21+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2027-01-02T06:33:21+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2027-01-02T06:34:21+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2027-01-02T06:34:26+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 20,
+   "title": "Rencana Transfer MU Terbongkar",
+   "llm": "gemini-flash-latest",
+   "caption": "Bursa transfer Januari resmi dibuka, tapi jangan ngarep Man United bakal panik belanja pemain asal comot!\n\nMauricio Pochettino menegaskan kalau target transfer anyar harus kasih dampak jangka panjang, bukan cuma solusi instan setengah musim. United saat ini membidik bek tengah, bek kiri, dan penyerang baru demi memperkuat skuad setelah hasil positif lawan Forest dan Sunderland. Sementara itu, talenta muda JJ Gabriel dipastikan merapat ke Real Madrid usai kepergiannya dari Carrington.\n\nMenurut ka",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20270102_0631.jpg",
+   "facebook": "102254338861969_1213300534422535",
+   "instagram": "17971844526215963",
+   "dry_run": false,
+   "finished": "2027-01-02T06:34:26+07:00"
   }
  ],
  "news_used": [
-  "Carragher slams Maguire for doing ‘one of the worst things in football’ – Man Ut",
   "Mauricio Pochettino urged to name new Man United captain with clear Bruno Fernan",
   "5 Man United transfers that can happen in January as Jorge Mendes makes offer to",
   "The Glazers 'closer than ever' to selling Man United as huge family split emerge",
@@ -3741,12 +3747,13 @@
   "Inside Kobbie Mainoo’s tumultuous year – and how he became ‘one of the best in t",
   "Myles Lewis-Skelly private verdict on leaving Arsenal revealed as Man Utd told h",
   "Mateta deal, striker plans and Shaw exit - Manchester United transfer questions ",
-  "Man Utd in ‘danger’ with ‘massive’ transfer story brewing – Fabrizio Romano"
+  "Man Utd in ‘danger’ with ‘massive’ transfer story brewing – Fabrizio Romano",
+  "Transfer news LIVE: Man Utd plan revealed, Arsenal rival Chelsea for Scott, Live"
  ],
  "weights": {
   "mu_news": 2.9,
   "price_watch": 1.03,
   "engagement_poll": 1.54
  },
- "last_theme": "hijau"
+ "last_theme": "biru"
 }
