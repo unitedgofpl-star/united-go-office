@@ -1,20 +1,7 @@
 {
- "post_count": 436,
- "cta_idx": 413,
+ "post_count": 437,
+ "cta_idx": 414,
  "log": [
-  {
-   "date": "20261127_1200",
-   "kind": "mu_news",
-   "title": "Man United team up with Liverpool to prepare luc",
-   "facebook": "102254338861969_1175687288183860",
-   "instagram": "18222293170359917",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261127_1901",
    "kind": "mu_news",
@@ -2446,67 +2433,18 @@
    "facebook": "102254338861969_1213505934401995",
    "instagram": "17923570479555467",
    "dry_run": false
+  },
+  {
+   "date": "20270102_1531",
+   "kind": "fixture_preview",
+   "title": "Jadwal & Sulitnya GW20",
+   "facebook": "102254338861969_1213641281055127",
+   "instagram": "17935804995432707",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261229_2031_fpl_differential",
-   "task": "post",
-   "kind": "fpl_differential",
-   "label": "Differential FPL",
-   "started": "2026-12-29T20:31:06+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 20:31 WIB: Differential FPL",
-     "ok": true,
-     "t": "2026-12-29T20:31:06+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW18: 337 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-29T20:31:06+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Jagoan FPL Under 10 Persen\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-29T20:31:11+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "4 slide dirender (tema hijau, foto dari pemain)",
-     "ok": true,
-     "t": "2026-12-29T20:31:20+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-     "ok": true,
-     "t": "2026-12-29T20:31:20+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Terposting di Instagram & Facebook",
-     "ok": true,
-     "t": "2026-12-29T20:32:00+07:00"
-    }
-   ],
-   "error": null,
-   "gw": 18,
-   "title": "Jagoan FPL Under 10 Persen",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Mau ngejar poin di FPL GW18 tapi bosan sama pemain mainstream? Deretan pemain differential dengan kepemilikan di bawah 10 persen ini bisa jadi senjata rahasia buat mendongkrak rank kamu di mini league. Dari Maddison, Gomez, Hume, sampai Havertz, siapa nih yang bakal langsung kamu amankan buat akhir pekan ini? Coba tulis pilihan andalanmu di kolom komentar ya!\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#UnitedGo #ManchesterUnited #MUFC #FPLIndonesia #G",
-   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
-   "slides": 4,
-   "cover": "covers/20261229_2031.jpg",
-   "facebook": "102254338861969_1209593978126524",
-   "instagram": "18137605933747975",
-   "dry_run": false,
-   "finished": "2026-12-29T20:32:02+07:00"
-  },
   {
    "id": "20261230_0602_analyze",
    "task": "analyze",
@@ -3681,6 +3619,63 @@
    "instagram": "17923570479555467",
    "dry_run": false,
    "finished": "2027-01-02T12:03:34+07:00"
+  },
+  {
+   "id": "20270102_1531_fixture_preview",
+   "task": "post",
+   "kind": "fixture_preview",
+   "label": "Preview Fixture",
+   "started": "2027-01-02T15:31:03+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 15:31 WIB: Preview Fixture",
+     "ok": true,
+     "t": "2027-01-02T15:31:03+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW20: 339 pemain, 10 laga",
+     "ok": true,
+     "t": "2027-01-02T15:31:03+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Jadwal & Sulitnya GW20\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2027-01-02T15:32:00+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hijau, poster tipografi)",
+     "ok": true,
+     "t": "2027-01-02T15:32:15+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium ",
+     "ok": true,
+     "t": "2027-01-02T15:32:15+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2027-01-02T15:33:07+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 20,
+   "title": "Jadwal & Sulitnya GW20",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Halo, manajer FPL! Gameweek 20 udah di depan mata nih. Deretan jadwal seru siap menguji racikan skuad kalian, mulai dari ujian berat Liverpool sampai duel sengit sesama tim Inggris. Jangan sampai salah pasang kapten biar poin kalian gak terjun bebas di klasemen mini league. Siapa nih pemain yang bakal jadi jagoan kalian buat mendulang poin maksimal pekan ini? Coba tulis pilihan kalian di kolom komentar!\n\n💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio",
+   "cta": "💎 Mau tips FPL eksklusif + chip strategy tiap GW? Gabung Grup Premium United Go (link di bio).",
+   "slides": 5,
+   "cover": "covers/20270102_1531.jpg",
+   "facebook": "102254338861969_1213641281055127",
+   "instagram": "17935804995432707",
+   "dry_run": false,
+   "finished": "2027-01-02T15:33:10+07:00"
   }
  ],
  "news_used": [
@@ -3750,5 +3745,5 @@
   "price_watch": 1.03,
   "engagement_poll": 1.54
  },
- "last_theme": "merah"
+ "last_theme": "hijau"
 }
