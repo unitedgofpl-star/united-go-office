@@ -1,20 +1,7 @@
 {
- "post_count": 437,
- "cta_idx": 414,
+ "post_count": 438,
+ "cta_idx": 415,
  "log": [
-  {
-   "date": "20261127_1901",
-   "kind": "mu_news",
-   "title": "Kutukan Ruang Ganti MU",
-   "facebook": "102254338861969_1176011381484784",
-   "instagram": "18139996709496663",
-   "dry_run": false,
-   "metrics": {
-    "likes": 8,
-    "comments": 0,
-    "score": 8
-   }
-  },
   {
    "date": "20261127_2031",
    "kind": "fpl_captain",
@@ -2441,26 +2428,18 @@
    "facebook": "102254338861969_1213641281055127",
    "instagram": "17935804995432707",
    "dry_run": false
+  },
+  {
+   "date": "20270102_1900",
+   "kind": "mu_news",
+   "title": "Cuan Liga Inggris",
+   "facebook": "102254338861969_1213792631039992",
+   "instagram": "18114345182215533",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261230_0602_analyze",
-   "task": "analyze",
-   "label": "Laporan mingguan",
-   "started": "2026-12-30T06:02:25+07:00",
-   "steps": [
-    {
-     "agent": "analyst",
-     "msg": "# Laporan Analyst United Go — 29 Dec 2026",
-     "ok": true,
-     "t": "2026-12-30T06:02:42+07:00"
-    }
-   ],
-   "error": null,
-   "finished": "2026-12-30T06:02:43+07:00"
-  },
   {
    "id": "20261230_0604_fixture_preview",
    "task": "draft",
@@ -3676,10 +3655,78 @@
    "instagram": "17935804995432707",
    "dry_run": false,
    "finished": "2027-01-02T15:33:10+07:00"
+  },
+  {
+   "id": "20270102_1900_mu_news",
+   "task": "post",
+   "kind": "mu_news",
+   "label": "Kabar MU",
+   "started": "2027-01-02T19:00:54+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 19:00 WIB: Kabar MU",
+     "ok": true,
+     "t": "2027-01-02T19:00:54+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW20: 340 pemain, 10 laga, 8 berita (football365.com)",
+     "ok": true,
+     "t": "2027-01-02T19:00:56+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Cuan Liga Inggris\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2027-01-02T19:01:03+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "Carousel 3 slide isi: 0 berfoto, 3 slide teks + slide promo di akhir",
+     "ok": true,
+     "t": "2027-01-02T19:01:31+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema merah, foto dari artikel)",
+     "ok": true,
+     "t": "2027-01-02T19:01:38+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+     "ok": true,
+     "t": "2027-01-02T19:01:38+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2027-01-02T19:02:54+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Dibagikan ke 1 grup Telegram + tombol WhatsApp ke admin",
+     "ok": true,
+     "t": "2027-01-02T19:02:59+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 20,
+   "title": "Cuan Liga Inggris",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Gila banget kan, Lur! Total hadiah uang di Premier League musim lalu bener-bener tembus rekor baru karena kontrak siaran TV yang makin sultan. Semua klub dapet bagian dasar yang setara, tapi sisanya tetap dihitung dari posisi akhir klasemen dan seberapa sering masuk layar kaca. Kalau Setan Merah sendiri, musim-musim sebelumnya sempat ngebut tapi harus pinter manfaatin celah finansial ini buat musim 2026/27. Menurut kalian, manajemen MU bakal belanja cerdas nggak nih dari pemasukan liga? Coba kom",
+   "cta": "👕 Jersey & merch bola original harga miring — cek link Shopee di bio.",
+   "slides": 5,
+   "cover": "covers/20270102_1900.jpg",
+   "facebook": "102254338861969_1213792631039992",
+   "instagram": "18114345182215533",
+   "dry_run": false,
+   "finished": "2027-01-02T19:02:59+07:00"
   }
  ],
  "news_used": [
-  "5 Man United transfers that can happen in January as Jorge Mendes makes offer to",
   "The Glazers 'closer than ever' to selling Man United as huge family split emerge",
   "Surprise transfer response uncovers Manchester United dilemma",
   "Ex-Man Utd star makes huge relegation prediction as five January transfers deman",
@@ -3738,12 +3785,13 @@
   "Mateta deal, striker plans and Shaw exit - Manchester United transfer questions ",
   "Man Utd in ‘danger’ with ‘massive’ transfer story brewing – Fabrizio Romano",
   "Transfer news LIVE: Man Utd plan revealed, Arsenal rival Chelsea for Scott, Live",
-  "Six Manchester United first-team players ruled out vs Brighton"
+  "Six Manchester United first-team players ruled out vs Brighton",
+  "Premier League 2026/27 prize money calculated as Manchester United leapfrog Ever"
  ],
  "weights": {
   "mu_news": 2.9,
   "price_watch": 1.03,
   "engagement_poll": 1.54
  },
- "last_theme": "hijau"
+ "last_theme": "merah"
 }
