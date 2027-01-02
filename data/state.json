@@ -1,20 +1,7 @@
 {
- "post_count": 438,
- "cta_idx": 415,
+ "post_count": 439,
+ "cta_idx": 416,
  "log": [
-  {
-   "date": "20261127_2031",
-   "kind": "fpl_captain",
-   "title": "Rekomendasi Kapten GW12",
-   "facebook": "102254338861969_1176087128143876",
-   "instagram": "17880526653573934",
-   "dry_run": false,
-   "metrics": {
-    "likes": 0,
-    "comments": 0,
-    "score": 0
-   }
-  },
   {
    "date": "20261128_0630",
    "kind": "mu_news",
@@ -2436,68 +2423,18 @@
    "facebook": "102254338861969_1213792631039992",
    "instagram": "18114345182215533",
    "dry_run": false
+  },
+  {
+   "date": "20270102_2031",
+   "kind": "fpl_captain",
+   "title": "Rekomendasi Kapten GW20",
+   "facebook": "102254338861969_1213865311032724",
+   "instagram": "18150280726719866",
+   "dry_run": false
   }
  ],
  "replied": [],
  "runs": [
-  {
-   "id": "20261230_0604_fixture_preview",
-   "task": "draft",
-   "kind": "fixture_preview",
-   "label": "Preview Fixture",
-   "started": "2026-12-30T06:04:30+07:00",
-   "steps": [
-    {
-     "agent": "manager",
-     "msg": "Shift 06:04 WIB: Preview Fixture — topik: Preview Match Liga Inggris Manchester United vs Sunderland",
-     "ok": true,
-     "t": "2026-12-30T06:04:30+07:00"
-    },
-    {
-     "agent": "scout",
-     "msg": "Data GW19: 341 pemain, 10 laga",
-     "ok": true,
-     "t": "2026-12-30T06:04:30+07:00"
-    },
-    {
-     "agent": "writer",
-     "msg": "Naskah \"Preview GW19 Man United\" (gemini-flash-lite-latest)",
-     "ok": true,
-     "t": "2026-12-30T06:04:33+07:00"
-    },
-    {
-     "agent": "designer",
-     "msg": "5 slide dirender (tema biru, poster tipografi)",
-     "ok": true,
-     "t": "2026-12-30T06:04:41+07:00"
-    },
-    {
-     "agent": "monetizer",
-     "msg": "CTA: 🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-     "ok": true,
-     "t": "2026-12-30T06:04:41+07:00"
-    },
-    {
-     "agent": "publisher",
-     "msg": "Draft disimpan, menunggu persetujuan admin",
-     "ok": true,
-     "t": "2026-12-30T06:04:41+07:00"
-    }
-   ],
-   "error": null,
-   "topic": "Preview Match Liga Inggris Manchester United vs Sunderland",
-   "gw": 19,
-   "title": "Preview GW19 Man United",
-   "llm": "gemini-flash-lite-latest",
-   "caption": "Halo Red Devils! Pekan ke-19 Liga Inggris udah di depan mata nih. Kali ini skuad Ruben Amorim bakal bertamu ke kandang Brighton dengan tingkat kesulitan yang tergolong aman di angka 2 dari 4. Waktunya racik strategi FPL terbaik kalian buat ngejar poin maksimal di GW penutup tahun ini. Siapa nih kapten jagoan kalian di tim FPL minggu ini, Bruno Fernandes atau pemain lain? Coba tulis di kolom komentar ya!\n\n🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!\n\n🔗 https://lynk.id/united",
-   "cta": "🔧 Optimasi skuad FPL-mu gratis pakai FPL Squad Hack — link di bio!",
-   "slides": 5,
-   "cover": "covers/20261230_0604.jpg",
-   "facebook": null,
-   "instagram": null,
-   "dry_run": true,
-   "finished": "2026-12-30T06:04:45+07:00"
-  },
   {
    "id": "20261230_0631_mu_news",
    "task": "post",
@@ -3724,6 +3661,63 @@
    "instagram": "18114345182215533",
    "dry_run": false,
    "finished": "2027-01-02T19:02:59+07:00"
+  },
+  {
+   "id": "20270102_2031_fpl_captain",
+   "task": "post",
+   "kind": "fpl_captain",
+   "label": "Kapten FPL",
+   "started": "2027-01-02T20:31:06+07:00",
+   "steps": [
+    {
+     "agent": "manager",
+     "msg": "Shift 20:31 WIB: Kapten FPL",
+     "ok": true,
+     "t": "2027-01-02T20:31:06+07:00"
+    },
+    {
+     "agent": "scout",
+     "msg": "Data GW20: 338 pemain, 10 laga",
+     "ok": true,
+     "t": "2027-01-02T20:31:06+07:00"
+    },
+    {
+     "agent": "writer",
+     "msg": "Naskah \"Rekomendasi Kapten GW20\" (gemini-flash-lite-latest)",
+     "ok": true,
+     "t": "2027-01-02T20:31:35+07:00"
+    },
+    {
+     "agent": "designer",
+     "msg": "5 slide dirender (tema hijau, foto dari pemain)",
+     "ok": true,
+     "t": "2027-01-02T20:31:46+07:00"
+    },
+    {
+     "agent": "monetizer",
+     "msg": "CTA: 📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+     "ok": true,
+     "t": "2027-01-02T20:31:46+07:00"
+    },
+    {
+     "agent": "publisher",
+     "msg": "Terposting di Instagram & Facebook",
+     "ok": true,
+     "t": "2027-01-02T20:33:14+07:00"
+    }
+   ],
+   "error": null,
+   "gw": 20,
+   "title": "Rekomendasi Kapten GW20",
+   "llm": "gemini-flash-lite-latest",
+   "caption": "Bingung cari ban kapten untuk FPL Gameweek 20? Tenang, @unitedgo.id punya rangkumannya buat kalian nih! Bruno Fernandes tampil paling menggoda berkat form mantap dan keunggulan main di kandang lawan Newcastle. Sementara itu, Calvert-Lewin dan Haaland harus menghadapi lawan-lawan tangguh yang bikin laga jadi tidak mudah. Kalau kalian sendiri, ban kapten GW20 ini bakal dipasangkan ke lengan siapa nih, Reds?\n\n📩 Kerja sama / endorse? DM atau email ke admin United Go.\n\n🔗 https://lynk.id/unitedgo\n\n#Un",
+   "cta": "📩 Kerja sama / endorse? DM atau email ke admin United Go.",
+   "slides": 5,
+   "cover": "covers/20270102_2031.jpg",
+   "facebook": "102254338861969_1213865311032724",
+   "instagram": "18150280726719866",
+   "dry_run": false,
+   "finished": "2027-01-02T20:33:17+07:00"
   }
  ],
  "news_used": [
@@ -3793,5 +3787,5 @@
   "price_watch": 1.03,
   "engagement_poll": 1.54
  },
- "last_theme": "merah"
+ "last_theme": "hijau"
 }
